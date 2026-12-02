@@ -28,14 +28,14 @@ const INTERNES_PARTENAIRE = [
   'no_show_prev_price', 'no_show_prev_gain', 'no_show_prev_prestataire_gain',
 ];
 /** Argent côté client — et ce qu'on paie à un prestataire — jamais envoyé à un cleaner. */
-const INTERNES_CLEANER = ['price', 'supplies_amount', 'prestataire_gain', 'prestataire_rate_snapshot',
+const INTERNES_CLEANER = ['price', 'service_client_rate', 'supplies_amount', 'prestataire_gain', 'prestataire_rate_snapshot',
   'no_show_prev_price', 'no_show_prev_prestataire_gain'];
 /**
  * Ce qu'un PRESTATAIRE (et ses agents) ne voit pas : le prix et le nom du client,
  * nos marges, la paie de nos cleaners, les demandes internes.
  */
 const INTERNES_PRESTATAIRE = [
-  'price', 'supplies_amount', 'client_name', 'cleaner_gain', 'cleaner_hourly_rate_snapshot',
+  'price', 'service_client_rate', 'supplies_amount', 'client_name', 'cleaner_gain', 'cleaner_hourly_rate_snapshot',
   'pending_cleaner_id', 'pending_cleaner_name', 'pending_requested_at', 'partner_rating', 'partner_rating_comment',
   'no_show_prev_price', 'no_show_prev_gain',
 ];
@@ -209,7 +209,8 @@ export async function lirePourSession(
       // quelle que soit leur date — une avance non remboursée ne se périme pas.
       if (!admin) return null;
       const { data, error } = await db.from('missions').select(MISSION_SELECT)
-        .eq('service', 'errand').order('date_from', { ascending: false });
+        // Les interventions aussi : le matériel s'y achète de la même façon.
+        .in('service', ['errand', 'repair']).order('date_from', { ascending: false });
       if (error) throw new Error(error.message);
       return data ?? [];
     }

@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
-import { getCleaners, getMissionsDB, getPaymentsDB, createCleaner, setCleanerActive, updateCleanerHourlyRateDB, updateCleanerPasswordDB, updateCleanerInfoDB, updateCleanerCapabilitiesDB, updateCleanerDeliveryRateDB, updateCleanerEmploymentTypeDB, deleteCleanerDB, createPaymentDB, reassignCleanerMissionsDB } from '@/lib/db';
+import { getCleaners, getMissionsDB, getPaymentsDB, createCleaner, setCleanerActive, updateCleanerHourlyRateDB, updateCleanerPasswordDB, updateCleanerInfoDB, updateCleanerCapabilitiesDB, updateCleanerDeliveryRateDB, updateCleanerServiceRateDB, updateCleanerEmploymentTypeDB, deleteCleanerDB, createPaymentDB, reassignCleanerMissionsDB } from '@/lib/db';
 import { addDaysStr } from '@/lib/dateRange';
 
 import type { Mission, Payment, CleanerRow } from '@/lib/types';
@@ -40,7 +40,7 @@ export default function CleanersPage() {
   const [showForm, setShowForm] = useState(false);
   const [form, setForm] = useState(emptyForm);
   const [managing, setManaging] = useState<string | null>(null);
-  const [manageForm, setManageForm] = useState({ name: '', email: '', phone: '', hourlyRate: '', password: '', canClean: true, canDeliver: false, deliveryRate: '', employmentType: 'auto' as 'auto' | 'cdi' });
+  const [manageForm, setManageForm] = useState({ name: '', email: '', phone: '', hourlyRate: '', serviceRate: '', password: '', canClean: true, canDeliver: false, deliveryRate: '', employmentType: 'auto' as 'auto' | 'cdi' });
   const [saving, setSaving] = useState(false);
   // Transfert en bloc : l'intervenant qui reprend, et le travail en cours.
   const [transfertVers, setTransfertVers] = useState('');
@@ -70,6 +70,7 @@ export default function CleanersPage() {
     setManageForm({
       name: c.name ?? '', email: c.email ?? '', phone: c.phone ?? '',
       hourlyRate: String(c.hourly_rate ?? ''),
+      serviceRate: c.service_rate != null ? String(c.service_rate) : '',
       password: '',
       canClean: c.can_clean ?? true, canDeliver: c.can_deliver ?? false,
       deliveryRate: c.delivery_rate != null ? String(c.delivery_rate) : '',
@@ -83,6 +84,7 @@ export default function CleanersPage() {
     setSaving(true);
     await updateCleanerInfoDB(id, { name: manageForm.name.trim(), email: manageForm.email.trim(), phone: manageForm.phone.trim() || undefined });
     await updateCleanerHourlyRateDB(id, Number(manageForm.hourlyRate) || 0);
+    await updateCleanerServiceRateDB(id, Number(manageForm.serviceRate) > 0 ? Number(manageForm.serviceRate) : null);
     await updateCleanerCapabilitiesDB(id, { canClean: manageForm.canClean, canDeliver: manageForm.canDeliver });
     await updateCleanerDeliveryRateDB(id, manageForm.canDeliver ? (Number(manageForm.deliveryRate) || 0) : 0);
     await updateCleanerEmploymentTypeDB(id, manageForm.employmentType);
@@ -286,6 +288,12 @@ export default function CleanersPage() {
                           <span className="text-lg font-bold" style={{ color: cleaner.hourly_rate ? '#1A1A1A' : '#A8A09A' }}>{cleaner.hourly_rate ? money(cleaner.hourly_rate) : '—'}</span>
                           {cleaner.hourly_rate ? <span className="text-xs" style={{ color: '#A8A09A' }}>/ heure</span> : null}
                         </div>
+                        {(cleaner.service_rate ?? 0) > 0 && (
+                          <div className="flex items-center gap-2">
+                            <span className="text-lg font-bold" style={{ color: '#3F5A78' }}>{money(cleaner.service_rate ?? 0)}</span>
+                            <span className="text-xs" style={{ color: '#A8A09A' }}>/ heure (services)</span>
+                          </div>
+                        )}
                         {cleaner.can_deliver && (
                           <div className="flex items-center gap-2">
                             <span className="text-lg font-bold" style={{ color: cleaner.delivery_rate ? '#C48A2A' : '#A8A09A' }}>{cleaner.delivery_rate ? money(cleaner.delivery_rate) : '—'}</span>
@@ -315,6 +323,14 @@ export default function CleanersPage() {
                         <div>
                           <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#7A7068' }}>Taux horaire cleaner (€ / heure)</label>
                           <input type="number" min="0" step="0.5" value={manageForm.hourlyRate} onChange={e => setManageForm(p => ({ ...p, hourlyRate: e.target.value }))}
+                            className="w-full px-4 py-2.5 rounded-xl text-sm border" style={inputStyle}
+                            onFocus={e => (e.currentTarget.style.borderColor = '#C9A84C')} onBlur={e => (e.currentTarget.style.borderColor = '#E8E4DC')} />
+                        </div>
+                        {/* Autre travail que le ménage (intervention, course) : un autre taux. */}
+                        <div>
+                          <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#7A7068' }}>Taux services — intervention, course (€ / heure)</label>
+                          <input type="number" min="0" step="0.5" value={manageForm.serviceRate} onChange={e => setManageForm(p => ({ ...p, serviceRate: e.target.value }))}
+                            placeholder="Vide = même taux que le ménage"
                             className="w-full px-4 py-2.5 rounded-xl text-sm border" style={inputStyle}
                             onFocus={e => (e.currentTarget.style.borderColor = '#C9A84C')} onBlur={e => (e.currentTarget.style.borderColor = '#E8E4DC')} />
                         </div>

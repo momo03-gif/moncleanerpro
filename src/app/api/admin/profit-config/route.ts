@@ -59,6 +59,7 @@ export async function POST(req: Request) {
   if (b.errandFeePercent != null) ligne.errand_fee_percent = Math.max(0, nombre(b.errandFeePercent));
   if (b.errandFeeMin != null) ligne.errand_fee_min = Math.max(0, nombre(b.errandFeeMin));
   if (b.errandBonus != null) ligne.errand_bonus = Math.max(0, nombre(b.errandBonus));
+  if (b.serviceClientRate != null) ligne.service_client_rate = Math.max(0, nombre(b.serviceClientRate));
   const { error } = await db.from('profit_config').upsert(ligne, { onConflict: 'id' });
 
   if (error) {

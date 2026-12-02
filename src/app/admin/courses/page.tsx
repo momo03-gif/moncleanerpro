@@ -45,7 +45,8 @@ export default function CoursesPage() {
   const societe = useMemo(() => depensesSocieteParMois(courses ?? []), [courses]);
   const totalDu = avances.reduce((s, g) => s + g.aRembourser, 0);
   const totalSociete = societe.reduce((s, g) => s + g.total, 0);
-  const sansTicket = (courses ?? []).filter(m => m.status === 'completed' && !((m.errandSpent ?? 0) > 0));
+  // Une intervention sans matériel n'a pas de ticket : seules les courses en exigent un.
+  const sansTicket = (courses ?? []).filter(m => m.service === 'errand' && m.status === 'completed' && !((m.errandSpent ?? 0) > 0));
 
   async function rembourser(ids: string[], rembourse: boolean) {
     setEnvoi(true);
@@ -177,7 +178,7 @@ function LigneCourse({ m, avecIntervenant, children }: { m: Mission; avecInterve
       <div className="flex-1 min-w-0">
         <p className="text-sm truncate" style={{ color: '#1A1A1A' }}>{m.property || 'Course'}</p>
         <p className="text-xs truncate" style={{ color: '#A8A09A' }}>
-          {avecIntervenant && m.cleanerName ? `${m.cleanerName} · ` : ''}{m.errandDetails ?? ''}
+          {avecIntervenant && m.cleanerName ? `${m.cleanerName} · ` : ''}{(m.service === 'repair' ? m.repairDetails : m.errandDetails) ?? ''}
         </p>
       </div>
       <span className="text-sm font-semibold tabular-nums" style={{ color: depasse ? '#B85A50' : '#1A1A1A' }}

@@ -2,8 +2,8 @@ import 'server-only';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { SessionUser } from './sessionToken';
 import type { MissionService, MissionStatus } from './types';
-import { computeMissionGain, computeCleanerGain, billableHotelPrice, tempsRetenu } from './pay';
-import { canCleanerDoService, sansControleAdresse } from './service';
+import { computeMissionGain, computeCleanerGain, billableHotelPrice, tempsRetenu, tauxEffectif, prixAuTemps } from './pay';
+import { canCleanerDoService, sansControleAdresse, estServiceHoraire } from './service';
 import { confierAuPrestataireAttitre } from './prestataireConfier';
 import { creerLivraisonsAssociees, deplacerLivraisonsLiees, livraisonsLiees, retirerLivraisons } from './livraisonAuto';
 import { primeCourse, montantTicket, payeurValide, COURSE_TICKET_ERROR } from './course';
@@ -78,10 +78,24 @@ async function idCleaner(db: SupabaseClient, userId: string): Promise<string | n
   return (data?.id as string | undefined) ?? null;
 }
 
-async function taux(db: SupabaseClient, cleanerId: string): Promise<{ rate: number; deliveryRate: number }> {
-  const { data } = await db.from('cleaners').select('hourly_rate, delivery_rate').eq('id', cleanerId).maybeSingle();
-  return { rate: Number(data?.hourly_rate) || 0, deliveryRate: Number(data?.delivery_rate) || 0 };
+async function taux(db: SupabaseClient, cleanerId: string): Promise<{ rate: number; deliveryRate: number; serviceRate: number | null }> {
+  const { data } = await db.from('cleaners').select('*').eq('id', cleanerId).maybeSingle();
+  return {
+    rate: Number(data?.hourly_rate) || 0,
+    deliveryRate: Number(data?.delivery_rate) || 0,
+    serviceRate: data?.service_rate != null ? Number(data.service_rate) : null,
+  };
 }
+
+/** Taux horaire client des services (intervention, course) : Statistiques > Rentabilité > Paramètres. */
+async function tauxClientServices(db: SupabaseClient): Promise<number> {
+  const { data } = await db.from('profit_config').select('*').eq('id', 1).maybeSingle();
+  return Number(data?.service_client_rate) || 0;
+}
+
+/** Service au temps fait par l'équipe (pas confié à un prestataire, qui garde un prix fixe). */
+const auTempsEquipe = (m: { service?: unknown; prestataire_id?: unknown }) =>
+  estServiceHoraire(m.service as string | null) && !m.prestataire_id;
 
 // ── Argent : durée → paie, et clôture d'une mission d'hôtel ──────────────────
 
@@ -116,12 +130,17 @@ export async function appliquerDuree(
   }
 
   if (minutes != null && m.cleaner_id) {
-    const { rate, deliveryRate } = await taux(db, m.cleaner_id as string);
+    const { rate, deliveryRate, serviceRate } = await taux(db, m.cleaner_id as string);
     patch.cleaner_gain = computeMissionGain({
       service: m.service as MissionService | undefined, hourlyRate: rate, deliveryRate, durationMinutes: minutes,
-      bonus: primeCourse(m),
+      bonus: primeCourse(m), serviceRate,
     });
-    patch.cleaner_hourly_rate_snapshot = rate;
+    patch.cleaner_hourly_rate_snapshot = tauxEffectif(m.service as string | null, rate, serviceRate);
+  }
+  // Service au temps déjà terminé : le prix client suit le temps corrigé.
+  if (minutes != null && o.price == null && m.status === 'done' && auTempsEquipe(m)) {
+    const tc = m.service_client_rate != null ? Number(m.service_client_rate) : await tauxClientServices(db);
+    if (tc > 0) patch.price = prixAuTemps(tc, minutes);
   }
   // Mission confiée à un prestataire : ce qu'on lui doit suit la durée, à son
   // taux FIGÉ (celui du jour où on la lui a confiée).
@@ -146,6 +165,25 @@ export async function cloturerArgent(db: SupabaseClient, missionId: string, actu
   // téléphone ne sert que s'il n'y a pas de pointage en base.
   const mesure = m.actual_duration_minutes != null ? Number(m.actual_duration_minutes) : actualMinutes;
   const svc = (m.service ?? 'cleaning') as string;
+
+  // Intervention / course faite par l'équipe : on mesure le temps de chaque
+  // mission. Le client paie le temps RÉEL x le taux horaire « services » (le
+  // matériel au prix du ticket s'ajoute à part) ; le cleaner est payé ce même
+  // temps à son taux « services ».
+  if (auTempsEquipe(m)) {
+    const mins = Math.max(0, Math.round(mesure));
+    const p: Record<string, unknown> = { mission_duration_minutes: mins, hours_worked: Math.round(mins / 60 * 100) / 100 };
+    const tc = m.service_client_rate != null ? Number(m.service_client_rate) : await tauxClientServices(db);
+    if (tc > 0) p.price = prixAuTemps(tc, mins);
+    if (m.cleaner_id && m.no_show !== true) {
+      const { rate, deliveryRate, serviceRate } = await taux(db, m.cleaner_id as string);
+      p.cleaner_gain = computeMissionGain({ service: svc as MissionService, hourlyRate: rate, deliveryRate, durationMinutes: mins, bonus: primeCourse(m), serviceRate });
+      p.cleaner_hourly_rate_snapshot = tauxEffectif(svc, rate, serviceRate);
+    }
+    const { error } = await db.from('missions').update(p).eq('id', missionId);
+    if (error) { console.error('cloturerArgent:', error.message); return { error: 'Enregistrement impossible.' }; }
+    return { error: null };
+  }
   const planned = Number(m.mission_duration_minutes) || 0;
   // Seul le temps accordé est payé et facturé. Plus de 5 min au-delà : le
   // dépassement attend l'admin, qui l'ajoute au temps accordé s'il l'accepte
@@ -270,6 +308,12 @@ const ACTIONS: Record<string, Action> = {
         return ko(COURSE_TICKET_ERROR, 400, { ticketRequis: true, photosRequises: (count ?? 0) < 1 });
       }
     }
+    // Intervention avec du matériel acheté : la photo du ticket est le justificatif.
+    if (m.service === 'repair' && Number(m.errand_spent) > 0) {
+      const { count } = await db.from('mission_photos').select('id', { count: 'exact', head: true })
+        .eq('mission_id', missionId).eq('kind', 'after');
+      if ((count ?? 0) < 1) return ko('Ajoutez la photo du ticket du matériel (panneau Photos) avant de terminer.', 400, { photosRequises: true });
+    }
 
     // Photos « après » obligatoires pour un ménage : la preuve du travail rendu.
     if (photosApresExigees(m.service as string | null)) {
@@ -392,7 +436,7 @@ const ACTIONS: Record<string, Action> = {
     const estAdmin = s.role === 'admin';
     const { data: m } = await db.from('missions')
       .select('service, cleaner_id, status, errand_reimbursed_at').eq('id', missionId).maybeSingle();
-    if (!m || m.service !== 'errand') return ko('Mission introuvable.', 404);
+    if (!m || !estServiceHoraire(m.service as string | null)) return ko('Mission introuvable.', 404);
     if (!estAdmin) {
       const cleanerId = await idCleaner(db, s.id);
       if (!cleanerId || m.cleaner_id !== cleanerId) return ko('Mission introuvable.', 404);
@@ -414,7 +458,7 @@ const ACTIONS: Record<string, Action> = {
     if (!missionId) return ko('Mission manquante.');
     const { data: m } = await db.from('missions')
       .select('service, errand_paid_by, errand_spent').eq('id', missionId).maybeSingle();
-    if (!m || m.service !== 'errand') return ko('Mission introuvable.', 404);
+    if (!m || !estServiceHoraire(m.service as string | null)) return ko('Mission introuvable.', 404);
     if (m.errand_paid_by !== 'cleaner' || !(Number(m.errand_spent) > 0)) return ko('Aucune avance à rembourser sur cette course.');
     const { error } = await db.from('missions')
       .update({ errand_reimbursed_at: b.reimbursed === false ? null : new Date().toISOString() }).eq('id', missionId);
@@ -772,9 +816,13 @@ const ACTIONS: Record<string, Action> = {
     const linked = !!str(f.airbnbId);
     const service = (str(f.service) ?? 'cleaning') as MissionService;
     const minutes = Math.max(0, Number(f.missionDurationMinutes) || 0);
-    const { rate, deliveryRate } = cleanerId ? await taux(db, cleanerId) : { rate: 0, deliveryRate: 0 };
+    const { rate, deliveryRate, serviceRate } = cleanerId ? await taux(db, cleanerId) : { rate: 0, deliveryRate: 0, serviceRate: null };
     const errandBonus = service === 'errand' ? Math.max(0, Number(f.errandBonus) || 0) : 0;
-    const gain = cleanerId ? computeMissionGain({ service, hourlyRate: rate, deliveryRate, durationMinutes: minutes, bonus: errandBonus }) : 0;
+    const gain = cleanerId ? computeMissionGain({ service, hourlyRate: rate, deliveryRate, durationMinutes: minutes, bonus: errandBonus, serviceRate }) : 0;
+    // Intervention / course : facturée au temps réel. Le taux client est figé à
+    // la création ; le prix posé ici n'est qu'une estimation sur la durée prévue,
+    // recalculé sur le temps pointé à la fin.
+    const tauxClient = estServiceHoraire(service) ? await tauxClientServices(db) : null;
     const coveredUnits = str(f.coveredUnits);
     // Mission sur un logement : le client est le PROPRIÉTAIRE du logement, pas
     // ce que dit le formulaire.
@@ -814,9 +862,10 @@ const ACTIONS: Record<string, Action> = {
       cleaner_id: cleanerId,
       cleaner_name: cleanerId ? (str(f.cleanerName) ?? null) : null,
       client_name: str(f.clientName) ?? null,
-      price: Math.max(0, Number(f.price) || 0),
+      price: tauxClient != null ? prixAuTemps(tauxClient, minutes) : Math.max(0, Number(f.price) || 0),
+      ...(tauxClient != null ? { service_client_rate: tauxClient } : {}),
       cleaner_gain: gain,
-      cleaner_hourly_rate_snapshot: cleanerId ? rate : null,
+      cleaner_hourly_rate_snapshot: cleanerId ? tauxEffectif(service, rate, serviceRate) : null,
       apartment_default_duration_snapshot: num(f.apartmentDefaultDuration) ?? null,
       instructions: str(f.instructions) ?? null,
       next_arrival: str(f.nextArrival) ?? null,

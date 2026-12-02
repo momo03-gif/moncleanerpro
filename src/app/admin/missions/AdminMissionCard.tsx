@@ -455,7 +455,7 @@ function AdminMissionCard({ mission, cleaners, onRefresh, selectable, selected, 
         )}
 
         {/* Course / achat : quoi, budget, ticket, qui a payé, remboursement. */}
-        {mission.service === 'errand' && <BlocCourse mission={mission} onRefresh={onRefresh} />}
+        {(mission.service === 'errand' || (mission.service === 'repair' && !mission.prestataireId)) && <BlocCourse mission={mission} onRefresh={onRefresh} />}
 
         {/* Maison louée à la chambre : périmètre exact du ménage. */}
         {mission.coveredUnits && (

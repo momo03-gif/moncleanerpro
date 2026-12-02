@@ -39,6 +39,8 @@ export async function getProfitConfigDB(): Promise<ProfitConfig> {
     errandFeePercent: data.errand_fee_percent != null ? Number(data.errand_fee_percent) : 15,
     errandFeeMin: data.errand_fee_min != null ? Number(data.errand_fee_min) : 20,
     errandBonus: data.errand_bonus != null ? Number(data.errand_bonus) : 0,
+    // Intervention / course faites par l'équipe : facturées au temps réel à ce taux.
+    serviceClientRate: data.service_client_rate != null ? Number(data.service_client_rate) : 0,
   };
 }
 

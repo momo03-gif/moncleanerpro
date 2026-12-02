@@ -11,7 +11,7 @@ export const DEFAULT_PROFIT_CONFIG: ProfitConfig = {
   cdiChargeRate: 0.45, vatRate: 0.20,
   linenKitPrice: 0, linenKitCost: 0,
   noShowClientFee: 0, noShowCleanerFee: 0,
-  errandFeePercent: 15, errandFeeMin: 20, errandBonus: 0,
+  errandFeePercent: 15, errandFeeMin: 20, errandBonus: 0, serviceClientRate: 0,
 };
 
 // ── Calculateur de prix rentable (hôtels / EHPAD : seul coût = le cleaner) ────────

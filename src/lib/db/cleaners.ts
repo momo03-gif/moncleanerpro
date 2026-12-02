@@ -18,6 +18,8 @@ export interface CleanerRecord {
   status?: string | null;
   hourly_rate?: number | null;
   delivery_rate?: number | null;
+  /** Taux « services » (intervention, course). Vide = taux habituel. */
+  service_rate?: number | null;
   can_clean?: boolean | null;
   can_deliver?: boolean | null;
   employment_type?: string | null;
@@ -113,6 +115,12 @@ export async function updateCleanerCapabilitiesDB(id: string, caps: { canClean: 
 }
 
 // Montant fixe gagné par livraison (admin).
+// Taux horaire « services » (intervention, course) : null = son taux habituel.
+export async function updateCleanerServiceRateDB(id: string, serviceRate: number | null) {
+  try { await postServer('/api/cleaners', { op: 'serviceRate', id, serviceRate }); }
+  catch (e) { console.error('updateCleanerServiceRateDB:', e); }
+}
+
 export async function updateCleanerDeliveryRateDB(id: string, deliveryRate: number) {
   try { await postServer('/api/cleaners', { op: 'deliveryRate', id, deliveryRate }); }
   catch (e) { console.error('updateCleanerDeliveryRateDB:', e); }

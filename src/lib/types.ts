@@ -405,6 +405,7 @@ export interface CleanerRow {
   can_deliver?: boolean;
   // Montant fixe gagné par livraison (indépendant de la durée).
   delivery_rate?: number;
+  service_rate?: number | null;
   // Type de contrat : 'auto' (auto-entrepreneur, défaut) ou 'cdi' (charges patronales en sus).
   employment_type?: 'auto' | 'cdi';
 }
@@ -503,6 +504,8 @@ export interface ProfitConfig {
   errandFeeMin?: number;
   /** Course / achat : prime fixe de l'intervenant (€). */
   errandBonus?: number;
+  /** Intervention / course faites par l'équipe : taux horaire facturé au client (€/h), au temps réel. */
+  serviceClientRate?: number;
 }
 
 export type NotificationType =

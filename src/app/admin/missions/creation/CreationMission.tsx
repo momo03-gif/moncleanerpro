@@ -3,15 +3,14 @@
 // Création d'UNE mission : ménage, livraison, intervention (artisan) ou course
 // / achat — hôtel ou logement Airbnb (maisons louées à la chambre comprises).
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { createMissionDB } from '@/lib/db';
 import type { MissionType, MissionSource, MissionService } from '@/lib/types';
 import { useFeedback } from '@/contexts/FeedbackContext';
 import { SERVICE_LABEL, canCleanerDoService, serviceParts, estAuTemps } from '@/lib/service';
 import { specialitesDuMetier } from '@/lib/prestataireRegles';
-import { fraisServiceCourse } from '@/lib/course';
 import { getProfitConfigDB } from '@/lib/profitability';
-import { computeMissionGain, DURATION_PRESETS } from '@/lib/pay';
+import { computeMissionGain, DURATION_PRESETS, tauxEffectif } from '@/lib/pay';
 import { formatDuration, formatHour, DEPARTURE_TIMES, money } from '@/lib/format';
 import ArriveeSuivante from '@/components/ArriveeSuivante';
 import { inputStyle } from '@/lib/ui';
@@ -44,7 +43,8 @@ const horsMenage = (s: MissionService) => s === 'repair' || s === 'errand';
 
 // ── Encart « gain cleaner » calculé en direct ─────────────────────────────────
 function GainPreview({ gain, cleaner, minutes, service }: { gain: number; cleaner: any; minutes: string; service?: MissionService }) {
-  const rate = cleaner?.hourly_rate ?? 0;
+  // Intervention / course : son taux « services » s'il en a un.
+  const rate = tauxEffectif(service, cleaner?.hourly_rate ?? 0, cleaner?.service_rate);
   const deliveryRate = cleaner?.delivery_rate ?? 0;
   const parts = serviceParts(service);
   const formula = parts.cleaning && parts.delivery
@@ -156,30 +156,34 @@ export default function CreationMission({ cleaners, hotels, airbnbs, userId, onR
     deliveryRate: formCleaner?.delivery_rate ?? 0,
     durationMinutes: Number(form.durationMinutes) || 0,
     bonus: form.service === 'errand' ? Number(form.errandBonus) || 0 : 0,
+    serviceRate: formCleaner?.service_rate,
   });
 
-  // Course : réglages par défaut (frais de service, prime), lus au moment où
-  // l'on choisit « Course / achat ».
-  const [errandCfg, setErrandCfg] = useState<{ pct: number; min: number } | null>(null);
-  async function choisirCourse() {
-    const cfg = await getProfitConfigDB();
-    const reglages = { pct: cfg.errandFeePercent ?? 15, min: cfg.errandFeeMin ?? 20 };
-    setErrandCfg(reglages);
-    setForm(p => (p.service !== 'errand' ? p : {
-      ...p,
-      errandBonus: p.errandBonus || String(cfg.errandBonus ?? 0),
-      price: p.feeAuto ? String(fraisServiceCourse(Number(p.errandBudget) || 0, reglages.pct, reglages.min)) : p.price,
-    }));
-  }
-  function changerBudget(v: string) {
-    setForm(p => ({
-      ...p, errandBudget: v,
-      price: p.feeAuto && errandCfg ? String(fraisServiceCourse(Number(v) || 0, errandCfg.pct, errandCfg.min)) : p.price,
-    }));
-    // Course choisie sur la carte : ses réglages (frais, prime) se chargent à
-    // la première saisie du budget, puis recalculent les frais.
-    if (!errandCfg) void choisirCourse();
-  }
+  // Intervention / course : facturées au TEMPS RÉEL × le taux client
+  // « services » (Statistiques › Rentabilité › Paramètres), le matériel en plus
+  // au prix du ticket. Plus de budget : le prix se calcule à la fin.
+  const [tauxClient, setTauxClient] = useState<number | null>(null);
+  const [primeDefaut, setPrimeDefaut] = useState<number | null>(null);
+  const estHorsMenage = horsMenage(form.service);
+  useEffect(() => {
+    if (!estHorsMenage || tauxClient != null) return;
+    let actif = true;
+    getProfitConfigDB().then(cfg => {
+      if (!actif) return;
+      setTauxClient(cfg.serviceClientRate ?? 0);
+      setPrimeDefaut(cfg.errandBonus ?? 0);
+    });
+    return () => { actif = false; };
+  }, [estHorsMenage, tauxClient]);
+  // Course : la prime par défaut pré-remplit le champ tant qu'il est vide.
+  const primeAffichee = form.errandBonus !== '' ? form.errandBonus : (primeDefaut ? String(primeDefaut) : '');
+  const infoTemps = (
+    <div className="md:col-span-2 px-3 py-2.5 rounded-xl text-xs leading-relaxed" style={{ backgroundColor: '#F8F6F2', color: '#7A7068' }}>
+      Facturé au client <b style={{ color: '#1A1A1A' }}>au temps réel</b> pointé par l&apos;intervenant
+      {tauxClient ? <> à <b style={{ color: '#1A1A1A' }}>{money(tauxClient)}/h</b></> : <> — <b style={{ color: '#B85A50' }}>taux à régler</b> dans Statistiques › Rentabilité › Paramètres</>}
+      , + le matériel au prix du ticket saisi par l&apos;intervenant. La durée ci-dessus n&apos;est qu&apos;une estimation.
+    </div>
+  );
 
   function cleanerWarning(cleanerId: string, date: string): string | null {
     if (!cleanerId || !date) return null;
@@ -281,7 +285,7 @@ export default function CreationMission({ cleaners, hotels, airbnbs, userId, onR
       ...(isErrand ? {
         errandDetails: form.errandDetails.trim(),
         errandBudget: Number(form.errandBudget) > 0 ? Number(form.errandBudget) : undefined,
-        errandBonus: Math.max(0, Number(form.errandBonus) || 0),
+        errandBonus: Math.max(0, Number(primeAffichee) || 0),
       } : {}),
       // Livraison : forfait, on ne suit aucun temps → durée 0.
       missionDurationMinutes: form.service === 'delivery' ? 0 : (Number(form.durationMinutes) || 60),
@@ -331,7 +335,7 @@ export default function CreationMission({ cleaners, hotels, airbnbs, userId, onR
         <div className="flex gap-2 flex-wrap">
           {(['cleaning', 'delivery', 'repair', 'errand'] as MissionService[]).map(s => (
             <button key={s} type="button"
-              onClick={() => { if (s === 'errand') void choisirCourse(); setForm(p => (p.service === s ? p : {
+              onClick={() => { setForm(p => (p.service === s ? p : {
                 ...p, service: s, cleanerId: '',
                 // Le prix du ménage ne vaut pas pour une intervention (et inversement).
                 ...(horsMenage(s) || horsMenage(p.service) ? { price: '', feeAuto: true } : {}),
@@ -394,32 +398,13 @@ export default function CreationMission({ cleaners, hotels, airbnbs, userId, onR
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider mb-2" style={{ color: '#7A7068' }}>Budget max accepté (€)</label>
-                <input type="number" min="0" step="0.5" inputMode="decimal" value={form.errandBudget} onChange={e => changerBudget(e.target.value)}
-                  placeholder="Ex : 250" className="w-full px-4 py-3 rounded-xl text-sm border" style={inputStyle}
-                  onFocus={e => (e.currentTarget.style.borderColor = '#C9A84C')} onBlur={e => (e.currentTarget.style.borderColor = '#E8E4DC')} />
-              </div>
-              <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider mb-2" style={{ color: '#7A7068' }}>Frais de service (€)</label>
-                <input type="number" min="0" step="0.5" inputMode="decimal" value={form.price}
-                  onChange={e => setForm(p => ({ ...p, price: e.target.value, feeAuto: false }))}
-                  placeholder="0" className="w-full px-4 py-3 rounded-xl text-sm border" style={inputStyle}
-                  onFocus={e => (e.currentTarget.style.borderColor = '#C9A84C')} onBlur={e => (e.currentTarget.style.borderColor = '#E8E4DC')} />
-              </div>
-              <div>
                 <label className="block text-xs font-semibold uppercase tracking-wider mb-2" style={{ color: '#7A7068' }}>Prime intervenant (€)</label>
-                <input type="number" min="0" step="0.5" inputMode="decimal" value={form.errandBonus}
+                <input type="number" min="0" step="0.5" inputMode="decimal" value={primeAffichee}
                   onChange={e => setForm(p => ({ ...p, errandBonus: e.target.value }))}
                   placeholder="0" className="w-full px-4 py-3 rounded-xl text-sm border" style={inputStyle}
                   onFocus={e => (e.currentTarget.style.borderColor = '#C9A84C')} onBlur={e => (e.currentTarget.style.borderColor = '#E8E4DC')} />
               </div>
             </div>
-            <p className="text-xs" style={{ color: '#A8A09A' }}>
-              {errandCfg
-                ? `Frais de service proposés : ${errandCfg.pct} % du budget, ${money(errandCfg.min)} minimum, déplacement compris — modifiables. `
-                : ''}
-              Le client paiera les frais de service + le montant du ticket, refacturé au réel sur sa propre ligne (photo du ticket). Ne rien acheter au-delà du budget sans l&apos;accord du client.
-            </p>
           </div>
         )}
       </div>
@@ -497,7 +482,8 @@ export default function CreationMission({ cleaners, hotels, airbnbs, userId, onR
           )}
           {/* Livraison : jamais facturée au client → pas de prix client. Course :
               ses frais de service sont saisis plus haut. */}
-          {form.service !== 'delivery' && form.service !== 'errand' && (
+          {horsMenage(form.service) && infoTemps}
+          {form.service !== 'delivery' && !horsMenage(form.service) && (
           <div>
             <label className="block text-xs font-semibold uppercase tracking-wider mb-2" style={{ color: '#7A7068' }}>Prix client (€) — facturation</label>
             <input type="number" min="0" value={form.price} onChange={e => setForm(p => ({ ...p, price: e.target.value }))}
@@ -641,14 +627,7 @@ export default function CreationMission({ cleaners, hotels, airbnbs, userId, onR
             {!horsMenage(form.service) && <p className="text-xs mt-1.5" style={{ color: '#A8A09A' }}>Pré-rempli depuis l'appartement — modifiable si plus sale que prévu.</p>}
           </div>
           {/* Intervention : prix fixé à la main (devis), jamais celui du ménage. */}
-          {form.service === 'repair' ? (
-            <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider mb-2" style={{ color: '#7A7068' }}>Prix client (€) — facturation</label>
-              <input type="number" min="0" value={form.price} onChange={e => setForm(p => ({ ...p, price: e.target.value }))}
-                placeholder="0" className="w-full px-4 py-3 rounded-xl text-sm border" style={inputStyle}
-                onFocus={e => (e.currentTarget.style.borderColor = '#C9A84C')} onBlur={e => (e.currentTarget.style.borderColor = '#E8E4DC')} />
-            </div>
-          ) : form.service === 'errand' ? null : form.price && (
+          {horsMenage(form.service) ? infoTemps : form.price && (
             <div className="md:col-span-2 px-3 py-2 rounded-xl text-xs" style={{ backgroundColor: '#F8F6F2', color: '#7A7068' }}>
               Prix client (facturation) repris de l'appartement : <span style={{ color: '#5A8A6A', fontWeight: 600 }}>{money(form.price)}</span>
             </div>

@@ -9,13 +9,17 @@ import type { Mission } from '@/lib/types';
 // Course / achat, côté intervenant : le ticket (montant + qui a payé), à
 // enregistrer avant de terminer. En ligne uniquement — c'est de l'argent, il ne
 // se rejoue pas à l'aveugle plus tard (comme le no show et le parking).
+// Intervention : le matériel est FACULTATIF (pas toujours d'achat) → replié
+// derrière un simple lien, pour ne pas encombrer la carte.
 export default function TicketCourse({ mission, onSaved }: { mission: Mission; onSaved: () => void }) {
+  const facultatif = mission.service === 'repair';
   const [montant, setMontant] = useState(mission.errandSpent != null ? String(mission.errandSpent) : '');
   const [payeur, setPayeur] = useState<CoursePayeur | null>(mission.errandPaidBy ?? null);
   const [envoi, setEnvoi] = useState(false);
   const [erreur, setErreur] = useState('');
   const enregistre = mission.errandSpent != null && !!mission.errandPaidBy;
   const saisi = montantTicket(montant);
+  const [ouvert, setOuvert] = useState(!facultatif || enregistre);
 
   async function enregistrer() {
     setErreur('');
@@ -31,11 +35,21 @@ export default function TicketCourse({ mission, onSaved }: { mission: Mission; o
     onSaved();
   }
 
+  if (!ouvert) {
+    return (
+      <button type="button" onClick={() => setOuvert(true)}
+        className="w-full text-center text-xs font-medium underline decoration-dotted underline-offset-2 py-1"
+        style={{ color: '#8A5A2E' }}>
+        Du matériel acheté ? Ajouter le ticket
+      </button>
+    );
+  }
+
   return (
     <div className="rounded-xl p-3 space-y-2.5" style={{ backgroundColor: '#B07A4A0D', border: '1px solid #B07A4A30' }}>
-      <p className="text-sm font-semibold" style={{ color: '#1A1A1A' }}>Ticket de caisse</p>
+      <p className="text-sm font-semibold" style={{ color: '#1A1A1A' }}>{facultatif ? 'Ticket du matériel' : 'Ticket de caisse'}</p>
       <p className="text-[11px] leading-snug" style={{ color: '#7A7068' }}>
-        Prenez la photo du ticket (panneau Photos ci-dessus), indiquez le montant et qui a payé, puis enregistrez.
+        Prenez la photo du ticket (panneau Photos ci-dessus), indiquez le vrai prix payé et qui a payé, puis enregistrez.
         {mission.errandBudget != null && <> Budget accepté par le client : <b>{money(mission.errandBudget)}</b>.</>}
       </p>
       <input inputMode="decimal" value={montant} onChange={e => setMontant(e.target.value)}

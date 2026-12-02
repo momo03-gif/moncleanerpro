@@ -45,6 +45,13 @@ export function estAuTemps(service?: MissionService | null): boolean {
   return serviceParts(service).cleaning || service === 'repair' || service === 'errand';
 }
 
+// Service hors ménage fait par l'équipe (intervention, course) : facturé au
+// client AU TEMPS RÉEL × le taux horaire « services », matériel au prix du
+// ticket en plus ; le cleaner y est payé à son taux « services ».
+export function estServiceHoraire(service?: MissionService | string | null): boolean {
+  return service === 'repair' || service === 'errand';
+}
+
 // Sans contrôle GPS à l'adresse : la livraison (forfait) et la course, qui se
 // fait d'abord au magasin.
 export function sansControleAdresse(service?: MissionService | string | null): boolean {

@@ -159,7 +159,7 @@ export default function FormulaireModification({ mission, cleaners, source, onEr
         {/* Livraison : jamais facturée au client → pas de prix client. */}
         {editForm.service !== 'delivery' && (
         <div>
-          <label className="block text-[11px] font-medium mb-1" style={{ color: '#A8A09A' }}>{editForm.service === 'errand' ? 'Frais de service (€)' : 'Prix client (€)'}</label>
+          <label className="block text-[11px] font-medium mb-1" style={{ color: '#A8A09A' }}>{editForm.service === 'errand' || editForm.service === 'repair' ? 'Prix du temps (€)' : 'Prix client (€)'}</label>
           <input type="number" min="0" value={editForm.price} onChange={e => setEditForm(f => ({ ...f, price: e.target.value }))}
             className="w-full px-3 py-2 rounded-lg text-sm border" style={inputStyle} />
         </div>
@@ -179,11 +179,6 @@ export default function FormulaireModification({ mission, cleaners, source, onEr
               rows={3} className="w-full px-3 py-2 rounded-lg text-sm border resize-none" style={inputStyle} />
           </div>
           <div className="grid grid-cols-2 gap-2">
-            <div>
-              <label className="block text-[11px] font-medium mb-1" style={{ color: '#A8A09A' }}>Budget max accepté (€)</label>
-              <input type="number" min="0" value={editForm.errandBudget} onChange={e => setEditForm(f => ({ ...f, errandBudget: e.target.value }))}
-                className="w-full px-3 py-2 rounded-lg text-sm border" style={inputStyle} />
-            </div>
             <div>
               <label className="block text-[11px] font-medium mb-1" style={{ color: '#A8A09A' }}>Prime intervenant (€)</label>
               <input type="number" min="0" value={editForm.errandBonus} onChange={e => setEditForm(f => ({ ...f, errandBonus: e.target.value }))}

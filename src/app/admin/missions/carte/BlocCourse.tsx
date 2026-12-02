@@ -47,16 +47,17 @@ export default function BlocCourse({ mission, onRefresh }: { mission: Mission; o
 
   return (
     <div className="rounded-xl border px-3 py-2.5 space-y-2" style={{ borderColor: '#B07A4A30', backgroundColor: '#B07A4A0A' }}>
-      <p className="text-xs font-semibold" style={{ color: '#8A5A2E' }}>Course / achat</p>
-      {mission.errandDetails && <p className="text-sm whitespace-pre-wrap" style={{ color: '#4A4540' }}>{mission.errandDetails}</p>}
+      <p className="text-xs font-semibold" style={{ color: '#8A5A2E' }}>{mission.service === 'repair' ? 'Temps et matériel' : 'Course / achat'}</p>
+      {mission.service === 'errand' && mission.errandDetails && <p className="text-sm whitespace-pre-wrap" style={{ color: '#4A4540' }}>{mission.errandDetails}</p>}
       <div className="grid grid-cols-2 gap-x-4 gap-y-1 text-xs" style={{ color: '#7A7068' }}>
-        <span>Budget accepté : <b style={{ color: '#1A1A1A' }}>{mission.errandBudget != null ? money(mission.errandBudget) : '—'}</b></span>
-        <span>Frais de service : <b style={{ color: '#1A1A1A' }}>{money(mission.price ?? 0)}</b></span>
+        {/* Ancien modèle à budget : affiché seulement s'il en reste un. */}
+        {mission.errandBudget != null && <span>Budget accepté : <b style={{ color: '#1A1A1A' }}>{money(mission.errandBudget)}</b></span>}
+        <span>{mission.status === 'completed' ? 'Temps passé' : 'Temps (estimé)'}{mission.missionDurationMinutes ? ` · ${mission.missionDurationMinutes} min` : ''} : <b style={{ color: '#1A1A1A' }}>{money(mission.price ?? 0)}</b></span>
         <span>Ticket : <b style={{ color: depasseBudget(mission.errandSpent, mission.errandBudget) ? '#B85A50' : '#1A1A1A' }}>
           {mission.errandSpent != null ? money(mission.errandSpent) : 'pas encore'}</b></span>
         <span>Payé : <b style={{ color: '#1A1A1A' }}>{mission.errandPaidBy ? libellePayeur(mission.errandPaidBy) : '—'}</b></span>
         <span className="col-span-2">Facturé au client : <b style={{ color: '#5A8A6A' }}>{money(prixClientTotal(mission))}</b>
-          {(mission.errandSpent ?? 0) > 0 ? ' (frais + ticket)' : ' (frais, + le ticket une fois saisi)'}</span>
+          {(mission.errandSpent ?? 0) > 0 ? ' (temps + matériel)' : mission.service === 'repair' ? ' (temps)' : ' (temps, + le ticket une fois saisi)'}</span>
       </div>
       {depasseBudget(mission.errandSpent, mission.errandBudget) && (
         <p className="text-[11px] font-semibold" style={{ color: '#B85A50' }}>Le ticket dépasse le budget accepté par le client.</p>

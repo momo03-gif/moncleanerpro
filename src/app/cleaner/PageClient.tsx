@@ -705,7 +705,7 @@ function MissionCard({ mission, userId, onUpdate, highlight, terrain }: { missio
             </button>
           )}
           {/* Course : le ticket d'abord, puis « Terminer ». */}
-          {canFinish && mission.service === 'errand' && <TicketCourse mission={mission} onSaved={onUpdate} />}
+          {canFinish && (mission.service === 'errand' || mission.service === 'repair') && <TicketCourse mission={mission} onSaved={onUpdate} />}
           {canFinish && (
             <button onClick={finish} disabled={busy || (mission.service === 'errand' && !(mission.errandSpent != null && mission.errandPaidBy))}
               className="w-full py-3.5 rounded-2xl text-[15px] font-semibold disabled:opacity-50 transition-all flex items-center justify-center gap-2 active:scale-[0.99]"

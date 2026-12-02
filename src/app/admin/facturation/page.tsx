@@ -165,11 +165,12 @@ export default function FacturationPage() {
         : m.service === 'repair' || m.service === 'errand' ? m.service : m.type,
       cleaner: m.cleanerName || '—',
       prix: m.price || 0,
-      // Course : les achats refacturés au réel, sur leur propre ligne (hors base
-      // du crédit d'impôt, comme le linge). Intervention, no show : rien.
-      fourniture: m.service === 'errand'
+      // Course / intervention : les achats (matériel) refacturés au prix du
+      // ticket, sur leur propre ligne (hors base du crédit d'impôt, comme le
+      // linge). No show : rien.
+      fourniture: m.service === 'errand' || m.service === 'repair'
         ? ((m.errandSpent ?? 0) > 0 ? { montant: m.errandSpent!, libelle: LIBELLE_ACHATS, kits: 0, horsTva: true } : null)
-        : m.noShow || m.service === 'repair' ? null : (fournitures[m.id] ?? null),
+        : m.noShow ? null : (fournitures[m.id] ?? null),
     })),
     amounts,
   );

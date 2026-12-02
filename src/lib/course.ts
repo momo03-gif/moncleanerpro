@@ -47,7 +47,7 @@ export function libellePayeur(v: unknown, cote: 'admin' | 'cleaner' = 'admin'): 
  */
 export function prixClientTotal(m: { service?: string | null; price?: number | null; errandSpent?: number | null }): number {
   const prix = Number(m.price) || 0;
-  return m.service === 'errand' ? centimes(prix + (Number(m.errandSpent) || 0)) : prix;
+  return m.service === 'errand' || m.service === 'repair' ? centimes(prix + (Number(m.errandSpent) || 0)) : prix;
 }
 
 /** Frais de service proposés : `pourcent` % du budget, jamais moins que `minimum`. */

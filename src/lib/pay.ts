@@ -6,7 +6,7 @@
 // qui reste indépendante.
 
 import type { MissionService } from './types';
-import { serviceParts, estAuTemps } from './service';
+import { serviceParts, estAuTemps, estServiceHoraire } from './service';
 
 // Durées proposées en raccourci sur les formulaires (minutes).
 export const DURATION_PRESETS = [15, 20, 30, 45, 60, 90, 120];
@@ -52,13 +52,26 @@ export function computeMissionGain(params: {
   durationMinutes: number;
   /** Prime fixe (course / achat : cf. lib/course.ts). */
   bonus?: number;
+  /** Taux « services » du cleaner (intervention, course). Vide → son taux habituel. */
+  serviceRate?: number | null;
 }): number {
   const parts = serviceParts(params.service);
   let gain = Math.max(0, Number(params.bonus) || 0);
   // Ménage ou intervention : au temps passé.
-  if (estAuTemps(params.service)) gain += (Number(params.hourlyRate) || 0) * (Number(params.durationMinutes) || 0) / 60;
+  if (estAuTemps(params.service)) gain += tauxEffectif(params.service, params.hourlyRate, params.serviceRate) * (Number(params.durationMinutes) || 0) / 60;
   if (parts.delivery) gain += Number(params.deliveryRate) || 0;
   return Math.round(gain * 100) / 100;
+}
+
+/** Taux horaire appliqué au cleaner : son taux « services » sur une intervention ou une course, s'il en a un. */
+export function tauxEffectif(service: MissionService | string | null | undefined, hourlyRate: number, serviceRate?: number | null): number {
+  const s = Number(serviceRate) || 0;
+  return estServiceHoraire(service) && s > 0 ? s : (Number(hourlyRate) || 0);
+}
+
+/** Prix client d'un service au temps : taux horaire client × minutes / 60, au centime. */
+export function prixAuTemps(tauxClient: number, minutes: number): number {
+  return Math.round((Number(tauxClient) || 0) * Math.max(0, Number(minutes) || 0) / 60 * 100) / 100;
 }
 
 // ── Dépassement du temps accordé (pointage) ────────────────────────────────────

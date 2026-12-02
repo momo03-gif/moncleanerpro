@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getSessionUser } from '@/lib/session';
 import { getSupabaseAdmin } from '@/lib/supabaseAdmin';
-import { computeMissionGain } from '@/lib/pay';
+import { computeMissionGain, tauxEffectif } from '@/lib/pay';
 import { primeCourse } from '@/lib/course';
 import { executerActionMission, appliquerDuree, cloturerArgent } from '@/lib/missionActions';
 import { lirePourSession } from '@/lib/missionRead';
@@ -135,7 +135,7 @@ export async function POST(req: NextRequest) {
       if (ids.length === 0 || !b.cleanerId) return refus('Mission ou cleaner manquant.', 400);
 
       const { data: cleaner } = await db.from('cleaners')
-        .select('hourly_rate, delivery_rate').eq('id', b.cleanerId).maybeSingle();
+        .select('hourly_rate, delivery_rate, service_rate').eq('id', b.cleanerId).maybeSingle();
       if (!cleaner) return refus('Cleaner introuvable.', 404);
       const rate = Number(cleaner.hourly_rate) || 0;
       const deliveryRate = Number(cleaner.delivery_rate) || 0;
@@ -159,9 +159,9 @@ export async function POST(req: NextRequest) {
           cleaner_gain: computeMissionGain({
             service: m.service as MissionService | undefined,
             hourlyRate: rate, deliveryRate, durationMinutes: minutes,
-            bonus: primeCourse(m),
+            bonus: primeCourse(m), serviceRate: cleaner.service_rate,
           }),
-          cleaner_hourly_rate_snapshot: rate,
+          cleaner_hourly_rate_snapshot: tauxEffectif(m.service as string | null, rate, cleaner.service_rate),
           mission_duration_minutes: minutes,
           apartment_default_duration_snapshot: aptDefault != null ? Number(aptDefault) : null,
           hours_worked: Math.round((minutes / 60) * 100) / 100,
@@ -216,7 +216,7 @@ export async function POST(req: NextRequest) {
       if (lignes.length === 0) return NextResponse.json({ ok: true, count: 0, apercu });
 
       const { data: cible } = await db.from('cleaners')
-        .select('id, name, hourly_rate, delivery_rate, status').eq('id', b.toCleanerId).maybeSingle();
+        .select('id, name, hourly_rate, delivery_rate, service_rate, status').eq('id', b.toCleanerId).maybeSingle();
       if (!cible) return refus('Intervenant introuvable.', 404);
       if (cible.status !== 'active') return refus('Cet intervenant n’est pas actif.', 400);
 
@@ -240,9 +240,9 @@ export async function POST(req: NextRequest) {
           cleaner_gain: computeMissionGain({
             service: m.service as MissionService | undefined,
             hourlyRate: rate, deliveryRate, durationMinutes: minutes,
-            bonus: primeCourse(m),
+            bonus: primeCourse(m), serviceRate: cible.service_rate,
           }),
-          cleaner_hourly_rate_snapshot: rate,
+          cleaner_hourly_rate_snapshot: tauxEffectif(m.service as string | null, rate, cible.service_rate),
           mission_duration_minutes: minutes,
           apartment_default_duration_snapshot: aptDefault != null ? Number(aptDefault) : null,
           hours_worked: Math.round((minutes / 60) * 100) / 100,

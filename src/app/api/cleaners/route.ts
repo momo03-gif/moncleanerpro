@@ -37,7 +37,7 @@ export async function POST(req: Request) {
   // clé publique ; seul l'admin les reçoit ici, et chacun voit SA fiche.
   const COLONNES_PUBLIQUES = 'id, user_id, name, status, can_clean, can_deliver, formation_completee, created_at';
   const COLONNES_COMPLETES = COLONNES_PUBLIQUES
-    + ', email, phone, hourly_rate, delivery_rate, employment_type, license_plate';
+    + ', email, phone, hourly_rate, delivery_rate, service_rate, employment_type, license_plate';
 
   try {
     switch (b.op) {
@@ -69,6 +69,13 @@ export async function POST(req: Request) {
       case 'hourlyRate': {
         if (!isAdmin) return adminOnly();
         const { error } = await db.from('cleaners').update({ hourly_rate: b.hourlyRate }).eq('id', b.id);
+        return NextResponse.json({ ok: !error, error: error?.message ?? null });
+      }
+      // Taux « services » (intervention, course) : vide = son taux habituel.
+      case 'serviceRate': {
+        if (!isAdmin) return adminOnly();
+        const v = b.serviceRate == null || b.serviceRate === '' ? null : Math.max(0, Number(b.serviceRate) || 0);
+        const { error } = await db.from('cleaners').update({ service_rate: v || null }).eq('id', b.id);
         return NextResponse.json({ ok: !error, error: error?.message ?? null });
       }
       case 'capabilities': {
