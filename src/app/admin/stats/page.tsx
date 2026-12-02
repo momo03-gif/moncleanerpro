@@ -11,6 +11,7 @@ import { clientKindOf, CLIENT_KIND_LABEL, CLIENT_KIND_COLOR, type ClientKind } f
 import Loading from "@/components/Loading";
 import Icon, { type IconName } from '@/components/Icon';
 import { coutMainOeuvre } from '@/lib/pay';
+import { bilanParActivite } from '@/lib/activite';
 
 // Perf : les panneaux lourds (RH, rentabilité) tirent la couche données ; on les
 // charge en différé (chunks séparés) pour qu'ils ne pèsent pas sur le chargement
@@ -56,6 +57,9 @@ export default function StatsPage() {
   const salariesAll = missions.filter(m => m.status === 'completed').reduce((s, m) => s + coutMainOeuvre(m), 0);
   const depensesAll = depenses.reduce((s, d) => s + d.montantTtc, 0);
   const netAllIn = Math.round((revenue - salariesAll - depensesAll) * 100) / 100;
+
+  // Ménage et services (intervention technique, course) : séparés.
+  const parActivite = bilanParActivite(missions);
 
   // Marge moyenne par mission (bénéfice dégagé sur chaque ménage facturé).
   const margePerMission = completed > 0 ? Math.round(((revenue - salariesAll) / completed) * 100) / 100 : 0;
@@ -158,6 +162,51 @@ export default function StatsPage() {
             <p className="text-xs mt-1" style={{ color: kpi.accent ? '#7A6030' : '#A8A09A' }}>{kpi.label}</p>
           </div>
         ))}
+      </div>
+
+      {/* Par activité : ce que rapporte le ménage, et à part les services. */}
+      <div className="mb-8">
+        <p className="text-xs font-semibold uppercase tracking-wider mb-3" style={{ color: '#7A7068' }}>Par activité</p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {([
+            { cle: 'menage', titre: 'Ménage', couleur: '#C9A84C', b: parActivite.menage },
+            { cle: 'services', titre: 'Interventions et courses', couleur: '#3F5A78', b: parActivite.services },
+          ] as const).map(a => (
+            <div key={a.cle} className="rounded-2xl p-5 border" style={{ backgroundColor: '#FFFFFF', borderColor: '#E8E4DC' }}>
+              <div className="flex items-center gap-2 mb-3">
+                <span className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: a.couleur }} />
+                <span className="text-sm font-bold" style={{ color: '#1A1A1A' }}>{a.titre}</span>
+                <span className="text-xs ml-auto" style={{ color: '#A8A09A' }}>
+                  {a.b.missions} terminée{a.b.missions > 1 ? 's' : ''}
+                  {a.cle === 'services' && a.b.minutes > 0 ? ` · ${formatDuration(a.b.minutes)} facturées` : ''}
+                </span>
+              </div>
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs" style={{ color: '#A8A09A' }}>Revenus</span>
+                  <span className="text-sm font-semibold" style={{ color: '#5A8A6A' }}>{money(a.b.revenus)}</span>
+                </div>
+                <div className="flex items-center justify-between">
+                  <span className="text-xs" style={{ color: '#A8A09A' }}>Salaires</span>
+                  <span className="text-sm font-semibold" style={{ color: '#B85A50' }}>{money(a.b.salaires)}</span>
+                </div>
+                <div className="flex items-center justify-between">
+                  <span className="text-xs" style={{ color: '#A8A09A' }}>Marge</span>
+                  <span className="text-sm font-bold" style={{ color: a.b.marge >= 0 ? '#1A1A1A' : '#B85A50' }}>{money(a.b.marge)}</span>
+                </div>
+                {a.cle === 'services' && a.b.materiel > 0 && (
+                  <div className="flex items-center justify-between pt-1.5 mt-1.5 border-t" style={{ borderColor: '#F2EFE9' }}>
+                    <span className="text-xs" style={{ color: '#A8A09A' }}>Matériel refacturé (hors CA)</span>
+                    <span className="text-xs font-semibold" style={{ color: '#7A7068' }}>{money(a.b.materiel)}</span>
+                  </div>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+        <p className="text-[11px] mt-2" style={{ color: '#B0A795' }}>
+          Ménage : livraisons comprises (jamais facturées, leur coût compte dans les salaires). Interventions et courses : facturées au temps réel.
+        </p>
       </div>
 
       {/* Répartition par type de client : Airbnb / Hôtel / EHPAD */}

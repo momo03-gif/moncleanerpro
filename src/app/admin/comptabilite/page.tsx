@@ -6,6 +6,7 @@ import type { Mission, Payment } from '@/lib/types';
 import { moisParis } from '@/lib/dateParis';
 import { formatDuration, money } from '@/lib/format';
 import { estFacturable } from '@/lib/service';
+import { bilanParActivite } from '@/lib/activite';
 import type { PayrollRow } from '@/lib/payrollApi';
 import Loading from "@/components/Loading";
 import { coutMainOeuvre } from '@/lib/pay';
@@ -80,6 +81,7 @@ function GlobalView() {
   const thisMonthMissions = completedMissions.filter(m => m.date.startsWith(month));
   const revenueMonth = thisMonthMissions.reduce((s, m) => s + (isBillable(m) ? m.price : 0), 0);
   const salariesMonth = thisMonthMissions.reduce((s, m) => s + coutMainOeuvre(m), 0);
+  const activiteMonth = bilanParActivite(thisMonthMissions);
   // Coût employeur total du mois = base + primes.
   const laborMonth = Math.round((salariesMonth + primesMonth) * 100) / 100;
   const profitMonth = Math.round((revenueMonth - laborMonth) * 100) / 100;
@@ -119,6 +121,12 @@ function GlobalView() {
           <div>
             <p className="text-xs mb-1" style={{ color: '#A8A09A' }}>Revenus</p>
             <p className="text-xl font-bold" style={{ color: '#5A8A6A' }}>{money(revenueMonth)}</p>
+            {activiteMonth.services.missions > 0 && (
+              <p className="text-[11px] mt-1 leading-snug" style={{ color: '#A8A09A' }}>
+                Ménage {money(activiteMonth.menage.revenus)}<br />
+                Interventions et courses {money(activiteMonth.services.revenus)}
+              </p>
+            )}
           </div>
           <div>
             <p className="text-xs mb-1" style={{ color: '#A8A09A' }}>Salaires base</p>
