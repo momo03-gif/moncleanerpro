@@ -1,6 +1,6 @@
 import { getServerDb } from './serverDb';
 import { getMissionsByCleanerTableIdDB, getActiveCleanersDB } from './db';
-import { estAuTemps } from './service';
+import { estAuTemps, estServiceHoraire } from './service';
 import { avancesSurPaie } from './course';
 
 // service_role côté serveur (le moteur RH tourne dans des routes admin).
@@ -159,6 +159,11 @@ export async function recomputeAllCleanerRhDB(period = currentPeriod()): Promise
 // ── FICHE DE PAIE MENSUELLE (LOT 3bis B) ────────────────────────────────────────
 
 export interface PayslipAvance { missionId: string; date: string; libelle: string; montant: number; }
+/** Une intervention / course du mois : temps x taux « services » (+ prime de course). */
+export interface PayslipService {
+  missionId: string; date: string; libelle: string; service: string;
+  minutes: number; taux: number; prime: number; gain: number;
+}
 export interface PayslipPrime { nom: string; montant: number; source: 'auto' | 'validee'; }
 
 // Comparatif temps du mois (admin uniquement, information seule — aucune paie ici).
@@ -176,6 +181,9 @@ export interface Payslip {
   cleanerId: string;
   period: string;
   missionsGain: number;       // somme des gains des missions terminées du mois
+  /** Dont interventions / courses, détaillées ligne par ligne. */
+  services: PayslipService[];
+  servicesGain: number;
   primes: PayslipPrime[];
   adjustment: number;         // ajustement manuel admin (€, peut être négatif)
   adjustmentNote?: string;    // raison de l'ajustement
@@ -250,7 +258,18 @@ export async function computePayslipDB(cleanerId: string, period = currentPeriod
     missionsCount: pointable.length, pointedCount: pointed.length,
   };
 
-  return { cleanerId, period, missionsGain, primes: list, adjustment, adjustmentNote, avances, avancesTotal, total, time };
+  // Interventions / courses : détaillées (temps x taux « services », prime).
+  const services: PayslipService[] = completed.filter(m => estServiceHoraire(m.service)).map(m => ({
+    missionId: m.id, date: m.date, service: m.service ?? 'repair',
+    libelle: m.property || (m.service === 'repair' ? 'Intervention' : 'Course'),
+    minutes: Math.round(m.actualDurationMinutes ?? m.missionDurationMinutes ?? 0),
+    taux: Number(m.cleanerHourlyRateSnapshot) || 0,
+    prime: m.service === 'errand' ? Number(m.errandBonus) || 0 : 0,
+    gain: Math.round((m.cleanerGain ?? 0) * 100) / 100,
+  }));
+  const servicesGain = Math.round(services.reduce((s, x) => s + x.gain, 0) * 100) / 100;
+
+  return { cleanerId, period, missionsGain, services, servicesGain, primes: list, adjustment, adjustmentNote, avances, avancesTotal, total, time };
 }
 
 // ── DÉTAIL PAR CLEANER SUR UNE PLAGE DE DATES (récap missions) ───────────────────
@@ -268,6 +287,12 @@ export interface PayDetailMission {
   realMinutes: number;          // temps réel retenu (0 hors ménage)
   pointed: boolean;             // mission réellement pointée
   gain: number;                 // gain cleaner de la mission
+  /** Taux horaire appliqué (taux « services » sur une intervention / course). */
+  taux?: number;
+  /** Prime de course. */
+  prime?: number;
+  /** Avance d'achat payée par l'intervenant, et où elle en est. */
+  avance?: { montant: number; etat: 'paie' | 'rembourse' | 'a_rembourser'; periode?: string };
 }
 
 export interface PayDetail {
@@ -312,6 +337,13 @@ export async function computeCleanerPeriodDetailDB(cleanerId: string, from: stri
       realMinutes: real,
       pointed: isCleaning && pointed,
       gain: Math.round((m.cleanerGain ?? 0) * 100) / 100,
+      taux: estAuTemps(m.service) ? Number(m.cleanerHourlyRateSnapshot) || 0 : undefined,
+      prime: m.service === 'errand' && (Number(m.errandBonus) || 0) > 0 ? Number(m.errandBonus) : undefined,
+      avance: m.errandPaidBy === 'cleaner' && (Number(m.errandSpent) || 0) > 0 ? {
+        montant: Number(m.errandSpent),
+        etat: m.errandPayPeriod ? 'paie' : m.errandReimbursedAt ? 'rembourse' : 'a_rembourser',
+        periode: m.errandPayPeriod ?? undefined,
+      } : undefined,
     };
   });
 

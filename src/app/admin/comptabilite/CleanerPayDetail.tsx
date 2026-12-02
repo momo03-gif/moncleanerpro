@@ -26,6 +26,13 @@ function ecart(real: number, planned: number) {
   return { txt: `${s}${hm(Math.abs(d))}`, color: d > 0 ? '#B85A50' : '#5A8A6A' };
 }
 
+// « 2026-12 » → « décembre 2026 ».
+function moisLong(p?: string) {
+  if (!p) return '';
+  const [y, m] = p.split('-').map(Number);
+  return new Date(y, (m || 1) - 1, 1).toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' });
+}
+
 function fmtDate(iso: string) {
   const [y, m, d] = iso.split('-');
   return `${d}/${m}/${y.slice(2)}`;
@@ -130,9 +137,27 @@ export default function CleanerPayDetail({ cleanerId, name, onClose }: {
                           <tr key={m.id} style={{ borderTop: i === 0 ? 'none' : '1px solid #F2EFE9' }}>
                             <td className="px-3 py-2.5 whitespace-nowrap" style={{ color: '#7A7068' }}>{fmtDate(m.date)}</td>
                             <td className="px-3 py-2.5" style={{ color: '#1A1A1A' }}>
+                              {(m.service === 'repair' || m.service === 'errand') && (
+                                <span className="mr-1.5 text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded"
+                                  style={{ backgroundColor: '#4A6A8A14', color: '#3F5A78' }}>
+                                  {m.service === 'repair' ? 'Intervention' : 'Course'}
+                                </span>
+                              )}
                               {m.property}
                               {!isCleaning && <span className="ml-1 text-xs" style={{ color: '#A8A09A' }}>(livraison)</span>}
                               {isCleaning && !m.pointed && <span className="ml-1 text-xs" style={{ color: '#C48A2A' }}>· non pointée</span>}
+                              {(m.service === 'repair' || m.service === 'errand') && (m.taux ?? 0) > 0 && (
+                                <p className="text-xs mt-0.5" style={{ color: '#A8A09A' }}>
+                                  {hm(m.realMinutes)} × {money(m.taux ?? 0)}/h{(m.prime ?? 0) > 0 ? ` + prime ${money(m.prime ?? 0)}` : ''}
+                                </p>
+                              )}
+                              {m.avance && (
+                                <p className="text-xs mt-0.5" style={{ color: m.avance.etat === 'a_rembourser' ? '#B85A50' : '#4A6FA5' }}>
+                                  Avance d’achat {money(m.avance.montant)} · {m.avance.etat === 'paie'
+                                    ? `sur la paie de ${moisLong(m.avance.periode)}`
+                                    : m.avance.etat === 'rembourse' ? 'remboursée à part' : 'à rembourser'}
+                                </p>
+                              )}
                             </td>
                             <td className="px-3 py-2.5 text-right whitespace-nowrap" style={{ color: '#7A7068' }}>{isCleaning ? hm(m.plannedMinutes) : '—'}</td>
                             <td className="px-3 py-2.5 text-right whitespace-nowrap" style={{ color: '#1A1A1A' }}>{isCleaning ? hm(m.realMinutes) : '—'}</td>

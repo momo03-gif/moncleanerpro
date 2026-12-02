@@ -107,7 +107,26 @@ export default function PayrollPanel() {
               </div>
             </div>
             <div className="px-5 py-4 space-y-2">
-              <Line label="Gain missions terminées" value={money(p.missionsGain)} color="#C9A84C" />
+              {(p.services ?? []).length > 0 ? (<>
+                <Line label="Ménage et livraisons" value={money(Math.round((p.missionsGain - p.servicesGain) * 100) / 100)} color="#C9A84C" />
+                <Line label={`Interventions et courses (${p.services.length})`} value={money(p.servicesGain)} color="#3F5A78" />
+                <div className="pl-3 ml-1 border-l space-y-1" style={{ borderColor: '#E8E4DC' }}>
+                  {p.services.map(sv => (
+                    <div key={sv.missionId} className="flex items-baseline justify-between gap-3 text-xs" style={{ color: '#7A7068' }}>
+                      <span className="min-w-0">
+                        {new Date(`${sv.date}T12:00:00`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}
+                        {' · '}{sv.service === 'errand' ? 'Course' : 'Intervention'} — {sv.libelle}
+                        <span style={{ color: '#A8A09A' }}>
+                          {' · '}{dureeHm(sv.minutes)} × {money(sv.taux)}/h{sv.prime > 0 ? ` + prime ${money(sv.prime)}` : ''}
+                        </span>
+                      </span>
+                      <span className="font-semibold shrink-0 tabular-nums" style={{ color: '#1A1A1A' }}>{money(sv.gain)}</span>
+                    </div>
+                  ))}
+                </div>
+              </>) : (
+                <Line label="Gain missions terminées" value={money(p.missionsGain)} color="#C9A84C" />
+              )}
               {p.primes.map((pr, i) => (
                 <Line key={i} label={`Prime : ${pr.nom}${pr.source === 'validee' ? ' (validée)' : ''}`} value={money(pr.montant)} color="#5A8A6A" />
               ))}
@@ -116,7 +135,7 @@ export default function PayrollPanel() {
               )}
               {(p.avances ?? []).map(a => (
                 <Line key={a.missionId}
-                  label={`Remboursement d’avance : ${a.libelle} du ${new Date(`${a.date}T12:00:00`).toLocaleDateString('fr-FR')} (frais, hors salaire)`}
+                  label={`Avance d’achat remboursée : ${a.libelle} du ${new Date(`${a.date}T12:00:00`).toLocaleDateString('fr-FR')} (frais, hors salaire)`}
                   value={money(a.montant)} color="#4A6FA5" />
               ))}
               {p.primes.length === 0 && p.adjustment === 0 && <p className="text-xs" style={{ color: '#A8A09A' }}>Aucune prime ce mois.</p>}
@@ -220,4 +239,12 @@ function AdjustEditor({ cleanerId, period, initialAmount, initialNote, onSaved }
       </div>
     </div>
   );
+}
+
+// Minutes → « 1h15 » / « 40min ».
+function dureeHm(min: number) {
+  const m = Math.max(0, Math.round(min));
+  const h = Math.floor(m / 60);
+  const r = m % 60;
+  return h === 0 ? `${r}min` : r === 0 ? `${h}h` : `${h}h${String(r).padStart(2, '0')}`;
 }
