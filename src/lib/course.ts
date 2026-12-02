@@ -68,6 +68,29 @@ export function aRembourser(m: {
   return m.errandPaidBy === 'cleaner' && (Number(m.errandSpent) || 0) > 0 && !m.errandReimbursedAt;
 }
 
+/** Mois en cours (AAAA-MM, heure locale) : mois de paie proposé par défaut. */
+export function moisCourant(d = new Date()): string {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+}
+
+/** Mois de paie valide (AAAA-MM), sinon null. */
+export function moisPaieValide(v: unknown): string | null {
+  return typeof v === 'string' && /^\d{4}-(0[1-9]|1[0-2])$/.test(v) ? v : null;
+}
+
+/**
+ * Avances remboursées SUR la fiche de paie d'un mois : l'intervenant a payé,
+ * l'admin a choisi « Ajouter à sa paie » pour ce mois. Ce n'est pas du salaire
+ * (remboursement de frais) : ligne à part, ajoutée au total à verser.
+ */
+export function avancesSurPaie<T extends {
+  status?: string; errandPaidBy?: string | null; errandSpent?: number | null; errandPayPeriod?: string | null;
+}>(missions: T[], periode: string): { missions: T[]; total: number } {
+  const liste = missions.filter(m => m.status !== 'cancelled' && m.errandPaidBy === 'cleaner'
+    && (Number(m.errandSpent) || 0) > 0 && m.errandPayPeriod === periode);
+  return { missions: liste, total: centimes(liste.reduce((s, m) => s + Number(m.errandSpent), 0)) };
+}
+
 /** Montant du ticket saisi par l'intervenant : positif, au centime. null si illisible. */
 export function montantTicket(v: unknown): number | null {
   const n = typeof v === 'string' ? Number(v.replace(',', '.')) : Number(v);

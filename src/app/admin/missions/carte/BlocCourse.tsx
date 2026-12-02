@@ -5,18 +5,23 @@
 
 import { useState } from 'react';
 import { saveErrandTicketDB, setErrandReimbursedDB } from '@/lib/db';
-import { COURSE_PAYEURS, libellePayeur, depasseBudget, aRembourser, montantTicket, prixClientTotal, type CoursePayeur } from '@/lib/course';
+import { moisCourant, COURSE_PAYEURS, libellePayeur, depasseBudget, aRembourser, montantTicket, prixClientTotal, type CoursePayeur } from '@/lib/course';
 import type { Mission } from '@/lib/types';
 import { useFeedback } from '@/contexts/FeedbackContext';
 import { money } from '@/lib/format';
 import { inputStyle } from '@/lib/ui';
+import { libelleMois } from '@/lib/prestataireApi';
 
 export default function BlocCourse({ mission, onRefresh }: { mission: Mission; onRefresh: (missionId: string) => void }) {
   const { toast } = useFeedback();
   const [busy, setBusy] = useState(false);
   // Course : correction du ticket par l'admin (montant, qui a payé).
-  const [ticketOpen, setTicketOpen] = useState(false);
-  const [ticket, setTicket] = useState<{ spent: string; paidBy: CoursePayeur }>({ spent: '', paidBy: 'cleaner' });
+  // Pas encore de ticket → le champ est ouvert d'office : l'admin peut le
+  // renseigner directement, sans attendre l'intervenant.
+  const [ticketOpen, setTicketOpen] = useState(mission.errandSpent == null);
+  const [ticket, setTicket] = useState<{ spent: string; paidBy: CoursePayeur }>({ spent: '', paidBy: mission.errandPaidBy ?? 'cleaner' });
+  // Remboursement d'une avance : à part (virement) ou sur la paie d'un mois.
+  const [moisPaie, setMoisPaie] = useState(moisCourant());
 
   function ouvrirTicket() {
     setTicket({ spent: mission.errandSpent != null ? String(mission.errandSpent) : '', paidBy: mission.errandPaidBy ?? 'cleaner' });
@@ -35,13 +40,12 @@ export default function BlocCourse({ mission, onRefresh }: { mission: Mission; o
     onRefresh(mission.id);
   }
 
-  async function basculerRemboursement() {
-    const rembourse = !mission.errandReimbursedAt;
+  async function rembourser(rembourse: boolean, surPaie?: string) {
     setBusy(true);
-    const res = await setErrandReimbursedDB(mission.id, rembourse);
+    const res = await setErrandReimbursedDB(mission.id, rembourse, surPaie);
     setBusy(false);
     if (res.error) { toast(res.error, 'error'); return; }
-    toast(rembourse ? 'Note de frais marquée remboursée.' : 'Remboursement annulé.', 'success');
+    toast(!rembourse ? 'Remboursement annulé.' : surPaie ? `Ajouté à la paie de ${libelleMois(surPaie)}.` : 'Note de frais marquée remboursée.', 'success');
     onRefresh(mission.id);
   }
 
@@ -70,16 +74,36 @@ export default function BlocCourse({ mission, onRefresh }: { mission: Mission; o
               : { backgroundColor: '#5A8A6A15', color: '#3F6B4F' }}>
             {aRembourser(mission)
               ? `À rembourser à ${mission.cleanerName ?? 'l’intervenant'} : ${money(mission.errandSpent ?? 0)}`
-              : `Remboursé le ${new Date(mission.errandReimbursedAt!).toLocaleDateString('fr-FR')}`}
+              : mission.errandPayPeriod
+                ? `Sur la paie de ${libelleMois(mission.errandPayPeriod)}`
+                : `Remboursé le ${new Date(mission.errandReimbursedAt!).toLocaleDateString('fr-FR')}`}
           </span>
-          <button onClick={basculerRemboursement} disabled={busy}
-            className="text-[11px] px-2.5 py-1 rounded-lg border disabled:opacity-50" style={{ borderColor: '#E8E4DC', color: '#7A7068' }}>
-            {aRembourser(mission) ? 'Marquer remboursé' : 'Annuler le remboursement'}
-          </button>
+          {aRembourser(mission) ? (
+            <>
+              <span className="inline-flex items-center gap-1">
+                <button onClick={() => rembourser(true, moisPaie)} disabled={busy}
+                  className="text-[11px] px-2.5 py-1 rounded-lg font-semibold disabled:opacity-50" style={{ backgroundColor: '#C9A84C', color: '#1A1A1A' }}>
+                  Ajouter à sa paie de
+                </button>
+                <input type="month" value={moisPaie} onChange={e => e.target.value && setMoisPaie(e.target.value)}
+                  className="text-[11px] px-1.5 py-0.5 rounded-lg border" style={{ borderColor: '#E8E4DC', color: '#1A1A1A' }} />
+              </span>
+              <button onClick={() => rembourser(true)} disabled={busy}
+                className="text-[11px] px-2.5 py-1 rounded-lg border disabled:opacity-50" style={{ borderColor: '#E8E4DC', color: '#7A7068' }}>
+                Remboursé à part
+              </button>
+            </>
+          ) : (
+            <button onClick={() => rembourser(false)} disabled={busy}
+              className="text-[11px] px-2.5 py-1 rounded-lg border disabled:opacity-50" style={{ borderColor: '#E8E4DC', color: '#7A7068' }}>
+              {mission.errandPayPeriod ? 'Retirer de la paie' : 'Annuler le remboursement'}
+            </button>
+          )}
         </div>
       )}
       {ticketOpen ? (
         <div className="space-y-2 pt-1">
+          {mission.errandSpent == null && <p className="text-[11px]" style={{ color: '#7A7068' }}>Montant du ticket — à renseigner ici ou par l’intervenant depuis son application.</p>}
           <input inputMode="decimal" value={ticket.spent} onChange={e => setTicket(t => ({ ...t, spent: e.target.value }))}
             placeholder="Montant du ticket (€)" className="w-full px-3 py-2 rounded-lg text-sm border" style={inputStyle} />
           <div className="flex gap-1 p-1 rounded-xl w-fit" style={{ backgroundColor: '#F5F3EF' }}>
@@ -94,7 +118,7 @@ export default function BlocCourse({ mission, onRefresh }: { mission: Mission; o
           <div className="flex gap-2">
             <button onClick={enregistrerTicket} disabled={busy}
               className="px-3 py-1.5 rounded-lg text-xs font-semibold disabled:opacity-50" style={{ backgroundColor: '#C9A84C', color: '#1A1A1A' }}>Enregistrer</button>
-            <button onClick={() => setTicketOpen(false)} className="px-3 py-1.5 rounded-lg text-xs border" style={{ borderColor: '#E8E4DC', color: '#7A7068' }}>Annuler</button>
+            {mission.errandSpent != null && <button onClick={() => setTicketOpen(false)} className="px-3 py-1.5 rounded-lg text-xs border" style={{ borderColor: '#E8E4DC', color: '#7A7068' }}>Annuler</button>}
           </div>
         </div>
       ) : (

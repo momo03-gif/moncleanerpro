@@ -114,6 +114,11 @@ export default function PayrollPanel() {
               {p.adjustment !== 0 && (
                 <Line label={`Ajustement${p.adjustmentNote ? ` : ${p.adjustmentNote}` : ''}`} value={money(p.adjustment)} color={p.adjustment < 0 ? '#B85A50' : '#5A8A6A'} />
               )}
+              {(p.avances ?? []).map(a => (
+                <Line key={a.missionId}
+                  label={`Remboursement d’avance : ${a.libelle} du ${new Date(`${a.date}T12:00:00`).toLocaleDateString('fr-FR')} (frais, hors salaire)`}
+                  value={money(a.montant)} color="#4A6FA5" />
+              ))}
               {p.primes.length === 0 && p.adjustment === 0 && <p className="text-xs" style={{ color: '#A8A09A' }}>Aucune prime ce mois.</p>}
             </div>
 

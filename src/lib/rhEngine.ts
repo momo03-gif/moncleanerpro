@@ -1,6 +1,7 @@
 import { getServerDb } from './serverDb';
 import { getMissionsByCleanerTableIdDB, getActiveCleanersDB } from './db';
 import { estAuTemps } from './service';
+import { avancesSurPaie } from './course';
 
 // service_role côté serveur (le moteur RH tourne dans des routes admin).
 const supabase = getServerDb();
@@ -157,6 +158,7 @@ export async function recomputeAllCleanerRhDB(period = currentPeriod()): Promise
 
 // ── FICHE DE PAIE MENSUELLE (LOT 3bis B) ────────────────────────────────────────
 
+export interface PayslipAvance { missionId: string; date: string; libelle: string; montant: number; }
 export interface PayslipPrime { nom: string; montant: number; source: 'auto' | 'validee'; }
 
 // Comparatif temps du mois (admin uniquement, information seule — aucune paie ici).
@@ -177,7 +179,10 @@ export interface Payslip {
   primes: PayslipPrime[];
   adjustment: number;         // ajustement manuel admin (€, peut être négatif)
   adjustmentNote?: string;    // raison de l'ajustement
-  total: number;              // missions + primes + ajustement
+  /** Avances (courses payées par l'intervenant) remboursées sur cette paie — hors salaire. */
+  avances: PayslipAvance[];
+  avancesTotal: number;
+  total: number;              // missions + primes + ajustement + avances remboursées
   time: PayslipTimeCompare;   // comparatif temps prévu / réel (admin)
 }
 
@@ -217,7 +222,16 @@ export async function computePayslipDB(cleanerId: string, period = currentPeriod
   const adjustment = Number(adj?.amount) || 0;
   const adjustmentNote = adj?.note ?? undefined;
 
-  const total = Math.round((missionsGain + primesTotal + adjustment) * 100) / 100;
+  // Avances remboursées sur CETTE paie (choix admin « Ajouter à sa paie ») :
+  // remboursement de frais, pas du salaire — ligne à part, mais versée avec la paie.
+  const sur = avancesSurPaie(missions, period);
+  const avances: PayslipAvance[] = sur.missions.map(m => ({
+    missionId: m.id, date: m.date, libelle: m.property || (m.service === 'repair' ? 'Intervention' : 'Course'),
+    montant: Number(m.errandSpent) || 0,
+  }));
+  const avancesTotal = sur.total;
+
+  const total = Math.round((missionsGain + primesTotal + adjustment + avancesTotal) * 100) / 100;
 
   // ── Comparatif temps prévu vs réel (information seule) ──────────────────────
   // Temps accordé = ménage prévu par appartement ; temps réel = pointage, ou le
@@ -236,7 +250,7 @@ export async function computePayslipDB(cleanerId: string, period = currentPeriod
     missionsCount: pointable.length, pointedCount: pointed.length,
   };
 
-  return { cleanerId, period, missionsGain, primes: list, adjustment, adjustmentNote, total, time };
+  return { cleanerId, period, missionsGain, primes: list, adjustment, adjustmentNote, avances, avancesTotal, total, time };
 }
 
 // ── DÉTAIL PAR CLEANER SUR UNE PLAGE DE DATES (récap missions) ───────────────────

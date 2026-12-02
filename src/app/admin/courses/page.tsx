@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback, useMemo } from 'react';
 import type { Mission } from '@/lib/types';
 import { money } from '@/lib/format';
 import { libelleMois } from '@/lib/prestataireApi';
-import { avancesParCleaner, depensesSocieteParMois, depasseBudget, type AvancesCleaner } from '@/lib/course';
+import { avancesParCleaner, depensesSocieteParMois, depasseBudget, moisCourant, montantTicket, COURSE_PAYEURS, type AvancesCleaner, type CoursePayeur } from '@/lib/course';
 import Loading from '@/components/Loading';
 import { useFeedback } from '@/contexts/FeedbackContext';
 
@@ -12,7 +12,7 @@ import { useFeedback } from '@/contexts/FeedbackContext';
 //  Courses & avances — l'argent des courses / achats (machine à café, double
 //  de clé…), en deux circuits qu'on ne mélange jamais :
 //   • AVANCES : l'intervenant a payé avec son argent → on lui doit un
-//     remboursement (note de frais), à part de sa paie ;
+//     remboursement (note de frais), à part OU ajouté à sa paie d'un mois ;
 //   • CARTE DE LA SOCIÉTÉ : rien à rembourser, à pointer avec le relevé.
 //  Dans les deux cas, le client rembourse les achats au réel sur sa facture.
 // ════════════════════════════════════════════════════════════════════════════
@@ -26,6 +26,7 @@ export default function CoursesPage() {
   const [onglet, setOnglet] = useState<'avances' | 'societe'>('avances');
   const [voirRemboursees, setVoirRemboursees] = useState(false);
   const [envoi, setEnvoi] = useState(false);
+  const [moisPaie, setMoisPaie] = useState(moisCourant());
 
   const charger = useCallback(async () => {
     const { getErrandMissionsDB } = await chargerDb();
@@ -48,14 +49,25 @@ export default function CoursesPage() {
   // Une intervention sans matériel n'a pas de ticket : seules les courses en exigent un.
   const sansTicket = (courses ?? []).filter(m => m.service === 'errand' && m.status === 'completed' && !((m.errandSpent ?? 0) > 0));
 
-  async function rembourser(ids: string[], rembourse: boolean) {
+  async function rembourser(ids: string[], rembourse: boolean, surPaie?: string) {
     setEnvoi(true);
     const { setErrandReimbursedDB } = await chargerDb();
-    const erreurs = (await Promise.all(ids.map(id => setErrandReimbursedDB(id, rembourse)))).filter(r => r.error);
+    const erreurs = (await Promise.all(ids.map(id => setErrandReimbursedDB(id, rembourse, surPaie)))).filter(r => r.error);
     setEnvoi(false);
     if (erreurs.length) toast(erreurs[0].error!, 'error');
-    else toast(rembourse ? 'Marqué remboursé.' : 'Remboursement annulé.', 'success');
+    else toast(!rembourse ? 'Remboursement annulé.' : surPaie ? `Ajouté à la paie de ${libelleMois(surPaie)}.` : 'Marqué remboursé.', 'success');
     await charger();
+  }
+
+  async function toutSurPaie(g: AvancesCleaner<Mission>) {
+    const ids = g.courses.filter(m => !m.errandReimbursedAt).map(m => m.id);
+    if (!ids.length) return;
+    const ok = await confirm({
+      title: `Ajouter ${money(g.aRembourser)} à la paie de ${g.cleanerName} ?`,
+      message: `Le montant apparaîtra sur sa fiche de paie de ${libelleMois(moisPaie)}, en « remboursement d’avance » (frais, hors salaire), et sera versé avec sa paie.`,
+      confirmLabel: 'Ajouter à sa paie',
+    });
+    if (ok) await rembourser(ids, true, moisPaie);
   }
 
   async function toutRembourser(g: AvancesCleaner<Mission>) {
@@ -99,17 +111,27 @@ export default function CoursesPage() {
       </div>
 
       {sansTicket.length > 0 && (
-        <p className="text-xs mb-4 px-3 py-2 rounded-lg" style={{ backgroundColor: '#C48A2A12', color: '#9A6A1E' }}>
-          {sansTicket.length} course{sansTicket.length > 1 ? 's' : ''} terminée{sansTicket.length > 1 ? 's' : ''} sans ticket enregistré : saisissez-le depuis la mission.
-        </p>
+        <div className="rounded-2xl border mb-5 overflow-hidden" style={{ backgroundColor: '#FFFFFF', borderColor: '#C48A2A40' }}>
+          <p className="text-xs px-4 py-2.5 border-b font-semibold" style={{ backgroundColor: '#C48A2A12', color: '#9A6A1E', borderColor: '#F2EFE9' }}>
+            {sansTicket.length} course{sansTicket.length > 1 ? 's' : ''} terminée{sansTicket.length > 1 ? 's' : ''} sans ticket : renseignez le montant directement.
+          </p>
+          {sansTicket.map(m => <SaisieTicket key={m.id} m={m} onSaved={charger} />)}
+        </div>
       )}
 
       {courses === null ? <Loading variant="skeleton" rows={3} /> : onglet === 'avances' ? (
         <>
-          <label className="flex items-center gap-2 text-xs mb-3 cursor-pointer select-none" style={{ color: '#7A7068' }}>
-            <input type="checkbox" checked={voirRemboursees} onChange={e => setVoirRemboursees(e.target.checked)} className="accent-[#C9A84C]" />
-            Afficher aussi les avances déjà remboursées
-          </label>
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <label className="flex items-center gap-2 text-xs cursor-pointer select-none" style={{ color: '#7A7068' }}>
+              <input type="checkbox" checked={voirRemboursees} onChange={e => setVoirRemboursees(e.target.checked)} className="accent-[#C9A84C]" />
+              Afficher aussi les avances déjà remboursées
+            </label>
+            <label className="flex items-center gap-2 text-xs" style={{ color: '#7A7068' }}>
+              Mois de paie
+              <input type="month" value={moisPaie} onChange={e => e.target.value && setMoisPaie(e.target.value)}
+                className="px-2 py-1 rounded-lg border text-xs" style={{ borderColor: '#E8E4DC', color: '#1A1A1A' }} />
+            </label>
+          </div>
           {avances.filter(g => voirRemboursees || g.aRembourser > 0).length === 0 ? (
             <Vide texte="Aucune avance à rembourser." />
           ) : (
@@ -125,10 +147,16 @@ export default function CoursesPage() {
                       </p>
                     </div>
                     {g.aRembourser > 0 && (
-                      <button onClick={() => toutRembourser(g)} disabled={envoi}
-                        className="px-3 py-2 rounded-xl text-xs font-semibold disabled:opacity-50" style={{ backgroundColor: '#C9A84C', color: '#1A1A1A' }}>
-                        Tout marquer remboursé
-                      </button>
+                      <div className="flex flex-wrap gap-2">
+                        <button onClick={() => toutSurPaie(g)} disabled={envoi}
+                          className="px-3 py-2 rounded-xl text-xs font-semibold disabled:opacity-50" style={{ backgroundColor: '#C9A84C', color: '#1A1A1A' }}>
+                          Ajouter à sa paie ({libelleMois(moisPaie)})
+                        </button>
+                        <button onClick={() => toutRembourser(g)} disabled={envoi}
+                          className="px-3 py-2 rounded-xl text-xs font-semibold border disabled:opacity-50" style={{ borderColor: '#E8E4DC', color: '#7A7068' }}>
+                          Remboursé à part
+                        </button>
+                      </div>
                     )}
                   </div>
                   {g.courses.filter(m => voirRemboursees || !m.errandReimbursedAt).map(m => (
@@ -136,13 +164,21 @@ export default function CoursesPage() {
                       {m.errandReimbursedAt ? (
                         <button onClick={() => rembourser([m.id], false)} disabled={envoi}
                           className="text-[11px] px-2 py-1 rounded-lg border disabled:opacity-50" style={{ borderColor: '#E8E4DC', color: '#3F6B4F' }}>
-                          Remboursé le {new Date(m.errandReimbursedAt).toLocaleDateString('fr-FR')} · annuler
+                          {m.errandPayPeriod
+                            ? `Sur la paie de ${libelleMois(m.errandPayPeriod)} · retirer`
+                            : `Remboursé le ${new Date(m.errandReimbursedAt).toLocaleDateString('fr-FR')} · annuler`}
                         </button>
                       ) : (
-                        <button onClick={() => rembourser([m.id], true)} disabled={envoi}
-                          className="text-[11px] px-2 py-1 rounded-lg border disabled:opacity-50" style={{ borderColor: '#E8E4DC', color: '#7A7068' }}>
-                          Marquer remboursé
-                        </button>
+                        <span className="flex gap-1.5">
+                          <button onClick={() => rembourser([m.id], true, moisPaie)} disabled={envoi}
+                            className="text-[11px] px-2 py-1 rounded-lg border disabled:opacity-50" style={{ borderColor: '#C9A84C', color: '#8A6A1E' }}>
+                            Sur la paie
+                          </button>
+                          <button onClick={() => rembourser([m.id], true)} disabled={envoi}
+                            className="text-[11px] px-2 py-1 rounded-lg border disabled:opacity-50" style={{ borderColor: '#E8E4DC', color: '#7A7068' }}>
+                            À part
+                          </button>
+                        </span>
                       )}
                     </LigneCourse>
                   ))}
@@ -170,7 +206,7 @@ export default function CoursesPage() {
   );
 }
 
-function LigneCourse({ m, avecIntervenant, children }: { m: Mission; avecIntervenant?: boolean; children?: React.ReactNode }) {
+function LigneCourse({ m, avecIntervenant, sansMontant, children }: { m: Mission; avecIntervenant?: boolean; sansMontant?: boolean; children?: React.ReactNode }) {
   const depasse = depasseBudget(m.errandSpent, m.errandBudget);
   return (
     <div className="px-4 py-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 border-b last:border-b-0" style={{ borderColor: '#F7F5F1' }}>
@@ -181,12 +217,47 @@ function LigneCourse({ m, avecIntervenant, children }: { m: Mission; avecInterve
           {avecIntervenant && m.cleanerName ? `${m.cleanerName} · ` : ''}{(m.service === 'repair' ? m.repairDetails : m.errandDetails) ?? ''}
         </p>
       </div>
-      <span className="text-sm font-semibold tabular-nums" style={{ color: depasse ? '#B85A50' : '#1A1A1A' }}
-        title={depasse ? `Au-dessus du budget accepté (${money(m.errandBudget ?? 0)})` : undefined}>
-        {money(m.errandSpent ?? 0)}
-      </span>
+      {!sansMontant && (
+        <span className="text-sm font-semibold tabular-nums" style={{ color: depasse ? '#B85A50' : '#1A1A1A' }}
+          title={depasse ? `Au-dessus du budget accepté (${money(m.errandBudget ?? 0)})` : undefined}>
+          {money(m.errandSpent ?? 0)}
+        </span>
+      )}
       {children}
     </div>
+  );
+}
+
+// Saisie directe du ticket par l'admin (course terminée sans ticket).
+function SaisieTicket({ m, onSaved }: { m: Mission; onSaved: () => Promise<void> }) {
+  const { toast } = useFeedback();
+  const [montant, setMontant] = useState('');
+  const [payeur, setPayeur] = useState<CoursePayeur>('company');
+  const [envoi, setEnvoi] = useState(false);
+  async function enregistrer() {
+    const spent = montantTicket(montant);
+    if (spent == null) { toast('Indiquez le montant du ticket.', 'error'); return; }
+    setEnvoi(true);
+    const { saveErrandTicketDB } = await chargerDb();
+    const res = await saveErrandTicketDB(m.id, { spent, paidBy: payeur });
+    setEnvoi(false);
+    if (res.error) { toast(res.error, 'error'); return; }
+    toast('Ticket enregistré.', 'success');
+    await onSaved();
+  }
+  return (
+    <LigneCourse m={m} avecIntervenant sansMontant>
+      <input inputMode="decimal" value={montant} onChange={e => setMontant(e.target.value)} placeholder="Montant (€)"
+        className="w-24 px-2 py-1 rounded-lg border text-xs" style={{ borderColor: '#E8E4DC', color: '#1A1A1A' }} />
+      <select value={payeur} onChange={e => setPayeur(e.target.value as CoursePayeur)}
+        className="px-2 py-1 rounded-lg border text-xs" style={{ borderColor: '#E8E4DC', color: '#1A1A1A' }}>
+        {COURSE_PAYEURS.map(p => <option key={p.key} value={p.key}>{p.admin}</option>)}
+      </select>
+      <button onClick={enregistrer} disabled={envoi}
+        className="text-[11px] px-2.5 py-1 rounded-lg font-semibold disabled:opacity-50" style={{ backgroundColor: '#C9A84C', color: '#1A1A1A' }}>
+        {envoi ? '…' : 'Enregistrer'}
+      </button>
+    </LigneCourse>
   );
 }
 

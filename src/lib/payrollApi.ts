@@ -2,7 +2,7 @@
 import type { Payslip, PayDetail } from './rhEngine';
 import type { PrimeRequest } from './rh';
 
-export type { Payslip, PayslipPrime, PayslipTimeCompare, PayDetail, PayDetailMission } from './rhEngine';
+export type { Payslip, PayslipPrime, PayslipAvance, PayslipTimeCompare, PayDetail, PayDetailMission } from './rhEngine';
 
 export interface PayrollRow { id: string; name: string; payslip: Payslip; }
 

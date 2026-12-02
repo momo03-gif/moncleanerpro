@@ -103,6 +103,8 @@ export interface Mission {
   errandBonus?: number;
   /** Note de frais remboursée à l'intervenant (horodatage). */
   errandReimbursedAt?: string;
+  /** Avance remboursée SUR LA PAIE de ce mois (AAAA-MM) ; vide = remboursée à part. */
+  errandPayPeriod?: string;
   // Intervention ponctuelle multi-cleaners : les lignes d'un même group_id sont
   // une seule intervention (un cleaner par ligne). Voir createOneShotMissionDB.
   groupId?: string;

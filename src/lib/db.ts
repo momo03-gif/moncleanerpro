@@ -138,6 +138,7 @@ function rowToMission(row: any): Mission {
     errandPaidBy: row.errand_paid_by ?? undefined,
     errandBonus: row.errand_bonus != null ? Number(row.errand_bonus) : undefined,
     errandReimbursedAt: row.errand_reimbursed_at ?? undefined,
+    errandPayPeriod: row.errand_pay_period ?? undefined,
     groupId: row.group_id ?? undefined,
     recurringId: row.recurring_id ?? undefined,
     assigneeUserId: row.assignee_user_id ?? undefined,
@@ -664,8 +665,9 @@ export async function saveErrandTicketDB(
 }
 
 // Admin : note de frais d'une course remboursée à l'intervenant (ou annulée).
-export async function setErrandReimbursedDB(missionId: string, reimbursed: boolean): Promise<{ error: string | null }> {
-  const res = await ecrireMission({ action: 'errand-reimburse', missionId, reimbursed });
+// payPeriod (AAAA-MM) : remboursée sur sa fiche de paie de ce mois, pas à part.
+export async function setErrandReimbursedDB(missionId: string, reimbursed: boolean, payPeriod?: string): Promise<{ error: string | null }> {
+  const res = await ecrireMission({ action: 'errand-reimburse', missionId, reimbursed, ...(payPeriod ? { payPeriod } : {}) });
   return { error: res.error };
 }
 

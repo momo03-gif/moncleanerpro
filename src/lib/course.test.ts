@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { fraisServiceCourse, depasseBudget, aRembourser, montantTicket, payeurValide, libellePayeur, primeCourse, avancesParCleaner, depensesSocieteParMois, prixClientTotal } from './course';
+import { fraisServiceCourse, depasseBudget, aRembourser, montantTicket, payeurValide, libellePayeur, primeCourse, avancesParCleaner, depensesSocieteParMois, prixClientTotal, avancesSurPaie, moisPaieValide, moisCourant } from './course';
 
 describe('Course / achat — l’argent', () => {
   it('propose des frais de service au % du budget, avec un minimum', () => {
@@ -78,5 +78,28 @@ describe('Course / achat — récapitulatifs', () => {
     const r = depensesSocieteParMois(missions);
     expect(r.map(g => [g.mois, g.total])).toEqual([['2026-10', 40], ['2026-09', 250]]);
     expect(avancesParCleaner(missions).flatMap(g => g.courses).some(m => m.errandPaidBy === 'company')).toBe(false);
+  });
+});
+
+describe('Avance remboursée sur la paie', () => {
+  const base = { status: 'completed', errandPaidBy: 'cleaner', errandSpent: 42.5 };
+  it('ne retient que les avances de l’intervenant rattachées à ce mois de paie', () => {
+    const r = avancesSurPaie([
+      { ...base, errandPayPeriod: '2026-11' },
+      { ...base, errandSpent: 10, errandPayPeriod: '2026-11' },
+      { ...base, errandPayPeriod: '2026-12' },               // autre mois
+      { ...base, errandPayPeriod: undefined },               // remboursée à part / pas encore
+      { ...base, errandPaidBy: 'company', errandPayPeriod: '2026-11' }, // carte société : rien à rembourser
+      { ...base, status: 'cancelled', errandPayPeriod: '2026-11' },
+    ], '2026-11');
+    expect(r.missions).toHaveLength(2);
+    expect(r.total).toBe(52.5);
+  });
+  it('valide le mois de paie', () => {
+    expect(moisPaieValide('2026-11')).toBe('2026-11');
+    expect(moisPaieValide('2026-13')).toBeNull();
+    expect(moisPaieValide('11/2026')).toBeNull();
+    expect(moisPaieValide(undefined)).toBeNull();
+    expect(moisCourant(new Date(2026, 0, 15))).toBe('2026-01');
   });
 });

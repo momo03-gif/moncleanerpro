@@ -6,7 +6,7 @@ import { computeMissionGain, computeCleanerGain, billableHotelPrice, tempsRetenu
 import { canCleanerDoService, sansControleAdresse, estServiceHoraire } from './service';
 import { confierAuPrestataireAttitre } from './prestataireConfier';
 import { creerLivraisonsAssociees, deplacerLivraisonsLiees, livraisonsLiees, retirerLivraisons } from './livraisonAuto';
-import { primeCourse, montantTicket, payeurValide, COURSE_TICKET_ERROR } from './course';
+import { primeCourse, montantTicket, payeurValide, moisPaieValide, COURSE_TICKET_ERROR } from './course';
 import {
   distanceMeters, TRACKING_TOLERANCE_METERS, PROXIMITY_ERROR, ADDRESS_PROXIMITY_ERROR,
   GPS_REQUIRED_ERROR, type GeoPoint,
@@ -444,14 +444,15 @@ const ACTIONS: Record<string, Action> = {
       if (m.errand_reimbursed_at) return ko('Note de frais déjà remboursée : contactez l’administration.');
     }
     const patch: Record<string, unknown> = { errand_spent: spent, errand_paid_by: paidBy };
-    if (paidBy === 'company') patch.errand_reimbursed_at = null;
+    if (paidBy === 'company') { patch.errand_reimbursed_at = null; patch.errand_pay_period = null; }
     const { error } = await db.from('missions').update(patch).eq('id', missionId);
     if (error) { console.error('missions/errand-ticket:', error.message); return ko('Enregistrement impossible.', 500); }
     return ok();
   },
 
   // Admin : la note de frais d'une course est remboursée à l'intervenant (ou on
-  // revient dessus). Jamais mêlée à sa paie.
+  // revient dessus) — soit à part (virement), soit SUR SA PAIE d'un mois
+  // (payPeriod AAAA-MM) : ligne « remboursement d'avance » sur la fiche, hors salaire.
   async 'errand-reimburse'(db, s, b) {
     if (s.role !== 'admin') return reserveAdmin;
     const missionId = str(b.missionId);
@@ -460,8 +461,13 @@ const ACTIONS: Record<string, Action> = {
       .select('service, errand_paid_by, errand_spent').eq('id', missionId).maybeSingle();
     if (!m || !estServiceHoraire(m.service as string | null)) return ko('Mission introuvable.', 404);
     if (m.errand_paid_by !== 'cleaner' || !(Number(m.errand_spent) > 0)) return ko('Aucune avance à rembourser sur cette course.');
-    const { error } = await db.from('missions')
-      .update({ errand_reimbursed_at: b.reimbursed === false ? null : new Date().toISOString() }).eq('id', missionId);
+    const annule = b.reimbursed === false;
+    const surPaie = annule ? null : moisPaieValide(b.payPeriod);
+    if (!annule && b.payPeriod != null && !surPaie) return ko('Mois de paie invalide.');
+    const { error } = await db.from('missions').update({
+      errand_reimbursed_at: annule ? null : new Date().toISOString(),
+      errand_pay_period: surPaie,
+    }).eq('id', missionId);
     if (error) { console.error('missions/errand-reimburse:', error.message); return ko('Enregistrement impossible.', 500); }
     return ok();
   },
