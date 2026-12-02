@@ -410,11 +410,18 @@ function MissionCard({ mission, userId, onUpdate, highlight, terrain }: { missio
               ? `${terrain.menage.statut === 'en_cours' ? 'Ménage commencé' : 'Ménage terminé'}${h(terrain.menage.heure)}`
               : null;
           if (!texte) return null;
+          // Pastille sobre : fond crème, un point de couleur pour l'état.
+          const enCours = !terrain?.dejaLivre && terrain?.menage?.statut === 'en_cours';
+          const point = terrain?.dejaLivre ? '#6E9E7A' : enCours ? '#C9A84C' : '#B5ADA5';
           return (
-            <p className="text-[11px] flex items-center gap-1" style={{ color: '#A8A09A' }}>
-              <Icon name={terrain?.dejaLivre ? 'delivery' : 'clock'} size={12} />
-              <span>{texte}</span>
-            </p>
+            <div><span className="inline-flex items-center gap-1.5 text-[11px] font-medium pl-2 pr-2.5 py-[3px] rounded-full border"
+              style={{ backgroundColor: '#FAF8F4', borderColor: '#EFEBE3', color: '#8A8078' }}>
+              <span className="relative flex w-1.5 h-1.5">
+                {enCours && <span className="absolute inset-0 rounded-full animate-ping opacity-60" style={{ backgroundColor: point }} />}
+                <span className="relative w-1.5 h-1.5 rounded-full" style={{ backgroundColor: point }} />
+              </span>
+              {texte}
+            </span></div>
           );
         })()}
         {/* Maison louée à la chambre : le cleaner doit savoir CE QU'IL FAIT avant
