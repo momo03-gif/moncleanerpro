@@ -140,12 +140,12 @@ export default function CleanerPayDetail({ cleanerId, name, onClose }: {
                               {(m.service === 'repair' || m.service === 'errand') && (
                                 <span className="mr-1.5 text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded"
                                   style={{ backgroundColor: '#4A6A8A14', color: '#3F5A78' }}>
-                                  {m.service === 'repair' ? 'Intervention' : 'Course'}
+                                  {m.service === 'repair' ? 'Intervention technique' : 'Course / achat'}
                                 </span>
                               )}
                               {m.property}
                               {!isCleaning && <span className="ml-1 text-xs" style={{ color: '#A8A09A' }}>(livraison)</span>}
-                              {isCleaning && !m.pointed && <span className="ml-1 text-xs" style={{ color: '#C48A2A' }}>· non pointée</span>}
+                              {isCleaning && !m.pointed && m.service !== 'repair' && m.service !== 'errand' && <span className="ml-1 text-xs" style={{ color: '#C48A2A' }}>· non pointée</span>}
                               {(m.service === 'repair' || m.service === 'errand') && (m.taux ?? 0) > 0 && (
                                 <p className="text-xs mt-0.5" style={{ color: '#A8A09A' }}>
                                   {hm(m.realMinutes)} × {money(m.taux ?? 0)}/h{(m.prime ?? 0) > 0 ? ` + prime ${money(m.prime ?? 0)}` : ''}

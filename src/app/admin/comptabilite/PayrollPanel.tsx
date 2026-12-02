@@ -115,7 +115,7 @@ export default function PayrollPanel() {
                     <div key={sv.missionId} className="flex items-baseline justify-between gap-3 text-xs" style={{ color: '#7A7068' }}>
                       <span className="min-w-0">
                         {new Date(`${sv.date}T12:00:00`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}
-                        {' · '}{sv.service === 'errand' ? 'Course' : 'Intervention'} — {sv.libelle}
+                        {' · '}{sv.service === 'errand' ? 'Course / achat' : 'Intervention technique'} — {sv.libelle}
                         <span style={{ color: '#A8A09A' }}>
                           {' · '}{dureeHm(sv.minutes)} × {money(sv.taux)}/h{sv.prime > 0 ? ` + prime ${money(sv.prime)}` : ''}
                         </span>
