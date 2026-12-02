@@ -39,7 +39,18 @@ export interface TerrainInfo {
   // Prochains voyageurs du logement (à partir du jour de la mission) : le
   // cleaner prépare lits et serviettes, le livreur apporte le bon nombre de kits.
   prochaineArrivee?: { date: string; heure?: string; voyageurs?: number };
+  // Le logement a déjà été livré ce jour-là (une livraison terminée, même
+  // logement, même date). Le cleaner sait que le linge est sur place ; le
+  // livreur voit qu'il n'y a pas à repasser.
+  dejaLivre?: { heure?: string };
+  // Carte du livreur : le ménage du même logement, même jour, a commencé (ou
+  // est fini) alors que la livraison n'est pas encore faite.
+  menage?: { statut: 'en_cours' | 'termine'; heure?: string };
 }
+
+const heureParis = (iso?: string | null) => iso
+  ? new Date(iso).toLocaleTimeString('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' })
+  : undefined;
 
 export async function POST(req: NextRequest) {
   const { refus, appelant } = await exigerSession();
@@ -54,16 +65,16 @@ export async function POST(req: NextRequest) {
   const estAdmin = appelant!.role === 'admin';
 
   const { data: missions } = await db.from('missions')
-    .select('id, status, date_from, airbnb_id, partner_id, cleaners!missions_cleaner_id_fkey(user_id), prestataires(user_id), '
+    .select('id, status, service, date_from, airbnb_id, partner_id, cleaners!missions_cleaner_id_fkey(user_id), prestataires(user_id), '
       + 'airbnbs(code_portail, code_boite, entry_instructions, notes, access_video_url, on_site_contact_name, on_site_contact_phone)')
     .in('id', ids);
 
   const terrain: Record<string, TerrainInfo> = {};
   const ouverts: string[] = [];   // ménages en cours, pour le contact voyageur
-  const aVenir: { id: string; airbnbId: string; date: string }[] = [];   // pour la prochaine arrivée
+  const aVenir: { id: string; airbnbId: string; date: string; livraison: boolean }[] = [];   // pour la prochaine arrivée
 
   type Ligne = {
-    id: string; status: string; date_from: string; airbnb_id: string | null; partner_id: string | null;
+    id: string; status: string; service?: string | null; date_from: string; airbnb_id: string | null; partner_id: string | null;
     cleaners?: { user_id?: string } | null;
     prestataires?: { user_id?: string } | null;
     airbnbs?: Record<string, string | null> | null;
@@ -93,7 +104,7 @@ export async function POST(req: NextRequest) {
     terrain[m.id] = info;
     if (m.status !== 'done' && m.status !== 'cancelled') {
       ouverts.push(m.id);
-      if (m.airbnb_id) aVenir.push({ id: m.id, airbnbId: m.airbnb_id, date: m.date_from });
+      if (m.airbnb_id) aVenir.push({ id: m.id, airbnbId: m.airbnb_id, date: m.date_from, livraison: m.service === 'delivery' });
     }
   }
 
@@ -143,6 +154,32 @@ export async function POST(req: NextRequest) {
         heure: r.check_in_time ? String(r.check_in_time).slice(0, 5) : undefined,
         voyageurs: r.guests_count != null ? Number(r.guests_count) : undefined,
       };
+    }
+  }
+
+  // ── Livraison / ménage du même logement, le même jour ─────────────────────
+  // Cleaner : « linge déjà livré ». Livreur : « déjà livré » (pas à repasser) ou
+  // « ménage en cours / terminé » (la femme de ménage attend le linge).
+  if (aVenir.length > 0) {
+    const dates = aVenir.map(x => x.date).sort();
+    const { data: voisines } = await db.from('missions')
+      .select('id, service, status, airbnb_id, date_from, started_at, ended_at')
+      .in('service', ['delivery', 'cleaning', 'cleaning_delivery'])
+      .in('status', ['inprogress', 'done'])
+      .in('airbnb_id', [...new Set(aVenir.map(x => x.airbnbId))])
+      .gte('date_from', dates[0]).lte('date_from', dates[dates.length - 1])
+      .limit(1000);
+    type V = { id: string; service: string; status: string; airbnb_id: string; date_from: string; started_at: string | null; ended_at: string | null };
+    for (const x of aVenir) {
+      const memes = ((voisines ?? []) as V[]).filter(v => v.id !== x.id && v.airbnb_id === x.airbnbId && v.date_from === x.date);
+      const livree = memes.find(v => v.service === 'delivery' && v.status === 'done');
+      if (livree) terrain[x.id].dejaLivre = { heure: heureParis(livree.ended_at) };
+      if (x.livraison && !livree) {
+        const enCours = memes.find(v => v.service !== 'delivery' && v.status === 'inprogress');
+        const fini = memes.find(v => v.service !== 'delivery' && v.status === 'done');
+        if (enCours) terrain[x.id].menage = { statut: 'en_cours', heure: heureParis(enCours.started_at) };
+        else if (fini) terrain[x.id].menage = { statut: 'termine', heure: heureParis(fini.ended_at) };
+      }
     }
   }
 

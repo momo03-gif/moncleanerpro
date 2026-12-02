@@ -399,6 +399,23 @@ function MissionCard({ mission, userId, onUpdate, highlight, terrain }: { missio
             </p>
           );
         })()}
+        {/* Déjà livré : discret, juste pour savoir que le linge est sur place
+            (cleaner) ou qu'il n'y a pas à repasser (livreur). */}
+        {terrain?.dejaLivre && (
+          <p className="text-xs flex items-center gap-1.5" style={{ color: '#5F8A6B' }}>
+            <Icon name="delivery" size={13} />
+            <span>{isDelivery ? 'Logement déjà livré' : 'Linge déjà livré'}{terrain.dejaLivre.heure ? ` à ${terrain.dejaLivre.heure.replace(':', 'h')}` : ''}</span>
+          </p>
+        )}
+        {isDelivery && terrain?.menage && (
+          <p className="text-xs flex items-center gap-1.5" style={{ color: terrain.menage.statut === 'en_cours' ? '#B7791F' : '#7A7068' }}>
+            <Icon name="clock" size={13} />
+            <span>
+              {terrain.menage.statut === 'en_cours' ? 'Ménage commencé' : 'Ménage terminé'}
+              {terrain.menage.heure ? ` à ${terrain.menage.heure.replace(':', 'h')}` : ''}
+            </span>
+          </p>
+        )}
         {/* Maison louée à la chambre : le cleaner doit savoir CE QU'IL FAIT avant
             d'arriver — toute la maison, ou telle(s) chambre(s) + les communs.
             Placé au-dessus de l'heure : c'est l'information la plus structurante

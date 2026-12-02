@@ -64,6 +64,9 @@ export interface TerrainInfo {
   // Prochains voyageurs du logement (à partir du jour de la mission) : le
   // cleaner prépare lits et serviettes, le livreur apporte le bon nombre de kits.
   prochaineArrivee?: { date: string; heure?: string; voyageurs?: number };
+  // Même logement, même jour : livraison déjà faite / ménage commencé ou fini.
+  dejaLivre?: { heure?: string };
+  menage?: { statut: 'en_cours' | 'termine'; heure?: string };
 }
 
 /**
