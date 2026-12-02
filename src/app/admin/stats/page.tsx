@@ -12,6 +12,7 @@ import Loading from "@/components/Loading";
 import Icon, { type IconName } from '@/components/Icon';
 import { coutMainOeuvre } from '@/lib/pay';
 import { bilanParActivite } from '@/lib/activite';
+import { estServiceHoraire } from '@/lib/service';
 
 // Perf : les panneaux lourds (RH, rentabilité) tirent la couche données ; on les
 // charge en différé (chunks séparés) pour qu'ils ne pèsent pas sur le chargement
@@ -32,6 +33,7 @@ export default function StatsPage() {
   const [hotels, setHotels] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
   const [view, setView] = useState<'overview' | 'rentabilite'>('overview');
+  const [voirToutServices, setVoirToutServices] = useState(false);
 
   useEffect(() => {
     (async () => {
@@ -60,6 +62,20 @@ export default function StatsPage() {
 
   // Ménage et services (intervention technique, course) : séparés.
   const parActivite = bilanParActivite(missions);
+  // Interventions / courses terminées, mission par mission (les plus récentes d'abord).
+  const lignesServices = missions
+    .filter(m => m.status === 'completed' && estServiceHoraire(m.service))
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .map(m => {
+      const cout = coutMainOeuvre(m);
+      return {
+        id: m.id, date: m.date, service: m.service,
+        client: m.partnerName || m.requestedBy || m.property || '—',
+        quoi: m.property || (m.service === 'repair' ? 'Intervention technique' : 'Course / achat'),
+        minutes: Math.round(m.actualDurationMinutes ?? m.missionDurationMinutes ?? 0),
+        facture: m.price || 0, cout, gain: Math.round(((m.price || 0) - cout) * 100) / 100,
+      };
+    });
 
   // Marge moyenne par mission (bénéfice dégagé sur chaque ménage facturé).
   const margePerMission = completed > 0 ? Math.round(((revenue - salariesAll) / completed) * 100) / 100 : 0;
@@ -153,13 +169,15 @@ export default function StatsPage() {
         {([
           { label: 'Total missions', value: total, icon: 'missions' as IconName },
           { label: 'Taux de completion', value: total > 0 ? `${Math.round((completed / total) * 100)}%` : '0%', icon: 'check' as IconName },
-          { label: 'Revenus générés', value: money(revenue), icon: 'wallet' as IconName, accent: true },
+          { label: 'Revenus générés', value: money(revenue), icon: 'wallet' as IconName, accent: true,
+            sub: parActivite.services.missions > 0 ? `Ménage ${money(parActivite.menage.revenus)} · Interventions ${money(parActivite.services.revenus)}` : undefined },
           { label: 'Prix moyen', value: money(avgPrice), icon: 'stats' as IconName },
         ]).map(kpi => (
           <div key={kpi.label} className="rounded-2xl p-5 border" style={{ backgroundColor: kpi.accent ? '#C9A84C' : '#FFFFFF', borderColor: kpi.accent ? '#C9A84C' : '#E8E4DC' }}>
             <span className="mb-3 block" style={{ color: kpi.accent ? '#7A6030' : '#C9A84C' }}><Icon name={kpi.icon} size={24} /></span>
             <p className="text-2xl font-bold" style={{ color: '#1A1A1A' }}>{kpi.value}</p>
             <p className="text-xs mt-1" style={{ color: kpi.accent ? '#7A6030' : '#A8A09A' }}>{kpi.label}</p>
+            {'sub' in kpi && kpi.sub && <p className="text-[11px] mt-1 leading-snug" style={{ color: '#7A6030' }}>{kpi.sub}</p>}
           </div>
         ))}
       </div>
@@ -204,6 +222,54 @@ export default function StatsPage() {
             </div>
           ))}
         </div>
+        {/* Gain de chaque intervention / course : facturé − coût du cleaner. */}
+        {lignesServices.length > 0 && (
+          <div className="mt-4 rounded-2xl border overflow-x-auto" style={{ borderColor: '#E8E4DC', backgroundColor: '#FFFFFF' }}>
+            <table className="w-full text-sm" style={{ borderCollapse: 'collapse' }}>
+              <thead>
+                <tr style={{ backgroundColor: '#FAFAF8' }}>
+                  {['Date', 'Intervention / course', 'Temps', 'Facturé', 'Coût', 'Gain'].map((h, i) => (
+                    <th key={h} className={`px-3 py-2.5 text-xs font-semibold uppercase tracking-wider ${i >= 2 ? 'text-right' : 'text-left'}`} style={{ color: '#7A7068' }}>{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {(voirToutServices ? lignesServices : lignesServices.slice(0, 10)).map((l, i) => (
+                  <tr key={l.id} style={{ borderTop: i === 0 ? 'none' : '1px solid #F2EFE9' }}>
+                    <td className="px-3 py-2.5 whitespace-nowrap" style={{ color: '#7A7068' }}>
+                      {new Date(`${l.date}T12:00:00`).toLocaleDateString('fr-FR', { day: '2-digit', month: '2-digit', year: '2-digit' })}
+                    </td>
+                    <td className="px-3 py-2.5" style={{ color: '#1A1A1A' }}>
+                      <span className="mr-1.5 text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded" style={{ backgroundColor: '#4A6A8A14', color: '#3F5A78' }}>
+                        {l.service === 'repair' ? 'Intervention' : 'Course'}
+                      </span>
+                      {l.quoi}
+                      {l.client !== l.quoi && <span className="text-xs" style={{ color: '#A8A09A' }}> · {l.client}</span>}
+                    </td>
+                    <td className="px-3 py-2.5 text-right whitespace-nowrap" style={{ color: '#7A7068' }}>{l.minutes > 0 ? formatDuration(l.minutes) : '—'}</td>
+                    <td className="px-3 py-2.5 text-right whitespace-nowrap" style={{ color: '#5A8A6A' }}>{money(l.facture)}</td>
+                    <td className="px-3 py-2.5 text-right whitespace-nowrap" style={{ color: '#B85A50' }}>{money(l.cout)}</td>
+                    <td className="px-3 py-2.5 text-right whitespace-nowrap font-semibold" style={{ color: l.gain >= 0 ? '#1A1A1A' : '#B85A50' }}>{money(l.gain)}</td>
+                  </tr>
+                ))}
+              </tbody>
+              <tfoot>
+                <tr style={{ backgroundColor: '#FAFAF8', borderTop: '2px solid #F2EFE9' }}>
+                  <td className="px-3 py-3 font-semibold" style={{ color: '#1A1A1A' }} colSpan={2}>Total · {lignesServices.length}</td>
+                  <td className="px-3 py-3 text-right font-semibold whitespace-nowrap" style={{ color: '#1A1A1A' }}>{formatDuration(parActivite.services.minutes)}</td>
+                  <td className="px-3 py-3 text-right font-semibold whitespace-nowrap" style={{ color: '#5A8A6A' }}>{money(parActivite.services.revenus)}</td>
+                  <td className="px-3 py-3 text-right font-semibold whitespace-nowrap" style={{ color: '#B85A50' }}>{money(parActivite.services.salaires)}</td>
+                  <td className="px-3 py-3 text-right font-bold whitespace-nowrap" style={{ color: '#1A1A1A' }}>{money(parActivite.services.marge)}</td>
+                </tr>
+              </tfoot>
+            </table>
+            {lignesServices.length > 10 && (
+              <button onClick={() => setVoirToutServices(v => !v)} className="w-full py-2.5 text-xs font-semibold border-t" style={{ borderColor: '#F2EFE9', color: '#9A7B22' }}>
+                {voirToutServices ? 'Voir moins' : `Voir les ${lignesServices.length}`}
+              </button>
+            )}
+          </div>
+        )}
         <p className="text-[11px] mt-2" style={{ color: '#B0A795' }}>
           Ménage : livraisons comprises (jamais facturées, leur coût compte dans les salaires). Interventions et courses : facturées au temps réel.
         </p>
