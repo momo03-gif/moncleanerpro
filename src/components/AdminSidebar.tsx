@@ -32,6 +32,7 @@ const navGroups: NavGroup[] = [
       { href: '/admin', label: 'Tableau de bord', icon: 'dashboard' },
       { href: '/admin/missions', label: 'Missions', icon: 'missions' },
       { href: '/admin/rendez-vous', label: 'Rendez-vous', icon: 'today' },
+      { href: '/admin/interventions', label: 'Interventions', icon: 'wrench' },
       { href: '/admin/carte', label: 'Carte des tournées', icon: 'map' },
     ],
   },
