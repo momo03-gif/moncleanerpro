@@ -2170,18 +2170,17 @@ export const SEO_PAGES: SeoPage[] = [
     eyebrow: 'Industrie & ateliers',
     h1: 'Nettoyage industriel à Lyon : ateliers, usines et sites de production',
     title: 'Nettoyage industriel à Lyon — ateliers et usines',
-    description: "Nettoyage industriel à Lyon : ateliers, sols gras, abords et carters de machines à l’arrêt, arrêts techniques, locaux sociaux. Plan de prévention. Devis 24h.",
+    description: "Nettoyage industriel à Lyon : sols d’atelier gras, circulations, hauteurs, arrêts techniques, vestiaires et réfectoire. Plan de prévention. Devis 24h.",
     intro:
-      "Un site de production ne se salit pas comme un bureau, ni même comme un entrepôt. Les sols reçoivent de l’huile, du liquide de coupe, des copeaux et des résidus de process ; les machines accumulent un dépôt gras qui finit par masquer les marquages et les voyants ; et la propreté y est d’abord une question de sécurité — un sol glissant est un accident de travail en attente. MonCleanerPro intervient dans les ateliers, usines et sites industriels de Lyon et de sa périphérie, en entretien régulier comme pendant vos arrêts techniques, sur un périmètre écrit avec vous avant le premier passage.",
+      "Un site de production ne se salit pas comme un bureau, ni même comme un entrepôt. Les sols reçoivent de l’huile, du liquide de coupe, des copeaux et des résidus de process ; la poussière de process se dépose sur les structures et les hauteurs ; et la propreté y est d’abord une question de sécurité — un sol glissant est un accident de travail en attente. MonCleanerPro intervient dans les ateliers, usines et sites industriels de Lyon et de sa périphérie, en entretien régulier comme pendant vos arrêts techniques, sur un périmètre écrit avec vous avant le premier passage.",
     highlights: [
       { title: 'Sols industriels dégraissés', text: "Autolaveuse et produits adaptés au béton, à la résine ou au carrelage antidérapant. Un sol gras n’est pas sale : il est dangereux." },
-      { title: 'Machines à l’arrêt, abords et carters', text: "Une fois les équipements consignés par vos équipes, nous traitons carters, capots et abords. L’intérieur et la maintenance restent à votre service technique." },
+      { title: 'Votre production reste à vos équipes', text: "Machines, postes de travail et déchets de production restent à vous. Notre périmètre est écrit avant le premier passage." },
       { title: 'Calé sur vos arrêts', text: "Arrêt de ligne, maintenance programmée, fermeture estivale : les remises en état lourdes se font quand la production s’arrête." },
       { title: 'Sécurité du site respectée', text: "Plan de prévention, accueil sécurité, équipements imposés par le site. Nos intervenants suivent vos règles, pas l’inverse." },
     ],
     includes: [
       'Sols d’atelier et de production : balayage mécanisé, dégraissage, lavage à l’autolaveuse',
-      'Abords, carters et capots des machines à l’arrêt et consignées',
       'Allées de circulation, marquages au sol et zones de sécurité dégagés',
       'Dépoussiérage des hauteurs accessibles : structures, gaines, luminaires',
       'Vestiaires, douches, réfectoire et sanitaires du personnel',
@@ -2198,16 +2197,16 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
       {
-        h2: 'Les machines : ce que nous faisons, et ce que nous ne touchons pas',
+        h2: 'Les machines restent à vos équipes',
         paragraphs: [
-          "Nous nettoyons les machines, mais pas n’importe comment. Une machine se nettoie à l’arrêt, une fois consignée par vos équipes selon la procédure du site : énergie coupée, organes immobilisés, autorisation donnée par le responsable de zone. Aucun intervenant n’approche une machine en fonctionnement, quelle que soit l’urgence.",
-          "Dans ce cadre, nous traitons les carters, capots, bâtis et abords : le dépôt gras qui s’accumule sur les surfaces extérieures, les copeaux et poussières autour du poste, les bacs de récupération accessibles. L’intérieur des machines, les organes mécaniques, les réglages et tout ce qui relève de l’entretien technique suivent les consignes du fabricant et restent à votre maintenance. Cette répartition est écrite poste par poste avant le premier passage : c’est elle qui garantit qu’on ne déplace jamais une pièce en cours de fabrication ni un réglage.",
+          "Nous ne nettoyons pas les machines ni les postes de production. Une machine se nettoie selon les consignes de son fabricant et les procédures de votre site, par des personnes qui la connaissent : c’est une question de sécurité et de qualité de production, pas seulement de propreté.",
+          "Notre périmètre est tout ce qui entoure la production : sols des ateliers et des circulations, hauteurs accessibles, locaux sociaux, bureaux. Cette frontière est écrite avant le premier passage. Elle évite le pire des scénarios : un intervenant qui déplace une pièce en cours de fabrication, touche à un réglage ou jette quelque chose qui n’était pas un déchet.",
         ],
       },
       {
         h2: 'Profiter des arrêts techniques pour la remise en état lourde',
         paragraphs: [
-          "En production, les fenêtres de nettoyage en profondeur sont rares : maintenance programmée, arrêt de ligne, changement de série, fermeture estivale ou de fin d’année. Ce sont pourtant les seuls moments où l’on peut traiter à fond les sols sous les postes, les hauteurs et les machines arrêtées sans gêner personne.",
+          "En production, les fenêtres de nettoyage en profondeur sont rares : maintenance programmée, arrêt de ligne, changement de série, fermeture estivale ou de fin d’année. Ce sont pourtant les seuls moments où l’on peut traiter à fond les sols, les circulations et les hauteurs sans gêner personne.",
           "Nous planifions ces interventions avec votre responsable de production plusieurs semaines à l’avance, en dimensionnant l’équipe sur la durée réelle de l’arrêt. Le jour du redémarrage, la ligne doit repartir à l’heure : nous terminons par une vérification avec vous, zone par zone, avant de rendre le site.",
         ],
       },
@@ -2236,7 +2235,7 @@ export const SEO_PAGES: SeoPage[] = [
     relatedPosts: ['choisir-societe-nettoyage-lyon', 'changer-entreprise-nettoyage-sans-coupure'],
     updatedAt: '2026-12-10',
     faq: [
-      { q: 'Nettoyez-vous les machines de production ?', a: "Oui, à l’arrêt et une fois consignées par vos équipes : carters, capots, bâtis et abords. L’intérieur des machines, les organes mécaniques et l’entretien technique suivent les consignes du fabricant et restent à votre maintenance." },
+      { q: 'Nettoyez-vous les machines de production ?', a: "Non. Les machines et les postes de travail se nettoient selon les consignes du fabricant et votre organisation, par vos équipes. Nous traitons les sols, les circulations, les hauteurs et les locaux sociaux du site." },
       { q: 'Comment traitez-vous un sol d’atelier gras ?', a: "Avec un dégraissant adapté au revêtement, un temps d’action, puis un lavage mécanisé à l’autolaveuse avec récupération des eaux sales. Une serpillière étale le film d’huile au lieu de le retirer : le sol paraît propre mais reste glissant." },
       { q: 'Pouvez-vous intervenir pendant la production ?', a: "Oui, sur les zones que vous nous ouvrez, par secteurs balisés et dans le cadre du plan de prévention. Les remises en état lourdes se font de préférence pendant vos arrêts techniques." },
       { q: 'Prenez-vous en charge les déchets industriels ?', a: "Non. Copeaux, huiles usagées et emballages souillés suivent vos filières réglementées. Nous évacuons uniquement les déchets assimilés aux ordures ménagères." },
@@ -3447,7 +3446,7 @@ export const SEO_PAGES: SeoPage[] = [
     highlights: [
       { title: 'Deux standards, un seul contrat', text: "Bureaux traités comme des bureaux, zone atelier traitée selon ses propres règles. Pas un compromis entre les deux." },
       { title: 'La jonction en priorité', text: "Couloir, escalier, sas : c’est là que la poussière d’atelier passe vers les bureaux. Ils ont leur fréquence propre." },
-      { title: 'Votre production d’abord', text: "Sols d’atelier, abords et carters des machines à l’arrêt : nous traitons ce que vous nous confiez, écrit avant le premier passage." },
+      { title: 'Votre production d’abord', text: "Machines, postes et déchets industriels restent à vos équipes. Le périmètre est écrit avant le premier passage." },
       { title: 'Créneaux entre deux équipes', text: "Si vous tournez en 2x8, nous intervenons dans les creux, sans croiser la production." },
     ],
     includes: [
@@ -3470,7 +3469,7 @@ export const SEO_PAGES: SeoPage[] = [
         h2: 'Ce qui reste à votre équipe de production',
         paragraphs: [
           "Un atelier a ses propres règles de propreté, et elles sont souvent liées à la sécurité ou à la qualité de votre production. Une machine se nettoie selon les consignes de son fabricant, un poste de travail selon votre organisation, et les déchets industriels — copeaux, chutes, emballages souillés, huiles — suivent des filières qui engagent votre responsabilité.",
-          "Le périmètre est donc écrit avant le premier passage : en zone atelier, nous traitons ce que vous nous confiez — sols des circulations et des postes, vestiaires, réfectoire, et les carters et abords des machines une fois à l’arrêt et consignées par vos équipes. L’intérieur des machines, leur entretien technique et les déchets de production restent de votre ressort. Cette frontière nette évite le pire des scénarios : un intervenant qui déplace une pièce en cours de fabrication ou qui jette quelque chose qui n’était pas un déchet.",
+          "Nous ne prenons pas ces sujets à votre place. Le périmètre est écrit avant le premier passage : en zone atelier, nous traitons ce que vous nous confiez, en général les sols des circulations, les vestiaires et le réfectoire. Les équipements, les postes et les déchets de production restent à vos équipes. Cette frontière nette évite le pire des scénarios : un intervenant qui déplace une pièce en cours de fabrication ou qui jette quelque chose qui n’était pas un déchet.",
           "Les intervenants qui entrent en zone atelier portent les équipements que votre site impose — chaussures de sécurité, gilet, protections auditives si nécessaire — et suivent l’accueil sécurité que vous prévoyez pour les entreprises extérieures.",
         ],
       },
@@ -3486,7 +3485,7 @@ export const SEO_PAGES: SeoPage[] = [
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
     updatedAt: '2026-10-14',
     faq: [
-      { q: 'Nettoyez-vous les machines et postes de production ?', a: "Oui, à l’arrêt et une fois consignés par vos équipes : carters, capots, abords et sols des postes. L’intérieur des machines et leur entretien technique suivent les consignes du fabricant et restent à votre maintenance." },
+      { q: 'Nettoyez-vous les machines et postes de production ?', a: "Non. Ils se nettoient selon les consignes du fabricant et votre organisation, par vos équipes. En zone atelier, nous traitons ce que vous nous confiez par écrit, en général les sols des circulations." },
       { q: 'Prenez-vous en charge les déchets industriels ?', a: "Non. Copeaux, huiles, emballages souillés et chutes suivent vos filières dédiées. Nous sortons uniquement les déchets assimilés aux ordures ménagères." },
       { q: 'Vos intervenants ont-ils les équipements de sécurité ?', a: "Oui. Ils portent les équipements que votre site impose en zone atelier et suivent l’accueil sécurité prévu pour les entreprises extérieures." },
       { q: 'Pouvez-vous intervenir si nous tournons en 2x8 ?', a: "Oui. Les passages sont calés zone par zone sur vos creux : bureaux avant l’arrivée de l’administration, vestiaires et réfectoire après un changement d’équipe." },
