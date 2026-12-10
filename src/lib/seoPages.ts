@@ -132,7 +132,7 @@ export const SEO_PAGES: SeoPage[] = [
     title: "Ménage Airbnb à Lyon — linge, rotations, rapport photo",
     description: "Ménage Airbnb à Lyon entre deux voyageurs : rotation dans la fenêtre départ/arrivée, linge, réassort, rapport photo. Calendrier synchronisé. Devis sous 24h.",
     intro:
-      "En location courte durée, tout se joue dans une fenêtre de quelques heures : le voyageur part à 11h, le suivant arrive à 15h, et entre les deux le logement doit être remis à neuf — sans exception, y compris le dimanche et en pleine saison. C’est cette contrainte, plus que le ménage lui-même, qui fait la différence entre un hôte tranquille et un hôte qui court. MonCleanerPro assure le ménage Airbnb à Lyon pour les propriétaires et les conciergeries : intervention calée sur votre calendrier de réservations, linge changé, logement remis en scène et rapport envoyé une fois la porte refermée.",
+      "En location courte durée, tout se joue dans une fenêtre de quelques heures : le voyageur part à 11h, le suivant arrive à 15h, et entre les deux le logement doit être remis à neuf — sans exception, y compris le dimanche et en pleine saison. C’est cette contrainte, plus que le ménage lui-même, qui fait la différence entre un hôte tranquille et un hôte qui court. MonCleanerPro assure le ménage et le nettoyage Airbnb à Lyon pour les propriétaires et les conciergeries : intervention calée sur votre calendrier de réservations, linge changé, logement remis en scène et rapport envoyé une fois la porte refermée.",
     highlights: [
       { title: 'Dans la fenêtre départ / arrivée', text: "Nous intervenons entre le check-out et le check-in, pas « dans la journée ». C’est la seule façon de tenir des réservations qui s’enchaînent." },
       { title: 'Calendrier synchronisé', text: "Nous branchons votre calendrier iCal Airbnb ou Booking : les ménages se créent à partir de vos réservations réelles, sans que vous ayez à nous écrire à chaque fois." },
@@ -195,6 +195,33 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
       {
+        h2: 'Ménage Airbnb à Lyon : ce qui change d’un quartier à l’autre',
+        paragraphs: [
+          "Un ménage entre deux voyageurs ne se prépare pas de la même façon dans tous les quartiers de Lyon, parce que ce qui consomme le temps n’est pas le ménage lui-même : c’est tout ce qui l’entoure. Nous en tenons compte dans le planning, logement par logement.",
+        ],
+        list: [
+          "Vieux Lyon et Presqu’île : immeubles anciens, escaliers étroits, peu d’ascenseurs et un stationnement rare. Le linge se monte à la main, et le trajet entre deux logements se compte à pied plus qu’en voiture.",
+          "Croix-Rousse : beaucoup d’appartements en étage élevé sans ascenseur, sur les pentes. La montée du linge et des consommables se prévoit dans le créneau, sinon c’est l’arrivée suivante qui glisse.",
+          "Part-Dieu et Brotteaux : une clientèle d’affaires qui tourne en semaine, avec des séjours courts du lundi au jeudi. Les rotations se concentrent sur les jours ouvrés, pas seulement le week-end.",
+          "Confluence et Gerland : des résidences récentes avec badges, parkings et locaux à poubelles à respecter. L’accès se règle une fois pour toutes au démarrage.",
+          "Guillotière, Villeurbanne et l’est lyonnais : une forte densité de logements en courte durée, qui permet de regrouper plusieurs rotations dans la même matinée.",
+        ],
+      },
+      {
+        h2: 'Frais de ménage Airbnb : comment les fixer sans perdre de réservations',
+        paragraphs: [
+          "Sur Airbnb, les frais de ménage sont fixés par l’hôte et s’ajoutent au prix des nuits dans le total affiché au voyageur. Trop bas, ils ne couvrent pas une remise en état sérieuse et c’est la note de propreté qui paie. Trop hauts, ils pèsent sur les séjours courts : sur une nuit, des frais de ménage élevés font paraître le logement cher face aux annonces voisines.",
+          "La bonne méthode part du coût réel d’une rotation complète : le ménage, le linge (changement, lavage, renouvellement), les consommables et le temps de coordination. Beaucoup d’hôtes à Lyon fixent ensuite une durée minimale de séjour pour que les frais de ménage pèsent moins dans le prix par nuit. Pour connaître le coût du ménage de votre logement, notre estimation en ligne vous donne une fourchette selon la surface et les prestations choisies.",
+        ],
+      },
+      {
+        h2: 'Ce que vous pouvez demander au voyageur avant son départ',
+        paragraphs: [
+          "Les voyageurs ne s’attendent pas à faire le ménage quand ils paient des frais de ménage, et Airbnb demande aux hôtes d’afficher leurs instructions de départ avant la réservation. Les demandes raisonnables sont simples : sortir les poubelles, mettre la vaisselle sale dans le lave-vaisselle, éteindre les lumières, fermer les fenêtres et rendre les clés. Demander de changer les draps, de passer l’aspirateur ou de laver le linge est mal perçu et se retrouve souvent dans les commentaires.",
+          "Ces quelques consignes ont pourtant un vrai effet sur la rotation : un logement rendu avec les poubelles sorties et la vaisselle rangée se remet en état plus sereinement, et le créneau entre deux voyageurs devient plus sûr. Nous vous aidons à les rédiger pour votre annonce et votre guide d’accueil.",
+        ],
+      },
+      {
         h2: 'Propriétaire indépendant ou conciergerie : deux fonctionnements',
         paragraphs: [
           "Si vous gérez vous-même un ou deux logements, nous devenons simplement votre prestataire ménage : vous nous donnez accès au calendrier et au logement, nous nous occupons du reste. C’est le cas le plus fréquent chez les propriétaires lyonnais qui louent un appartement en complément de revenu.",
@@ -211,6 +238,9 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Que se passe-t-il si le voyageur laisse le logement dans un état anormal ?', a: "Nous documentons immédiatement l’état constaté avec des photos horodatées et vous prévenons avant l’arrivée suivante. C’est ce qui vous permet d’ouvrir une réclamation auprès de la plateforme, qui demande systématiquement des preuves. Si le temps nécessaire dépasse largement une remise en état standard, nous vous le signalons avant d’engager le supplément." },
       { q: 'Gérez-vous plusieurs logements pour une conciergerie ?', a: "Oui, c’est une part importante de notre activité. Plannings consolidés, intervenants attitrés quand c’est possible, rapports par logement et interlocuteur unique. Nous intervenons en sous-traitance, derrière votre marque, sans contact commercial avec vos propriétaires." },
       { q: 'Quels quartiers et communes couvrez-vous ?', a: "L’ensemble de Lyon et de la métropole, ainsi que le Beaujolais — Villefranche-sur-Saône, Anse et les communes des Pierres Dorées, où la location saisonnière est très présente." },
+      { q: "Le voyageur doit-il faire le ménage avant de partir ?", a: "Non, pas un vrai ménage : c’est le rôle des frais de ménage. Vous pouvez demander des gestes simples, affichés dans vos instructions de départ avant la réservation : sortir les poubelles, ranger la vaisselle sale, éteindre et fermer. Changer les draps ou passer l’aspirateur ne doit pas lui être demandé." },
+      { q: "Comment fixer les frais de ménage de mon annonce Airbnb ?", a: "Partez du coût réel d’une rotation : ménage, linge, consommables et coordination. Fixez ensuite une durée minimale de séjour pour que ces frais pèsent moins sur le prix par nuit. Notre estimation en ligne vous donne une fourchette pour votre logement." },
+      { q: "Faites-vous aussi un grand nettoyage avant la saison ou après un long séjour ?", a: "Oui. En plus des rotations entre voyageurs, nous intervenons pour un nettoyage en profondeur : avant l’ouverture de la saison, après un séjour long, ou quand l’usure commence à se voir sur les photos de l’annonce." },
     ],
     related: [
       'menage-conciergerie-lyon',
@@ -227,8 +257,9 @@ export const SEO_PAGES: SeoPage[] = [
       'checklist-menage-airbnb-entre-voyageurs',
       'menage-airbnb-creneau-entre-deux-voyageurs',
       'linge-location-courte-duree',
+      'airbnb-qui-fait-le-menage',
     ],
-    updatedAt: '2026-08-08',
+    updatedAt: '2026-12-10',
   },
   {
     slug: 'menage-conciergerie-lyon',
