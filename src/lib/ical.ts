@@ -161,6 +161,11 @@ export function parseICal(raw: string): ICalEvent[] {
 // coûtent pas la même chose : une mission de trop est créée en `pending` et
 // s'annule d'un clic ; une mission manquante, c'est un voyageur qui entre dans
 // un logement sale. Sur un flux Booking, « closed » n'est donc plus un blocage.
+function nuitsEntre(debut: string, fin: string): number {
+  const d = Date.parse(debut + 'T00:00:00Z'), f = Date.parse(fin + 'T00:00:00Z');
+  return Number.isFinite(d) && Number.isFinite(f) ? Math.round((f - d) / 86400000) : Infinity;
+}
+
 export function classifyEvent(
   ev: ICalEvent,
   inGroup = false,
@@ -172,6 +177,13 @@ export function classifyEvent(
   if (ev.status === 'TENTATIVE') return 'tentative';
   const s = (ev.summary ?? '').toLowerCase();
   if (platform !== 'booking' && /not available|unavailable|blocked|closed|not avail/.test(s)) return 'blocked';
+  // Calendrier exporté par Hostify : séjours ET fermetures portent le même
+  // intitulé (« Hostify ical block »), rien ne les distingue. Hostify ferme
+  // chaque après-midi la nuit du jour même : ces fermetures d'UNE nuit créaient
+  // un faux ménage le lendemain (8 d'un coup le 10/12/2026). Les conciergeries
+  // concernées louent 2 nuits minimum → un bloc d'une seule nuit n'est jamais un
+  // séjour. (Avec l'API Hostify, les vrais séjours sont nommés : pas concerné.)
+  if (platform === 'hostify' && s.trim() === 'hostify ical block' && nuitsEntre(ev.start, ev.end) < 2) return 'blocked';
   // Marqueur de « réservation croisée » : le PMS bloque les annonces sœurs d'une
   // même maison (annonce entière ⇄ chambres) quand l'une d'elles est réservée.
   //   SUMMARY:reserved
