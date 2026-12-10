@@ -833,6 +833,9 @@ export default function CleanerDashboard() {
   const [loading, setLoading] = useState(true);
   // Terminées repliées par défaut : le cleaner voit d'abord ce qu'il lui reste.
   const [showDone, setShowDone] = useState(false);
+  // Dates précises repliées : les raccourcis suffisent presque toujours, et le
+  // bloc dépliant libère l'écran pour les missions.
+  const [showDates, setShowDates] = useState(false);
   // Horodatage de la dernière synchro quand on affiche des données du cache
   // (hors-ligne). null = données à jour (en ligne).
   // Codes d'accès, vidéo, contacts : une seule requête après le planning
@@ -1012,90 +1015,91 @@ export default function CleanerDashboard() {
         </div>
       )}
 
-      {/* Greeting */}
-      <div className="mb-5 pt-2">
-        <p className="text-sm" style={{ color: '#A8A09A' }}>{greeting},</p>
-        <h1 className="text-2xl font-bold" style={{ color: '#1A1A1A' }}>{user.name.split(' ')[0]}</h1>
+      {/* En-tête : prénom + date du jour en clair. */}
+      <div className="mb-4 pt-1 flex items-end justify-between gap-3">
+        <div className="min-w-0">
+          <p className="text-sm" style={{ color: '#A8A09A' }}>{greeting},</p>
+          <h1 className="text-2xl font-bold leading-tight truncate" style={{ color: '#1A1A1A' }}>{user.name.split(' ')[0]}</h1>
+        </div>
+        <p className="text-xs font-medium capitalize shrink-0 pb-1" style={{ color: '#7A7068' }}>
+          {new Date(today + 'T00:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}
+        </p>
       </div>
 
-      {/* Filtre par date */}
-      <div className="rounded-2xl border p-4 mb-5" style={{ backgroundColor: '#FFFFFF', borderColor: '#E8E4DC' }}>
-        <p className="text-xs font-semibold uppercase tracking-wider mb-3" style={{ color: '#7A7068' }}>Période</p>
-
-        {/* Raccourcis */}
-        <div className="flex gap-2 mb-3">
+      {/* Période : barre compacte ; les dates précises se déplient au besoin. */}
+      <div className="mb-4">
+        <div className="flex gap-1 p-1 rounded-2xl" style={{ backgroundColor: '#F0EDE7' }} role="tablist" aria-label="Période">
           {quickFilters.map(opt => {
             const isActive = dateStart === opt.start && dateEnd === opt.end;
             return (
-              <button key={opt.label}
+              <button key={opt.label} role="tab" aria-selected={isActive}
                 onClick={() => { setDateStart(opt.start); setDateEnd(opt.end); }}
-                className="flex-1 py-2 rounded-xl text-xs font-semibold transition-all"
+                className="flex-1 min-h-[40px] rounded-xl text-xs font-semibold transition-all"
                 style={{
-                  backgroundColor: isActive ? '#C9A84C' : '#F5F3EF',
+                  backgroundColor: isActive ? '#FFFFFF' : 'transparent',
                   color: isActive ? '#1A1A1A' : '#7A7068',
+                  boxShadow: isActive ? '0 1px 3px rgba(26,26,26,0.10)' : 'none',
                 }}>
                 {opt.label}
               </button>
             );
           })}
+          <button onClick={() => setShowDates(s => !s)} aria-expanded={showDates} aria-label="Choisir des dates"
+            className="w-11 min-h-[40px] rounded-xl flex items-center justify-center shrink-0 transition-all"
+            style={{
+              backgroundColor: showDates || !quickFilters.some(o => o.start === dateStart && o.end === dateEnd) ? '#FFFFFF' : 'transparent',
+              color: '#7A7068',
+            }}>
+            <Icon name="calendar" size={16} />
+          </button>
         </div>
 
-        {/* Champs date */}
-        <div className="grid grid-cols-2 gap-3">
-          <div>
-            <label className="block text-xs mb-1.5" style={{ color: '#A8A09A' }}>Du</label>
-            <input
-              type="date"
-              value={dateStart}
-              onChange={e => {
-                setDateStart(e.target.value);
-                if (e.target.value > dateEnd) setDateEnd(e.target.value);
-              }}
-              className="w-full px-3 py-2.5 rounded-xl text-sm border"
-              style={{ borderColor: '#E8E4DC', backgroundColor: '#FAFAF8', color: '#1A1A1A', outline: 'none' }}
-            />
+        {showDates && (
+          <div className="mt-2 grid grid-cols-2 gap-2 rounded-2xl border p-3" style={{ backgroundColor: '#FFFFFF', borderColor: '#E8E4DC' }}>
+            <div>
+              <label htmlFor="date-du" className="block text-xs mb-1" style={{ color: '#A8A09A' }}>Du</label>
+              <input id="date-du" type="date" value={dateStart}
+                onChange={e => { setDateStart(e.target.value); if (e.target.value > dateEnd) setDateEnd(e.target.value); }}
+                className="w-full px-3 py-2.5 rounded-xl text-sm border"
+                style={{ borderColor: '#E8E4DC', backgroundColor: '#FAFAF8', color: '#1A1A1A', outline: 'none' }} />
+            </div>
+            <div>
+              <label htmlFor="date-au" className="block text-xs mb-1" style={{ color: '#A8A09A' }}>Au</label>
+              <input id="date-au" type="date" value={dateEnd} min={dateStart}
+                onChange={e => setDateEnd(e.target.value)}
+                className="w-full px-3 py-2.5 rounded-xl text-sm border"
+                style={{ borderColor: '#E8E4DC', backgroundColor: '#FAFAF8', color: '#1A1A1A', outline: 'none' }} />
+            </div>
           </div>
-          <div>
-            <label className="block text-xs mb-1.5" style={{ color: '#A8A09A' }}>Au</label>
-            <input
-              type="date"
-              value={dateEnd}
-              min={dateStart}
-              onChange={e => setDateEnd(e.target.value)}
-              className="w-full px-3 py-2.5 rounded-xl text-sm border"
-              style={{ borderColor: '#E8E4DC', backgroundColor: '#FAFAF8', color: '#1A1A1A', outline: 'none' }}
-            />
-          </div>
-        </div>
+        )}
       </div>
 
-      {/* Progression : ce que le cleaner a fait / ce qui reste, en un coup d'œil. */}
+      {/* Progression : ce qui est fait / ce qui reste, en un coup d'œil. */}
       {filteredMissions.length > 0 && (() => {
         const total = filteredMissions.length;
         const pct = Math.round((completedCount / total) * 100);
         const allDone = completedCount === total;
+        const reste = total - completedCount;
         return (
-          <div className="rounded-2xl p-4 mb-5" style={{ backgroundColor: allDone ? '#5A8A6A' : '#C9A84C' }}>
-            <div className="flex items-end justify-between mb-2.5">
-              <div>
-                <p className="text-2xl font-bold leading-none" style={{ color: allDone ? '#FFFFFF' : '#1A1A1A' }}>
-                  {completedCount}<span className="text-base font-semibold opacity-60">/{total}</span>
-                </p>
-                <p className="text-xs mt-1.5" style={{ color: allDone ? '#E4F0E8' : '#7A6030' }}>
-                  {allDone ? 'Tout est terminé, bravo' : `${total - completedCount} ménage${total - completedCount > 1 ? 's' : ''} à faire`}
-                </p>
+          <div className="rounded-2xl px-4 py-3 mb-5 border flex items-center gap-4"
+            style={{ backgroundColor: allDone ? '#5A8A6A' : '#FFFFFF', borderColor: allDone ? '#5A8A6A' : '#E8E4DC' }}>
+            <p className="text-xl font-bold leading-none tabular-nums shrink-0" style={{ color: allDone ? '#FFFFFF' : '#1A1A1A' }}>
+              {completedCount}<span className="text-sm font-semibold" style={{ opacity: 0.5 }}>/{total}</span>
+            </p>
+            <div className="flex-1 min-w-0">
+              <p className="text-xs font-medium mb-1.5" style={{ color: allDone ? '#E4F0E8' : '#7A7068' }}>
+                {allDone ? 'Tout est terminé, bravo' : `${reste} mission${reste > 1 ? 's' : ''} à faire`}
+              </p>
+              <div className="h-1.5 rounded-full overflow-hidden" style={{ backgroundColor: allDone ? 'rgba(255,255,255,0.35)' : '#F0EDE7' }}>
+                <div className="h-full rounded-full transition-all" style={{ width: `${pct}%`, backgroundColor: allDone ? '#FFFFFF' : '#C9A84C' }} />
               </div>
-              <span className="text-sm font-bold" style={{ color: allDone ? '#FFFFFF' : '#7A6030' }}>{pct}%</span>
-            </div>
-            <div className="h-2 rounded-full overflow-hidden" style={{ backgroundColor: 'rgba(255,255,255,0.35)' }}>
-              <div className="h-full rounded-full transition-all" style={{ width: `${pct}%`, backgroundColor: allDone ? '#FFFFFF' : '#1A1A1A' }} />
             </div>
           </div>
         );
       })()}
 
       {/* Liste missions */}
-      <h2 className="font-semibold mb-3" style={{ color: '#1A1A1A' }}>{getPeriodLabel()}</h2>
+      <h2 className="text-sm font-bold mb-3" style={{ color: '#1A1A1A' }}>{getPeriodLabel()}</h2>
 
       {filteredMissions.length === 0 ? (
         <div className="rounded-2xl p-10 flex flex-col items-center text-center border" style={{ borderColor: '#E8E4DC', backgroundColor: '#FFFFFF' }}>

@@ -74,9 +74,12 @@ export default function CleanerNav() {
             <Link
               key={item.href}
               href={item.href}
-              className="flex-1 flex flex-col items-center justify-center gap-1 transition-all active:scale-95"
-              style={{ color: isActive ? '#C9A84C' : '#A8A09A', minHeight: '60px', padding: '10px 0' }}
+              aria-current={isActive ? 'page' : undefined}
+              className="relative flex-1 flex flex-col items-center justify-center gap-1 transition-all active:scale-95"
+              style={{ color: isActive ? '#9A7B22' : '#A8A09A', minHeight: '60px', padding: '10px 0' }}
             >
+              {/* Trait doré : repère de l'onglet actif, lisible même en plein soleil. */}
+              {isActive && <span className="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-[3px] rounded-b-full" style={{ backgroundColor: '#C9A84C' }} />}
               <Icon name={item.icon} size={22} />
               <span className="text-xs font-medium">{item.label}</span>
             </Link>
