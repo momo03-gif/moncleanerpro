@@ -1194,9 +1194,38 @@ export const SEO_PAGES: SeoPage[] = [
           "L’odeur est la plus traître, parce que l’équipe qui travaille sur place ne la perçoit plus. Elle vient presque toujours du même endroit : réserve mal ventilée, poubelle non lavée, siphon asséché, textile humide. Un local qui « sent le renfermé » à l’ouverture le matin a un problème identifiable, pas une fatalité. C’est un point que nous signalons systématiquement, parce que personne à l’intérieur ne peut le voir.",
         ],
       },
+      {
+        h2: "Un rythme différent selon le type de commerce",
+        paragraphs: [
+          "Il n’existe pas de fréquence standard pour un magasin. Ce qui la fixe, c’est le nombre de personnes qui passent la porte, ce qu’elles touchent et ce que vous vendez. Voici les cas que nous rencontrons le plus à Lyon, à titre de point de départ — la fréquence réelle se décide après la visite.",
+        ],
+        list: [
+          "Boutique de prêt-à-porter, concept store : deux à trois passages par semaine, avec cabines, miroirs et zone de caisse traités à chaque fois.",
+          "Épicerie fine, caviste, commerce de bouche : passages plus rapprochés, parce que les sols et le comptoir se marquent vite et que l’exigence d’hygiène est visible pour le client.",
+          "Pharmacie, parapharmacie, opticien, parfumerie : surfaces vitrées, présentoirs et comptoirs touchés en permanence, entretenus avant l’ouverture pour un magasin net dès le premier client.",
+          "Agence immobilière, banque, assurance : bureaux d’accueil et vitrine d’annonces, souvent deux passages par semaine et une attention particulière à la vitrine sur rue.",
+          "Showroom, magasin de décoration ou d’ameublement : grandes surfaces de sol et produits exposés à dépoussiérer sans les déplacer ni les abîmer.",
+        ],
+      },
+      {
+        h2: "Les rues commerçantes de Lyon, et leurs contraintes",
+        paragraphs: [
+          "Nous intervenons dans les boutiques de la Presqu’île — rue de la République, rue Victor-Hugo, rue du Président-Édouard-Herriot, autour de Bellecour et des Cordeliers —, dans le Vieux Lyon, à la Croix-Rousse, aux Brotteaux, autour de la Part-Dieu, à Monplaisir, ainsi qu’à Villeurbanne, Caluire, Écully et dans le reste de la métropole.",
+          "Chaque secteur a ses contraintes. Dans les rues piétonnes et le Vieux Lyon, l’accès est limité en journée : intervenir tôt le matin règle la question, avant les livraisons et l’ouverture. Les pavés et les rues très passantes ramènent davantage de poussière et de gravillons vers l’entrée, d’où l’intérêt de renforcer la zone de la porte. Dans les centres et galeries, les horaires d’accès sont fixés par le gestionnaire : nous calons notre passage sur eux, pas l’inverse.",
+        ],
+      },
+      {
+        h2: "Comment démarre l’entretien de votre magasin",
+        list: [
+          "Une visite de quinze minutes sur place, à l’heure qui vous arrange, pour voir la surface, la vitrine, la réserve et les sanitaires.",
+          "Un devis écrit sous 24h, qui détaille ce qui est fait à chaque passage et ce qui l’est moins souvent (vitrine, réserve, dessous de présentoirs).",
+          "Un premier passage contrôlé, avec un point avec vous après les deux premières semaines pour ajuster ce qui doit l’être.",
+          "Un contrat sans durée d’engagement, avec un préavis court et réciproque. Et si un point ne convient pas, nous repassons sous 48h, sans frais.",
+        ],
+      },
     ],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-08-09',
+    updatedAt: '2026-12-10',
     faq: [
       { q: 'Intervenez-vous avant l’ouverture du magasin ?', a: "Oui, c’est le cas le plus fréquent. Nous intervenons tôt le matin avant l’arrivée de votre équipe, ou le soir après la fermeture, selon ce qui vous arrange." },
       { q: 'Nettoyez-vous la vitrine extérieure ?', a: "Oui, la vitrine et la devanture accessibles en sécurité sont traitées. C’est souvent la prestation qui a le plus d’impact visible sur la fréquentation." },
@@ -1204,6 +1233,8 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Quelle fréquence recommandez-vous ?', a: "Cela dépend de votre flux. Un commerce à forte fréquentation gagne à un passage quotidien ; deux à trois passages hebdomadaires suffisent souvent pour une boutique plus calme." },
       { q: "Faut-il nettoyer toute la surface à chaque passage ?", a: "Rarement, et ce n’est pas le plus efficace. La salissure entre par la porte : traiter intensivement la zone d’entrée à chaque passage et le fond du magasin plus espacé donne un résultat perçu bien meilleur, à temps égal." },
       { q: "Mon local sent le renfermé, que faire ?", a: "C’est presque toujours identifiable : réserve mal ventilée, poubelle jamais lavée, siphon asséché ou textile humide. L’équipe sur place ne le perçoit plus, c’est pour cela que nous le signalons. Ce n’est pas une fatalité et cela se traite." },
+      { q: "Faut-il être présent pendant le ménage ?", a: "Non. La plupart de nos clients commerçants nous confient une clé ou un badge, inventorié et rangé à part. Nous intervenons avant votre arrivée et le magasin est prêt à l’ouverture." },
+      { q: "Intervenez-vous dans les rues piétonnes et le Vieux Lyon ?", a: "Oui. L’accès y est limité en journée, c’est pourquoi nous passons tôt le matin, avant les livraisons et l’ouverture des boutiques." },
     ],
     related: ['nettoyage-vitres-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-restaurant-lyon', 'nettoyage-salon-de-the-lyon', 'nettoyage-vieux-lyon'],
   },
@@ -1212,7 +1243,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage restaurant Lyon',
     eyebrow: 'Restauration',
     h1: 'Nettoyage de restaurant à Lyon',
-    title: "Nettoyage de restaurant à Lyon — MonCleanerPro",
+    title: "Nettoyage de restaurant à Lyon — salle et sanitaires, hors service",
     description: "Nettoyage de restaurant à Lyon : salle, sanitaires, sols et surfaces, en appui de votre plan de maîtrise sanitaire. Hors service. Devis sous 24h.",
     intro:
       "En restauration, la propreté n’est pas qu’une question d’image : c’est une obligation quotidienne, contrôlée, et le premier motif d’avis négatif en ligne. MonCleanerPro accompagne restaurants, brasseries et bars de Lyon sur l’entretien de la salle, des sanitaires et des zones de production, en appui de votre plan de maîtrise sanitaire — avec des passages de nuit ou entre deux services pour ne jamais bloquer votre exploitation.",
@@ -1247,9 +1278,25 @@ export const SEO_PAGES: SeoPage[] = [
           "Une limite claire en revanche : le dégraissage des conduits et des systèmes d’extraction relève d’entreprises certifiées pour cette intervention, avec l’attestation qui l’accompagne. Ce n’est pas notre métier et nous ne le proposons pas.",
         ],
       },
+      {
+        h2: "Bouchons, brasseries, bars : les contraintes lyonnaises",
+        paragraphs: [
+          "Nous intervenons dans les restaurants de la Presqu’île, du Vieux Lyon, de la Croix-Rousse, des quais de Saône et du Rhône, des Brotteaux et de la Part-Dieu, ainsi qu’à Villeurbanne et dans le reste de la métropole. Les contraintes se ressemblent d’un quartier à l’autre : des salles souvent petites et très occupées, des caves et des arrière-salles voûtées où l’humidité s’installe, des sanitaires en sous-sol que le client découvre en dernier et juge en premier.",
+          "Les terrasses ajoutent leur part : poussière, pollens et feuilles qui entrent avec chaque client, vitrages de véranda marqués par les mains et la pluie. Nous les intégrons au planning à la saison où elles servent, pas toute l’année.",
+        ],
+      },
+      {
+        h2: "Comment démarre l’entretien de votre restaurant",
+        list: [
+          "Une visite hors service, pour voir la salle, les sanitaires, les sols et poser par écrit ce qui relève de nous et ce qui reste dans votre plan de maîtrise sanitaire.",
+          "Un devis écrit sous 24h, qui sépare l’entretien courant du dégraissage périodique des surfaces hautes.",
+          "Des passages calés sur vos jours de fermeture et vos horaires : la nuit, tôt le matin ou entre deux services.",
+          "Un contrat sans durée d’engagement, et si un point ne convient pas, nous repassons sous 48h, sans frais.",
+        ],
+      },
     ],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-08-09',
+    updatedAt: '2026-12-10',
     faq: [
       { q: 'Intervenez-vous la nuit ou tôt le matin ?', a: "Oui, la restauration impose des créneaux décalés : nous intervenons après la fermeture ou très tôt le matin, selon votre organisation de service." },
       { q: 'Remplacez-vous le nettoyage fait par la brigade ?', a: "Non. L’entretien courant des équipements de production et le respect de votre plan de maîtrise sanitaire restent de votre responsabilité. Nous intervenons en complément, sur la salle, les sanitaires et le dégraissage en profondeur." },
