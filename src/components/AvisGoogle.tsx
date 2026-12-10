@@ -106,7 +106,7 @@ export function AvisGoogleAgent({ className = '' }: { className?: string }) {
     <>
       <button onClick={() => setOuvert(true)}
         className={`w-full rounded-xl border border-line bg-surface px-4 min-h-[44px] text-sm font-medium text-ink inline-flex items-center justify-center gap-2 ${className}`}>
-        <Icon name="star" size={15} /> Montrer le QR « avis Google » au client
+        <Icon name="star" size={15} /> Présenter le QR « avis Google »
       </button>
       {ouvert && (
         <div role="dialog" aria-modal="true" aria-label="QR code avis Google"

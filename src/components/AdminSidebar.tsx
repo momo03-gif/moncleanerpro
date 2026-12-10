@@ -69,6 +69,7 @@ const navGroups: NavGroup[] = [
       { href: '/admin/courses', label: 'Courses & avances', icon: 'cart' },
       { href: '/admin/parking', label: 'Parking', icon: 'parking' },
       { href: '/admin/stats', label: 'Statistiques', icon: 'stats' },
+      { href: '/admin/avis', label: 'Avis Google', icon: 'star' },
     ],
   },
 ];
