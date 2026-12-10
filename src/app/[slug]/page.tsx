@@ -124,6 +124,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
     {
       '@context': 'https://schema.org', '@type': 'Service',
       name: p.h1, serviceType: p.keyword, description: p.description, url,
+      ...(p.photos?.length ? { image: p.photos.map(ph => `https://moncleanerpro.fr${ph.src}`) } : {}),
       areaServed,
       provider: {
         '@type': 'CleaningService', '@id': ENTITY_ID, name: 'MonCleanerPro', url: 'https://moncleanerpro.fr',
@@ -217,6 +218,21 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
             ))}
           </ul>
         </div>
+
+        {/* Photos réelles, prises après nos passages. */}
+        {p.photos && p.photos.length > 0 && (
+          <div data-reveal className="mt-10">
+            <h2 className="text-xl font-bold">Des logements prêts pour l’arrivée suivante</h2>
+            <p className="mt-2 text-sm" style={{ color: MUTED }}>Photos prises par nos équipes à la fin de leur intervention, dans des logements que nous entretenons.</p>
+            <div className="mt-5 grid grid-cols-2 md:grid-cols-3 gap-3">
+              {p.photos.map(ph => (
+                <figure key={ph.src} className="relative overflow-hidden rounded-xl border" style={{ borderColor: BORDER, aspectRatio: '4 / 3' }}>
+                  <Image src={ph.src} alt={ph.alt} fill sizes="(min-width: 768px) 320px, 50vw" style={{ objectFit: 'cover' }} />
+                </figure>
+              ))}
+            </div>
+          </div>
+        )}
       </section>
 
       {/* Contenu long (pages pilier) — facultatif : les pages courtes n'en ont pas.

@@ -35,6 +35,10 @@ export interface SeoPage {
   sections?: SeoSection[];     // contenu long, unique à la page
   related?: string[];          // slugs SEO à mettre en avant (maillage curaté)
   relatedPosts?: string[];     // slugs d'articles de blog liés
+  // Photos RÉELLES prises après nos interventions (jamais de banque d'images).
+  // Fichiers dans /public/photos/, EXIF retiré (pas de GPS). À ne placer que sur
+  // des pages dont la zone correspond aux logements photographiés.
+  photos?: { src: string; alt: string }[];
   updatedAt?: string;          // ISO — dernière révision réelle du contenu
 
   // Portée géographique. Par défaut une page dessert Lyon (ou la commune déclarée
@@ -125,6 +129,14 @@ export const SEO_PAGES: SeoPage[] = [
   // ── PAGE PILIER du cluster « Airbnb / courte durée » ──────────────────────
   {
     slug: 'menage-airbnb-lyon',
+    photos: [
+      { src: "/photos/airbnb/salon-canape.jpg", alt: "Salon d’un appartement Airbnb à Lyon après le ménage de MonCleanerPro" },
+      { src: "/photos/airbnb/chambre-tete-de-lit.jpg", alt: "Chambre préparée entre deux voyageurs : lit fait, serviettes roulées" },
+      { src: "/photos/airbnb/cuisine-ilot.jpg", alt: "Cuisine avec îlot nettoyée et rangée avant l’arrivée des voyageurs" },
+      { src: "/photos/airbnb/salle-de-bain.jpg", alt: "Salle de bain nettoyée, douche et vasque prêtes pour le prochain séjour" },
+      { src: "/photos/airbnb/chambre-linge-blanc.jpg", alt: "Lit refait avec linge blanc et serviettes pour les voyageurs" },
+      { src: "/photos/airbnb/salon-lumineux.jpg", alt: "Séjour lumineux remis en ordre après le départ des voyageurs" },
+    ],
     cluster: 'airbnb',
     keyword: 'ménage Airbnb Lyon',
     eyebrow: 'Airbnb & courte durée',
@@ -263,6 +275,11 @@ export const SEO_PAGES: SeoPage[] = [
   },
   {
     slug: 'menage-conciergerie-lyon',
+    photos: [
+      { src: "/photos/airbnb/chambre-serviettes.jpg", alt: "Chambre d’un logement géré en conciergerie, préparée par MonCleanerPro" },
+      { src: "/photos/airbnb/salon-vert.jpg", alt: "Salon remis en état entre deux réservations" },
+      { src: "/photos/airbnb/coin-repas.jpg", alt: "Coin repas nettoyé et rangé avant l’arrivée des voyageurs" },
+    ],
     cluster: 'airbnb',
     keyword: 'ménage pour conciergerie Lyon',
     eyebrow: 'Conciergeries',
@@ -336,6 +353,11 @@ export const SEO_PAGES: SeoPage[] = [
   },
   {
     slug: 'menage-location-courte-duree-lyon',
+    photos: [
+      { src: "/photos/airbnb/chambre-lit-fait.jpg", alt: "Lit fait et serviettes préparées dans une location courte durée" },
+      { src: "/photos/airbnb/canape-lit.jpg", alt: "Canapé-lit préparé avec linge propre pour les voyageurs" },
+      { src: "/photos/airbnb/four-nettoye.jpg", alt: "Four nettoyé lors du ménage entre deux séjours" },
+    ],
     cluster: 'airbnb',
     keyword: 'ménage location courte durée Lyon',
     eyebrow: 'Location saisonnière',
