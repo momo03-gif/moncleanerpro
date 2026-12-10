@@ -7,6 +7,7 @@ import type { Mission } from '@/lib/types';
 import { moisParis } from '@/lib/dateParis';
 import { serviceParts } from '@/lib/service';
 import { formatDuration } from '@/lib/format';
+import Link from 'next/link';
 import Icon from '@/components/Icon';
 import MotivationPanel from './MotivationPanel';
 import Loading from "@/components/Loading";
@@ -104,6 +105,16 @@ export default function CleanerProfil() {
       <div className="mb-6 pt-2">
         <h1 className="text-2xl font-bold" style={{ color: '#1A1A1A' }}>Mon profil</h1>
       </div>
+
+      {/* La formation a quitté la barre du bas (remplacée par « Avis ») : accès ici. */}
+      <Link href="/cleaner/formation" className="flex items-center justify-between rounded-2xl p-4 border mb-4"
+        style={{ backgroundColor: '#FFFFFF', borderColor: '#E8E4DC', color: '#1A1A1A' }}>
+        <span className="flex items-center gap-3 font-semibold text-sm">
+          <span className="w-9 h-9 rounded-xl flex items-center justify-center" style={{ backgroundColor: '#C9A84C18', color: '#C9A84C' }}><Icon name="play" size={18} /></span>
+          Formation
+        </span>
+        <Icon name="chevronRight" size={16} />
+      </Link>
 
       {/* Avatar + info */}
       <div className="rounded-2xl p-6 border mb-4" style={{ backgroundColor: '#FFFFFF', borderColor: '#E8E4DC' }}>

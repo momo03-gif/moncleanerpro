@@ -70,3 +70,16 @@ export function AvisGoogleAgent({ className = '' }: { className?: string }) {
     </>
   );
 }
+
+/** Carte QR affichée en grand, directement dans la page (onglet « Avis » de l'agent). */
+export function AvisGoogleQrCarte() {
+  const svg = useQr(GOOGLE_REVIEW_URL);
+  return (
+    <div className="rounded-2xl bg-white border border-line p-6 text-center">
+      <p className="text-lg font-bold text-ink">Votre avis compte</p>
+      <p className="text-sm text-muted mt-1">Scannez avec l’appareil photo de votre téléphone</p>
+      <div className="mt-4 flex justify-center"><QrBox svg={svg} size={260} /></div>
+      <p className="text-xs text-muted mt-4">Merci de votre confiance — l’équipe MonCleanerPro</p>
+    </div>
+  );
+}

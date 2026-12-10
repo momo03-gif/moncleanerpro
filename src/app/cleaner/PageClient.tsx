@@ -32,7 +32,6 @@ import SiteAccessVideo from '@/components/SiteAccessVideo';
 import { getTerrainMap, getTerrainMapOuNull, type SiteContact, type GuestContact, type TerrainInfo } from '@/lib/fieldContact';
 import Icon from '@/components/Icon';
 import Loading from "@/components/Loading";
-import { AvisGoogleAgent } from '@/components/AvisGoogle';
 
 // Incréments proposés pour une demande de temps supplémentaire (minutes).
 const EXTRA_TIME_OPTIONS = [15, 30, 45, 60];
@@ -1143,8 +1142,6 @@ export default function CleanerDashboard() {
           </div>
         );
       })()}
-      {/* Fin de ménage chez un particulier présent : le client scanne le QR. */}
-      <AvisGoogleAgent className="mt-8" />
     </div>
   );
 }
