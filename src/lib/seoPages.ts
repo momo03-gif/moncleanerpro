@@ -553,6 +553,7 @@ export const SEO_PAGES: SeoPage[] = [
   {
     slug: 'nettoyage-fin-de-chantier-lyon',
     cluster: 'fin-de-chantier',
+    updatedAt: '2026-12-10',
     keyword: 'nettoyage fin de chantier Lyon',
     eyebrow: 'Fin de chantier',
     h1: 'Nettoyage de fin de chantier à Lyon',
@@ -606,6 +607,42 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
       {
+        h2: "Logement neuf, rénovation, local professionnel : ce qui change",
+        paragraphs: [
+          "Sur une livraison de programme neuf, le défi est le volume et la régularité : des dizaines de logements construits sur le même plan, à rendre tous au même niveau, souvent par cages d’escalier et selon un calendrier de réception imposé. Nous organisons l’intervention logement par logement, en suivant l’ordre de livraison, pour que chaque lot soit prêt au moment où l’acquéreur ou le bailleur le visite — y compris lors des visites de levée de réserves.",
+          "Sur une rénovation d’appartement ou de maison, la poussière s’est déplacée bien au-delà des pièces refaites : elle s’est glissée dans les placards, sur les rails de fenêtres, derrière les radiateurs. Le nettoyage porte donc sur tout le logement, pas seulement sur la cuisine ou la salle de bains rénovée, avec une attention particulière aux matériaux anciens conservés — parquets, tomettes, moulures — qui ne supportent pas les mêmes produits que le neuf.",
+          "Sur un local commercial ou des bureaux après aménagement, tout est tourné vers la date d’ouverture : vitrine et vitrages impeccables, sols prêts à recevoir le public, sanitaires et coin repas utilisables. Nous intervenons après le dernier corps de métier et avant l’installation du mobilier ou de la marchandise quand c’est possible, pour accéder à toutes les surfaces.",
+        ],
+      },
+      {
+        h2: "Préparer l’intervention : ce dont nous avons besoin",
+        paragraphs: [
+          "Un nettoyage de fin de chantier se prépare en amont. Plus ces éléments sont réunis tôt, plus le devis est juste et l’intervention fluide :",
+        ],
+        list: [
+          "La surface approximative et le type de bien (logement, local, bureaux, nombre de niveaux)",
+          "Quelques photos de l’état actuel : c’est ce qui nous renseigne le mieux sur le volume de travail",
+          "La date butoir qui compte pour vous : livraison, état des lieux, mise en vente, ouverture",
+          "L’eau et l’électricité disponibles sur place le jour de l’intervention",
+          "Les conditions d’accès : clés, badge, code, étage, ascenseur, stationnement",
+          "Les surfaces fragiles ou les points à surveiller signalés par l’entreprise de travaux",
+        ],
+      },
+      {
+        h2: "Fin de chantier à Lyon et dans la métropole",
+        paragraphs: [
+          "À Lyon, une grande partie des rénovations se fait dans l’ancien : immeubles de la Presqu’île, des pentes de la Croix-Rousse ou du 6e arrondissement, avec parquets anciens, moulures et grandes hauteurs sous plafond. Les programmes neufs se concentrent davantage à la Confluence, à Gerland, autour de la Part-Dieu et dans l’Est lyonnais. Les deux demandent une organisation différente, et nous adaptons l’équipe et le matériel à chaque cas.",
+          "Nous intervenons dans tout Lyon et dans la métropole — Villeurbanne, Vénissieux, Saint-Priest, Bron, Caluire-et-Cuire, Écully, Tassin-la-Demi-Lune — ainsi qu’au nord, à Villefranche-sur-Saône et dans le Beaujolais jusqu’à Anse. En centre-ville, l’accès et le stationnement sont anticipés dès le devis pour ne pas perdre de temps le jour J.",
+        ],
+      },
+      {
+        h2: "Avant de vous rendre le bien : le contrôle final",
+        paragraphs: [
+          "Une fin de chantier ne se juge pas à l’œil rapide : elle se juge à contre-jour sur une vitre, au doigt sur le dessus d’une porte, à genoux au pied d’une plinthe. Avant de rendre le bien, nous refaisons le tour pièce par pièce avec ces points de contrôle, et nous reprenons immédiatement ce qui ne va pas.",
+          "Les photos prises en fin d’intervention peuvent vous être transmises. Si vous n’êtes pas sur place — ce qui est fréquent pour un bailleur, un promoteur ou une agence —, elles vous permettent de vérifier l’état du bien avant la livraison ou la visite.",
+        ],
+      },
+      {
         h2: 'Qui fait appel à nous à Lyon',
         list: [
           "Particuliers en fin de rénovation d’appartement ou de maison, avant emménagement",
@@ -631,6 +668,8 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Enlevez-vous les gravats et les déchets de chantier ?', a: "Nous retirons les résidus, protections, films et petits déchets liés aux finitions. L’évacuation de gravats en volume relève d’une benne et d’une entreprise spécialisée : dites-le nous en amont, nous cadrons ce qui est inclus." },
       { q: 'Vos produits sont-ils adaptés aux surfaces neuves ?', a: "Oui. Parquet, carrelage neuf, inox, vitrage, plans de travail et menuiseries n’appellent pas les mêmes produits ni les mêmes gestes. Nos intervenants sont formés à ne pas rayer, ternir ni marquer des matériaux qui viennent d’être posés." },
       { q: 'Travaillez-vous avec les entreprises du bâtiment ?', a: "Oui, nous accompagnons régulièrement artisans, entreprises générales, promoteurs et professionnels de l’immobilier, en prestation ponctuelle comme en partenariat régulier sur plusieurs chantiers." },
+      { q: "Faut-il l’eau et l’électricité sur place ?", a: "Oui, elles sont nécessaires pour laver les sols, les vitres et les sanitaires dans de bonnes conditions. Si le bien n’est pas encore raccordé, signalez-le dans votre demande : nous en tenons compte pour fixer la date." },
+      { q: "Pouvez-vous intervenir rapidement avant une livraison ?", a: "Indiquez votre date butoir dès la demande de devis : nous vous disons tout de suite si elle est tenable et comment nous organisons l’équipe pour la respecter. Plus la demande arrive tôt, plus nous avons de souplesse sur le créneau." },
       { q: 'Comment obtenir un prix pour mon chantier ?', a: "Décrivez votre bien et vos besoins dans notre estimation en ligne : vous obtenez une estimation immédiate, puis un devis confirmé sous 24h. Le montant dépend surtout de la surface, de l’état après travaux et du délai souhaité." },
       { q: 'Intervenez-vous en dehors de Lyon ?', a: "Oui, nous couvrons toute la métropole lyonnaise et une large partie du Rhône-Alpes, notamment Villeurbanne, Vénissieux, Saint-Priest et Villefranche-sur-Saône." },
     ],
@@ -643,6 +682,8 @@ export const SEO_PAGES: SeoPage[] = [
       'nettoyage-fin-de-chantier-villeurbanne',
       'nettoyage-fin-de-chantier-venissieux',
       'nettoyage-fin-de-chantier-saint-priest',
+      'nettoyage-fin-de-chantier-villefranche-sur-saone',
+      'nettoyage-fin-de-chantier-anse',
     ],
     relatedPosts: [
       'etapes-nettoyage-fin-de-chantier',
