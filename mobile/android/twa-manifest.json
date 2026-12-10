@@ -1,0 +1,60 @@
+{
+  "packageId": "fr.moncleanerpro.app",
+  "host": "app.moncleanerpro.fr",
+  "name": "MonCleanerPro",
+  "launcherName": "MonCleanerPro",
+  "display": "standalone",
+  "orientation": "portrait",
+  "themeColor": "#C9A84C",
+  "themeColorDark": "#0D0D0D",
+  "navigationColor": "#FAFAF8",
+  "navigationColorDark": "#0D0D0D",
+  "navigationDividerColor": "#E8E4DC",
+  "navigationDividerColorDark": "#1A1A1A",
+  "backgroundColor": "#FAFAF8",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://app.moncleanerpro.fr/icon-512.png",
+  "maskableIconUrl": "https://app.moncleanerpro.fr/icon-512-maskable.png",
+  "monochromeIconUrl": "https://app.moncleanerpro.fr/icon-512-monochrome.png",
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "shortcuts": [
+    {
+      "name": "Mes missions",
+      "shortName": "Missions",
+      "url": "/cleaner",
+      "chosenIconUrl": "https://app.moncleanerpro.fr/icon-192.png"
+    },
+    {
+      "name": "Administration",
+      "shortName": "Admin",
+      "url": "/admin",
+      "chosenIconUrl": "https://app.moncleanerpro.fr/icon-192.png"
+    }
+  ],
+  "signingKey": {
+    "path": "./moncleanerpro-upload.keystore",
+    "alias": "moncleanerpro"
+  },
+  "webManifestUrl": "https://app.moncleanerpro.fr/app.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://app.moncleanerpro.fr/",
+  "minSdkVersion": 23,
+  "splashScreenFadeOutDuration": 300,
+  "generatorApp": "bubblewrap-cli",
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "",
+  "appVersionCodeOffset": 0
+}

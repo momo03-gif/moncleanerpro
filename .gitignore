@@ -50,7 +50,11 @@ next-env.d.ts
 mobile/android/*.keystore
 mobile/android/*.jks
 mobile/android/*.p8
-mobile/**/android/
+# Android : seul twa-manifest.json est versionné ; le projet généré par
+# Bubblewrap (app/, gradle/, build.gradle…) et la clé restent hors du dépôt.
+mobile/android/*
+!mobile/android/twa-manifest.json
+mobile/ios/**/android/
 mobile/ios/ios/
 mobile/ios/node_modules/
 mobile/**/*.aab

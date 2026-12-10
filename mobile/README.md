@@ -53,10 +53,19 @@ de fonctionner, aucune modification du serveur n'est nécessaire.
 ### 1. Outils
 
 ```bash
-npm install -g @bubblewrap/cli
+npm install -g @bubblewrap/cli@latest
+bubblewrap --version   # 1.28.1 minimum
 ```
 
 Bubblewrap télécharge tout seul le JDK et le SDK Android au premier lancement.
+
+> **Version minimale : 1.28.1.** Depuis le 31 août 2026, Google Play refuse
+> toute nouvelle application qui ne cible pas **Android 16 (API 36)**. Les
+> versions de Bubblewrap antérieures génèrent un projet en API 35 : le bundle
+> serait refusé à l'envoi. La 1.28.1 génère `targetSdkVersion 36` et
+> `compileSdkVersion 36`. Chaque année, Google relève ce seuil (fin août) :
+> avant une mise à jour de l'app, réinstaller la dernière version de
+> Bubblewrap puis relancer `bubblewrap update`.
 
 ### 2. Clé de signature (à faire UNE fois, à sauvegarder précieusement)
 
@@ -84,6 +93,20 @@ bubblewrap build
 ```
 
 Résultat : `app-release-bundle.aab` — c'est le fichier à envoyer au Play Console.
+
+Avant l'envoi, vérifier la cible Android du projet généré :
+
+```bash
+grep -n "targetSdkVersion\|compileSdkVersion\|minSdkVersion" app/build.gradle
+# attendu : targetSdkVersion 36, compileSdkVersion 36, minSdkVersion 23
+```
+
+**Compatibilité appareils** : `minSdkVersion 23` couvre Android 6 et plus,
+soit la quasi-totalité des téléphones en service ; la cible API 36 couvre les
+derniers modèles (Android 16). L'app n'embarque aucun code natif : l'exigence
+Google des pages mémoire de 16 Ko (Android 15+) ne la concerne pas.
+L'icône à thème (Android 13+) utilise `icon-512-monochrome.png` (silhouette
+blanche sur fond transparent).
 
 ### 4. Empreinte du certificat
 

@@ -19,6 +19,9 @@ export function GET() {
       { src: '/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
       { src: '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
       { src: '/icon-512-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+      // Icônes à thème (Android 13+) : silhouette blanche sur fond transparent,
+      // qu'Android recolore. L'icône pleine donnerait un carré uni.
+      { src: '/icon-512-monochrome.png', sizes: '512x512', type: 'image/png', purpose: 'monochrome' },
     ],
     shortcuts: [
       { name: 'Missions', url: '/cleaner', icons: [{ src: '/icon-192.png', sizes: '192x192' }] },
