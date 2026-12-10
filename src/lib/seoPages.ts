@@ -535,7 +535,7 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
     ],
-    related: ['entreprise-nettoyage-lyon', 'nettoyage-cabinet-medical-lyon', 'nettoyage-copropriete-lyon', 'nettoyage-vitres-lyon'],
+    related: ['entreprise-nettoyage-lyon', 'nettoyage-cabinet-medical-lyon', 'nettoyage-copropriete-lyon', 'nettoyage-vitres-lyon', 'nettoyage-clinique-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
     updatedAt: '2026-09-24',
     faq: [
@@ -1311,7 +1311,159 @@ export const SEO_PAGES: SeoPage[] = [
       { q: "Intervenez-vous dans les maisons de santé et les cabinets de groupe ?", a: "Oui. Nous établissons un plan commun pour les espaces partagés (accueil, salle d’attente, sanitaires) et des consignes par cabinet si besoin, avec un interlocuteur unique côté structure." },
       { q: "Nettoyez-vous le fauteuil dentaire et les instruments ?", a: "Non. La désinfection du fauteuil et des instruments entre deux patients relève de votre protocole de soins et de votre équipe. Nous traitons les sols, les surfaces, le mobilier, l’accueil et les sanitaires." },
     ],
-    related: ['nettoyage-ehpad-lyon', 'nettoyage-bureaux-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-tassin-la-demi-lune', 'nettoyage-copropriete-lyon'],
+    related: ['nettoyage-ehpad-lyon', 'nettoyage-bureaux-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-tassin-la-demi-lune', 'nettoyage-copropriete-lyon', 'nettoyage-clinique-lyon', 'nettoyage-laboratoire-lyon'],
+  },
+  {
+    slug: "nettoyage-clinique-lyon",
+    keyword: "nettoyage clinique Lyon",
+    eyebrow: "Santé & établissements de soins",
+    h1: "Nettoyage de clinique à Lyon",
+    title: "Nettoyage de clinique à Lyon : chambres, accueil, couloirs",
+    description: "Nettoyage de cliniques à Lyon : chambres, circulations, accueil, sanitaires et bureaux, selon votre protocole d’hygiène. Devis sous 24h.",
+    intro:
+      "Dans une clinique, la propreté ne se voit pas seulement : elle se vérifie. Les patients la jugent dès le hall d’accueil, les équipes soignantes en dépendent dans chaque chambre, et la direction doit pouvoir montrer à tout moment ce qui a été fait. MonCleanerPro assure l’entretien des cliniques et établissements de soins à Lyon et dans la métropole — chambres, circulations, espaces d’accueil, sanitaires et locaux administratifs — en appliquant votre protocole d’hygiène, avec des intervenants encadrés et une traçabilité écrite.",
+    highlights: [
+      { title: "Votre protocole, appliqué à la lettre", text: "Produits, fréquences, ordre d’intervention : nous travaillons à partir des consignes de votre équipe d’hygiène, pas d’une routine générique." },
+      { title: "Du plus propre au plus sale", text: "Matériel distinct par zone et ordre d’intervention strict, pour ne jamais transférer de contamination d’un secteur à l’autre." },
+      { title: "Chambres remises en état", text: "Remise en état de la chambre à la sortie du patient, pour qu’elle soit prête à l’accueil suivant sans attendre." },
+      { title: "Traçabilité écrite", text: "Chaque passage est tracé local par local : vous savez ce qui a été fait, où et quand, sans avoir à le demander." },
+      { title: "Continuité de service", text: "Une activité de soins ne s’arrête pas : passages organisés selon vos horaires, absences remplacées." },
+      { title: "Discrétion", text: "Intervenants formés à travailler au milieu des patients et des soignants, sans gêner les soins ni commenter ce qu’ils voient." },
+    ],
+    includes: [
+      "Chambres : surfaces, mobilier, points de contact, sanitaires et sols",
+      "Remise en état complète de la chambre à la sortie du patient",
+      "Couloirs, ascenseurs, escaliers et circulations",
+      "Hall d’accueil, salles d’attente et salles de consultation",
+      "Sanitaires publics désinfectés et réapprovisionnés",
+      "Bureaux, secrétariats, salles de réunion et locaux du personnel",
+      "Vitrerie intérieure accessible",
+      "Gestion des corbeilles et des déchets non médicaux",
+    ],
+    cluster: 'entreprises',
+    sections: [
+      {
+        h2: "Ce qu’une clinique attend d’un prestataire de nettoyage",
+        paragraphs: [
+          "Une clinique ne cherche pas une équipe qui « fait le ménage ». Elle cherche un prestataire capable d’appliquer un protocole écrit, de tenir une cadence sans faille et de rendre des comptes. Le geste compte, mais ce qui fait la différence au quotidien, c’est la régularité : la même chambre traitée de la même façon, quel que soit l’intervenant, quel que soit le jour.",
+          "C’est pourquoi nous démarrons toujours par un état des lieux avec votre encadrement : secteurs, fréquences, produits validés par votre équipe d’hygiène, circuits propre et sale, horaires de passage compatibles avec les soins. Ce cadre est écrit, et c’est lui que suivent nos intervenants.",
+        ],
+      },
+      {
+        h2: "Ce que nous prenons en charge, et ce qui reste à vos équipes",
+        paragraphs: [
+          "Dans un établissement de soins, la frontière entre l’entretien des locaux et l’hygiène des actes de soin doit être claire. Elle évite les angles morts — ces surfaces que chacun croit traitées par l’autre — et elle protège les patients.",
+        ],
+        list: [
+          "Nous prenons en charge : chambres, circulations, accueil, salles d’attente et de consultation, sanitaires, bureaux, locaux du personnel et vitrerie intérieure accessible.",
+          "Restent à vos équipes ou à vos prestataires spécialisés : blocs opératoires et zones à environnement maîtrisé, stérilisation, dispositifs et matériel médical.",
+          "Les déchets d’activités de soins à risques infectieux (DASRI) suivent leur filière réglementée ; nous ne gérons que les déchets non médicaux.",
+        ],
+      },
+      {
+        h2: "La chambre, cœur de l’entretien",
+        paragraphs: [
+          "La chambre est à la fois le lieu de vie du patient et un lieu de soins. L’entretien quotidien y suit un ordre précis : points de contact d’abord — poignées, barrières de lit, adaptable, sonnette, interrupteurs —, puis surfaces et mobilier, sanitaires, et les sols en dernier.",
+          "À la sortie du patient, la remise en état est complète : literie retirée selon votre circuit, mobilier et équipements de la chambre traités, sanitaires, sols. L’objectif est simple : que la chambre puisse être réattribuée sans délai, dans un état irréprochable.",
+        ],
+      },
+      {
+        h2: "Accueil, circulations, salles d’attente : ce que voient les patients",
+        paragraphs: [
+          "Le hall et les salles d’attente sont les premiers endroits que découvrent les patients et leurs proches. Ils y passent du temps, souvent dans l’inquiétude, et remarquent tout : le dessous des sièges, les plinthes, les traces sur les portes vitrées. Nous les traitons avec le même niveau d’exigence que les chambres, avec une attention particulière aux points de contact les plus sollicités — boutons d’ascenseur, rampes, comptoirs, bornes.",
+        ],
+      },
+      {
+        h2: "Cliniques à Lyon et dans la métropole",
+        paragraphs: [
+          "Nous intervenons dans les cliniques et établissements de soins de tout Lyon — du 8e arrondissement à la Croix-Rousse, de la Part-Dieu à Gerland — et dans la métropole : Villeurbanne, Bron, Vénissieux, Caluire-et-Cuire, Écully, Tassin-la-Demi-Lune, Sainte-Foy-lès-Lyon. Nous travaillons aussi pour les centres de soins, de rééducation et les cabinets de groupe qui partagent les mêmes exigences.",
+        ],
+      },
+    ],
+    relatedPosts: ['choisir-societe-nettoyage-lyon'],
+    updatedAt: '2026-12-10',
+    faq: [
+      { q: "Appliquez-vous le protocole d’hygiène de la clinique ?", a: "Oui. Nous partons des consignes de votre équipe d’hygiène — produits, fréquences, ordre d’intervention, circuits — et nous les formalisons dans un plan de nettoyage écrit, secteur par secteur." },
+      { q: "Intervenez-vous dans les blocs opératoires ?", a: "Non. Les blocs opératoires, la stérilisation et les zones à environnement maîtrisé relèvent de protocoles spécifiques et de vos équipes ou prestataires spécialisés. Nous prenons en charge les chambres, les circulations, l’accueil, les sanitaires et les locaux administratifs." },
+      { q: "Prenez-vous en charge les DASRI ?", a: "Non. Les déchets d’activités de soins à risques infectieux suivent une filière réglementée avec un prestataire agréé. Nous gérons uniquement les déchets non médicaux." },
+      { q: "Remettez-vous les chambres en état à la sortie des patients ?", a: "Oui. La remise en état complète de la chambre à la sortie du patient fait partie de nos prestations, pour qu’elle puisse être réattribuée sans attendre." },
+      { q: "Comment suivez-vous la qualité ?", a: "Chaque passage est tracé local par local, et un interlocuteur unique fait le point avec votre encadrement. Les remarques sont intégrées au plan de nettoyage, pas simplement notées." },
+      { q: "Vos intervenants sont-ils formés au milieu de soins ?", a: "Ils sont encadrés et formés aux règles propres aux établissements de soins : ordre d’intervention, matériel distinct par zone, discrétion vis-à-vis des patients et des soignants." },
+      { q: "Comment obtenir un devis ?", a: "Décrivez votre établissement — surfaces, nombre de chambres, secteurs, fréquences souhaitées — dans la demande en ligne. Nous organisons une visite si nécessaire et vous remettons un devis écrit sous 24h." },
+    ],
+    related: ['nettoyage-cabinet-medical-lyon', 'nettoyage-ehpad-lyon', 'nettoyage-laboratoire-lyon', 'contrat-nettoyage-entreprise-lyon', 'entreprise-nettoyage-lyon'],
+  },
+  {
+    slug: "nettoyage-laboratoire-lyon",
+    keyword: "nettoyage laboratoire Lyon",
+    eyebrow: "Laboratoires",
+    h1: "Nettoyage de laboratoire à Lyon",
+    title: "Nettoyage de laboratoire à Lyon : sols, locaux et bureaux",
+    description: "Nettoyage de laboratoires à Lyon : sols, circulations, vestiaires, sanitaires et bureaux, selon vos consignes. Hors paillasses et équipements.",
+    intro:
+      "Un laboratoire a deux visages : des zones techniques où chaque surface compte, et des locaux plus ordinaires — circulations, vestiaires, sanitaires, bureaux, salles de pause — qui doivent rester impeccables sans jamais interférer avec l’activité. MonCleanerPro assure le nettoyage des laboratoires d’analyses, de recherche et de contrôle qualité à Lyon et dans le Rhône, en suivant vos consignes d’accès et d’hygiène, avec une règle simple : vos manipulations, vos paillasses et vos équipements restent à vos équipes.",
+    highlights: [
+      { title: "Vos consignes d’abord", text: "Zones accessibles, tenues, sas, produits autorisés : nous travaillons à partir des règles de votre laboratoire, formalisées dans un plan écrit." },
+      { title: "Sols et circulations", text: "Sols des laboratoires, couloirs, escaliers et ascenseurs entretenus avec des méthodes adaptées aux revêtements techniques." },
+      { title: "Une frontière claire", text: "Paillasses, équipements d’analyse et produits restent à vos équipes : jamais de manipulation de ce qui ne nous revient pas." },
+      { title: "Hors activité si besoin", text: "Passages tôt le matin, en soirée ou à des horaires calés sur vos campagnes, pour ne jamais gêner une manipulation." },
+      { title: "Locaux du personnel", text: "Vestiaires, sanitaires, salles de pause et bureaux tenus au même niveau d’exigence que le reste du site." },
+      { title: "Traçabilité", text: "Chaque passage est tracé par zone : utile pour vos audits et votre démarche qualité." },
+    ],
+    includes: [
+      "Sols des laboratoires et des zones techniques accessibles",
+      "Couloirs, escaliers, ascenseurs et circulations",
+      "Vestiaires, sanitaires et salles de pause",
+      "Bureaux, salles de réunion et accueil",
+      "Points de contact : poignées, interrupteurs, boutons, rampes",
+      "Vitrerie intérieure accessible",
+      "Corbeilles et déchets non dangereux",
+    ],
+    cluster: 'entreprises',
+    sections: [
+      {
+        h2: "Ce que nous faisons, et ce qui reste à vos équipes",
+        paragraphs: [
+          "Dans un laboratoire, la première question n’est pas « que nettoyez-vous ? » mais « que ne touchez-vous pas ? ». La réponse doit être écrite avant la première intervention : c’est elle qui protège vos manipulations, vos échantillons et vos résultats.",
+        ],
+        list: [
+          "Nous prenons en charge : sols, circulations, vestiaires, sanitaires, salles de pause, bureaux, accueil, points de contact et vitrerie intérieure accessible.",
+          "Restent à vos équipes : paillasses, hottes, équipements d’analyse et instruments, produits chimiques et biologiques, échantillons.",
+          "Les déchets chimiques, biologiques ou à risques suivent leurs filières réglementées ; nous ne gérons que les déchets non dangereux.",
+          "Les salles propres et zones classées relèvent de protocoles spécifiques : nous en discutons au cas par cas avec votre responsable qualité, sans engagement par défaut.",
+        ],
+      },
+      {
+        h2: "Laboratoire d’analyses, de recherche ou de contrôle qualité",
+        paragraphs: [
+          "Un laboratoire d’analyses médicales reçoit du public : l’accueil, la salle d’attente, les salles de prélèvement et les sanitaires doivent être irréprochables à l’ouverture, avec une attention particulière aux points de contact. Nous intervenons avant l’arrivée des patients ou après la fermeture.",
+          "Un laboratoire de recherche ou de contrôle qualité vit au rythme de ses campagnes. Les horaires de passage, les zones accessibles et les tenues exigées sont fixés avec vous, et nous les adaptons quand votre activité change. Un interlocuteur unique centralise les consignes de vos équipes.",
+        ],
+      },
+      {
+        h2: "Sols techniques et circulations",
+        paragraphs: [
+          "Les sols de laboratoire — résines, PVC soudés, carrelages techniques — ne s’entretiennent pas comme un sol de bureau. Le choix du produit et de la méthode compte autant que la fréquence : un produit inadapté laisse un film, dégrade le revêtement ou contrarie vos exigences de propreté. Nous définissons la méthode revêtement par revêtement, avec du matériel distinct pour les zones de laboratoire et les zones communes.",
+        ],
+      },
+      {
+        h2: "Laboratoires à Lyon et dans le Rhône",
+        paragraphs: [
+          "Nous intervenons dans les laboratoires de tout Lyon — Gerland, le 8e arrondissement, la Part-Dieu — et dans la métropole : Villeurbanne et le campus de la Doua, Bron, Vénissieux, Saint-Priest, Écully, Dardilly. Pour les sites situés plus loin dans le Rhône, nous organisons les passages selon la fréquence convenue.",
+        ],
+      },
+    ],
+    relatedPosts: ['choisir-societe-nettoyage-lyon'],
+    updatedAt: '2026-12-10',
+    faq: [
+      { q: "Nettoyez-vous les paillasses et les équipements ?", a: "Non. Les paillasses, hottes, équipements d’analyse et instruments restent à vos équipes, qui seules savent ce qui peut être déplacé ou traité. Nous prenons en charge les sols, les circulations, les locaux du personnel et les bureaux." },
+      { q: "Suivez-vous nos règles d’accès et de tenue ?", a: "Oui. Zones accessibles, sas, tenues, horaires et produits autorisés sont fixés avec vous avant la première intervention et formalisés dans un plan écrit que suivent nos intervenants." },
+      { q: "Prenez-vous en charge les déchets de laboratoire ?", a: "Non pour les déchets chimiques, biologiques ou à risques, qui suivent leurs filières réglementées. Nous gérons uniquement les corbeilles et déchets non dangereux." },
+      { q: "Intervenez-vous en salle propre ?", a: "Les salles propres et zones classées relèvent de protocoles spécifiques. Nous en discutons au cas par cas avec votre responsable qualité ; elles ne sont jamais incluses par défaut." },
+      { q: "Pouvez-vous intervenir en dehors des heures d’activité ?", a: "Oui : tôt le matin, en soirée ou selon un planning calé sur vos campagnes, pour ne jamais croiser une manipulation en cours." },
+      { q: "Comment obtenir un devis ?", a: "Indiquez la surface, les zones à entretenir, vos contraintes d’accès et la fréquence souhaitée dans la demande en ligne. Nous organisons une visite si nécessaire et vous remettons un devis écrit sous 24h." },
+    ],
+    related: ['nettoyage-industriel-lyon', 'nettoyage-clinique-lyon', 'nettoyage-cabinet-medical-lyon', 'nettoyage-bureaux-lyon', 'contrat-nettoyage-entreprise-lyon'],
   },
   {
     slug: 'menage-domicile-lyon',
@@ -1431,7 +1583,7 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
     ],
-    related: ['meilleure-entreprise-nettoyage-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-hotel-lyon', 'nettoyage-copropriete-lyon', 'nettoyage-entrepot-lyon', 'nettoyage-industriel-lyon', 'nettoyage-de-nuit-lyon', 'nettoyage-lyon-part-dieu', 'nettoyage-ecole-creche-lyon'],
+    related: ['meilleure-entreprise-nettoyage-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-hotel-lyon', 'nettoyage-copropriete-lyon', 'nettoyage-entrepot-lyon', 'nettoyage-industriel-lyon', 'nettoyage-de-nuit-lyon', 'nettoyage-lyon-part-dieu', 'nettoyage-ecole-creche-lyon', 'nettoyage-clinique-lyon', 'nettoyage-laboratoire-lyon'],
     updatedAt: '2026-08-31',
     faq: [
       { q: 'Sur quel secteur intervenez-vous ?', a: "Lyon et l'ensemble de la métropole, ainsi que le Beaujolais jusqu'à Villefranche-sur-Saône et Anse. Pour les chantiers importants, nous nous déplaçons sur toute la France." },
@@ -2324,7 +2476,7 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
     ],
-    related: ['nettoyage-entrepot-lyon', 'nettoyage-fin-de-chantier-industriel', 'nettoyage-chassieu', 'nettoyage-saint-priest', 'contrat-nettoyage-entreprise-lyon', 'entreprise-nettoyage-lyon'],
+    related: ['nettoyage-entrepot-lyon', 'nettoyage-fin-de-chantier-industriel', 'nettoyage-chassieu', 'nettoyage-saint-priest', 'contrat-nettoyage-entreprise-lyon', 'entreprise-nettoyage-lyon', 'nettoyage-laboratoire-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon', 'changer-entreprise-nettoyage-sans-coupure'],
     updatedAt: '2026-12-10',
     faq: [
