@@ -316,7 +316,7 @@ function AdminMissionCard({ mission, cleaners, onRefresh, selectable, selected, 
   const ecartBg = cEcart == null ? '#F5F3EF' : cEcart > 5 ? '#B85A5015' : cEcart < -5 ? '#5A8A6A15' : '#F5F3EF';
 
   return (
-    <div className="rounded-2xl border overflow-hidden transition-shadow hover:shadow-[0_4px_14px_rgba(26,26,26,0.06)]"
+    <div className="rounded-2xl border overflow-hidden [overflow-wrap:anywhere] transition-shadow hover:shadow-[0_4px_14px_rgba(26,26,26,0.06)]"
       style={{ backgroundColor: '#FFFFFF', borderColor: expanded ? '#D8D0C4' : '#E8E4DC', boxShadow: expanded ? '0 4px 14px rgba(26,26,26,0.06)' : undefined }}>
       {mapsOpen && mission.address && <MapsModal address={mission.address} onClose={() => setMapsOpen(false)} />}
 

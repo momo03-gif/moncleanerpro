@@ -116,7 +116,7 @@ function PartnerMissionCard({ mission, apartments, userId, onRefresh }: {
   }
 
   return (
-    <Card className="overflow-hidden">
+    <Card className="overflow-hidden [overflow-wrap:anywhere]">
       <div className="px-5 py-3.5 flex items-center justify-between gap-2 border-b border-hairline">
         <span className="text-sm font-semibold truncate text-ink">{mission.property || 'Mission'}</span>
         <span className="flex items-center gap-1.5 shrink-0">

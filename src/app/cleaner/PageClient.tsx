@@ -327,7 +327,7 @@ function MissionCard({ mission, userId, onUpdate, highlight, terrain }: { missio
   // Mise en avant de la mission active (en cours / prochaine à faire) : anneau doré.
   const inProgress = mission.status === 'in_progress';
   return (
-    <div className="rounded-3xl border overflow-hidden transition-all"
+    <div className="rounded-3xl border overflow-hidden transition-all [overflow-wrap:anywhere]"
       style={{
         backgroundColor: '#FFFFFF',
         borderColor: highlight ? '#C9A84C' : '#E8E4DC',
