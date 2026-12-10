@@ -32,6 +32,7 @@ import SiteAccessVideo from '@/components/SiteAccessVideo';
 import { getTerrainMap, getTerrainMapOuNull, type SiteContact, type GuestContact, type TerrainInfo } from '@/lib/fieldContact';
 import Icon from '@/components/Icon';
 import Loading from "@/components/Loading";
+import { AvisGoogleAgent } from '@/components/AvisGoogle';
 
 // Incréments proposés pour une demande de temps supplémentaire (minutes).
 const EXTRA_TIME_OPTIONS = [15, 30, 45, 60];
@@ -816,6 +817,15 @@ function MissionCard({ mission, userId, onUpdate, highlight, terrain }: { missio
               </button>
             )
           )}
+        </div>
+      )}
+
+      {/* Mission terminée : c'est le moment où le client voit le résultat, donc
+          celui où il laisse le plus volontiers un avis. Pas pour un rendez-vous
+          interne ni un logement non utilisé (personne à qui le montrer). */}
+      {mission.status === 'completed' && !mission.noShow && !isAppointment && (
+        <div className="px-5 pb-4">
+          <AvisGoogleAgent />
         </div>
       )}
     </div>

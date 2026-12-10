@@ -106,7 +106,7 @@ export default function CleanerProfil() {
         <h1 className="text-2xl font-bold" style={{ color: '#1A1A1A' }}>Mon profil</h1>
       </div>
 
-      {/* La formation a quitté la barre du bas (remplacée par « Avis ») : accès ici. */}
+      {/* La formation n'est plus dans la barre du bas : on y accède d'ici. */}
       <Link href="/cleaner/formation" className="flex items-center justify-between rounded-2xl p-4 border mb-4"
         style={{ backgroundColor: '#FFFFFF', borderColor: '#E8E4DC', color: '#1A1A1A' }}>
         <span className="flex items-center gap-3 font-semibold text-sm">

@@ -12,9 +12,8 @@ import { useFeedback } from '@/contexts/FeedbackContext';
 const navItems: { href: string; label: string; icon: IconName }[] = [
   { href: '/cleaner', label: "Aujourd'hui", icon: 'today' },
   { href: '/cleaner/proposees', label: 'Proposées', icon: 'inbox' },
-  // Formation : déplacée dans le Profil ; sa place sert au QR d'avis Google,
-  // montré au client en fin d'intervention.
-  { href: '/cleaner/avis', label: 'Avis', icon: 'star' },
+  // Formation : accessible depuis le Profil. Le QR d'avis Google est sur la
+  // carte de chaque mission terminée.
   { href: '/cleaner/profil', label: 'Profil', icon: 'user' },
 ];
 
