@@ -997,7 +997,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage copropriété Lyon',
     eyebrow: 'Copropriétés & syndics',
     h1: 'Nettoyage de copropriété à Lyon',
-    title: "Nettoyage de copropriété à Lyon — MonCleanerPro",
+    title: "Nettoyage de copropriété à Lyon : parties communes, halls",
     description: "Nettoyage de copropriété à Lyon : halls, cages d’escalier, ascenseurs et locaux poubelles. Passages réguliers, suivi vérifiable. Devis gratuit sous 24h.",
     intro:
       "L’entretien des parties communes est le premier signe visible d’une copropriété bien gérée. MonCleanerPro accompagne les syndics, gestionnaires et conseils syndicaux de Lyon dans le nettoyage régulier des immeubles : halls, cages d’escalier, ascenseurs et locaux techniques, avec des passages fiables et un suivi transparent que vous pouvez présenter aux copropriétaires.",
@@ -2344,7 +2344,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage fin de bail Lyon',
     eyebrow: 'Fin de bail',
     h1: 'Nettoyage de fin de bail à Lyon',
-    title: "Nettoyage de fin de bail à Lyon — état des lieux de sortie",
+    title: "Nettoyage fin de bail à Lyon — déménagement, état des lieux",
     description: "Nettoyage de fin de bail à Lyon avant état des lieux de sortie : cuisine, sanitaires, vitres, sols, traces. Intervention rapide, devis sous 24h.",
     intro:
       "Un état des lieux de sortie se joue sur des détails que personne ne regarde le reste de l'année : l'intérieur du four, le joint de la douche, les traces au-dessus des radiateurs, la vitre côté rue. Vous avez déménagé, vous rendez les clés dans quelques jours, et le temps qu'il reste ne suffit plus. Nous intervenons à Lyon et dans la métropole pour remettre le logement dans l'état attendu par le bailleur ou l'agence, avant le rendez-vous de sortie.",
@@ -2638,7 +2638,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage Caluire-et-Cuire',
     eyebrow: 'Caluire-et-Cuire',
     h1: 'Nettoyage de copropriétés et de bureaux à Caluire-et-Cuire',
-    title: "Nettoyage à Caluire-et-Cuire : copropriétés et bureaux",
+    title: "Caluire-et-Cuire : entretien des parties communes et bureaux",
     description: "Nettoyage à Caluire-et-Cuire : parties communes de copropriété, bureaux, résidences et grand ménage. Passages réguliers, équipe formée. Devis sous 24h.",
     intro:
       "Caluire-et-Cuire est d’abord une commune de copropriétés. Résidences des coteaux, immeubles du plateau, petits collectifs de centre-ville : l’essentiel de nos interventions y porte sur des parties communes, ces espaces que personne ne remarque quand ils sont propres et que tout le monde commente dès qu’ils ne le sont plus. MonCleanerPro y assure l’entretien régulier des halls, cages d’escalier et locaux communs, en plus des bureaux et des logements de particuliers.",

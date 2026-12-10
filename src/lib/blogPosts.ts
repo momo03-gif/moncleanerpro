@@ -364,7 +364,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'linge-location-courte-duree',
     title: 'Le linge en location courte durée : le poste qui fait tout dérailler',
-    metaTitle: 'Gérer le linge en location courte durée',
+    metaTitle: 'Optimiser le linge en location courte durée : lavage, stock',
     description: "Combien de parures faut-il, faut-il laver sur place, quand remplacer les serviettes : la gestion du linge en location saisonnière, expliquée sans détour.",
     keyword: 'linge location courte durée',
     date: '2026-08-08',
