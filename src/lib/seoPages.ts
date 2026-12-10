@@ -1237,9 +1237,29 @@ export const SEO_PAGES: SeoPage[] = [
           "Nous travaillons donc à partir d’un plan écrit, local par local : ce qui est traité à chaque passage, ce qui l’est périodiquement, avec quel produit et à quelle fréquence. Chaque intervention est tracée. C’est ce document qui permet aussi de trancher les zones grises — qui nettoie le fauteuil entre deux patients, qui traite le petit matériel — plutôt que de laisser chacun supposer que l’autre s’en charge.",
         ],
       },
+      {
+        h2: 'Cabinet seul, cabinet de groupe ou maison de santé',
+        paragraphs: [
+          "Un cabinet de médecin seul et une maison de santé pluriprofessionnelle n’ont pas les mêmes besoins. Dans le premier cas, l’enjeu est la régularité : un passage fiable, toujours au même moment, sans que le praticien ait à y penser. Dans le second, plusieurs professionnels partagent un accueil, une salle d’attente et des sanitaires, avec des horaires qui se chevauchent et des attentes qui ne sont pas toujours les mêmes.",
+          "Pour les structures partagées, nous établissons un plan commun pour les espaces partagés et, si besoin, des consignes propres à chaque cabinet. Un interlocuteur unique côté structure suffit : il centralise les remarques, et nous adaptons le plan sans que chaque praticien ait à négocier de son côté. La facturation peut suivre la répartition que vous avez entre vous.",
+        ],
+      },
+      {
+        h2: 'Dentaire, kinésithérapie, paramédical : ce qui change',
+        paragraphs: [
+          "Chaque spécialité a ses zones sensibles. En cabinet dentaire, la désinfection du fauteuil et des instruments entre deux patients relève de votre protocole et de votre équipe ; nous traitons les sols, les surfaces, le mobilier, l’accueil et les sanitaires, avec une attention particulière aux traces d’aérosols sur les surfaces hautes. En kinésithérapie, les tables, les tapis et le matériel de rééducation sont touchés en permanence : nous définissons avec vous ce que nous traitons et à quelle fréquence. Chez les infirmiers, orthophonistes, psychologues ou podologues, les locaux sont souvent petits et très fréquentés : la fréquence compte plus que la durée du passage.",
+          "Dans tous les cas, la frontière entre ce qui relève de nous et ce qui relève de votre protocole de soins est écrite dans le plan de nettoyage. C’est elle qui évite les angles morts, ces surfaces que chacun croit traitées par l’autre.",
+        ],
+      },
+      {
+        h2: 'Où nous intervenons',
+        paragraphs: [
+          "Nous entretenons des cabinets dans tout Lyon, de la Presqu’île à la Croix-Rousse, de la Part-Dieu à Gerland, et dans la métropole : Villeurbanne, Caluire-et-Cuire, Écully, Tassin-la-Demi-Lune, Sainte-Foy-lès-Lyon, Bron, Vénissieux et les communes voisines. Les passages se font avant l’ouverture ou après la dernière consultation, selon vos horaires.",
+        ],
+      },
     ],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-08-09',
+    updatedAt: '2026-12-10',
     faq: [
       { q: 'Prenez-vous en charge les déchets de soins (DASRI) ?', a: "Non. Les déchets d’activités de soins à risques infectieux relèvent d’une filière réglementée et d’un prestataire agréé. Nous gérons uniquement les déchets non médicaux, et nos intervenants sont formés à ne jamais manipuler les contenants dédiés." },
       { q: 'Intervenez-vous en dehors des consultations ?', a: "Oui, systématiquement : tôt le matin avant l’ouverture ou en soirée après le dernier patient, selon vos horaires." },
@@ -1247,9 +1267,10 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Vos intervenants sont-ils sensibilisés à la confidentialité ?', a: "Oui. Ils sont encadrés et formés à la discrétion propre à ces lieux : aucun document n’est déplacé ni consulté, et rien de ce qui est vu sur place n’est commenté à l’extérieur." },
       { q: "Traitez-vous la salle d’attente comme une simple circulation ?", a: "Non, avec le même niveau d’exigence que les salles de soins. C’est le seul endroit où un patient reste assis vingt minutes à tout observer — dessous des sièges, plinthes, plafonnier — et où se forme son jugement sur l’hygiène de l’ensemble du cabinet." },
       { q: "Fournissez-vous un plan de nettoyage écrit ?", a: "Oui, local par local : ce qui est traité à chaque passage, ce qui l’est périodiquement, avec quel produit et à quelle fréquence, et une traçabilité des interventions. C’est ce qui permet aussi de clarifier les zones grises entre votre équipe et la nôtre." },
-      { q: "Prenez-vous en charge les DASRI ?", a: "Non. Les déchets d’activités de soins à risques infectieux relèvent d’une filière agréée disposant de sa propre traçabilité réglementaire. Notre périmètre couvre les locaux, les surfaces, le mobilier et les sanitaires." },
+      { q: "Intervenez-vous dans les maisons de santé et les cabinets de groupe ?", a: "Oui. Nous établissons un plan commun pour les espaces partagés (accueil, salle d’attente, sanitaires) et des consignes par cabinet si besoin, avec un interlocuteur unique côté structure." },
+      { q: "Nettoyez-vous le fauteuil dentaire et les instruments ?", a: "Non. La désinfection du fauteuil et des instruments entre deux patients relève de votre protocole de soins et de votre équipe. Nous traitons les sols, les surfaces, le mobilier, l’accueil et les sanitaires." },
     ],
-    related: ['nettoyage-ehpad-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-copropriete-lyon'],
+    related: ['nettoyage-ehpad-lyon', 'nettoyage-bureaux-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-tassin-la-demi-lune', 'nettoyage-copropriete-lyon'],
   },
   {
     slug: 'menage-domicile-lyon',
