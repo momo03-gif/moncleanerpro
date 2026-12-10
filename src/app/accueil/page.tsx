@@ -167,7 +167,7 @@ const steps = [
 const faq = [
   { q: 'Qui est MonCleanerPro ?', a: `MonCleanerPro est une société de nettoyage professionnel basée à Lyon depuis ${SINCE}. Nous intervenons pour les conciergeries et propriétaires Airbnb, les hôtels et EHPAD, les entreprises, les chantiers et les particuliers, à Lyon, dans toute la métropole et le Rhône.` },
   { q: 'Faites-vous le ménage Airbnb entre deux voyageurs ?', a: "Oui. Nous synchronisons votre calendrier (Airbnb, Booking ou votre logiciel de gestion) pour planifier chaque ménage automatiquement après le départ, avec check-list, photos et rapport d’état à chaque passage. Le linge et les consommables peuvent être fournis." },
-  { q: 'Le ménage à domicile ouvre-t-il droit au crédit d’impôt ?', a: "Oui, pour les particuliers : le ménage à domicile relève des services à la personne, avec avance immédiate — vous ne réglez que la moitié au moment de la prestation. Les locations touristiques et les locaux professionnels n’y ouvrent pas droit." },
+  { q: 'Le ménage à domicile ouvre-t-il droit au crédit d’impôt ?', a: "Oui, pour les particuliers : le ménage à domicile relève des services à la personne, avec l’avance immédiate gérée par Interservices, la coopérative de services à la personne qui facture nos prestations à domicile : une fois inscrit chez eux, vous ne réglez que la moitié au moment de la prestation. Les locations touristiques et les locaux professionnels n’y ouvrent pas droit." },
   { q: 'Sous combien de temps ai-je mon devis ?', a: "Une estimation immédiate en ligne via notre assistant, et un devis confirmé et personnalisé sous 24h." },
   { q: 'Intervenez-vous pour les professionnels comme pour les particuliers ?', a: "Oui : hôtels, EHPAD, conciergeries et propriétaires Airbnb, ainsi que les particuliers pour du grand ménage ou des interventions ponctuelles." },
   { q: 'Quelle est votre zone d’intervention ?', a: "Lyon, Villeurbanne et l’ensemble de la métropole lyonnaise, plus une large partie du Rhône-Alpes. Vérifiez votre zone au moment du devis." },
@@ -478,8 +478,9 @@ export default function VitrinePage() {
             </h2>
             <p className="mt-4" style={{ color: MUTED }}>
               L’entretien de votre domicile ouvre droit au crédit d’impôt services à la personne.
-              Grâce à l’avance immédiate de l’URSSAF, cette moitié n’est pas à avancer : elle est
-              déduite de ce que vous réglez, dès la première intervention. Les foyers non imposables
+              Grâce à l’avance immédiate de l’URSSAF, gérée par Interservices — la coopérative de
+              services à la personne qui facture nos prestations à domicile —, cette moitié n’est pas
+              à avancer : une fois inscrit chez eux, elle est déduite de ce que vous réglez. Les foyers non imposables
               y ont droit aussi — c’est un crédit d’impôt, pas une réduction.
             </p>
             <ul className="mt-7 space-y-3">

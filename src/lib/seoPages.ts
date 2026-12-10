@@ -1521,7 +1521,7 @@ export const SEO_PAGES: SeoPage[] = [
       { q: "Pourquoi passer par une entreprise ?", a: "Pour le cadre : intervenants déclarés, activité couverte par une responsabilité civile professionnelle, et surtout continuité — en cas de maladie ou de congés, un remplacement est organisé. Dans un arrangement informel, votre logement n’est simplement pas fait." },
       { q: "Le premier passage est-il plus long ?", a: "Oui, presque toujours. L’intervenant découvre les lieux et traite un état de départ qui n’a pas encore été remis à niveau. C’est aussi le moment où l’on cale les priorités, l’accès et la fréquence pour la suite." },
       { q: "Dois-je être présent ?", a: "Pour le premier passage, c’est utile : cela permet d’indiquer vos priorités et ce qu’on ne touche pas. Ensuite, la plupart de nos clients nous confient un accès et ne sont pas là — un compte rendu vous informe de ce qui a été fait." },
-      { q: 'Le ménage régulier ouvre-t-il droit au crédit d’impôt ?', a: "Oui. L’entretien du domicile relève des services à la personne : 50 % du montant sont pris en charge, et l’avance immédiate les déduit directement de votre règlement — vous n’avancez pas cette moitié. C’est sur une prestation récurrente que l’avantage pèse le plus, puisqu’il s’applique à chaque passage de l’année." },
+      { q: 'Le ménage régulier ouvre-t-il droit au crédit d’impôt ?', a: "Oui. L’entretien du domicile relève des services à la personne : 50 % du montant sont pris en charge, et l’avance immédiate, gérée par Interservices, les déduit directement de votre règlement — vous n’avancez pas cette moitié. C’est sur une prestation récurrente que l’avantage pèse le plus, puisqu’il s’applique à chaque passage de l’année." },
     ],
     related: ['credit-impot-menage-domicile', 'aide-menagere-domicile-lyon', 'grand-menage-lyon', 'nettoyage-vitres-lyon', 'nettoyage-croix-rousse', 'nettoyage-lyon-6-tete-dor'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
@@ -5240,12 +5240,12 @@ export const SEO_PAGES: SeoPage[] = [
     title: "Crédit d’impôt ménage à domicile — MonCleanerPro",
     description: "Ménage à domicile : 50 % du montant pris en charge par l’État, déduits immédiatement de votre règlement. Conditions, plafond, démarches. Estimation gratuite.",
     intro:
-      "Faire entretenir son logement par une entreprise déclarée ouvre droit à un crédit d’impôt de 50 % au titre des services à la personne. Ce n’est pas une réduction commerciale ni une promotion : c’est l’article 199 sexdecies du code général des impôts, et il s’applique aussi bien aux foyers imposables qu’à ceux qui ne le sont pas. Avec l’avance immédiate mise en place par l’URSSAF, cette moitié n’est même plus à avancer : elle est déduite de ce que vous réglez, au moment où vous le réglez. Cette page explique ce que couvre le dispositif, ce qu’il ne couvre pas, et ce qu’il vous reste à faire pour en bénéficier chez nous.",
+      "Faire entretenir son logement dans le cadre des services à la personne ouvre droit à un crédit d’impôt de 50 % au titre des services à la personne. Ce n’est pas une réduction commerciale ni une promotion : c’est l’article 199 sexdecies du code général des impôts, et il s’applique aussi bien aux foyers imposables qu’à ceux qui ne le sont pas. Avec l’avance immédiate mise en place par l’URSSAF, cette moitié n’est même plus à avancer : elle est déduite de ce que vous réglez, au moment où vous le réglez. Chez nous, ce dispositif passe par Interservices, la coopérative de services à la personne qui facture nos prestations à domicile. Cette page explique ce que couvre le dispositif, ce qu’il ne couvre pas, et ce qu’il vous reste à faire pour en bénéficier chez nous.",
     highlights: [
       { title: 'La moitié, déduite tout de suite', text: "Grâce à l’avance immédiate de l’URSSAF, vous ne réglez que 50 %. Vous n’avancez rien et n’attendez aucun remboursement l’année suivante." },
       { title: 'Même sans être imposable', text: "C’est un crédit d’impôt, pas une réduction : les foyers non imposables y ont droit et perçoivent la somme, au lieu de la déduire." },
-      { title: 'Un cadre agréé', text: "L’avantage n’existe que si la prestation passe par un organisme de services à la personne agréé. C’est le cadre dans lequel nous intervenons — sans lui, vous n’auriez droit à rien." },
-      { title: 'Aucune démarche compliquée', text: "Une inscription unique, puis plus rien à faire : le calcul, la déduction et le suivi accompagnent automatiquement chaque prestation." },
+      { title: 'Un cadre agréé', text: "L’avantage n’existe que si la prestation passe par un organisme de services à la personne agréé. Pour nos clients particuliers, c’est Interservices, coopérative de services à la personne agréée, qui facture la prestation — sans ce cadre, vous n’auriez droit à rien." },
+      { title: 'Aucune démarche compliquée', text: "Une inscription unique auprès d’Interservices, puis plus rien à faire : le calcul, la déduction et le suivi accompagnent automatiquement chaque prestation." },
     ],
     includes: [
       'Entretien régulier du logement : sols, surfaces, cuisine, sanitaires',
@@ -5294,7 +5294,7 @@ export const SEO_PAGES: SeoPage[] = [
       },
     ],
     faq: [
-      { q: 'Est-ce une remise commerciale de votre part ?', a: "Non, et c’est important : il s’agit d’un dispositif fiscal national, l’article 199 sexdecies du code général des impôts. Nous n’en décidons ni le taux ni les conditions. Notre rôle est d’intervenir dans le cadre agréé des services à la personne et de passer par l’avance immédiate, ce qui vous permet d’en bénéficier sans avancer la somme." },
+      { q: 'Est-ce une remise commerciale de votre part ?', a: "Non, et c’est important : il s’agit d’un dispositif fiscal national, l’article 199 sexdecies du code général des impôts. Nous n’en décidons ni le taux ni les conditions. Nous intervenons dans le cadre d’Interservices, coopérative de services à la personne agréée : c’est elle qui vous facture la prestation et qui gère l’avance immédiate, ce qui vous permet d’en bénéficier sans avancer la somme." },
       { q: 'Je ne paie pas d’impôt sur le revenu, ai-je quand même droit à quelque chose ?', a: "Oui, pleinement. Un crédit d’impôt se transforme en versement quand il dépasse l’impôt dû. Un foyer non imposable récupère donc bien 50 % de sa dépense. C’est l’idée fausse la plus répandue sur le dispositif." },
       { q: 'Dois-je avancer l’argent et attendre l’année suivante ?', a: "Non, plus depuis l’avance immédiate. Vous réglez directement la moitié de la prestation, l’URSSAF verse l’autre moitié. Il n’y a ni avance de trésorerie ni attente." },
       { q: 'Le ménage de mon Airbnb est-il concerné ?', a: "Non. Le crédit d’impôt vise l’entretien de votre domicile, résidence principale ou secondaire. Un logement loué en meublé touristique relève de votre activité de location : les frais de ménage y sont des charges déductibles de vos revenus locatifs, ce qui est un mécanisme différent, à voir avec votre comptable." },
@@ -5316,15 +5316,15 @@ export const SEO_PAGES: SeoPage[] = [
     title: "Avance immédiate du crédit d’impôt ménage",
     description: "L’avance immédiate URSSAF déduit les 50 % du crédit d’impôt de votre règlement, sans attendre l’année suivante. Fonctionnement et inscription.",
     intro:
-      "Pendant longtemps, le crédit d’impôt services à la personne avait un défaut de trésorerie : il fallait payer la totalité, puis attendre la déclaration de revenus et le versement du fisc, parfois plus d’un an après. L’avance immédiate a supprimé ce décalage. Vous réglez la moitié de la prestation, l’URSSAF verse l’autre moitié, et il n’y a plus rien à récupérer nulle part. Voici comment le mécanisme fonctionne concrètement, ce qu’on vous demande une seule fois, et les quelques situations où il ne s’applique pas.",
+      "Pendant longtemps, le crédit d’impôt services à la personne avait un défaut de trésorerie : il fallait payer la totalité, puis attendre la déclaration de revenus et le versement du fisc, parfois plus d’un an après. L’avance immédiate a supprimé ce décalage. Vous réglez la moitié de la prestation, l’URSSAF verse l’autre moitié, et il n’y a plus rien à récupérer nulle part. Chez MonCleanerPro, l’avance immédiate passe par Interservices, la coopérative de services à la personne qui facture nos prestations à domicile : c’est auprès d’elle que vous vous inscrivez, et c’est elle qui vous facture votre moitié. Voici comment le mécanisme fonctionne concrètement, ce qu’on vous demande une seule fois, et les quelques situations où il ne s’applique pas.",
     highlights: [
       { title: 'Aucune avance de trésorerie', text: "Vous ne sortez jamais la moitié prise en charge par l’État. Elle est déduite du montant à régler, prestation après prestation." },
-      { title: 'Une inscription unique', text: "Vous validez votre inscription une fois, avec votre numéro fiscal. Ensuite, chaque prestation suit automatiquement." },
+      { title: 'Une inscription unique', text: "Vous vous inscrivez une fois auprès d’Interservices et activez l’avance immédiate avec votre numéro fiscal. Ensuite, chaque prestation suit automatiquement." },
       { title: 'Vous gardez la main', text: "Chaque demande de prélèvement vous est notifiée avant d’être exécutée. Vous pouvez la contester si un montant vous semble faux." },
       { title: 'Rien à reporter plus tard', text: "Les sommes déjà déduites ne se redemandent pas au moment de la déclaration : l’avantage a déjà été perçu." },
     ],
     includes: [
-      'Inscription réalisée une seule fois, avec votre numéro fiscal',
+      'Inscription unique auprès d’Interservices, avec votre numéro fiscal',
       'Montant divisé par deux dès la première prestation',
       'Notification avant chaque prélèvement, avec le détail',
       'Aucun formulaire à remplir après l’intervention',
@@ -5338,11 +5338,12 @@ export const SEO_PAGES: SeoPage[] = [
           "Le fonctionnement est volontairement invisible pour vous, mais il est utile d’en connaître le déroulé pour comprendre ce que vous voyez arriver.",
         ],
         list: [
-          'La prestation est réalisée chez vous et son montant est établi',
+          'Vous êtes inscrit auprès d’Interservices, avec l’avance immédiate activée',
+          'La prestation est réalisée chez vous, puis Interservices établit la facture',
           'Ce montant est déclaré à l’URSSAF au titre des services à la personne',
           'Vous recevez une notification indiquant le montant total et la part restant à votre charge',
           'Passé un court délai de contestation, seule votre moitié est prélevée',
-          'L’URSSAF verse la seconde moitié au prestataire',
+          'L’URSSAF verse la seconde moitié à Interservices',
         ],
       },
       {
@@ -5364,7 +5365,7 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'L’inscription est-elle payante ?', a: "Non, rien ne vous est facturé. L’activation du service et son utilisation sont gratuites pour vous : c’est un dispositif public géré par l’URSSAF, et la moitié prise en charge n’est amputée d’aucun frais de dossier." },
       { q: 'Que se passe-t-il si je conteste un montant ?', a: "Le prélèvement est suspendu le temps que la situation soit examinée. C’est justement l’intérêt du délai de contestation : rien n’est débité tant que le point n’est pas réglé." },
       { q: 'Puis-je bénéficier du crédit d’impôt sans l’avance immédiate ?', a: "Oui. Vous réglez alors la totalité, et vous récupérez les 50 % via votre déclaration de revenus l’année suivante, grâce à l’attestation fiscale annuelle. C’est le fonctionnement historique : il reste valable, il demande simplement d’avancer la somme." },
-      { q: 'Dois-je m’inscrire moi-même quelque part ?', a: "Vous recevez une invitation à activer votre compte et vous la validez avec votre numéro fiscal. C’est la seule démarche, et elle n’est faite qu’une fois." },
+      { q: 'Dois-je m’inscrire moi-même quelque part ?', a: "Oui, une seule fois, auprès d’Interservices, la coopérative de services à la personne qui facture nos prestations à domicile. L’avance immédiate s’active avec votre numéro fiscal. C’est la seule démarche : ensuite, chaque prestation suit automatiquement." },
       { q: 'Faut-il déclarer ces sommes aux impôts ensuite ?', a: "Les montants déjà pris en charge par l’avance immédiate n’ont pas à être redemandés : l’avantage a été perçu au fil de l’eau. Le récapitulatif annuel vous permet de vérifier la cohérence de votre déclaration préremplie." },
       { q: 'Est-ce compatible avec un règlement en CESU préfinancé ?', a: "Signalez-le en amont : l’articulation entre des titres CESU préfinancés par un employeur et le crédit d’impôt obéit à des règles propres, et se cadre avant la première intervention plutôt qu’après." },
       { q: 'Et si une prestation est annulée après notification ?', a: "Le montant est régularisé. C’est aussi la raison pour laquelle il vaut mieux lire les notifications : une annulation tardive se corrige mieux avant le prélèvement qu’après." },
@@ -5386,7 +5387,7 @@ export const SEO_PAGES: SeoPage[] = [
     highlights: [
       { title: 'La même personne à chaque passage', text: "Votre intervenant connaît votre logement, vos habitudes et ce à quoi vous tenez. Cela change tout dans une prestation régulière." },
       { title: 'Une présence qui ne s’interrompt pas', text: "Maladie ou congés : un remplacement est organisé. C’est la différence structurelle avec un arrangement de particulier à particulier." },
-      { title: '50 % pris en charge', text: "Le crédit d’impôt services à la personne s’applique, et l’avance immédiate le déduit directement de votre règlement." },
+      { title: '50 % pris en charge', text: "Le crédit d’impôt services à la personne s’applique, et l’avance immédiate, gérée par Interservices, le déduit directement de votre règlement." },
       { title: 'Un cadre professionnel', text: "Intervenants déclarés, formés et couverts par une responsabilité civile professionnelle. Rien ne repose sur un accord verbal." },
     ],
     includes: [
@@ -5423,7 +5424,7 @@ export const SEO_PAGES: SeoPage[] = [
     faq: [
       { q: 'Intervenez-vous chez des personnes âgées ?', a: "Oui, c’est une part importante de notre activité résidentielle. Nous intervenons sur l’entretien du logement, avec un intervenant stable et des horaires réguliers. En revanche, nous ne réalisons pas d’aide à la personne au sens de la toilette ou de l’aide au lever, qui relèvent d’un autre métier." },
       { q: 'La famille est-elle informée des passages ?', a: "Oui. Chaque intervention est tracée et un compte rendu peut être adressé au proche qui organise la prestation. C’est particulièrement utile quand la famille habite loin." },
-      { q: 'Le crédit d’impôt s’applique-t-il à une aide ménagère ?', a: "Oui, pleinement : l’entretien de la maison figure au cœur des services à la personne, sans sous-plafond spécifique. Avec l’avance immédiate, vous ne réglez que la moitié à chaque intervention." },
+      { q: 'Le crédit d’impôt s’applique-t-il à une aide ménagère ?', a: "Oui, pleinement : l’entretien de la maison figure au cœur des services à la personne, sans sous-plafond spécifique. Avec l’avance immédiate, gérée par Interservices, vous ne réglez que la moitié à chaque intervention." },
       { q: 'Peut-on cumuler avec l’APA ?', a: "Les règles de cumul entre l’APA et le crédit d’impôt sont particulières et dépendent de la situation du bénéficiaire. Signalez-le nous en amont : c’est un point à cadrer avant la première intervention, pas après." },
       { q: 'Quelle fréquence choisir ?', a: "Un passage hebdomadaire convient à la plupart des logements occupés à plein temps. Un rythme bimensuel suffit souvent pour une personne seule dans un logement de taille modeste. Le premier passage permet d’ajuster : c’est à ce moment-là que la durée réelle se connaît." },
       { q: 'Faut-il être présent pendant l’intervention ?', a: "Non, et beaucoup de nos clients confient un accès. Chez une personne âgée, la présence est en revanche fréquente et souhaitable : le passage devient aussi un moment de contact régulier." },
@@ -5499,7 +5500,7 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Puis-je demander à changer d’intervenant ?', a: "Oui, et sans avoir à vous justifier longuement. Le courant passe ou ne passe pas, cela n’a rien d’un jugement sur le travail fourni. Nous préférons de loin un changement demandé tôt à une relation qui s’étiole." },
       { q: 'Comment mes clés sont-elles gérées ?', a: "Selon ce que vous préférez : boîte à clés à votre domicile, code d’accès, ou remise en main propre. Les modalités d’accès sont consignées avec la fiche de votre logement et connues des seules personnes qui interviennent chez vous." },
       { q: 'Et si quelque chose est cassé pendant l’intervention ?', a: "L’activité est couverte par une responsabilité civile professionnelle. Vous nous le signalez, et cela suit son cours en assurance. C’est précisément ce qu’un arrangement informel ne permet pas." },
-      { q: 'Le crédit d’impôt s’applique-t-il ?', a: "Oui. L’entretien du domicile relève des services à la personne : 50 % du montant sont pris en charge, et l’avance immédiate les déduit de votre règlement. Vous ne réglez que la moitié, sans attendre l’année suivante." },
+      { q: 'Le crédit d’impôt s’applique-t-il ?', a: "Oui. L’entretien du domicile relève des services à la personne : 50 % du montant sont pris en charge, et l’avance immédiate, gérée par Interservices, les déduit de votre règlement. Vous ne réglez que la moitié, sans attendre l’année suivante." },
       { q: 'Faut-il un engagement minimum ?', a: "Non. Un passage ponctuel est possible, comme un entretien hebdomadaire. La fréquence s’ajuste après le premier passage, quand la durée réelle est connue." },
       { q: 'Dois-je fournir les produits et le matériel ?', a: "Cela se décide avec vous. Certains clients tiennent à leurs propres produits, pour un sol fragile ou par choix personnel. Le point se cadre avant la première intervention." },
     ],
@@ -5634,7 +5635,7 @@ export const SEO_PAGES: SeoPage[] = [
       },
     ],
     faq: [
-      { q: 'Le repassage ouvre-t-il droit au crédit d’impôt ?', a: "Oui. Le repassage à domicile fait partie des services à la personne, au même titre que l’entretien de la maison : 50 % du montant sont pris en charge, et l’avance immédiate les déduit de votre règlement." },
+      { q: 'Le repassage ouvre-t-il droit au crédit d’impôt ?', a: "Oui. Le repassage à domicile fait partie des services à la personne, au même titre que l’entretien de la maison : 50 % du montant sont pris en charge, et l’avance immédiate, gérée par Interservices, les déduit de votre règlement." },
       { q: 'Emportez-vous le linge ?', a: "Non. Tout se fait chez vous, avec votre fer et votre table. C’est ce qui distingue le repassage à domicile d’un pressing : rien ne circule, rien ne se perd, et vous ne vous déplacez pas." },
       { q: 'Faut-il fournir le matériel ?', a: "Oui, le fer, la table et éventuellement une centrale vapeur sont les vôtres. Si votre matériel est défaillant, dites-le nous : un fer qui crache de l’eau abîme le linge plus qu’il ne le repasse." },
       { q: 'Peut-on prendre le repassage seul, sans ménage ?', a: "Oui, c’est une prestation à part entière. Beaucoup de clients la prennent seule au départ, puis l’intègrent à un passage régulier qui couvre aussi l’entretien du logement." },

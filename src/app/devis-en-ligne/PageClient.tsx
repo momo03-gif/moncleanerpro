@@ -485,8 +485,9 @@ function Recap({ totals, sel, byName, simQuote, form, setForm, onBack, onHome, s
             </div>
             <p className="dv-ci-note">
               L’État prend en charge 50 % du montant, déduits directement de votre règlement grâce à
-              l’avance immédiate de l’URSSAF : vous n’avancez pas cette moitié et n’attendez aucun
-              remboursement. Réservé aux prestations réalisées à votre domicile, dans la limite de
+              l’avance immédiate de l’URSSAF, gérée par Interservices, la coopérative de services à la
+              personne qui vous facture la prestation : une fois inscrit chez eux, vous n’avancez pas
+              cette moitié et n’attendez aucun remboursement. Réservé aux prestations réalisées à votre domicile, dans la limite de
               {' '}{CREDIT_CEILING.toLocaleString('fr-FR')} € de dépenses par an et par foyer fiscal.
             </p>
           </div>

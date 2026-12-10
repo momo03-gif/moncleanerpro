@@ -70,7 +70,7 @@ function contenu(): string {
     '- Suivi en ligne : chaque client suit ses interventions, photos et rapports depuis son espace.',
     '- Intervenants formés et encadrés, check-list qualité systématique.',
     '- Engagement : un point ne convient pas ? Signalé sous 48 h, nous repassons sans frais.',
-    '- Particuliers : le ménage à domicile ouvre droit au crédit d’impôt services à la personne, avec avance immédiate — le client ne règle que la moitié au moment de la prestation. Ne concerne ni les locations touristiques (Airbnb) ni les locaux professionnels.',
+    '- Particuliers : le ménage à domicile ouvre droit au crédit d’impôt services à la personne, avec avance immédiate gérée par Interservices (coopérative de services à la personne agréée, qui facture ces prestations) — le client s’y inscrit une fois, puis ne règle que la moitié au moment de la prestation. Ne concerne ni les locations touristiques (Airbnb) ni les locaux professionnels.',
     '',
     '## Pages principales',
     '',
