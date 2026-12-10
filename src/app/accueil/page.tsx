@@ -23,7 +23,7 @@ const PHONE = '07 83 43 17 00';
 const PHONE_HREF = 'tel:+33783431700';
 const EMAIL = 'info@moncleanerpro.fr';
 
-const TITLE = 'Nettoyage professionnel à Lyon — MonCleanerPro';
+const TITLE = 'Société de nettoyage à Lyon, entreprise pro — MonCleanerPro';
 const DESC =
   "Société de nettoyage à Lyon : hôtellerie, EHPAD, conciergeries et Airbnb, bureaux, fin de chantier. Équipes formées, contrôle qualité, devis sous 24h.";
 
@@ -311,7 +311,7 @@ export default function VitrinePage() {
               <span style={{ color: GOLD }}><Icon path={IconPin} size={14} /></span> Lyon &amp; Rhône-Alpes
             </div>
             <h1 className="mcp-rise text-4xl md:text-6xl font-bold leading-[1.05]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
-              Le nettoyage professionnel<br />
+              Votre société de nettoyage à Lyon<br />
               <span className="mcp-gold-grad">qui tient ses promesses.</span>
             </h1>
             <p className="mcp-rise mt-6 text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>

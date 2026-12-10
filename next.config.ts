@@ -32,6 +32,12 @@ const nextConfig: NextConfig = {
       { source: '/cgv', destination: '/conditions-generales', permanent: true },
       { source: '/conditions-generales-de-vente', destination: '/conditions-generales', permanent: true },
       { source: '/cgu', destination: '/conditions-generales', permanent: true },
+      // Anciennes adresses encore explorées par Google (404 dans la Search Console).
+      { source: '/contact', destination: '/#contact', permanent: true },
+      { source: '/about', destination: '/', permanent: true },
+      // www servait le site en 200 (simple canonique) : on redirige vers le domaine nu
+      // pour ne garder qu'une seule version aux yeux des moteurs.
+      { source: '/:path*', has: [{ type: 'host', value: 'www.moncleanerpro.fr' }], destination: 'https://moncleanerpro.fr/:path*', permanent: true },
     ];
   },
 };
