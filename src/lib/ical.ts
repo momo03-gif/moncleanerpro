@@ -170,12 +170,24 @@ export function classifyEvent(
   ev: ICalEvent,
   inGroup = false,
   platform?: string,
+  /** Logiciel dont l'export iCal étiquette « Blocked » de vrais séjours (RentalReady). */
+  opts: { blockedPeutEtreSejour?: boolean } = {},
 ): 'confirmed' | 'cancelled' | 'blocked' | 'tentative' {
   if (ev.status === 'CANCELLED') return 'cancelled';
   // Demande, option, séjour non payé : gardé en base, mais aucun ménage tant que
   // ce n'est pas confirmé (materializeMissions ne lit que les « confirmed »).
   if (ev.status === 'TENTATIVE') return 'tentative';
   const s = (ev.summary ?? '').toLowerCase();
+  // RentalReady exporte ses séjours Booking/directs sous « Blocked », sans nom
+  // (cas Richelieu, départ du 10/12/2026 jamais créé). Vérifié sur l'historique
+  // de Hosting Services Lyon : un « Blocked » de 2 à 4 nuits avait son ménage
+  // fait le jour du départ dans 6 cas sur 8. Une nuit seule ne peut pas être un
+  // séjour (minimum 2 nuits) ; au-delà de 30 nuits, c'est une fermeture longue
+  // (34 nuits à Richelieu, aucun ménage à la fin).
+  if (opts.blockedPeutEtreSejour && s.trim() === 'blocked') {
+    const n = nuitsEntre(ev.start, ev.end);
+    return n >= 2 && n <= 30 ? 'confirmed' : 'blocked';
+  }
   if (platform !== 'booking' && /not available|unavailable|blocked|closed|not avail/.test(s)) return 'blocked';
   // Calendrier exporté par Hostify : séjours ET fermetures portent le même
   // intitulé (« Hostify ical block »), rien ne les distingue. Hostify ferme

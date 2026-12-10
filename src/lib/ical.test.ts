@@ -180,6 +180,14 @@ describe('parseICal — robustesse multi-plateformes', () => {
 // réservations sortent sous « CLOSED - Not available », le même intitulé que
 // ses dates bloquées. Ces tests figent la règle pour qu'elle ne se reperde pas.
 describe('classifyEvent — réservation réelle vs blocage de calendrier', () => {
+  it('RentalReady : « Blocked » de 2 à 30 nuits = séjour ; 1 nuit ou fermeture longue = blocage', () => {
+    const o = { blockedPeutEtreSejour: true };
+    expect(classifyEvent(ev({ summary: 'Blocked', start: '2026-12-06', end: '2026-12-10' }), false, 'ical', o)).toBe('confirmed');
+    expect(classifyEvent(ev({ summary: 'Blocked', start: '2026-11-29', end: '2026-11-30' }), false, 'ical', o)).toBe('blocked');
+    expect(classifyEvent(ev({ summary: 'Blocked', start: '2026-10-27', end: '2026-11-30' }), false, 'ical', o)).toBe('blocked');
+    // Sans l'option (autre logiciel), « Blocked » reste un blocage.
+    expect(classifyEvent(ev({ summary: 'Blocked', start: '2026-12-06', end: '2026-12-10' }), false, 'ical')).toBe('blocked');
+  });
   it("Hostify (iCal) : un bloc d'une seule nuit est une fermeture, pas un séjour", () => {
     expect(classifyEvent(ev({ summary: 'Hostify ical block', start: '2026-12-10', end: '2026-12-11' }), false, 'hostify')).toBe('blocked');
     expect(classifyEvent(ev({ summary: 'Hostify ical block', start: '2026-12-08', end: '2026-12-11' }), false, 'hostify')).toBe('confirmed');

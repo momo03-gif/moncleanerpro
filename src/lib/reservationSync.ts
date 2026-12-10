@@ -50,6 +50,13 @@ const FILTRE_OCCUPATION = 'status.eq.confirmed,and(status.eq.blocked,platform.eq
 // Heure de ménage par défaut quand le départ ne porte pas d'heure (cas iCal courant).
 const DEFAULT_CHECKOUT_TIME = '11:00';
 
+// Logiciels dont l'export iCal intitule « Blocked » de vrais séjours. Reconnus à
+// l'adresse du calendrier (ils ne sont pas dans le registre des plateformes).
+function blockedPeutEtreSejour(url?: string | null): boolean {
+  if (!url) return false;
+  try { return /(^|\.)rentalready\.io$/i.test(new URL(url).hostname); } catch { return false; }
+}
+
 // Date du jour au fuseau Europe/Paris (YYYY-MM-DD).
 function addDays(isoDate: string, days: number): string {
   const d = new Date(isoDate + 'T00:00:00Z');
@@ -255,7 +262,7 @@ export async function syncFeed(feed: {
     );
 
     for (const ev of events) {
-      const status = classifyEvent(ev, inGroup, platform);
+      const status = classifyEvent(ev, inGroup, platform, { blockedPeutEtreSejour: blockedPeutEtreSejour(feed.ical_url) });
       seenUids.add(ev.uid);
 
       // Ce qu'on peut joindre du voyageur, selon la source : le téléphone quand
