@@ -38,7 +38,7 @@ function QrBox({ svg, size }: { svg: string; size: number }) {
  * Bouton côté agent : à la fin d'un ménage chez un particulier présent, l'agent
  * affiche le QR en grand sur son téléphone et le client le scanne.
  */
-export function AvisGoogleAgent({ className = '' }: { className?: string }) {
+export function AvisGoogleAgent({ className = '', variant = 'bouton' }: { className?: string; variant?: 'bouton' | 'nav' }) {
   const svg = useQr(GOOGLE_REVIEW_URL);
   const [ouvert, setOuvert] = useState(false);
 
@@ -51,10 +51,21 @@ export function AvisGoogleAgent({ className = '' }: { className?: string }) {
 
   return (
     <>
-      <button onClick={() => setOuvert(true)}
-        className={`w-full rounded-xl border border-line bg-surface px-4 min-h-[44px] text-sm font-medium text-ink inline-flex items-center justify-center gap-2 ${className}`}>
-        <Icon name="star" size={15} /> QR avis Google pour le client
-      </button>
+      {variant === 'nav' ? (
+        // Onglet de la barre du bas : même gabarit que les liens voisins, mais
+        // il ouvre le QR par-dessus l'écran au lieu de changer de page.
+        <button onClick={() => setOuvert(true)}
+          className={`flex-1 flex flex-col items-center justify-center gap-1 transition-all active:scale-95 ${className}`}
+          style={{ color: '#A8A09A', minHeight: '60px', padding: '10px 0' }}>
+          <Icon name="star" size={22} />
+          <span className="text-xs font-medium">Avis</span>
+        </button>
+      ) : (
+        <button onClick={() => setOuvert(true)}
+          className={`w-full rounded-xl border border-line bg-surface px-4 min-h-[44px] text-sm font-medium text-ink inline-flex items-center justify-center gap-2 ${className}`}>
+          <Icon name="star" size={15} /> QR avis Google pour le client
+        </button>
+      )}
       {ouvert && (
         <div role="dialog" aria-modal="true" aria-label="QR code avis Google"
           className="fixed inset-0 z-50 flex items-center justify-center p-6 bg-black/70" onClick={() => setOuvert(false)}>

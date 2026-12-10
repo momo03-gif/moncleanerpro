@@ -1,5 +1,6 @@
 'use client';
 
+import { Fragment } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useAuth } from '@/contexts/AuthContext';
@@ -8,12 +9,13 @@ import Icon, { type IconName } from '@/components/Icon';
 import Logo from '@/components/Logo';
 import { revenirEspacePrestataire } from '@/lib/prestataireApi';
 import { useFeedback } from '@/contexts/FeedbackContext';
+import { AvisGoogleAgent } from '@/components/AvisGoogle';
 
 const navItems: { href: string; label: string; icon: IconName }[] = [
   { href: '/cleaner', label: "Aujourd'hui", icon: 'today' },
   { href: '/cleaner/proposees', label: 'Proposées', icon: 'inbox' },
-  // Formation : accessible depuis le Profil. Le QR d'avis Google est sur la
-  // carte de chaque mission terminée.
+  // Formation : accessible depuis le Profil. « Avis » (QR Google) est inséré
+  // dans la barre juste avant Profil : il ouvre le QR, sans changer de page.
   { href: '/cleaner/profil', label: 'Profil', icon: 'user' },
 ];
 
@@ -68,7 +70,7 @@ export default function CleanerNav() {
       <nav className="fixed bottom-0 left-0 right-0 z-20 flex border-t" style={{ backgroundColor: '#FAFAF8', borderColor: '#E8E4DC', paddingBottom: 'env(safe-area-inset-bottom)' }}>
         {navItems.filter(item => !(user?.agent && item.href === '/cleaner/proposees')).map(item => {
           const isActive = pathname === item.href;
-          return (
+          const lien = (
             <Link
               key={item.href}
               href={item.href}
@@ -79,6 +81,9 @@ export default function CleanerNav() {
               <span className="text-xs font-medium">{item.label}</span>
             </Link>
           );
+          return item.href === '/cleaner/profil'
+            ? <Fragment key={item.href}><AvisGoogleAgent variant="nav" />{lien}</Fragment>
+            : lien;
         })}
       </nav>
     </>
