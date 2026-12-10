@@ -129,7 +129,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'ménage Airbnb Lyon',
     eyebrow: 'Airbnb & courte durée',
     h1: 'Ménage Airbnb à Lyon',
-    title: "Ménage Airbnb à Lyon — MonCleanerPro",
+    title: "Ménage Airbnb à Lyon — linge, rotations, rapport photo",
     description: "Ménage Airbnb à Lyon entre deux voyageurs : rotation dans la fenêtre départ/arrivée, linge, réassort, rapport photo. Calendrier synchronisé. Devis sous 24h.",
     intro:
       "En location courte durée, tout se joue dans une fenêtre de quelques heures : le voyageur part à 11h, le suivant arrive à 15h, et entre les deux le logement doit être remis à neuf — sans exception, y compris le dimanche et en pleine saison. C’est cette contrainte, plus que le ménage lui-même, qui fait la différence entre un hôte tranquille et un hôte qui court. MonCleanerPro assure le ménage Airbnb à Lyon pour les propriétaires et les conciergeries : intervention calée sur votre calendrier de réservations, linge changé, logement remis en scène et rapport envoyé une fois la porte refermée.",
@@ -456,8 +456,8 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage EHPAD Lyon',
     eyebrow: 'EHPAD & résidences',
     h1: 'Nettoyage d’EHPAD et de résidences à Lyon',
-    title: "Nettoyage d’EHPAD à Lyon — MonCleanerPro",
-    description: "Nettoyage d’EHPAD et de résidences à Lyon : protocoles d’hygiène stricts, régularité, discrétion auprès d’un public sensible. Devis gratuit sous 24h.",
+    title: "Société de nettoyage EHPAD et maison de retraite — Lyon",
+    description: "Entreprise de nettoyage pour EHPAD et maisons de retraite à Lyon : protocoles d’hygiène, régularité, discrétion auprès des résidents. Devis sous 24h.",
     intro:
       "Les établissements accueillant des personnes âgées ou du public sensible demandent une rigueur particulière. MonCleanerPro intervient dans les EHPAD et résidences de Lyon avec des protocoles d’hygiène stricts, une grande régularité et la discrétion indispensable dans ces lieux de vie.",
     highlights: [
@@ -525,7 +525,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage fin de chantier Lyon',
     eyebrow: 'Fin de chantier',
     h1: 'Nettoyage de fin de chantier à Lyon',
-    title: "Nettoyage fin de chantier à Lyon — MonCleanerPro",
+    title: "Nettoyage fin de chantier Lyon — entreprise, devis 24h",
     description: "Nettoyage de fin de chantier à Lyon : poussières fines, traces, vitres et finitions avant livraison ou état des lieux. Équipe formée. Devis sous 24h.",
     intro:
       "Un chantier qui se termine laisse toujours deux choses derrière lui : des résidus visibles, et une poussière fine qui s’est infiltrée partout — dans les rainures de parquet, sur les rails de placard, au-dessus des portes. Tant qu’elle n’est pas éliminée méthodiquement, elle continue de retomber pendant des semaines. MonCleanerPro réalise le nettoyage de fin de chantier à Lyon et dans la métropole pour les particuliers, les artisans, les promoteurs et les agences : un logement ou un local livrable, présentable et sain dès la remise des clés.",
@@ -700,8 +700,8 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'prix nettoyage fin de chantier',
     eyebrow: 'Prix & devis',
     h1: 'Prix d’un nettoyage de fin de chantier à Lyon',
-    title: "Prix nettoyage fin de chantier à Lyon — MonCleanerPro",
-    description: "Ce qui fait varier le prix d’un nettoyage de fin de chantier à Lyon : surface, état après travaux, délai, vitrage. Estimation immédiate, devis sous 24h.",
+    title: "Prix nettoyage fin de chantier : ce qui fait varier le devis",
+    description: "Prix et devis d’un nettoyage de fin de chantier : surface, état après travaux, vitrage, délai. Ce qui fait varier le tarif, et estimation en ligne immédiate.",
     intro:
       "« Combien coûte un nettoyage de fin de chantier ? » est la première question qu’on nous pose — et la seule à laquelle personne ne peut répondre honnêtement sans savoir de quel chantier il s’agit. Deux appartements de même surface peuvent demander du simple au double de travail selon l’ampleur des travaux et l’état dans lequel les entreprises ont laissé les lieux. Plutôt qu’un tarif affiché qui ne correspondrait à personne, voici précisément ce qui fait varier le devis — et comment obtenir votre chiffre en quelques minutes.",
     highlights: [
@@ -777,7 +777,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'grand ménage Lyon',
     eyebrow: 'Particuliers',
     h1: 'Grand ménage à Lyon',
-    title: "Grand ménage à Lyon — MonCleanerPro",
+    title: "Grand ménage à Lyon : nettoyage en profondeur, devis 24h",
     description: "Grand ménage et nettoyage en profondeur à Lyon : remise en état complète, pièce par pièce, pour particuliers et logements loués. Devis gratuit sous 24h.",
     intro:
       "Besoin d’une remise à neuf complète de votre logement ? MonCleanerPro réalise le grand ménage à Lyon et dans la métropole : un nettoyage en profondeur, pièce par pièce, ponctuel ou avant/après un déménagement, une location ou un événement. Un intérieur qui respire le propre, sans que vous ayez à lever le petit doigt.",
@@ -855,7 +855,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage bureaux Lyon',
     eyebrow: 'Entreprises & bureaux',
     h1: 'Nettoyage de bureaux à Lyon',
-    title: "Nettoyage de bureaux à Lyon — MonCleanerPro",
+    title: "Nettoyage de bureaux à Lyon — contrat sur mesure, devis 24h",
     description: "Nettoyage de bureaux à Lyon : entretien récurrent hors horaires, sanitaires, points de contact et vitrages. Contrats sur mesure. Devis gratuit sous 24h.",
     intro:
       "Un bureau propre, c’est une image soignée pour vos clients et un cadre sain pour vos équipes. MonCleanerPro assure l’entretien des bureaux et locaux professionnels de Lyon et de la métropole : passages réguliers, tôt le matin ou en soirée pour ne pas gêner votre activité, avec la fiabilité et la discrétion qu’attend une entreprise.",
@@ -996,7 +996,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage vitres Lyon',
     eyebrow: 'Vitrerie',
     h1: 'Nettoyage de vitres à Lyon',
-    title: "Nettoyage de vitres à Lyon — MonCleanerPro",
+    title: "Nettoyage de vitres à Lyon — bureaux, vitrines, particuliers",
     description: "Nettoyage de vitres et vitrines à Lyon : bureaux, commerces, copropriétés et particuliers. Résultat sans traces, accès en sécurité. Devis sous 24h.",
     intro:
       "Des vitres nettes changent tout : une vitrine qui attire, des bureaux lumineux, un logement qui respire. MonCleanerPro réalise le nettoyage de vitres à Lyon pour les commerces, les bureaux et les particuliers — vitrines, baies vitrées et fenêtres, sans traces, en ponctuel ou en passage régulier.",
@@ -1066,8 +1066,8 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage commerce Lyon',
     eyebrow: 'Commerces & boutiques',
     h1: 'Nettoyage de commerce à Lyon',
-    title: "Nettoyage de commerce à Lyon — MonCleanerPro",
-    description: "Nettoyage de commerce à Lyon : vitrines, surfaces de vente, sanitaires et réserves. Passage avant ouverture, contrats réguliers. Devis gratuit sous 24h.",
+    title: "Nettoyage de commerce et surface de vente à Lyon",
+    description: "Nettoyage de commerces et surfaces de vente à Lyon : vitrines, sols, sanitaires et réserves. Passage avant ouverture, contrats réguliers. Devis sous 24h.",
     intro:
       "Dans un commerce, la propreté se voit avant le produit. Une vitrine marquée, un sol terne ou une cabine d’essayage négligée coûtent des ventes sans qu’aucun client ne vous le dise. MonCleanerPro entretient les boutiques, surfaces de vente et locaux commerciaux de Lyon et de la métropole, avec des passages calés avant l’ouverture ou après la fermeture pour ne jamais croiser votre clientèle.",
     highlights: [
@@ -1172,7 +1172,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage cabinet médical Lyon',
     eyebrow: 'Santé & cabinets',
     h1: 'Nettoyage de cabinet médical à Lyon',
-    title: "Nettoyage de cabinet médical à Lyon — MonCleanerPro",
+    title: "Nettoyage de cabinet médical à Lyon — hors consultations",
     description: "Nettoyage de cabinet médical à Lyon : salle d’attente, salles de soins, points de contact et sanitaires. Hors consultation. Devis gratuit sous 24h.",
     intro:
       "Un cabinet de santé accueille chaque jour des patients dont certains sont fragiles, dans des locaux où les surfaces sont touchées en permanence. L’entretien y demande plus de méthode qu’ailleurs : un ordre de nettoyage qui évite les transferts, une attention constante aux points de contact, et une discrétion absolue. MonCleanerPro entretient les cabinets médicaux, dentaires et paramédicaux de Lyon et de la métropole, hors des heures de consultation.",
@@ -1338,7 +1338,7 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
     ],
-    related: ['meilleure-entreprise-nettoyage-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-hotel-lyon', 'nettoyage-copropriete-lyon', 'nettoyage-entrepot-lyon', 'nettoyage-de-nuit-lyon', 'nettoyage-lyon-part-dieu', 'nettoyage-ecole-creche-lyon'],
+    related: ['meilleure-entreprise-nettoyage-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-hotel-lyon', 'nettoyage-copropriete-lyon', 'nettoyage-entrepot-lyon', 'nettoyage-industriel-lyon', 'nettoyage-de-nuit-lyon', 'nettoyage-lyon-part-dieu', 'nettoyage-ecole-creche-lyon'],
     updatedAt: '2026-08-31',
     faq: [
       { q: 'Sur quel secteur intervenez-vous ?', a: "Lyon et l'ensemble de la métropole, ainsi que le Beaujolais jusqu'à Villefranche-sur-Saône et Anse. Pour les chantiers importants, nous nous déplaçons sur toute la France." },
@@ -2099,7 +2099,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage entrepôt Lyon',
     eyebrow: 'Entrepôts & locaux industriels',
     h1: 'Nettoyage d’entrepôt et de local industriel à Lyon',
-    title: "Nettoyage d’entrepôt à Lyon — MonCleanerPro",
+    title: "Nettoyage d’entrepôt à Lyon — logistique, quais, racks",
     description: "Nettoyage d’entrepôts et de locaux industriels à Lyon : sols mécanisés, quais, poussière en hauteur, co-activité et plan de prévention. Devis sous 24h.",
     intro:
       "Un entrepôt ne se nettoie pas avec les méthodes du tertiaire à plus grande échelle. Les surfaces se comptent en milliers de mètres carrés, le sol supporte des engins et non des chaussures, la poussière se loge en hauteur dans les racks et les charpentes, et l’activité ne s’arrête pas pour vous laisser passer. MonCleanerPro intervient sur des entrepôts logistiques, des ateliers et des locaux industriels de Lyon et de l’est lyonnais, en entretien régulier comme en remise en état ponctuelle.",
@@ -2148,7 +2148,7 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
     ],
-    related: ['nettoyage-fin-de-chantier-industriel', 'entreprise-nettoyage-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-bureaux-lyon'],
+    related: ['nettoyage-industriel-lyon', 'nettoyage-fin-de-chantier-industriel', 'entreprise-nettoyage-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-bureaux-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
     updatedAt: '2026-09-13',
     faq: [
@@ -2158,6 +2158,91 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Quelle surface pouvez-vous traiter ?', a: "Nous dimensionnons l’équipe et le matériel sur la surface réelle et la fenêtre disponible. Le sol est traité mécaniquement à l’autolaveuse ; au-delà de quelques centaines de mètres carrés, le manuel ne tient ni le délai ni le résultat." },
       { q: 'Intervenez-vous pour une remise en état avant restitution ?', a: "Oui, avec un état des lieux préalable et une liste écrite des points repris : sols béton chargés d’huile, marquages, quais, vestiaires, évacuation des encombrants. La méthode est celle d’un chantier, pas de l’entretien courant." },
       { q: 'Couvrez-vous l’est lyonnais et la périphérie ?', a: "Oui : Saint-Priest, Vénissieux, Meyzieu, Décines, Corbas, Genas et l’ensemble du bassin logistique lyonnais, ainsi que le nord de la métropole." },
+    ],
+  },
+  // ── Nettoyage industriel : la Search Console (déc. 2026) montrait l'accueil en
+  // position 6-8 sur « nettoyage industriel lyon » sans page dédiée. Angle propre :
+  // le site de PRODUCTION (ateliers, sols gras, machines à l'arrêt, arrêts
+  // techniques), là où la page entrepôt traite le stockage et la logistique.
+  {
+    slug: 'nettoyage-industriel-lyon',
+    keyword: 'nettoyage industriel Lyon',
+    eyebrow: 'Industrie & ateliers',
+    h1: 'Nettoyage industriel à Lyon : ateliers, usines et sites de production',
+    title: 'Nettoyage industriel à Lyon — ateliers et usines',
+    description: "Nettoyage industriel à Lyon : ateliers, sols gras, abords et carters de machines à l’arrêt, arrêts techniques, locaux sociaux. Plan de prévention. Devis 24h.",
+    intro:
+      "Un site de production ne se salit pas comme un bureau, ni même comme un entrepôt. Les sols reçoivent de l’huile, du liquide de coupe, des copeaux et des résidus de process ; les machines accumulent un dépôt gras qui finit par masquer les marquages et les voyants ; et la propreté y est d’abord une question de sécurité — un sol glissant est un accident de travail en attente. MonCleanerPro intervient dans les ateliers, usines et sites industriels de Lyon et de sa périphérie, en entretien régulier comme pendant vos arrêts techniques, sur un périmètre écrit avec vous avant le premier passage.",
+    highlights: [
+      { title: 'Sols industriels dégraissés', text: "Autolaveuse et produits adaptés au béton, à la résine ou au carrelage antidérapant. Un sol gras n’est pas sale : il est dangereux." },
+      { title: 'Machines à l’arrêt, abords et carters', text: "Une fois les équipements consignés par vos équipes, nous traitons carters, capots et abords. L’intérieur et la maintenance restent à votre service technique." },
+      { title: 'Calé sur vos arrêts', text: "Arrêt de ligne, maintenance programmée, fermeture estivale : les remises en état lourdes se font quand la production s’arrête." },
+      { title: 'Sécurité du site respectée', text: "Plan de prévention, accueil sécurité, équipements imposés par le site. Nos intervenants suivent vos règles, pas l’inverse." },
+    ],
+    includes: [
+      'Sols d’atelier et de production : balayage mécanisé, dégraissage, lavage à l’autolaveuse',
+      'Abords, carters et capots des machines à l’arrêt et consignées',
+      'Allées de circulation, marquages au sol et zones de sécurité dégagés',
+      'Dépoussiérage des hauteurs accessibles : structures, gaines, luminaires',
+      'Vestiaires, douches, réfectoire et sanitaires du personnel',
+      'Bureaux, salles de réunion et accueil du site',
+      'Remise en état complète pendant les arrêts techniques',
+    ],
+    cluster: 'entreprises',
+    sections: [
+      {
+        h2: 'Un sol d’atelier se juge à son adhérence, pas à son aspect',
+        paragraphs: [
+          "Sur un site de production, la première fonction du nettoyage n’est pas esthétique. Un film d’huile ou de liquide de coupe sur un sol béton ne se voit presque pas, mais il suffit à faire glisser un opérateur qui porte une charge ou à faire déraper un chariot. Les glissades et les chutes de plain-pied restent l’une des premières causes d’accidents du travail : le sol de l’atelier est donc d’abord un sujet de sécurité.",
+          "C’est pourquoi nous ne lavons pas un sol industriel comme un sol de bureau. Un sol gras exige un dégraissant adapté au revêtement, un temps d’action, puis un lavage mécanisé avec récupération des eaux sales. Passer une serpillière sur un sol huilé étale le film au lieu de le retirer, et le sol paraît propre tout en restant glissant. Les résines et les peintures de sol ont leurs propres contraintes : certains produits trop agressifs les ternissent ou les décollent, et nous adaptons la chimie à ce qui est posé.",
+        ],
+      },
+      {
+        h2: 'Les machines : ce que nous faisons, et ce que nous ne touchons pas',
+        paragraphs: [
+          "Nous nettoyons les machines, mais pas n’importe comment. Une machine se nettoie à l’arrêt, une fois consignée par vos équipes selon la procédure du site : énergie coupée, organes immobilisés, autorisation donnée par le responsable de zone. Aucun intervenant n’approche une machine en fonctionnement, quelle que soit l’urgence.",
+          "Dans ce cadre, nous traitons les carters, capots, bâtis et abords : le dépôt gras qui s’accumule sur les surfaces extérieures, les copeaux et poussières autour du poste, les bacs de récupération accessibles. L’intérieur des machines, les organes mécaniques, les réglages et tout ce qui relève de l’entretien technique suivent les consignes du fabricant et restent à votre maintenance. Cette répartition est écrite poste par poste avant le premier passage : c’est elle qui garantit qu’on ne déplace jamais une pièce en cours de fabrication ni un réglage.",
+        ],
+      },
+      {
+        h2: 'Profiter des arrêts techniques pour la remise en état lourde',
+        paragraphs: [
+          "En production, les fenêtres de nettoyage en profondeur sont rares : maintenance programmée, arrêt de ligne, changement de série, fermeture estivale ou de fin d’année. Ce sont pourtant les seuls moments où l’on peut traiter à fond les sols sous les postes, les hauteurs et les machines arrêtées sans gêner personne.",
+          "Nous planifions ces interventions avec votre responsable de production plusieurs semaines à l’avance, en dimensionnant l’équipe sur la durée réelle de l’arrêt. Le jour du redémarrage, la ligne doit repartir à l’heure : nous terminons par une vérification avec vous, zone par zone, avant de rendre le site.",
+        ],
+      },
+      {
+        h2: 'Les locaux sociaux, que tout le monde juge',
+        paragraphs: [
+          "Sur un site industriel, les vestiaires, douches, sanitaires et le réfectoire accueillent tout le personnel à chaque prise de poste. Ce sont des surfaces réduites, mais à très forte fréquentation, et ce sont elles qui remontent en premier dans les réunions du personnel quand l’entretien décroche.",
+          "Nous les traitons avec une fréquence propre, souvent quotidienne et calée sur les changements d’équipe, indépendamment du rythme des zones de production. Les regrouper avec l’atelier dans un forfait global les fait passer en dernier, alors qu’elles comptent le plus dans le ressenti des équipes.",
+        ],
+      },
+      {
+        h2: 'Intervenir dans les règles du site',
+        paragraphs: [
+          "Une entreprise de nettoyage est une entreprise extérieure sur votre site. Dans les cas prévus par la réglementation, un plan de prévention est établi avant le démarrage : il fixe les zones, les horaires, les risques et les mesures de chacun. Nos intervenants suivent l’accueil sécurité que vous prévoyez et portent les équipements imposés : chaussures de sécurité, gilet, protections auditives ou oculaires selon les zones.",
+          "Certaines zones demandent des habilitations particulières : atmosphères explosives, process chimiques, salles propres sous protocole. Nous les examinons avec votre service HSE lors de la visite, et nous vous disons clairement ce qui entre dans notre périmètre. Comme sur toutes nos prestations, nous ne faisons ni désamiantage, ni élimination de déchets industriels : copeaux, huiles usagées et emballages souillés suivent vos filières réglementées.",
+        ],
+      },
+      {
+        h2: 'Les zones industrielles que nous couvrons',
+        paragraphs: [
+          "Nous intervenons sur l’ensemble du bassin industriel lyonnais : l’est lyonnais (Saint-Priest, Corbas, Vénissieux, Chassieu et Mi-Plaine, Meyzieu, Genas, Décines), le sud avec Saint-Fons et Feyzin, le nord vers Rillieux-la-Pape, Neuville-sur-Saône et Villefranche-sur-Saône, ainsi que les zones d’activité de l’ouest. Pour un site plus éloigné ou une remise en état ponctuelle de grande ampleur, l’équipe se déplace avec son matériel.",
+        ],
+      },
+    ],
+    related: ['nettoyage-entrepot-lyon', 'nettoyage-fin-de-chantier-industriel', 'nettoyage-chassieu', 'nettoyage-saint-priest', 'contrat-nettoyage-entreprise-lyon', 'entreprise-nettoyage-lyon'],
+    relatedPosts: ['choisir-societe-nettoyage-lyon', 'changer-entreprise-nettoyage-sans-coupure'],
+    updatedAt: '2026-12-10',
+    faq: [
+      { q: 'Nettoyez-vous les machines de production ?', a: "Oui, à l’arrêt et une fois consignées par vos équipes : carters, capots, bâtis et abords. L’intérieur des machines, les organes mécaniques et l’entretien technique suivent les consignes du fabricant et restent à votre maintenance." },
+      { q: 'Comment traitez-vous un sol d’atelier gras ?', a: "Avec un dégraissant adapté au revêtement, un temps d’action, puis un lavage mécanisé à l’autolaveuse avec récupération des eaux sales. Une serpillière étale le film d’huile au lieu de le retirer : le sol paraît propre mais reste glissant." },
+      { q: 'Pouvez-vous intervenir pendant la production ?', a: "Oui, sur les zones que vous nous ouvrez, par secteurs balisés et dans le cadre du plan de prévention. Les remises en état lourdes se font de préférence pendant vos arrêts techniques." },
+      { q: 'Prenez-vous en charge les déchets industriels ?', a: "Non. Copeaux, huiles usagées et emballages souillés suivent vos filières réglementées. Nous évacuons uniquement les déchets assimilés aux ordures ménagères." },
+      { q: 'Intervenez-vous en zone ATEX ou en salle propre ?', a: "Ces zones demandent des habilitations et des protocoles particuliers. Nous les examinons avec votre service HSE lors de la visite et vous disons clairement ce qui entre dans notre périmètre." },
+      { q: 'Faites-vous aussi les bureaux et les vestiaires du site ?', a: "Oui, avec leur propre fréquence : vestiaires, douches et réfectoire souvent tous les jours, calés sur les changements d’équipe ; bureaux avant l’arrivée de l’administration." },
+      { q: 'Quelles zones industrielles couvrez-vous ?', a: "Tout le bassin lyonnais : Saint-Priest, Corbas, Vénissieux, Chassieu, Meyzieu, Genas, Saint-Fons, Feyzin, Rillieux-la-Pape, Neuville-sur-Saône, Villefranche-sur-Saône et les zones de l’ouest." },
     ],
   },
   // ── Fin de bail : requête très transactionnelle (le locataire cherche à
@@ -2303,7 +2388,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage Villefranche-sur-Saône',
     eyebrow: 'Villefranche-sur-Saône',
     h1: 'Entreprise de nettoyage à Villefranche-sur-Saône',
-    title: "Nettoyage à Villefranche-sur-Saône — MonCleanerPro",
+    title: "Entreprise de nettoyage à Villefranche-sur-Saône",
     description: "Entreprise de nettoyage à Villefranche-sur-Saône : commerces, bureaux, copropriétés, fin de chantier et grand ménage. Secteur couvert en propre. Devis sous 24h.",
     intro:
       "MonCleanerPro étend son savoir-faire au-delà de Lyon jusqu’à Villefranche-sur-Saône et au Beaujolais. Bureaux, commerces, copropriétés, hôtels, locations courte durée ou logements de particuliers : nous assurons un nettoyage régulier ou ponctuel, avec des équipes formées, un contrôle qualité systématique et un suivi digital de chaque intervention. Un seul interlocuteur, la même exigence que sur la métropole lyonnaise.",
@@ -2461,7 +2546,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage Caluire-et-Cuire',
     eyebrow: 'Caluire-et-Cuire',
     h1: 'Nettoyage de copropriétés et de bureaux à Caluire-et-Cuire',
-    title: 'Nettoyage à Caluire-et-Cuire — MonCleanerPro',
+    title: "Nettoyage à Caluire-et-Cuire : copropriétés et bureaux",
     description: "Nettoyage à Caluire-et-Cuire : parties communes de copropriété, bureaux, résidences et grand ménage. Passages réguliers, équipe formée. Devis sous 24h.",
     intro:
       "Caluire-et-Cuire est d’abord une commune de copropriétés. Résidences des coteaux, immeubles du plateau, petits collectifs de centre-ville : l’essentiel de nos interventions y porte sur des parties communes, ces espaces que personne ne remarque quand ils sont propres et que tout le monde commente dès qu’ils ne le sont plus. MonCleanerPro y assure l’entretien régulier des halls, cages d’escalier et locaux communs, en plus des bureaux et des logements de particuliers.",
@@ -2716,7 +2801,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage Écully',
     eyebrow: 'Écully',
     h1: 'Nettoyage de maisons et de sièges d’entreprise à Écully',
-    title: 'Nettoyage à Écully — MonCleanerPro',
+    title: "Nettoyage à Écully : maisons et sièges d’entreprise",
     description: "Nettoyage à Écully : maisons et propriétés, sièges d’entreprise, espaces d’accueil et copropriétés de standing. Discrétion, finitions. Devis sous 24h.",
     intro:
       "À Écully, l’exigence ne porte pas sur la difficulté technique mais sur le niveau de finition et sur la discrétion. On y intervient dans des maisons habitées, des propriétés meublées avec soin, des espaces d’accueil de sièges d’entreprise où le premier visiteur de la journée est parfois un client important. Ce sont des lieux où le travail doit être invisible et le résultat évident — l’inverse exact d’un chantier.",
@@ -2767,7 +2852,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage Tassin-la-Demi-Lune',
     eyebrow: 'Tassin-la-Demi-Lune',
     h1: 'Nettoyage de commerces et de cabinets à Tassin-la-Demi-Lune',
-    title: 'Nettoyage à Tassin-la-Demi-Lune — MonCleanerPro',
+    title: "Nettoyage à Tassin-la-Demi-Lune : commerces et cabinets",
     description: "Nettoyage à Tassin-la-Demi-Lune : commerces et vitrines, cabinets libéraux, bureaux et copropriétés. Passage avant ouverture. Devis sous 24h.",
     intro:
       "Tassin-la-Demi-Lune vit beaucoup de ses commerces et de ses professions libérales : boutiques, cabinets dentaires, kinés, avocats, agences, le long des axes du centre. Ce sont des locaux de petite surface mais à forte fréquentation, où le nettoyage doit passer avant l’arrivée du premier client ou patient, et où la moindre trace se voit parce que tout est à portée de regard. MonCleanerPro y assure ces passages courts et réguliers.",
@@ -3178,8 +3263,8 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage Sainte-Foy-lès-Lyon',
     eyebrow: 'Sainte-Foy-lès-Lyon',
     h1: 'Entreprise de nettoyage à Sainte-Foy-lès-Lyon',
-    title: "Nettoyage à Sainte-Foy-lès-Lyon — MonCleanerPro",
-    description: "Nettoyage à Sainte-Foy-lès-Lyon : ménage régulier de maisons, copropriétés résidentielles et grand ménage. Intervenant attitré. Devis sous 24h.",
+    title: "Nettoyage à Sainte-Foy-lès-Lyon : copropriétés, maisons",
+    description: "Nettoyage à Sainte-Foy-lès-Lyon : copropriétés, maisons, terrasses et vitres. Intervenant attitré, passages réguliers ou grand ménage. Devis sous 24h.",
     intro:
       "Sur les hauteurs à l’ouest de Lyon, Sainte-Foy-lès-Lyon est avant tout une commune résidentielle : maisons avec jardin, résidences soignées, copropriétés où les parties communes sont un sujet d’attention. Les attentes y portent moins sur le volume que sur le soin du détail et la discrétion des intervenants. MonCleanerPro y propose un entretien régulier à domicile et des prestations ponctuelles, avec le niveau de finition que ce type de bien demande.",
     highlights: [
@@ -3362,7 +3447,7 @@ export const SEO_PAGES: SeoPage[] = [
     highlights: [
       { title: 'Deux standards, un seul contrat', text: "Bureaux traités comme des bureaux, zone atelier traitée selon ses propres règles. Pas un compromis entre les deux." },
       { title: 'La jonction en priorité', text: "Couloir, escalier, sas : c’est là que la poussière d’atelier passe vers les bureaux. Ils ont leur fréquence propre." },
-      { title: 'Votre production d’abord', text: "Machines, postes et déchets industriels restent à vos équipes. Le périmètre est écrit avant le premier passage." },
+      { title: 'Votre production d’abord', text: "Sols d’atelier, abords et carters des machines à l’arrêt : nous traitons ce que vous nous confiez, écrit avant le premier passage." },
       { title: 'Créneaux entre deux équipes', text: "Si vous tournez en 2x8, nous intervenons dans les creux, sans croiser la production." },
     ],
     includes: [
@@ -3385,7 +3470,7 @@ export const SEO_PAGES: SeoPage[] = [
         h2: 'Ce qui reste à votre équipe de production',
         paragraphs: [
           "Un atelier a ses propres règles de propreté, et elles sont souvent liées à la sécurité ou à la qualité de votre production. Une machine se nettoie selon les consignes de son fabricant, un poste de travail selon votre organisation, et les déchets industriels — copeaux, chutes, emballages souillés, huiles — suivent des filières qui engagent votre responsabilité.",
-          "Nous ne prenons pas ces sujets à votre place. Le périmètre est écrit avant le premier passage : en zone atelier, nous traitons ce que vous nous confiez, en général les sols des circulations, les vestiaires et le réfectoire. Les équipements, les postes et les déchets de production restent à vos équipes. Cette frontière nette évite le pire des scénarios : un intervenant qui déplace une pièce en cours de fabrication ou qui jette quelque chose qui n’était pas un déchet.",
+          "Le périmètre est donc écrit avant le premier passage : en zone atelier, nous traitons ce que vous nous confiez — sols des circulations et des postes, vestiaires, réfectoire, et les carters et abords des machines une fois à l’arrêt et consignées par vos équipes. L’intérieur des machines, leur entretien technique et les déchets de production restent de votre ressort. Cette frontière nette évite le pire des scénarios : un intervenant qui déplace une pièce en cours de fabrication ou qui jette quelque chose qui n’était pas un déchet.",
           "Les intervenants qui entrent en zone atelier portent les équipements que votre site impose — chaussures de sécurité, gilet, protections auditives si nécessaire — et suivent l’accueil sécurité que vous prévoyez pour les entreprises extérieures.",
         ],
       },
@@ -3397,11 +3482,11 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
     ],
-    related: ['nettoyage-entrepot-lyon', 'nettoyage-bron', 'nettoyage-saint-priest', 'nettoyage-meyzieu', 'nettoyage-bureaux-lyon'],
+    related: ['nettoyage-industriel-lyon', 'nettoyage-entrepot-lyon', 'nettoyage-bron', 'nettoyage-saint-priest', 'nettoyage-meyzieu', 'nettoyage-bureaux-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
     updatedAt: '2026-10-14',
     faq: [
-      { q: 'Nettoyez-vous les machines et postes de production ?', a: "Non. Ils se nettoient selon les consignes du fabricant et votre organisation, par vos équipes. En zone atelier, nous traitons ce que vous nous confiez par écrit, en général les sols des circulations." },
+      { q: 'Nettoyez-vous les machines et postes de production ?', a: "Oui, à l’arrêt et une fois consignés par vos équipes : carters, capots, abords et sols des postes. L’intérieur des machines et leur entretien technique suivent les consignes du fabricant et restent à votre maintenance." },
       { q: 'Prenez-vous en charge les déchets industriels ?', a: "Non. Copeaux, huiles, emballages souillés et chutes suivent vos filières dédiées. Nous sortons uniquement les déchets assimilés aux ordures ménagères." },
       { q: 'Vos intervenants ont-ils les équipements de sécurité ?', a: "Oui. Ils portent les équipements que votre site impose en zone atelier et suivent l’accueil sécurité prévu pour les entreprises extérieures." },
       { q: 'Pouvez-vous intervenir si nous tournons en 2x8 ?', a: "Oui. Les passages sont calés zone par zone sur vos creux : bureaux avant l’arrivée de l’administration, vestiaires et réfectoire après un changement d’équipe." },
@@ -5050,7 +5135,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'aide ménagère à domicile Lyon',
     eyebrow: 'Aide à domicile',
     h1: 'Aide ménagère à domicile à Lyon',
-    title: "Aide ménagère à domicile à Lyon — MonCleanerPro",
+    title: "Aide ménagère à domicile à Lyon — 50 % crédit d’impôt",
     description: "Aide ménagère à domicile à Lyon : entretien régulier, intervenant attitré, 50 % du montant pris en charge par le crédit d’impôt. Estimation gratuite sous 24h.",
     intro:
       "Une aide ménagère, ce n’est pas seulement quelqu’un qui nettoie : c’est quelqu’un qui passe régulièrement chez vous, qui connaît votre logement et sur qui vous devez pouvoir compter. La régularité et la confiance comptent ici davantage que la performance ponctuelle. MonCleanerPro intervient à Lyon et dans la métropole auprès de particuliers, de personnes âgées et de familles, avec un intervenant attitré, un cadre professionnel — et la moitié du montant prise en charge au titre des services à la personne.",
