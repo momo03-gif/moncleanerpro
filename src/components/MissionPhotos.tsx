@@ -95,12 +95,18 @@ export default function MissionPhotos({ missionId, mode, userId, defaultOpen, ex
                   Photo « après » obligatoire pour terminer · conservées {PHOTO_RETENTION_DAYS} jours.
                 </p>
               )}
+              {mode === 'viewer' && total > 0 && (
+                <p className="text-[11px]" style={{ color: '#A8A09A' }}>
+                  Touchez une photo pour l’agrandir. Photos conservées {PHOTO_RETENTION_DAYS} jours : téléchargez celles que vous souhaitez garder.
+                </p>
+              )}
             </>
           )}
         </div>
       )}
 
-      {lightbox && <Lightbox photo={lightbox} onClose={() => setLightbox(null)} />}
+      {/* Navigation dans TOUTES les photos (après puis avant), pas une seule à la fois. */}
+      {lightbox && <Lightbox photos={[...after, ...before]} start={lightbox} onClose={() => setLightbox(null)} />}
     </div>
   );
 }
@@ -306,31 +312,62 @@ function PhotoSection({ title, kind, photos, mode, missionId, userId, onUploaded
   );
 }
 
-// ── Lightbox : zoom + téléchargement ────────────────────────────────────────────
-function Lightbox({ photo, onClose }: { photo: MissionPhoto; onClose: () => void }) {
+// ── Lightbox : zoom, téléchargement, photo précédente / suivante ─────────────────
+function Lightbox({ photos, start, onClose }: { photos: MissionPhoto[]; start: MissionPhoto; onClose: () => void }) {
+  const [index, setIndex] = useState(() => Math.max(0, photos.findIndex(p => p.id === start.id)));
   const [zoom, setZoom] = useState(false);
+  const touchX = useRef<number | null>(null);
+  const photo = photos[index] ?? start;
+  const n = photos.length;
+  const aller = useCallback((delta: number) => {
+    if (n < 2) return;
+    setZoom(false);
+    setIndex(i => (i + delta + n) % n);
+  }, [n]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'ArrowRight') aller(1);
+      else if (e.key === 'ArrowLeft') aller(-1);
+      else if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [aller, onClose]);
+
+  const fleche = 'absolute top-1/2 -translate-y-1/2 w-11 h-11 rounded-full flex items-center justify-center text-xl font-semibold';
   return (
     <div className="fixed inset-0 z-[60] flex flex-col" style={{ backgroundColor: 'rgba(20,18,16,0.92)' }}
       onClick={onClose}>
       <div className="flex items-center justify-between px-4 py-3" onClick={e => e.stopPropagation()}>
-        <span className="text-xs font-medium px-2.5 py-1 rounded-full"
-          style={{ backgroundColor: photo.kind === 'before' ? '#B85A5030' : '#5A8A6A30', color: '#FFFFFF' }}>
-          {photo.kind === 'before' ? 'Avant' : 'Après'}
-        </span>
+        <div className="flex items-center gap-2">
+          <span className="text-xs font-medium px-2.5 py-1 rounded-full"
+            style={{ backgroundColor: photo.kind === 'before' ? '#B85A5030' : '#5A8A6A30', color: '#FFFFFF' }}>
+            {photo.kind === 'before' ? 'Avant' : 'Après'}
+          </span>
+          {n > 1 && <span className="text-xs" style={{ color: '#FFFFFFB0' }}>{index + 1} / {n}</span>}
+        </div>
         <div className="flex items-center gap-2">
           <a href={photo.url} download target="_blank" rel="noopener noreferrer"
             className="text-xs font-semibold px-3 py-1.5 rounded-lg"
             style={{ backgroundColor: '#C9A84C', color: '#1A1A1A' }}>
-            ⤓ Télécharger
+            Télécharger
           </a>
           <button onClick={onClose} className="text-xs font-semibold px-3 py-1.5 rounded-lg"
-            style={{ backgroundColor: '#FFFFFF20', color: '#FFFFFF' }}>✕ Fermer</button>
+            style={{ backgroundColor: '#FFFFFF20', color: '#FFFFFF' }}>Fermer</button>
         </div>
       </div>
-      <div className="flex-1 overflow-auto flex items-center justify-center p-4"
-        onClick={e => e.stopPropagation()}>
+      <div className="relative flex-1 overflow-auto flex items-center justify-center p-4"
+        onClick={e => e.stopPropagation()}
+        onTouchStart={e => { touchX.current = e.touches[0]?.clientX ?? null; }}
+        onTouchEnd={e => {
+          if (zoom || touchX.current == null) return;
+          const dx = (e.changedTouches[0]?.clientX ?? touchX.current) - touchX.current;
+          touchX.current = null;
+          if (Math.abs(dx) > 50) aller(dx < 0 ? 1 : -1);
+        }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={photo.url} alt={photo.kind}
+        <img key={photo.id} src={photo.url} alt={photo.kind === 'before' ? 'Photo avant' : 'Photo après'}
           onClick={() => setZoom(z => !z)}
           className="rounded-lg transition-transform origin-center"
           style={{
@@ -339,6 +376,14 @@ function Lightbox({ photo, onClose }: { photo: MissionPhoto; onClose: () => void
             width: zoom ? '200%' : 'auto',
             cursor: zoom ? 'zoom-out' : 'zoom-in',
           }} />
+        {n > 1 && !zoom && (
+          <>
+            <button onClick={() => aller(-1)} aria-label="Photo précédente" className={`${fleche} left-2`}
+              style={{ backgroundColor: '#FFFFFF26', color: '#FFFFFF' }}>‹</button>
+            <button onClick={() => aller(1)} aria-label="Photo suivante" className={`${fleche} right-2`}
+              style={{ backgroundColor: '#FFFFFF26', color: '#FFFFFF' }}>›</button>
+          </>
+        )}
       </div>
     </div>
   );

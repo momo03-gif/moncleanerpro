@@ -21,31 +21,38 @@ import { prixClientTotal } from '@/lib/course';
 import { formatHour, money } from '@/lib/format';
 import { missionReadiness, READINESS_STYLE } from '@/lib/readiness';
 import MissionPhotos from '@/components/MissionPhotos';
+import { getMissionPhotosDB, PHOTO_RETENTION_DAYS } from '@/lib/missionPhotos';
+import { pointsAVoir, resumeRapport } from '@/lib/rapportClient';
 import ChecklistPanel from '@/components/ChecklistPanel';
 import Loading from '@/components/Loading';
 import { Badge, Card, SectionTitle } from '@/components/ui';
 
 // Construit un compte-rendu TEXTE que la conciergerie peut transférer à son
 // propriétaire (les photos restent consultables dans l'app).
-function buildRecapText(mission: Mission, report: MissionReport | null): string {
+function buildRecapText(mission: Mission, report: MissionReport | null, photoUrls: string[] = []): string {
   const lines: string[] = [];
   lines.push(`Compte-rendu de ménage — ${mission.property || 'Logement'}`);
   lines.push(fmtDate(mission.date) + (mission.time ? ` · ${formatHour(mission.time)}` : ''));
-  lines.push('Statut : Terminé ✓');
+  lines.push('Statut : terminé, logement prêt');
   if (mission.cleanerName) lines.push(`Intervenant : ${mission.cleanerName}`);
   lines.push('');
   const pts: string[] = [];
-  if (report?.issues) pts.push(`⚠ Dégât / problème : ${report.issues}`);
+  if (report?.issues) pts.push(`Dégât / problème : ${report.issues}${report.issuesUnit ? ` (${report.issuesUnit})` : ''}`);
   if (report?.consumables?.length || report?.consumablesNote) {
     const items = [report?.consumables?.join(', '), report?.consumablesNote].filter(Boolean).join(' — ');
     pts.push(`À réapprovisionner : ${items}`);
   }
-  if (report?.lostFound) pts.push(`Objet oublié : ${report.lostFound}`);
+  if (report?.lostFound) pts.push(`Objet oublié : ${report.lostFound}${report.lostFoundUnit ? ` (${report.lostFoundUnit})` : ''}`);
   if (report?.note) pts.push(`Remarque : ${report.note}`);
   if (pts.length === 0) pts.push('Aucun point particulier signalé — logement propre et conforme.');
   lines.push(...pts);
   lines.push('');
-  lines.push('Photos du ménage disponibles dans l’espace MonCleanerPro.');
+  if (photoUrls.length > 0) {
+    lines.push(`Photos après ménage (${photoUrls.length}, disponibles ${PHOTO_RETENTION_DAYS} jours) :`);
+    lines.push(...photoUrls);
+  } else {
+    lines.push('Photos du ménage disponibles dans l’espace MonCleanerPro.');
+  }
   return lines.join('\n');
 }
 
@@ -67,7 +74,8 @@ export default function PartnerMissionDetailClient() {
 
   async function shareRecap() {
     if (!mission) return;
-    const text = buildRecapText(mission, report);
+    const photos = await getMissionPhotosDB(mission.id).catch(() => []);
+    const text = buildRecapText(mission, report, photos.filter(p => p.kind === 'after').map(p => p.url));
     try {
       if (typeof navigator !== 'undefined' && navigator.share) {
         await navigator.share({ title: `Compte-rendu — ${mission.property || 'Logement'}`, text });
@@ -192,19 +200,7 @@ export default function PartnerMissionDetailClient() {
         </div>
       )}
 
-      {/* Notation du ménage — le retour qualité, donné par le client lui-même. */}
-      {isDone && user && (
-        <div className="mb-5">
-          <RatingCard mission={mission} partnerId={user.id} onRated={load} />
-        </div>
-      )}
 
-      {/* Checklist : la preuve, point par point, que votre standard a été suivi. */}
-      {mission.airbnbId && serviceParts(mission.service).cleaning && (
-        <div className="mb-5">
-          <ChecklistPanel airbnbId={mission.airbnbId} missionId={mission.id} mode="viewer" defaultOpen={isDone} />
-        </div>
-      )}
 
       {/* Compte-rendu de fin de ménage */}
       <SectionTitle aside={isDone ? (
@@ -220,13 +216,30 @@ export default function PartnerMissionDetailClient() {
           <p className="text-xs text-muted">Le compte-rendu sera disponible une fois le ménage terminé.</p>
         </Card>
       ) : !hasReport ? (
-        <Card className="p-6 text-center mb-5">
-          <p className="text-xs text-muted">Aucun compte-rendu particulier pour ce ménage.</p>
-        </Card>
+        // Pas de constat = bonne nouvelle : on le dit clairement, plutôt qu'un
+        // « aucun compte-rendu » qui laisse croire que rien n'a été vérifié.
+        <div className="rounded-2xl border p-4 mb-5 flex items-start gap-3 bg-success-soft border-success-line">
+          <span className="w-8 h-8 rounded-full flex items-center justify-center shrink-0 text-white bg-success">
+            <Icon name="check" size={16} />
+          </span>
+          <div>
+            <p className="text-sm font-semibold text-success">Rien à signaler</p>
+            <p className="text-xs text-success">Aucun dégât, aucun objet oublié, consommables en place.</p>
+          </div>
+        </div>
       ) : (
         <div className="space-y-3 mb-5">
+          {/* En une ligne : ce qui demande une action de votre part. */}
+          {pointsAVoir(report) > 0 && (
+            <p className="text-sm font-semibold text-ink">
+              {pointsAVoir(report)} point{pointsAVoir(report) > 1 ? 's' : ''} à voir : {resumeRapport(report).toLowerCase()}
+            </p>
+          )}
           {report!.issues && (
-            <ReportBlock title="Dégâts / problèmes signalés" tone="alert">{report!.issues}</ReportBlock>
+            <ReportBlock title="Dégâts / problèmes signalés" tone="alert">
+              {report!.issues}
+              {report!.issuesUnit && <span className="block mt-1 text-xs text-muted">Où : {report!.issuesUnit}</span>}
+            </ReportBlock>
           )}
           {(report!.consumables?.length || report!.consumablesNote) && (
             <ReportBlock title="Consommables à remplacer">
@@ -240,14 +253,36 @@ export default function PartnerMissionDetailClient() {
               {report!.consumablesNote}
             </ReportBlock>
           )}
-          {report!.lostFound && <ReportBlock title="Objets oubliés">{report!.lostFound}</ReportBlock>}
+          {report!.lostFound && (
+            <ReportBlock title="Objets oubliés">
+              {report!.lostFound}
+              {report!.lostFoundUnit && <span className="block mt-1 text-xs text-muted">Où : {report!.lostFoundUnit}</span>}
+            </ReportBlock>
+          )}
           {report!.note && <ReportBlock title="Note du cleaner">{report!.note}</ReportBlock>}
         </div>
       )}
 
       {/* Photos avant / après (lecture seule) */}
       <SectionTitle>Photos</SectionTitle>
-      <MissionPhotos missionId={mission.id} mode="viewer" defaultOpen />
+      <div className="mb-5">
+        <MissionPhotos missionId={mission.id} mode="viewer" defaultOpen />
+      </div>
+
+      {/* Checklist : la preuve, point par point, que votre standard a été suivi. */}
+      {mission.airbnbId && serviceParts(mission.service).cleaning && (
+        <div className="mb-5">
+          <ChecklistPanel airbnbId={mission.airbnbId} missionId={mission.id} mode="viewer" defaultOpen={isDone} />
+        </div>
+      )}
+
+      {/* Notation du ménage — le retour qualité, donné par le client lui-même. */}
+      {isDone && user && (
+        <div className="mb-5">
+          <RatingCard mission={mission} partnerId={user.id} onRated={load} />
+        </div>
+      )}
+
     </div>
   );
 }

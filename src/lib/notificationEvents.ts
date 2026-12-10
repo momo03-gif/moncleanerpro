@@ -23,7 +23,7 @@ type Recipient = { userId: string; role: 'admin' | 'cleaner' | 'partner' | 'hote
 const HOTEL_TYPE_LABEL: Record<string, string> = {
   menage: 'Ménage courant', grand_menage: 'Grand ménage', checkin: 'Check-in', checkout: 'Check-out',
 };
-type NotifInput = Recipient & { title: string; message: string; type: string; missionId?: string | null };
+type NotifInput = Recipient & { title: string; message: string; type: string; missionId?: string | null; /** Lien du push (défaut : accueil du rôle). */ url?: string };
 
 function fmtDate(d: string): string {
   if (!d) return '';
@@ -36,7 +36,8 @@ function urlForRole(role: string): string {
   switch (role) {
     case 'admin': return '/admin/missions';
     case 'cleaner': return '/cleaner';
-    case 'airbnb': return '/airbnb/missions';
+    case 'airbnb':
+    case 'partner': return '/airbnb/missions';
     case 'hotel': return '/hotel/historique';
     case 'prestataire': return '/prestataire';
     default: return '/';
@@ -109,7 +110,7 @@ async function dispatch(rows: NotifInput[]) {
   }
   // Push (best-effort) : envoyé directement d'ici, sur tous les appareils abonnés.
   await Promise.all(rows.map(r =>
-    sendPushToUser(r.userId, { title: r.title, body: r.message, url: urlForRole(r.role), tag: `${r.type}-${r.missionId ?? ''}` })
+    sendPushToUser(r.userId, { title: r.title, body: r.message, url: r.url ?? urlForRole(r.role), tag: `${r.type}-${r.missionId ?? ''}` })
       .catch(e => console.error('push:', e))));
 }
 
@@ -483,11 +484,13 @@ export async function notifyMissionCompleted(missionId: string) {
       const livraison = ctx.service === 'delivery';
       const partnerMsg = livraison
         ? `Livraison effectuée à ${ctx.place}.`
-        : `Ménage terminé à ${ctx.place}. Compte-rendu disponible : photos et rapport.`;
+        : `Ménage terminé à ${ctx.place}. Touchez pour voir les photos et le compte-rendu.`;
       rows.push({
         userId: partnerRecipient, role: 'partner',
-        title: livraison ? 'Livraison effectuée' : 'Ménage terminé — compte-rendu prêt',
+        title: livraison ? 'Livraison effectuée' : 'Ménage terminé',
         message: partnerMsg, type: 'mission_completed', missionId,
+        // Le push ouvre le ménage lui-même, pas la liste.
+        url: livraison || ctx.createdByRole === 'hotel' ? undefined : `/airbnb/mission/${missionId}`,
       });
     }
     await dispatch(rows);

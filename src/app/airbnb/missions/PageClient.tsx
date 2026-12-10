@@ -16,7 +16,6 @@ import { missionReadiness, READINESS_STYLE } from '@/lib/readiness';
 import { serviceParts, serviceLabel } from '@/lib/service';
 import CalendarTab from './CalendarTab';
 import Icon from '@/components/Icon';
-import MissionReport from '@/components/MissionReport';
 import Loading from '@/components/Loading';
 import { Badge, Button, Card, EmptyState, FIELD, FIELD_SM, Label, PageTitle, Segmented } from '@/components/ui';
 
@@ -54,6 +53,7 @@ function PartnerMissionCard({ mission, apartments, userId, onRefresh }: {
   onRefresh: () => void;
 }) {
   const { confirm, toast } = useFeedback();
+  const router = useRouter();
   const st = missionStatusCfg(mission.status, mission.noShow);
   const locked = isMissionLocked(mission.status);
   // Une livraison n'est pas un ménage : elle ne prépare pas le logement pour
@@ -155,17 +155,21 @@ function PartnerMissionCard({ mission, apartments, userId, onRefresh }: {
         {error && <p role="alert" className="text-xs mt-3 px-3 py-2 rounded-lg bg-danger-soft text-danger">{error}</p>}
 
         {/* Mission verrouillée : consultation uniquement */}
-        {locked ? (
+        {mission.status === 'completed' ? (
+          /* Ménage terminé : tout le compte-rendu (photos, incidents, rapport,
+             checklist, notation) est sur la page du ménage — un seul geste. */
+          <button onClick={() => router.push(`/airbnb/mission/${mission.id}`)}
+            className="mt-3 w-full py-3 rounded-xl text-sm font-semibold bg-ink text-white inline-flex items-center justify-center gap-2 active:scale-95 transition-transform">
+            <Icon name="camera" size={15} /> Voir les photos et le compte-rendu
+          </button>
+        ) : locked ? (
           <>
             <p className="mt-3 px-3 py-2 rounded-lg text-xs flex items-center gap-2 bg-surface-2 text-muted">
               {/* Le cadenas était un emoji 🔒, contraire à la règle « pas d'emoji »
                   du jeu d'icônes, et rendu différemment selon la plateforme. */}
               <span className="shrink-0" aria-hidden="true"><Icon name="lock" size={13} /></span>
-              Mission {mission.status === 'completed' ? 'terminée' : 'annulée'} — elle ne peut plus être modifiée ni supprimée.
+              Mission annulée — elle ne peut plus être modifiée ni supprimée.
             </p>
-            {mission.status === 'completed' && (
-              <div className="mt-3"><MissionReport missionId={mission.id} mode="viewer" /></div>
-            )}
           </>
         ) : editOpen ? (
           /* Formulaire de modification (créateur) */

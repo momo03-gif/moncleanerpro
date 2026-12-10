@@ -31,7 +31,11 @@ const TYPE_ICON: Record<string, IconName> = {
 // destinataire. Aligné sur urlForRole() côté serveur (push).
 // Note : les demandes de devis ne s'affichent plus dans cette cloche (voir
 // BELL_HIDDEN_TYPES) ; la règle reste ici pour le push, qui ouvre la même page.
-function hrefForNotif(type: string, role: string): string {
+function hrefForNotif(type: string, role: string, missionId?: string): string {
+  // Ménage terminé : on ouvre le ménage lui-même (photos, compte-rendu), pas la liste.
+  if (type === 'mission_completed' && missionId && (role === 'airbnb' || role === 'partner')) {
+    return `/airbnb/mission/${missionId}`;
+  }
   if (type === 'devis_request') return '/admin/devis';
   if (type === 'appointment_booked') return '/admin/rendez-vous';
   if (type === 'prestataire_request') return '/admin/prestataires';
@@ -138,7 +142,7 @@ export default function NotificationBell({ light = false, align = 'right' }: { l
   function openNotif(n: AppNotification) {
     markRead(n);
     setOpen(false);
-    router.push(hrefForNotif(n.type, n.role || user?.role || ''));
+    router.push(hrefForNotif(n.type, n.role || user?.role || '', n.missionId));
   }
 
   async function markAll() {
