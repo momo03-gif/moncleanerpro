@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState, useSyncExternalStore } from 'react';
+import { useEffect, useState } from 'react';
 import QRCode from 'qrcode';
 import Icon from '@/components/Icon';
 
@@ -12,21 +12,6 @@ export const GOOGLE_REVIEW_URL = 'https://g.page/r/CSxSeubqgq0zEBM/review';
 // Règles Google à respecter (sinon les avis sont supprimés, voire la fiche) :
 // on invite TOUS les clients de la même façon (pas de filtre « seulement les
 // contents »), et jamais de contrepartie (remise, cadeau) contre un avis.
-
-const MASQUE_KEY = 'mcp-avis-google-masque';
-const MASQUE_JOURS = 60;
-const MASQUE_EVT = 'mcp-avis-google-masque';
-
-// true = encart à afficher (jamais masqué, ou masqué il y a plus de MASQUE_JOURS).
-function lireVisible() {
-  const t = Number(localStorage.getItem(MASQUE_KEY) || 0);
-  return !t || Date.now() - t > MASQUE_JOURS * 86400000;
-}
-function abonner(cb: () => void) {
-  window.addEventListener(MASQUE_EVT, cb);
-  window.addEventListener('storage', cb);
-  return () => { window.removeEventListener(MASQUE_EVT, cb); window.removeEventListener('storage', cb); };
-}
 
 function useQr(url: string) {
   const [svg, setSvg] = useState('');
@@ -46,44 +31,6 @@ function QrBox({ svg, size }: { svg: string; size: number }) {
       aria-label="QR code vers la page d'avis Google" role="img">
       {svg && <div className="w-full h-full [&>svg]:w-full [&>svg]:h-full" dangerouslySetInnerHTML={{ __html: svg }} />}
     </div>
-  );
-}
-
-/**
- * Encart côté client (conciergerie, hôtel). Masquable : un client fidèle ne
- * doit pas le voir à chaque visite. Il revient après {@link MASQUE_JOURS} jours.
- */
-export function AvisGoogleClient({ className = '' }: { className?: string }) {
-  const svg = useQr(GOOGLE_REVIEW_URL);
-  // Lu via useSyncExternalStore : rien au rendu serveur (pas de localStorage),
-  // puis la vraie valeur côté navigateur, sans setState dans un effet.
-  const visible = useSyncExternalStore(abonner, lireVisible, () => false);
-
-  if (!visible) return null;
-
-  const masquer = () => {
-    localStorage.setItem(MASQUE_KEY, String(Date.now()));
-    window.dispatchEvent(new Event(MASQUE_EVT));
-  };
-
-  return (
-    <section className={`rounded-2xl border border-gold-line bg-gold-soft p-5 flex items-center gap-5 ${className}`}>
-      <div className="hidden sm:block"><QrBox svg={svg} size={112} /></div>
-      <div className="min-w-0 flex-1">
-        <h2 className="font-semibold text-ink">Votre avis nous aide</h2>
-        <p className="text-sm text-muted mt-1 leading-relaxed">
-          Vous êtes satisfait de nos interventions ? Quelques mots sur Google aident d’autres propriétaires et
-          établissements à nous trouver. Scannez le QR code avec votre téléphone, ou cliquez ci-dessous.
-        </p>
-        <div className="mt-3 flex flex-wrap items-center gap-2">
-          <a href={GOOGLE_REVIEW_URL} target="_blank" rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 bg-gold text-ink font-semibold text-sm px-4 min-h-[44px] rounded-xl">
-            <Icon name="star" size={15} /> Laisser un avis Google
-          </a>
-          <button onClick={masquer} className="text-xs text-muted px-3 min-h-[44px]">Plus tard</button>
-        </div>
-      </div>
-    </section>
   );
 }
 
