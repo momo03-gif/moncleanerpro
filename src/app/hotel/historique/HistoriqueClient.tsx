@@ -12,6 +12,7 @@ import type { HotelAnnounce } from '@/lib/types';
 import DateRangeFilter from '@/components/DateRangeFilter';
 import { presetRange, overlapsRange, type DateRange } from '@/lib/dateRange';
 import { writeHotelPrefill } from '@/lib/hotelPrefill';
+import { AvisGoogleClient } from '@/components/AvisGoogle';
 
 // Statuts côté hôtel : suivi clair du cycle de vie de la demande.
 const STATUS: Record<string, { label: string; color: string; bg: string }> = {
@@ -204,6 +205,7 @@ export default function HistoriqueClient({ announces }: { announces: HotelAnnoun
           {pastFiltered.map(a => <RequestCard key={a.id} a={a} {...cardProps} />)}
         </div>
       )}
+      <AvisGoogleClient className="mt-8" />
     </div>
   );
 }

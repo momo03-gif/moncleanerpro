@@ -9,6 +9,7 @@ import type { Apartment, Reservation } from '@/lib/types';
 import Icon from '@/components/Icon';
 import Loading from '@/components/Loading';
 import { getChecklistCountsForApartmentsDB } from '@/lib/checklists';
+import { AvisGoogleClient } from '@/components/AvisGoogle';
 import { Badge, Button, Card, EmptyState, FIELD, IconButton, Label, PageTitle } from '@/components/ui';
 
 // Pastille d'état de configuration. Doré = fait, gris pointillé = à faire.
@@ -348,6 +349,7 @@ export default function AirbnbApartmentsPage() {
           })}
         </div>
       )}
+      <AvisGoogleClient className="mt-8" />
     </div>
   );
 }
