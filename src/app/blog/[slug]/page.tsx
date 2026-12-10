@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: { canonical: url },
     openGraph: {
       type: 'article', locale: 'fr_FR', url, siteName: 'MonCleanerPro',
-      title: p.metaTitle, description: p.description, publishedTime: p.date,
+      title: p.metaTitle, description: p.description, publishedTime: p.date, modifiedTime: p.updatedAt ?? p.date,
       images: [{ url: '/og-image.png', width: 1200, height: 630, alt: p.title }],
     },
     twitter: { card: 'summary_large_image', title: p.metaTitle, description: p.description, images: ['/og-image.png'] },
@@ -71,7 +71,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   const jsonLd = [
     {
       '@context': 'https://schema.org', '@type': 'BlogPosting',
-      headline: p.title, description: p.description, datePublished: p.date, dateModified: p.date,
+      headline: p.title, description: p.description, datePublished: p.date, dateModified: p.updatedAt ?? p.date,
       inLanguage: 'fr-FR', mainEntityOfPage: url, image: 'https://moncleanerpro.fr/og-image.png',
       author: { '@type': 'Organization', name: 'MonCleanerPro' },
       publisher: { '@type': 'Organization', name: 'MonCleanerPro', logo: { '@type': 'ImageObject', url: 'https://moncleanerpro.fr/icon-512.png' } },
@@ -108,7 +108,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           <Link href="/blog" className="hover:underline">Blog</Link>
         </nav>
         <h1 className="mt-4 text-3xl md:text-4xl font-bold leading-tight" style={{ letterSpacing: '-0.02em' }}>{p.title}</h1>
-        <p className="mt-3 text-sm" style={{ color: MUTED }}>{fmtDate(p.date)} · {p.readingMinutes} min de lecture</p>
+        <p className="mt-3 text-sm" style={{ color: MUTED }}>{fmtDate(p.date)}{p.updatedAt && p.updatedAt !== p.date ? ` · mis à jour le ${fmtDate(p.updatedAt)}` : ''} · {p.readingMinutes} min de lecture</p>
 
         <div className="article-body mt-8">
           {p.body.map((b, i) => {

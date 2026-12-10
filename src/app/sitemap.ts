@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base = 'https://moncleanerpro.fr';
   const seoUpdated = new Date(SEO_CONTENT_UPDATED);
   const lastPost = BLOG_POSTS.reduce(
-    (acc, p) => (new Date(p.date) > acc ? new Date(p.date) : acc),
+    (acc, p) => (new Date(p.updatedAt ?? p.date) > acc ? new Date(p.updatedAt ?? p.date) : acc),
     new Date(0),
   );
 
@@ -29,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/blog`, lastModified: lastPost, changeFrequency: 'weekly', priority: 0.7 },
     ...BLOG_POSTS.map(p => ({
       url: `${base}/blog/${p.slug}`,
-      lastModified: new Date(p.date),
+      lastModified: new Date(p.updatedAt ?? p.date),
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     })),
