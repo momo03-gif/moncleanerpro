@@ -387,7 +387,7 @@ function MissionCard({ mission, userId, onUpdate, highlight, terrain }: { missio
           const quiArrive = voyageurs ? `${voyageurs} voyageur${voyageurs > 1 ? 's' : ''}` : 'Prochains voyageurs';
           return date === mission.date ? (
             <div className="px-3 py-2.5 rounded-xl text-sm font-bold" style={{ backgroundColor: '#FEE2E2', color: '#B91C1C' }}>
-              {quiArrive} arrive{voyageurs && voyageurs > 1 ? 'nt' : ''} le jour même{heure ? ` à ${formatHour(heure)}` : ''} — terminer à temps
+              {quiArrive} arrive{!voyageurs || voyageurs > 1 ? 'nt' : ''} le jour même{heure ? ` à ${formatHour(heure)}` : ''} — terminer à temps
             </div>
           ) : (
             <p className="text-xs flex items-center gap-1.5" style={{ color: '#7A7068' }}>
