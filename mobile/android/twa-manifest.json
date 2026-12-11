@@ -20,20 +20,7 @@
   "appVersion": "1.0.0",
   "appVersionCode": 1,
   "appVersionName": "1.0.0",
-  "shortcuts": [
-    {
-      "name": "Mes missions",
-      "shortName": "Missions",
-      "url": "/cleaner",
-      "chosenIconUrl": "https://app.moncleanerpro.fr/icon-192.png"
-    },
-    {
-      "name": "Administration",
-      "shortName": "Admin",
-      "url": "/admin",
-      "chosenIconUrl": "https://app.moncleanerpro.fr/icon-192.png"
-    }
-  ],
+  "shortcuts": [],
   "signingKey": {
     "path": "./moncleanerpro-upload.keystore",
     "alias": "moncleanerpro"

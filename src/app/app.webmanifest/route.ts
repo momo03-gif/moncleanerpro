@@ -8,7 +8,7 @@ export function GET() {
   const manifest = {
     name: 'MonCleanerPro',
     short_name: 'MonCleaner',
-    description: 'Plateforme professionnelle de nettoyage hôtelier',
+    description: 'Missions de ménage, photos et comptes-rendus pour les équipes et les clients de MonCleanerPro',
     start_url: '/',
     display: 'standalone',
     background_color: '#FAFAF8',
@@ -23,10 +23,9 @@ export function GET() {
       // qu'Android recolore. L'icône pleine donnerait un carré uni.
       { src: '/icon-512-monochrome.png', sizes: '512x512', type: 'image/png', purpose: 'monochrome' },
     ],
-    shortcuts: [
-      { name: 'Missions', url: '/cleaner', icons: [{ src: '/icon-192.png', sizes: '192x192' }] },
-      { name: 'Admin', url: '/admin', icons: [{ src: '/icon-192.png', sizes: '192x192' }] },
-    ],
+    // Pas de raccourcis : l'app sert plusieurs rôles (intervenant, client,
+    // admin) et un raccourci ne vaut que pour un seul ; « / » redirige déjà
+    // chacun vers son espace.
   };
   return new Response(JSON.stringify(manifest), {
     headers: { 'Content-Type': 'application/manifest+json', 'Cache-Control': 'public, max-age=3600' },

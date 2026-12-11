@@ -43,12 +43,12 @@ suivre technique est dans `mobile/README.md`.
 > • Le planning du jour, trié par proximité
 > • Les consignes d’accès de chaque logement, photos et vidéo à l’appui
 > • Les étapes de l’intervention à cocher, même sans réseau
-> • Les photos avant/après et le rapport de fin de mission
+> • Les photos de fin de ménage et le rapport de fin de mission
 > • Une notification dès qu’une mission est attribuée ou modifiée
 >
 > **Pour les clients professionnels**
 > • Déposer une demande d’intervention en quelques secondes
-> • Suivre l’avancement et consulter les rapports
+> • Être prévenu dès que le ménage est terminé, avec photos et compte-rendu
 > • Retrouver devis et factures
 > • Synchroniser un calendrier de réservations (Airbnb, Booking, PMS)
 >
