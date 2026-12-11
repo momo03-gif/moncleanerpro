@@ -101,7 +101,7 @@ grep -n "targetSdkVersion\|compileSdkVersion\|minSdkVersion" app/build.gradle
 # attendu : targetSdkVersion 36, compileSdkVersion 36, minSdkVersion 23
 ```
 
-**Compatibilité appareils** : `minSdkVersion 23` couvre Android 6 et plus,
+**Compatibilité appareils** : `minSdkVersion 24` (minimum imposé par Bubblewrap 1.28) couvre Android 7 et plus,
 soit la quasi-totalité des téléphones en service ; la cible API 36 couvre les
 derniers modèles (Android 16). L'app n'embarque aucun code natif : l'exigence
 Google des pages mémoire de 16 Ko (Android 15+) ne la concerne pas.

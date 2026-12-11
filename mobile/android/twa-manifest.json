@@ -35,7 +35,7 @@
   "isChromeOSOnly": false,
   "isMetaQuest": false,
   "fullScopeUrl": "https://app.moncleanerpro.fr/",
-  "minSdkVersion": 23,
+  "minSdkVersion": 24,
   "splashScreenFadeOutDuration": 300,
   "generatorApp": "bubblewrap-cli",
   "additionalTrustedOrigins": [],
