@@ -127,8 +127,8 @@ connexion.
 > entreprise de nettoyage professionnel basée à Lyon (France). Un compte de
 > démonstration est fourni ci-dessous.
 >
-> Identifiant : demo-cleaner@moncleanerpro.fr
-> Mot de passe : (à compléter)
+> Espace intervenant : demo-intervenant@moncleanerpro.fr / (mot de passe à compléter)
+> Espace client (conciergerie) : demo-client@moncleanerpro.fr / (mot de passe à compléter)
 >
 > Ce compte donne accès à l’espace « intervenant » avec des missions fictives :
 > planning, consignes d’accès, étapes à cocher, photos et rapport de fin.
@@ -140,7 +140,7 @@ connexion.
 > « Supprimer mon compte ». Elle est immédiate et confirmée par mot de passe.
 > Merci de ne pas l’utiliser sur le compte de démonstration.
 
-**Compte de démonstration à créer avant l’envoi** : un compte `cleaner` actif,
+**Comptes de démonstration CRÉÉS le 11/12/2026** (logement « Appartement démo — Croix-Rousse », 1 mission terminée le 10/12 avec rapport + 3 à venir, tout à 0 €). Mot de passe inconnu à la création : le fixer depuis l’admin. Photos : à prendre depuis le compte intervenant (purge auto à 14 jours, à refaire avant chaque envoi en validation). Ancienne consigne : : un compte `cleaner` actif,
 avec 3 ou 4 missions fictives réparties sur la semaine, dont une terminée avec
 photos et rapport. À ne pas supprimer entre deux mises à jour : Apple le
 réutilise à chaque validation.
