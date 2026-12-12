@@ -40,6 +40,10 @@ export interface SeoPage {
   // des pages dont la zone correspond aux logements photographiés.
   photos?: { src: string; alt: string }[];
   updatedAt?: string;          // ISO — dernière révision réelle du contenu
+  // Affiche les VRAIS avis Google choisis (lib/proof.ts → AVIS_CHOISIS) sous les
+  // points forts. Affichage seulement : jamais de balisage Review/aggregateRating
+  // (avis auto-promotionnels interdits par Google, cf. proof.ts).
+  showReviews?: boolean;
 
   // Portée géographique. Par défaut une page dessert Lyon (ou la commune déclarée
   // dans CITY_GEO) : c'est le bon signal pour l'activité locale récurrente. Les
@@ -64,7 +68,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage hôtel Lyon',
     eyebrow: 'Hôtellerie',
     h1: 'Nettoyage d’hôtel à Lyon',
-    title: "Nettoyage d’hôtel à Lyon — MonCleanerPro",
+    title: "Nettoyage d’hôtel à Lyon : chambres, linge, communs",
     description: "Société de nettoyage hôtelier à Lyon : chambres, parties communes, remise en état entre séjours. Cadence hôtelière tenue. Devis gratuit sous 24h.",
     intro:
       "MonCleanerPro accompagne les hôtels, résidences hôtelières et hôtels de tourisme de Lyon et de la métropole dans l’entretien quotidien de leurs espaces. Nous tenons la cadence propre à l’hôtellerie — rotations rapides des chambres, exigence de finitions et régularité irréprochable — pour que vos clients trouvent toujours un établissement impeccable.",
@@ -111,10 +115,24 @@ export const SEO_PAGES: SeoPage[] = [
           "Nous calons donc la reprise des parties communes avant le début du petit-déjeuner et non « dans la matinée » : sols d'accueil, vitrage d'entrée, ascenseurs, sanitaires du rez-de-chaussée, abords extérieurs. Ce sont des espaces que l'on traite tôt ou que l'on traite mal.",
         ],
       },
+      {
+        h2: "Résidences hôtelières et appart-hôtels : un autre rythme",
+        paragraphs: [
+          "Une résidence hôtelière ou un appart-hôtel ne fonctionne pas comme un hôtel classique. Les séjours sont plus longs, les clients cuisinent, et le ménage alterne entre des recouches légères pendant le séjour et une remise en état complète au départ — kitchenette dégraissée, vaisselle contrôlée, réfrigérateur vidé, électroménager repris.",
+          "C’est précisément là que les plannings dérapent : une remise en état de départ dans un studio équipé n’a rien à voir avec une chambre d’hôtel, et un prestataire qui les compte de la même façon se retrouve en retard dès que trois départs tombent le même jour. Nous distinguons ces deux types d’intervention dès le devis, et nous dimensionnons l’équipe en conséquence.",
+        ],
+      },
+      {
+        h2: "Ce que vous voyez sans monter dans les étages",
+        paragraphs: [
+          "Une gouvernante ou un directeur n’a pas le temps de contrôler chaque chambre. Notre application lui donne une vue directe sur le travail fait : chaque intervention est suivie étape par étape, des photos sont prises à la fin, et l’intervenant signale ce qu’il a constaté — consommable manquant, objet oublié par un client, équipement endommagé.",
+          "Vous pouvez aussi passer vos demandes directement dans votre espace : une chambre à reprendre en urgence, une intervention supplémentaire, une annulation. L’historique reste consultable, ce qui simplifie autant le suivi qualité au quotidien que la discussion le jour où quelque chose ne va pas.",
+        ],
+      },
     ],
-    related: ['entreprise-nettoyage-lyon', 'nettoyage-fin-de-chantier-hotellerie', 'menage-conciergerie-lyon', 'nettoyage-vitres-lyon'],
-    relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-09-24',
+    related: ['entreprise-nettoyage-lyon', 'nettoyage-fin-de-chantier-hotellerie', 'menage-conciergerie-lyon', 'nettoyage-vitres-lyon', 'nettoyage-de-nuit-lyon', 'avis-moncleanerpro'],
+    relatedPosts: ['choisir-societe-nettoyage-lyon', 'changer-entreprise-nettoyage-sans-coupure'],
+    updatedAt: '2026-12-12',
     faq: [
       { q: 'Intervenez-vous tous les jours, week-ends compris ?', a: "Oui, nous adaptons la fréquence à votre taux d’occupation, y compris les week-ends et périodes de forte affluence." },
       { q: 'Pouvez-vous gérer le linge de l’hôtel ?', a: "Oui, le changement et la gestion du linge font partie de nos prestations hôtelières." },
@@ -124,6 +142,8 @@ export const SEO_PAGES: SeoPage[] = [
       { q: "Traitez-vous la salle de petit-déjeuner ?", a: "Oui, en deux temps : un entretien continu pendant le service, sur les tables libérées et les abords du buffet, puis une reprise complète une fois le dernier client parti. C'est le seul espace où tous vos clients se retrouvent dans la même heure." },
       { q: "Vous occupez-vous du buffet lui-même ?", a: "Non. Le réapprovisionnement, la manipulation des denrées et la plonge relèvent de votre équipe et de votre plan de maîtrise sanitaire. Nous traitons les surfaces, les sols, le mobilier et les points de contact." },
       { q: "À quel moment reprenez-vous les parties communes ?", a: "Avant le début du petit-déjeuner, pas « dans la matinée ». Un hall encaisse toute la nuit, et l'état dans lequel un client le découvre en descendant pèse autant que sa chambre." },
+      { q: "Travaillez-vous avec des résidences hôtelières et des appart-hôtels ?", a: "Oui. Nous distinguons les recouches pendant le séjour et la remise en état complète au départ, kitchenette comprise, et nous dimensionnons l’équipe en fonction des départs réels de la journée." },
+      { q: "Comment suivez-vous la qualité sans être sur place ?", a: "Chaque intervention est suivie dans notre application : étapes, photos de fin, signalements de l’intervenant (consommables, objets oubliés, dégâts). Vous passez aussi vos demandes et consultez l’historique depuis votre espace." },
     ],
   },
   // ── PAGE PILIER du cluster « Airbnb / courte durée » ──────────────────────
@@ -3265,11 +3285,13 @@ export const SEO_PAGES: SeoPage[] = [
 
   {
     slug: 'nettoyage-villeurbanne',
+    updatedAt: '2026-12-12',
+    relatedPosts: ['changer-entreprise-nettoyage-sans-coupure', 'choisir-societe-nettoyage-lyon'],
     cluster: 'communes',
     keyword: 'nettoyage Villeurbanne',
     eyebrow: 'Villeurbanne',
     h1: 'Entreprise de nettoyage à Villeurbanne',
-    title: "Nettoyage à Villeurbanne — MonCleanerPro",
+    title: "Nettoyage à Villeurbanne : bureaux, copro, logements",
     description: "Nettoyage à Villeurbanne : parties communes, remises en état locatives, bureaux et commerces. Rotation étudiante tenue en été. Devis sous 24h.",
     intro:
       "Deuxième ville de la métropole, Villeurbanne concentre à peu près tous les besoins d’entretien à la fois : sièges d’entreprise et bureaux vers Charpennes, commerces du centre et des Gratte-Ciel, copropriétés anciennes en pleine réhabilitation, et un parc locatif très mouvementé autour de la Doua et des campus. MonCleanerPro y intervient pour les professionnels comme pour les particuliers, avec l’avantage d’être immédiatement voisin de nos zones lyonnaises — donc capable de planifier vite.",
@@ -3301,14 +3323,37 @@ export const SEO_PAGES: SeoPage[] = [
           "C’est aussi ce qui explique l’écart entre deux devis sur un même appartement. Un prestataire qui n’a pas prévu ces contraintes les découvre sur place, et arbitre en réduisant le temps passé sur ce qui se voit le moins — c’est-à-dire précisément ce qu’un état des lieux d’entrée regarde.",
         ],
       },
+      {
+        h2: "Bureaux de Charpennes au Carré de Soie : l’entretien hors horaires",
+        paragraphs: [
+          "Le tertiaire villeurbannais s’est déplacé. Aux bureaux historiques autour de Charpennes et des Gratte-Ciel se sont ajoutés les immeubles récents du Carré de Soie, de la Soie et des abords du campus de la Doua : plateaux ouverts, salles de réunion vitrées, espaces de pause partagés. Ce sont des locaux où tout se voit — une table de réunion marquée, une vitre de cloison couverte de traces de doigts, une cuisine commune laissée en l’état le vendredi soir.",
+          "Nous y intervenons tôt le matin ou en fin de journée, quand les équipes sont parties, avec un périmètre écrit : ce qui est fait à chaque passage, ce qui l’est à fréquence définie (vitrages de cloison, points hauts, intérieur du réfrigérateur commun). Ce découpage évite les malentendus qui usent une relation avec un prestataire, et il permet d’ajuster le contrat sans tout renégocier.",
+        ],
+      },
+      {
+        h2: "Gratte-Ciel et centre : des commerces qui ouvrent sur la rue",
+        paragraphs: [
+          "Autour de l’avenue Henri-Barbusse et des rues commerçantes du centre, la vitrine est le premier argument d’une boutique. Elle se salit vite — pollution, pluie, mains d’enfants — et une devanture terne fait perdre des entrées sans que le commerçant s’en rende compte. Le sol d’entrée suit le même chemin, surtout en hiver.",
+          "Pour ces commerces, l’entretien se fait avant l’ouverture : sols, vitrines intérieures, cabines, comptoir et sanitaires du personnel. Nous adaptons la fréquence au flux réel — un commerce de bouche ne vit pas au même rythme qu’une boutique de prêt-à-porter — et nous traitons les vitres de devanture accessibles depuis le sol selon un calendrier fixé avec vous.",
+        ],
+      },
+      {
+        h2: "Locations courte durée : la proximité de la Part-Dieu",
+        paragraphs: [
+          "Villeurbanne accueille de plus en plus de logements loués en courte durée, notamment côté Charpennes et Cusset, à quelques stations de métro de la Part-Dieu. Les voyageurs d’affaires et les visiteurs y trouvent des prix plus doux qu’en Presqu’île, et les hôtes un taux d’occupation soutenu toute l’année.",
+          "Ce rythme demande un ménage entre deux voyageurs tenu sans faute : linge changé, consommables remis, logement contrôlé avant l’arrivée suivante. Nous l’assurons pour des hôtes particuliers comme pour des conciergeries, avec un suivi dans l’application. Notre page dédiée au ménage Airbnb à Villeurbanne détaille cette prestation.",
+        ],
+      },
     ],
     faq: [
       { q: 'Intervenez-vous rapidement à Villeurbanne ?', a: "Oui. La commune est limitrophe de nos zones lyonnaises : nous y planifions facilement des interventions régulières comme ponctuelles, souvent à quelques jours." },
       { q: 'Gérez-vous les remises en état entre deux locataires ?', a: "Oui, c’est une demande fréquente à Villeurbanne compte tenu de la rotation locative. Nous calons l’intervention juste avant l’état des lieux d’entrée." },
       { q: 'Travaillez-vous avec les syndics du secteur ?', a: "Oui, nous entretenons les parties communes pour des syndics professionnels comme pour des copropriétés en gestion bénévole, avec un suivi transparent." },
       { q: 'Intervenez-vous après des travaux ?', a: "Oui, la remise en état après rénovation est l’un de nos savoir-faire à Villeurbanne, où le parc ancien est très rénové. Nous avons une page dédiée au nettoyage de fin de chantier sur la commune." },
+      { q: 'Entretenez-vous des bureaux au Carré de Soie ?', a: "Oui, comme dans le reste de Villeurbanne. Nous intervenons avant l’arrivée des équipes ou après leur départ, avec un périmètre écrit qui distingue ce qui est fait à chaque passage et ce qui l’est à fréquence définie." },
+      { q: 'Faites-vous le ménage de locations Airbnb à Villeurbanne ?', a: "Oui, pour des hôtes particuliers comme pour des conciergeries : linge, consommables, contrôle avant l’arrivée, et suivi de chaque passage dans notre application." },
     ],
-    related: ['nettoyage-fin-de-chantier-villeurbanne', 'nettoyage-copropriete-lyon', 'menage-airbnb-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-lyon-part-dieu'],
+    related: ['menage-airbnb-villeurbanne', 'nettoyage-fin-de-chantier-villeurbanne', 'nettoyage-copropriete-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-commerce-lyon', 'nettoyage-lyon-part-dieu'],
   },
   {
     slug: 'nettoyage-oullins-pierre-benite',
@@ -6389,6 +6434,179 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Entretenez-vous les salles paroissiales ?', a: "Oui, et c’est un entretien plus classique : salles d’activité, cuisine associative, sanitaires. Ce sont des locaux très utilisés, qui relèvent d’une fréquence régulière, à la différence de l’édifice lui-même." },
       { q: 'Montez-vous en hauteur ?', a: "Uniquement là où le travail peut être réalisé en sécurité avec nos moyens. Les interventions nécessitant un échafaudage ou un travail sur cordes sortent de notre périmètre déclaré." },
     ],
+  },
+  // ── Avis clients ─────────────────────────────────────────────────────────────
+  // Créée le 12/12/2026 : « société de nettoyage lyon avis » est la requête qui
+  // convertit le mieux le site (14 clics sur 22 impressions en 28 jours, servie
+  // jusqu'ici par l'accueil en position 18). Affiche les VRAIS avis Google
+  // (showReviews) — jamais de balisage d'avis, cf. lib/proof.ts.
+  {
+    slug: 'avis-moncleanerpro',
+    showReviews: true,
+    updatedAt: '2026-12-12',
+    keyword: 'avis société de nettoyage Lyon',
+    eyebrow: 'Avis clients',
+    h1: 'Avis clients sur notre société de nettoyage à Lyon',
+    title: "Avis MonCleanerPro : société de nettoyage à Lyon",
+    description: "Avis clients MonCleanerPro, société de nettoyage à Lyon : vrais avis Google, comment ils sont recueillis, comment les lire, et notre reprise sous 48h.",
+    intro:
+      "Avant de confier les clés d’un logement, d’un bureau ou d’un hôtel, la plupart de nos clients lisent les avis. C’est le bon réflexe. Cette page rassemble des extraits de vrais avis publiés sur notre fiche Google, explique comment ils sont recueillis, et donne quelques repères pour lire les avis d’une société de nettoyage — la nôtre comme une autre — sans se laisser impressionner par une note seule.",
+    highlights: [
+      { title: 'Des avis vérifiables', text: "Tous les extraits viennent de notre fiche Google, où vous pouvez les lire en entier, avec leur date et leur auteur." },
+      { title: 'Aucune contrepartie', text: "Nous proposons à chaque client de laisser un avis après une intervention, sans remise ni cadeau, et sans choisir à qui le demander." },
+      { title: 'Un engagement de reprise', text: "Un point ne vous convient pas ? Signalez-le sous 48h : nous repassons sur la zone concernée, sans frais." },
+    ],
+    includes: [
+      'Des avis de conciergeries et d’hôtes Airbnb',
+      'Des avis de particuliers (ménage complet, état des lieux de sortie)',
+      'Des avis d’entreprises (bureaux, salle de réception)',
+      'Le lien vers l’intégralité des avis sur Google',
+      'Nos chiffres d’activité depuis 2018',
+      'Notre engagement quand une prestation ne convient pas',
+    ],
+    sections: [
+      {
+        h2: "D’où viennent ces avis",
+        paragraphs: [
+          "Les avis affichés ici sont tous publiés sur notre fiche Google Business. Nous ne les rédigeons pas, nous ne les achetons pas, et nous n’en publions pas d’« internes » qui ne seraient vérifiables nulle part. Les extraits sont reproduits mot pour mot ; seules quelques fautes de frappe évidentes ont été corrigées, et les noms sont abrégés au prénom et à l’initiale.",
+          "La demande d’avis fait partie de la fin d’intervention : nos intervenants peuvent présenter un QR code qui ouvre directement la page d’avis, et nous envoyons le lien aux clients qui le souhaitent. Nous le proposons à tout le monde, sans trier les clients dont nous pensons qu’ils seront satisfaits, et sans aucune contrepartie. C’est la seule façon d’obtenir des avis qui reflètent vraiment le service — et c’est aussi ce que demandent les règles de Google.",
+        ],
+      },
+      {
+        h2: 'Ce que nos clients mettent en avant',
+        paragraphs: [
+          "En relisant l’ensemble des avis, trois sujets reviennent bien plus souvent que la propreté elle-même — parce que la propreté, chez un prestataire sérieux, devrait aller de soi.",
+        ],
+        list: [
+          "La ponctualité et la fiabilité : un ménage fait à l’heure, avant l’arrivée des voyageurs ou l’ouverture des bureaux, semaine après semaine. C’est ce que citent le plus les conciergeries et les hôtes Airbnb.",
+          "La visibilité sur le travail fait : nos clients suivent chaque intervention dans l’application (étapes, photos de fin, signalements), ce qui leur évite de passer vérifier eux-mêmes.",
+          "Les situations difficiles : appartement très encrassé avant un état des lieux de sortie, salle de réception après un événement. Ce sont les avis les plus détaillés, parce que l’enjeu était concret — une caution, une salle à rendre.",
+        ],
+      },
+      {
+        h2: "Comment lire les avis d’une société de nettoyage",
+        paragraphs: [
+          "Une note sur cinq dit peu de chose à elle seule. Quelques repères permettent de se faire un avis plus juste, et ils valent pour n’importe quel prestataire.",
+        ],
+        list: [
+          "Regardez les dates : une entreprise de nettoyage dépend de ses équipes, qui changent. Les avis des douze derniers mois comptent davantage que ceux d’il y a trois ans.",
+          "Cherchez votre situation : un avis d’hôte Airbnb vous renseigne mal sur l’entretien d’un bureau, et inversement. Lisez d’abord les avis qui ressemblent à votre besoin.",
+          "Préférez les avis détaillés : « très bien » ne prouve rien ; un avis qui raconte ce qui a été fait, dans quel état était le lieu et ce qui a changé ensuite est bien plus parlant.",
+          "Lisez aussi les avis moyens : ils montrent comment l’entreprise réagit quand quelque chose ne va pas, ce qui finit toujours par arriver dans ce métier.",
+          "Méfiez-vous des séries : une rafale d’avis très courts publiés le même mois est rarement spontanée.",
+        ],
+      },
+      {
+        h2: 'Quand une prestation ne convient pas',
+        paragraphs: [
+          "Personne ne réussit cent pour cent de ses interventions, et nous ne le prétendons pas. Ce qui compte, c’est ce qui se passe ensuite. Si un point de l’intervention ne vous convient pas, signalez-le dans les 48 heures : nous repassons sur la zone concernée, sans frais supplémentaires et sans discussion.",
+          "Pour nos clients réguliers, le signalement se fait directement dans l’application, photo à l’appui, et il est traité par la même personne qui suit votre dossier. Un problème réglé vite et sans négocier vaut mieux, pour vous comme pour nous, qu’un avis négatif qui arrive trois semaines plus tard.",
+        ],
+      },
+      {
+        h2: 'Nos chiffres, pour compléter les avis',
+        paragraphs: [
+          "MonCleanerPro intervient à Lyon et dans la métropole depuis 2018. Plus de 2 000 ménages ont été réalisés et suivis dans notre application, et plus de 60 logements sont entretenus de façon régulière. Nous travaillons pour des conciergeries, des hôtes Airbnb, des hôtels, des entreprises, des copropriétés et des particuliers.",
+          "Ces chiffres sont arrondis à la baisse, pour rester vrais dans la durée. Ils ne remplacent pas un échange : le plus simple pour juger reste de nous décrire votre besoin et de comparer notre devis, détaillé et sous 24h, avec ce que vous attendez.",
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Les avis affichés sur cette page sont-ils réels ?', a: "Oui. Ce sont des extraits d’avis publiés sur notre fiche Google, reproduits mot pour mot. Le lien en bas de la sélection ouvre la fiche, où vous pouvez les lire en entier avec leur date." },
+      { q: 'Offrez-vous quelque chose en échange d’un avis ?', a: "Non, jamais. Nous proposons à chaque client de laisser un avis, sans remise ni cadeau, et sans sélectionner ceux à qui nous le demandons." },
+      { q: 'Pourquoi ne pas afficher tous les avis sur votre site ?', a: "Parce qu’ils sont déjà lisibles en entier sur Google, avec leurs dates et leurs auteurs : c’est là qu’ils sont vérifiables. Ici, nous montrons une sélection représentative de nos différents clients." },
+      { q: 'Que faire si je ne suis pas satisfait d’une intervention ?', a: "Signalez-le dans les 48 heures, par téléphone, par e-mail ou dans l’application : nous repassons sur la zone concernée sans frais supplémentaires." },
+      { q: 'Avez-vous des avis d’entreprises, pas seulement d’Airbnb ?', a: "Oui : bureaux, salle de réception, et des particuliers pour des ménages complets ou des états des lieux. Les locations courte durée représentent une part importante de notre activité, ce qui se voit naturellement dans les avis." },
+      { q: 'Comment laisser un avis après une intervention ?', a: "Votre intervenant peut vous présenter un QR code à la fin de son passage, ou nous pouvons vous envoyer le lien direct vers notre fiche Google. Il suffit d’un compte Google." },
+    ],
+    related: ['meilleure-entreprise-nettoyage-lyon', 'entreprise-nettoyage-lyon', 'menage-airbnb-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-appartement-lyon'],
+    relatedPosts: ['choisir-societe-nettoyage-lyon', 'changer-entreprise-nettoyage-sans-coupure'],
+  },
+  // ── Nettoyage d'appartement / de maison (page d'aiguillage particuliers) ────
+  // Créée le 12/12/2026 : « nettoyage maison lyon » (175 impr./28 j, pos. 50) et
+  // « nettoyage appartement lyon » (122, pos. 37) n'avaient aucune page dédiée.
+  // Angle propre : orienter selon la SITUATION et le TYPE DE LOGEMENT vers la
+  // bonne prestation — sans reprendre le contenu de grand-menage / fin-de-bail.
+  // Règles : aucun prix, aucune durée de ménage, pas de crédit d'impôt ici.
+  {
+    slug: 'nettoyage-appartement-lyon',
+    cluster: 'particuliers',
+    updatedAt: '2026-12-12',
+    keyword: 'nettoyage appartement Lyon',
+    eyebrow: 'Appartement & maison',
+    h1: 'Nettoyage d’appartement et de maison à Lyon',
+    title: "Nettoyage appartement et maison à Lyon | MonCleanerPro",
+    description: "Nettoyage d’appartement ou de maison à Lyon : emménagement, déménagement, logement vide ou meublé, entretien régulier. Une prestation adaptée, devis sous 24h.",
+    intro:
+      "« Nettoyer un appartement » recouvre des demandes très différentes : un logement vide à rendre avant un état des lieux, un appartement à préparer avant d’emménager, une maison à remettre d’aplomb après des mois difficiles, ou simplement un ménage régulier pour ne plus y penser. MonCleanerPro intervient dans tous ces cas à Lyon et dans la métropole. Cette page vous aide à identifier la bonne prestation — c’est ce qui évite de payer trop, ou de ne pas obtenir le résultat attendu.",
+    highlights: [
+      { title: 'La prestation selon la situation', text: "Emménagement, déménagement, logement encrassé ou entretien courant : chaque cas a sa méthode et son périmètre." },
+      { title: 'Appartement ou maison', text: "Étages sans ascenseur, parquets anciens, maison sur plusieurs niveaux : nous préparons l’intervention en fonction du logement réel." },
+      { title: 'Un devis écrit et détaillé', text: "Vous savez avant l’intervention ce qui sera fait, pièce par pièce. Réponse sous 24h, sans engagement." },
+    ],
+    includes: [
+      'Nettoyage complet de logement vide (emménagement, déménagement)',
+      'Remise en état d’un appartement très encrassé',
+      'Cuisine dégraissée : plaques, hotte, façades, intérieur des placards',
+      'Salles d’eau détartrées : douche, robinetterie, joints, sanitaires',
+      'Vitres intérieures, encadrements, plinthes et portes',
+      'Ménage régulier à domicile, à la fréquence choisie',
+    ],
+    sections: [
+      {
+        h2: 'Quelle prestation pour quelle situation ?',
+        paragraphs: [
+          "La première question n’est pas la surface, c’est la raison du nettoyage. Elle détermine ce qui doit être traité, avec quel niveau d’exigence, et souvent à quelle date. Voici les cas que nous rencontrons le plus souvent à Lyon.",
+        ],
+        list: [
+          "Vous quittez un logement loué : l’enjeu est l’état des lieux de sortie et la restitution du dépôt de garantie. C’est un nettoyage complet de logement vide, calé juste avant le rendez-vous — voir notre page dédiée au nettoyage de fin de bail.",
+          "Vous emménagez : le logement est vide, tout est accessible, c’est le meilleur moment pour un nettoyage en profondeur des placards, de la cuisine et des salles d’eau avant de poser vos affaires.",
+          "Le logement est très encrassé : après un locataire indélicat, une longue période d’inoccupation ou une situation personnelle difficile. Nous parlons alors de remise en état, avec un temps de pose des produits et un ordre de travail précis — voir notre page grand ménage.",
+          "Vous sortez de travaux : poussière fine, traces de peinture et de colle relèvent d’une autre méthode — voir le nettoyage après travaux.",
+          "Vous voulez un entretien régulier : un passage hebdomadaire ou bimensuel, avec un intervenant attitré — voir le ménage à domicile.",
+          "Vous louez en courte durée : le ménage entre deux voyageurs a ses propres règles (linge, consommables, horaires serrés) — voir le ménage Airbnb à Lyon.",
+        ],
+      },
+      {
+        h2: 'Appartement lyonnais : ce qui change selon l’immeuble',
+        paragraphs: [
+          "Une bonne partie des appartements lyonnais se trouve dans des immeubles anciens — Presqu’île, Croix-Rousse, Guillotière, Vieux Lyon — souvent sans ascenseur, avec des parquets d’origine, des moulures et de grandes fenêtres à petits carreaux. Ces logements ne se nettoient pas comme un appartement neuf : le parquet ne supporte pas d’être détrempé, les menuiseries anciennes demandent des produits doux, et le portage du matériel au quatrième ou au cinquième étage fait partie de la préparation.",
+          "Dans les résidences récentes, les contraintes sont différentes : grandes baies vitrées, sols stratifiés ou en grès, cuisines ouvertes où la graisse se dépose bien au-delà de la plaque. Nous demandons donc toujours le type d’immeuble, l’étage et les revêtements au moment du devis — ce sont ces informations, plus que le nombre de mètres carrés, qui font la différence entre une intervention bien préparée et une intervention improvisée.",
+        ],
+      },
+      {
+        h2: 'Maison : les points que l’on oublie',
+        paragraphs: [
+          "Une maison n’est pas un grand appartement. Les escaliers et les paliers, souvent négligés, accumulent la poussière sur chaque marche et chaque barreau. Les pièces peu utilisées — chambre d’amis, bureau, mezzanine — se couvrent d’un voile qui ne se voit qu’en lumière rasante. Les entrées, surtout en périphérie lyonnaise avec un jardin, concentrent terre et gravillons.",
+          "Pour une maison, nous établissons le devis niveau par niveau, et nous précisons ce qui est inclus ou non : vitres intérieures et extérieures accessibles depuis le sol, intérieur des placards, électroménager. Ce qui est hors périmètre — façades, toitures, travaux en hauteur, extérieurs — est dit clairement avant l’intervention, pas découvert sur place.",
+        ],
+      },
+      {
+        h2: 'Logement vide ou meublé : deux interventions différentes',
+        paragraphs: [
+          "Un logement vide se nettoie de haut en bas, sans obstacle : intérieurs de placards, plinthes derrière les meubles disparus, traces au sol laissées par l’électroménager. C’est la situation idéale pour un résultat complet, et celle qu’attend un état des lieux.",
+          "Un logement meublé demande plus de précautions et un peu plus de concertation : ce que l’on déplace, ce que l’on ne touche pas, les objets fragiles, les surfaces délicates. Nous vous posons ces questions avant l’intervention, et l’intervenant les retrouve dans sa fiche de mission.",
+        ],
+      },
+      {
+        h2: 'Comment se passe une intervention',
+        paragraphs: [
+          "Vous décrivez votre logement et votre besoin en ligne ou par téléphone. Nous vous répondons sous 24h avec un devis écrit et détaillé, sans engagement. Une fois la date fixée, l’accès au logement est organisé avec vous — présence, remise de clés ou boîte à clés.",
+          "Nos intervenants sont déclarés et assurés, et ils travaillent avec une liste de contrôle par pièce. À la fin de l’intervention, des photos du résultat sont prises et peuvent vous être transmises. Si un point ne vous convient pas, signalez-le sous 48h : nous repassons sans frais.",
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Nettoyez-vous les appartements comme les maisons ?', a: "Oui, à Lyon et dans toute la métropole. Pour une maison, le devis est établi niveau par niveau, avec ce qui est inclus et ce qui ne l’est pas." },
+      { q: 'Pouvez-vous intervenir avant un état des lieux de sortie ?', a: "Oui, c’est l’une de nos demandes les plus fréquentes. Nous calons l’intervention juste avant votre rendez-vous, sur un logement vidé de ses meubles." },
+      { q: 'Faut-il être présent pendant le nettoyage ?', a: "Non. Beaucoup de nos clients nous remettent les clés ou nous indiquent une boîte à clés. Des photos du résultat sont prises en fin d’intervention, et nous pouvons vous les transmettre." },
+      { q: 'Apportez-vous le matériel et les produits ?', a: "Oui, nos intervenants viennent équipés. Si vous souhaitez que nous utilisions certains produits, pour des surfaces particulières par exemple, il suffit de nous le dire au moment du devis." },
+      { q: 'Nettoyez-vous l’intérieur du four et du réfrigérateur ?', a: "Oui, sur demande : nous le précisons dans le devis, car cela fait partie des points qui se négocient mal une fois sur place." },
+      { q: 'Intervenez-vous dans un logement très sale ?', a: "Oui, sans jugement et avec discrétion. Nous vous demandons simplement de décrire l’état réel du logement, pour prévoir les bons produits et le bon effectif." },
+      { q: 'Proposez-vous un entretien régulier ?', a: "Oui, avec un intervenant attitré et la fréquence de votre choix. Voir notre page ménage à domicile à Lyon." },
+    ],
+    related: ['nettoyage-fin-de-bail-lyon', 'grand-menage-lyon', 'menage-domicile-lyon', 'nettoyage-apres-travaux-lyon', 'nettoyage-vitres-lyon', 'avis-moncleanerpro'],
+    relatedPosts: ['checklist-menage-maison-hebdomadaire'],
   },
 ];
 

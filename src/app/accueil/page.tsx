@@ -446,6 +446,12 @@ export default function VitrinePage() {
               </figure>
             ))}
           </div>
+          {/* Lien interne vers la page avis : elle porte la requête « société de
+              nettoyage lyon avis », que l'accueil captait jusqu'ici par défaut. */}
+          <p data-reveal className="mt-8 text-sm" style={{ color: MUTED }}>
+            D’où viennent ces avis et comment les lire :{' '}
+            <Link href="/avis-moncleanerpro" className="font-semibold underline" style={{ color: INK }}>tous nos avis clients expliqués</Link>
+          </p>
         </div>
       </section>
 

@@ -6,7 +6,7 @@ import Motion from '../accueil/Motion';
 import { SEO_PAGES, SEO_SLUGS, getSeoPage, getCityGeo } from '@/lib/seoPages';
 import { getBlogPost } from '@/lib/blogPosts';
 import TrustBar, { ReviewsInline } from '@/components/TrustBar';
-import { SINCE, ENTITY_ID, PROFILES } from '@/lib/proof';
+import { SINCE, ENTITY_ID, PROFILES, REVIEWS, AVIS_CHOISIS } from '@/lib/proof';
 import CookieSettingsLink from '@/components/CookieSettingsLink';
 import QuickQuote from '@/components/QuickQuote';
 import FloatingContact from '@/components/FloatingContact';
@@ -218,6 +218,30 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
             ))}
           </ul>
         </div>
+
+        {/* Vrais avis Google, affichés tels quels. Aucun balisage d'avis ici :
+            les étoiles dans Google viennent de la fiche, pas du site (proof.ts). */}
+        {p.showReviews && (
+          <div data-reveal className="mt-10">
+            <h2 className="text-xl font-bold">Ce que disent nos clients sur Google</h2>
+            <p className="mt-2 text-sm" style={{ color: MUTED }}>
+              Extraits d’avis publiés sur notre fiche Google, reproduits mot pour mot{REVIEWS.rating ? ` — ${String(REVIEWS.rating).replace('.', ',')}/5 sur ${REVIEWS.count} avis` : ''}.
+            </p>
+            <div className="mt-5 grid gap-4 md:grid-cols-2">
+              {AVIS_CHOISIS.map(a => (
+                <figure key={a.nom + a.date} className="rounded-2xl border p-6" style={{ backgroundColor: '#FFFFFF', borderColor: BORDER }}>
+                  <blockquote className="text-sm leading-relaxed" style={{ color: '#3F3A34' }}>« {a.texte} »</blockquote>
+                  <figcaption className="mt-4 text-xs" style={{ color: MUTED }}>
+                    <span className="font-semibold" style={{ color: INK }}>{a.nom}</span> · {a.contexte} · {a.date}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+            <a href={REVIEWS.url} target="_blank" rel="noopener noreferrer" className="mcp-btn mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold border" style={{ borderColor: BORDER, color: INK, backgroundColor: '#FFFFFF' }}>
+              Lire tous les avis sur Google <span aria-hidden style={{ color: GOLD }}>→</span>
+            </a>
+          </div>
+        )}
 
         {/* Photos réelles, prises après nos passages. */}
         {p.photos && p.photos.length > 0 && (
