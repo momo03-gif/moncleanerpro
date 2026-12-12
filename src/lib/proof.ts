@@ -40,6 +40,7 @@ export const ENTITY_ID = 'https://moncleanerpro.fr/#entreprise';
 export const PROFILES: string[] = [
   REVIEWS.url,
   'https://www.instagram.com/moncleanerpro_nettoyage_lyon/',
+  'https://www.linkedin.com/company/moncleanerpro/',
 ];
 
 // Année de début d'activité, affichée en pied de page. L'ancienneté est un
