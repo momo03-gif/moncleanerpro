@@ -6461,7 +6461,7 @@ export const SEO_PAGES: SeoPage[] = [
       'Des avis de particuliers (ménage complet, état des lieux de sortie)',
       'Des avis d’entreprises (bureaux, salle de réception)',
       'Le lien vers l’intégralité des avis sur Google',
-      'Nos chiffres d’activité depuis 2018',
+      'Nos chiffres d’activité depuis 2017',
       'Notre engagement quand une prestation ne convient pas',
     ],
     sections: [
@@ -6506,7 +6506,7 @@ export const SEO_PAGES: SeoPage[] = [
       {
         h2: 'Nos chiffres, pour compléter les avis',
         paragraphs: [
-          "MonCleanerPro intervient à Lyon et dans la métropole depuis 2018. Plus de 2 000 ménages ont été réalisés et suivis dans notre application, et plus de 60 logements sont entretenus de façon régulière. Nous travaillons pour des conciergeries, des hôtes Airbnb, des hôtels, des entreprises, des copropriétés et des particuliers.",
+          "MonCleanerPro intervient à Lyon et dans la métropole depuis 2017. Plus de 2 000 ménages ont été réalisés et suivis dans notre application, et plus de 60 logements sont entretenus de façon régulière. Nous travaillons pour des conciergeries, des hôtes Airbnb, des hôtels, des entreprises, des copropriétés et des particuliers.",
           "Ces chiffres sont arrondis à la baisse, pour rester vrais dans la durée. Ils ne remplacent pas un échange : le plus simple pour juger reste de nous décrire votre besoin et de comparer notre devis, détaillé et sous 24h, avec ce que vous attendez.",
         ],
       },

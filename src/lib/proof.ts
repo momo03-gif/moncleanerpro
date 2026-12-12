@@ -47,7 +47,7 @@ export const PROFILES: string[] = [
 // signal de confiance bien plus utile qu'un « © 2026 » qui ne dit rien —
 // et qui, généré depuis la date du jour, donnait l'impression d'un site créé
 // cette année.
-export const SINCE = 2018;
+export const SINCE = 2017;
 
 export interface TrustItem { title: string; text: string }
 
