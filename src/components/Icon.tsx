@@ -12,7 +12,7 @@ export type IconName =
   | 'logout' | 'bell' | 'plus' | 'menu' | 'close' | 'check' | 'award' | 'book' | 'play'
   | 'sync' | 'calendar' | 'link' | 'delivery' | 'parking' | 'wrench'
   | 'clock' | 'timer' | 'pin' | 'chevronDown' | 'chevronRight' | 'camera' | 'image' | 'trash' | 'phone' | 'arrowUp' | 'arrowDown'
-  | 'search' | 'lock' | 'star' | 'copy'
+  | 'search' | 'lock' | 'star' | 'copy' | 'share'
   | 'tag' | 'cart' | 'target' | 'briefcase';
 
 // Chaque entrée = contenu SVG (paths) dessiné dans un viewBox 24×24.
@@ -210,6 +210,12 @@ const PATHS: Record<IconName, React.ReactNode> = {
   </>),
   trash: (<>
     <path d="M4 7h16M9 7V5h6v2M6.5 7l.8 12a1.5 1.5 0 0 0 1.5 1.4h6.4a1.5 1.5 0 0 0 1.5-1.4l.8-12" />
+  </>),
+  share: (<>
+    <circle cx="18" cy="5" r="2.5" />
+    <circle cx="6" cy="12" r="2.5" />
+    <circle cx="18" cy="19" r="2.5" />
+    <path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4" />
   </>),
   copy: (<>
     <rect x="9" y="9" width="11" height="11" rx="2" />

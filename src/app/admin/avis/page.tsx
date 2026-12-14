@@ -3,19 +3,10 @@
 import { useEffect, useState } from 'react';
 import QRCode from 'qrcode';
 import Icon from '@/components/Icon';
-import { AvisGoogleAgent, GOOGLE_REVIEW_URL } from '@/components/AvisGoogle';
+import { AvisGoogleAgent, GOOGLE_REVIEW_URL, MESSAGE_AVIS, PartagerAvis } from '@/components/AvisGoogle';
 import { Button, Card, PageTitle } from '@/components/ui';
 
-// Message à copier dans un SMS / WhatsApp / e-mail après une intervention.
-// Signé au nom de l'équipe, jamais d'une personne. Aucune contrepartie proposée
-// (interdit par Google) et envoyé à TOUS les clients, pas seulement aux contents.
-const MESSAGE = `Bonjour,
-
-Merci de nous avoir fait confiance pour votre ménage. Si vous êtes satisfait de notre intervention, un avis sur Google nous aiderait beaucoup — cela prend moins d'une minute :
-${GOOGLE_REVIEW_URL}
-
-Bonne journée,
-L'équipe MonCleanerPro`;
+const MESSAGE = MESSAGE_AVIS;
 
 export default function AdminAvisPage() {
   const [svg, setSvg] = useState('');
@@ -67,6 +58,7 @@ export default function AdminAvisPage() {
         <div className="space-y-5 print:hidden">
           {/* Sur le téléphone, devant le client : QR en grand, à scanner. */}
           <AvisGoogleAgent />
+          <PartagerAvis />
           <Card className="p-5">
             <h2 className="font-semibold text-ink">Lien direct</h2>
             <p className="mt-2 text-sm break-all text-muted">{GOOGLE_REVIEW_URL}</p>
