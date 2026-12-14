@@ -1,6 +1,8 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
+import { useAuth } from '@/contexts/AuthContext';
+import { cleInstantane, creerInstantane, lireInstantaneMemoire } from '@/lib/instantane';
 import Link from 'next/link';
 import type { OpenIncident } from '@/lib/missionReports';
 import type { Mission } from '@/lib/types';
@@ -10,7 +12,6 @@ import { serviceLabel, SERVICE_BADGE } from '@/lib/service';
 import { collapseGroups } from '@/lib/missionOrder';
 import { todayStr, addDaysStr } from '@/lib/dateRange';
 import Loading from '@/components/Loading';
-import { getSessionCache, setSessionCache } from '@/lib/sessionCache';
 import { vueFacture } from '@/lib/factureStatut';
 import { computeStats, todayISO, type Prospect } from '@/lib/prospectsCompute';
 import { moneyCentimes as money } from '@/lib/format';
@@ -24,7 +25,6 @@ const loadReports = () => import('@/lib/missionReports');
 // Cache mémoire de session pour un affichage instantané en revenant sur le
 // tableau de bord (rafraîchi en arrière-plan).
 type DashCache = { missions: Mission[]; cleaners: any[]; pending: any[]; incidents: OpenIncident[]; failingFeeds: number };
-const DASH_CACHE_KEY = 'admin-dashboard';
 
 const DONE = (s: string) => s === 'completed' || s === 'cancelled';
 
@@ -74,8 +74,13 @@ async function chargerAFaire(): Promise<AFaire> {
 }
 
 export default function AdminDashboard() {
-  // Affichage instantané depuis le cache de session si on revient sur la page.
-  const cached = getSessionCache<DashCache>(DASH_CACHE_KEY);
+  // Affichage instantané (cf. lib/instantane) : dernière version gardée en
+  // mémoire (navigation dans l'app) ou sur le téléphone (réouverture de l'app),
+  // puis le chargement réseau la remplace.
+  const { user } = useAuth();
+  const cleDash = cleInstantane('admin-dashboard', user?.id);
+  const instant = useMemo(() => creerInstantane<DashCache>(cleDash), [cleDash]);
+  const cached = lireInstantaneMemoire<DashCache>(cleDash) ?? undefined;
   const [missions, setMissions] = useState<Mission[]>(cached?.missions ?? []);
   const [cleaners, setCleaners] = useState<any[]>(cached?.cleaners ?? []);
   const [pending, setPending] = useState<any[]>(cached?.pending ?? []);
@@ -123,11 +128,16 @@ export default function AdminDashboard() {
       db.getConnexionsMuettes().then(setMuettes).catch(() => {});
       chargerAFaire().then(setAFaire).catch(() => {});
       const pendingList = await loadPending();
-      setSessionCache<DashCache>(DASH_CACHE_KEY, { missions: m, cleaners: c, pending: pendingList, incidents: inc, failingFeeds: failing });
+      instant.marquerFrais({ missions: m, cleaners: c, pending: pendingList, incidents: inc, failingFeeds: failing });
       setLoading(false);
     }
+    // Rien en mémoire (app rouverte) : on affiche la version gardée sur le téléphone.
+    void instant.afficherInstantane(v => {
+      setMissions(v.missions); setCleaners(v.cleaners); setPending(v.pending);
+      setIncidents(v.incidents); setFailingFeeds(v.failingFeeds); setLoading(false);
+    });
     load();
-  }, []);
+  }, [instant]);
 
   // Incident traité : il quitte le tableau de bord. Le constat reste dans le
   // rapport de la mission (historique du logement).

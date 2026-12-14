@@ -1,6 +1,8 @@
 'use client';
 
 import { useState, useEffect, useCallback, useMemo } from 'react';
+import { useAuth } from '@/contexts/AuthContext';
+import { cleInstantane, creerInstantane } from '@/lib/instantane';
 import Link from 'next/link';
 import type { Mission } from '@/lib/types';
 import type { TerrainInfo } from '@/lib/fieldContact';
@@ -47,6 +49,11 @@ export default function PrestataireMissionsPage() {
   const [erreur, setErreur] = useState('');
   const [onglet, setOnglet] = useState<Onglet>('attribuer');
 
+  // Affichage instantané (cf. lib/instantane) : dernière version d'abord, réseau ensuite.
+  const { user } = useAuth();
+  type Instantane = { m: Mission[]; a: Agent[]; moi: string | null };
+  const instant = useMemo(() => creerInstantane<Instantane>(cleInstantane('prestataire', user?.id)), [user?.id]);
+
   const charger = useCallback(async () => {
     const { getMissionsForPrestataireDB } = await loadDb();
     const [m, a, me] = await Promise.all([
@@ -59,13 +66,18 @@ export default function PrestataireMissionsPage() {
     else setErreur('');
     setMissions(m ?? []);
     if (a.ok) setAgents(a.agents.filter(x => x.status === 'active'));
-  }, []);
+    if (m !== null) instant.marquerFrais({ m, a: a.ok ? a.agents.filter(x => x.status === 'active') : [], moi: me.ok ? me.moiAgentId : null });
+  }, [instant]);
 
   useEffect(() => {
     let actif = true;
+    void instant.afficherInstantane(v => {
+      if (!actif) return;
+      setMissions(v.m); setAgents(v.a); setMoiId(v.moi);
+    });
     (async () => { if (actif) await charger(); })();
     return () => { actif = false; };
-  }, [charger]);
+  }, [charger, instant]);
 
   const listes = useMemo(() => {
     const tout = missions ?? [];

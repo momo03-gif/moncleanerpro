@@ -1,6 +1,7 @@
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useMemo } from 'react';
+import { cleInstantane, creerInstantane } from '@/lib/instantane';
 import { useAuth } from '@/contexts/AuthContext';
 import { useFeedback } from '@/contexts/FeedbackContext';
 import { useRouter } from 'next/navigation';
@@ -250,6 +251,10 @@ export default function AirbnbMissionsPage() {
   const [error, setError] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
+  // Affichage instantané (cf. lib/instantane) : dernière version d'abord, réseau ensuite.
+  type Instantane = { a: Apartment[]; m: Mission[]; r: Reservation[] };
+  const instant = useMemo(() => creerInstantane<Instantane>(cleInstantane('airbnb-missions', user?.id)), [user?.id]);
+
   const load = useCallback(async () => {
     if (!user) return;
     const [a, m, r] = await Promise.all([
@@ -261,9 +266,13 @@ export default function AirbnbMissionsPage() {
     setMissions(m);
     setReservations(r);
     setLoading(false);
-  }, [user]);
+    instant.marquerFrais({ a, m, r });
+  }, [user, instant]);
 
   useEffect(() => {
+    void instant.afficherInstantane(v => {
+      setApartments(v.a); setMissions(v.m); setReservations(v.r); setLoading(false);
+    });
     load();
     if (!user) return;
     // Mise à jour ciblée : seules les missions modifiées sont relues, et le
@@ -274,7 +283,7 @@ export default function AirbnbMissionsPage() {
         setMissions(prev => fusionnerMissions(prev, ids, relues));
       },
     });
-  }, [load, user]);
+  }, [load, user, instant]);
 
   // Ouverture directe d'un onglet via ?tab= (ex. « Commander » → create,
   // « ménages en attente » → track). Lu côté client pour éviter Suspense.

@@ -100,6 +100,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     try {
       const { effacerDonneesHorsLigne } = await import('@/lib/offline/store');
       await effacerDonneesHorsLigne();
+      const { viderInstantanes } = await import('@/lib/instantane');
+      viderInstantanes();
     } catch { /* best-effort */ }
     setUser(null);
   }

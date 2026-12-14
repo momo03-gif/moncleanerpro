@@ -1,6 +1,7 @@
 'use client';
 
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useRef, useMemo } from 'react';
+import { cleInstantane, creerInstantane } from '@/lib/instantane';
 import {
   getMissionsDB, getMissionByIdDB, getHotelRequestsDB, getActiveCleanersDB,
   createMissionDB, validateRequestDB, refuseRequestDB,
@@ -126,6 +127,15 @@ export default function MissionsPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [searchParams]);
 
+  // Affichage instantané (cf. lib/instantane) : dernier planning gardé d'abord,
+  // réseau ensuite. Les codes d'accès (terrain) ne sont PAS gardés ici.
+  type Instantane = { m: Mission[]; r: HotelAnnounce[]; c: typeof cleaners; h: typeof hotels; a: Apartment[]; s: { id: string; name: string; role: string }[]; rec: RecurringMission[] };
+  const instant = useMemo(() => creerInstantane<Instantane>(cleInstantane('admin-missions', user?.id)), [user?.id]);
+  const appliquer = useCallback((v: Instantane) => {
+    setMissions(v.m); setRequests(v.r); setCleaners(v.c); setStaff(v.s); setRecurrings(v.rec);
+    setHotels(v.h); setAirbnbs([...v.a].sort((x, y) => x.name.localeCompare(y.name, 'fr', { sensitivity: 'base', numeric: true })));
+  }, []);
+
   const load = useCallback(async () => {
     const [m, r, c, h, a, s, rec] = await Promise.all([
       getMissionsDB(chargeDepuis.current || undefined), getHotelRequestsDB(), getActiveCleanersDB(),
@@ -145,7 +155,8 @@ export default function MissionsPage() {
       if (r.some(x => x.status === 'pending')) setTab('Demandes hôtel');
     }
     setLoading(false);
-  }, []);
+    instant.marquerFrais({ m, r, c, h, a, s, rec });
+  }, [instant]);
 
   // Mise à jour CIBLÉE : quand quelques missions changent (un cleaner démarre,
   // termine…), on ne relit qu'elles, au lieu de tout le planning et des listes.
@@ -157,6 +168,7 @@ export default function MissionsPage() {
   }, []);
 
   useEffect(() => {
+    void instant.afficherInstantane(v => { appliquer(v); setLoading(false); });
     load();
     // Une action groupée (classement, assignation multiple…) modifie plusieurs
     // lignes d'un coup : on regroupe les événements en un seul rechargement, et
@@ -169,7 +181,7 @@ export default function MissionsPage() {
     const ch1 = supabase.channel('rt-requests').on('postgres_changes', { event: '*', schema: 'public', table: 'hotel_requests' }, reload).subscribe();
     const stop = ecouterMissions(load, { enPause: () => savingOrder.current > 0, surIds: rafraichirMissions });
     return () => { clearTimeout(timer); supabase.removeChannel(ch1); stop(); };
-  }, [load, rafraichirMissions]);
+  }, [load, rafraichirMissions, instant, appliquer]);
 
   // Période qui remonte avant la fenêtre chargée : on élargit, puis on recharge.
   useEffect(() => {

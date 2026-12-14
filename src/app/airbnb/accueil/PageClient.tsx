@@ -6,7 +6,8 @@
 // aperçu des 7 prochains jours. Objectif : répondre en un coup d'œil à
 // « qu'est-ce qui se passe et qu'est-ce que je dois surveiller ? ».
 
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useRef, useMemo } from 'react';
+import { cleInstantane, creerInstantane } from '@/lib/instantane';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/contexts/AuthContext';
 import {
@@ -46,6 +47,11 @@ export default function PartnerHomeClient() {
 
   const autoSynced = useRef(false);
 
+  // Affichage instantané : la dernière version gardée sur le téléphone s'affiche
+  // tout de suite, puis le chargement réseau la remplace (cf. lib/instantane).
+  type Instantane = { a: Apartment[]; r: Reservation[]; m: Mission[]; f: ReservationFeed[]; rep: Repair[] };
+  const instant = useMemo(() => creerInstantane<Instantane>(cleInstantane('airbnb-accueil', user?.id)), [user?.id]);
+
   // Chargement pur des données (aucune logique de synchro) : réutilisable tel quel
   // après une synchro, sans auto-référence.
   const refetch = useCallback(async () => {
@@ -59,11 +65,17 @@ export default function PartnerHomeClient() {
     ]);
     setApartments(a); setReservations(r); setMissions(m); setFeeds(f); setRepairs(rep);
     setLoading(false);
+    instant.marquerFrais({ a, r, m, f, rep });
     return f;
-  }, [user]);
+  }, [user, instant]);
 
   useEffect(() => {
     let cancelled = false;
+    void instant.afficherInstantane(v => {
+      if (cancelled) return;
+      setApartments(v.a); setReservations(v.r); setMissions(v.m); setFeeds(v.f); setRepairs(v.rep);
+      setLoading(false);
+    });
     (async () => {
       const f = await refetch();
       if (cancelled || !f || !user) return;
@@ -83,7 +95,7 @@ export default function PartnerHomeClient() {
       }
     })();
     return () => { cancelled = true; };
-  }, [refetch, user]);
+  }, [refetch, user, instant]);
 
   if (loading) return <Loading className="p-5 pt-8 text-sm" />;
 
