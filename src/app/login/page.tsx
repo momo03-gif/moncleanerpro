@@ -77,6 +77,23 @@ export default function LoginPage() {
           </form>
         </div>
 
+        {/* Visiteur sans compte (souvent arrivé par Google Play) : il doit pouvoir
+            demander un ménage sans créer de compte. Le devis en ligne et la prise
+            de rendez-vous fonctionnent aussi sur app.moncleanerpro.fr, donc on
+            reste dans l'application. */}
+        <div className="mt-4 rounded-2xl p-5 text-center" style={{ backgroundColor: '#141414', border: '1px solid #242424' }}>
+          <p className="text-sm font-semibold mb-1" style={{ color: '#F5F5F5' }}>Pas encore client ?</p>
+          <p className="text-xs mb-4" style={{ color: '#6A6058' }}>Ménage à domicile, location Airbnb, bureaux : demandez votre devis, sans créer de compte.</p>
+          <button onClick={() => router.push('/devis-en-ligne')}
+            className="w-full py-3 rounded-xl text-sm font-semibold transition-all"
+            style={{ backgroundColor: '#C9A84C', color: '#0D0D0D' }}>
+            Demander un ménage
+          </button>
+          <a href="tel:+33783431700" className="inline-block mt-3 text-xs" style={{ color: '#A8A09A' }}>
+            ou appelez-nous au 07 83 43 17 00
+          </a>
+        </div>
+
         {/* Register hotel CTA */}
         <div className="mt-4">
           <button onClick={() => router.push('/register')}
