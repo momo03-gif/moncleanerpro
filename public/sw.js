@@ -2,7 +2,7 @@
 // une version périmée : `activate` supprime tout cache dont la clé diffère, donc
 // changer ce numéro purge les anciens fragments chez tous les visiteurs.
 // Symptôme typique : l'app marche sur un appareil et pas sur un autre.
-const CACHE = 'mcp-v21';
+const CACHE = 'mcp-v22';
 const OFFLINE_URL = '/offline';
 
 // La vitrine ne doit PAS avoir de service worker en cache. Si ce SW se retrouve
@@ -32,6 +32,27 @@ if (SELF_DESTRUCT) {
 // le rechargement sur `controllerchange` après un déploiement.
 const PRECACHE = ['/offline'];
 
+// Photos stockées chez Supabase (rapports de ménage, photos de logement, logos) :
+// chaque fichier a un chemin unique et ne change jamais, on peut donc le garder
+// sur le téléphone et l'afficher instantanément les fois suivantes. Cache à part,
+// NON purgé à chaque version de l'app (sinon on retéléchargerait toutes les
+// photos après chaque déploiement), et plafonné pour ne pas remplir le téléphone.
+const PHOTOS = 'mcp-photos-v1';
+const PHOTOS_MAX = 300;
+
+function estPhotoStockee(request, url) {
+  return request.destination === 'image'
+    && url.hostname.endsWith('.supabase.co')
+    && url.pathname.startsWith('/storage/v1/object/public/');
+}
+
+async function limiterPhotos() {
+  const c = await caches.open(PHOTOS);
+  const cles = await c.keys();
+  // Les plus anciennes d'abord (ordre d'insertion) : on retire le surplus.
+  for (let i = 0; i < cles.length - PHOTOS_MAX; i++) await c.delete(cles[i]);
+}
+
 self.addEventListener('install', e => {
   e.waitUntil(
     caches.open(CACHE).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting())
@@ -41,7 +62,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== PHOTOS).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -53,6 +74,25 @@ self.addEventListener('message', e => {
 self.addEventListener('fetch', e => {
   const { request } = e;
   const url = new URL(request.url);
+
+  // Photos Supabase : gardées sur le téléphone (voir PHOTOS plus haut).
+  if (request.method === 'GET' && estPhotoStockee(request, url)) {
+    e.respondWith((async () => {
+      const c = await caches.open(PHOTOS);
+      const gardee = await c.match(request);
+      if (gardee) return gardee;
+      // Une balise <img> demande la photo sans CORS → réponse « opaque », que
+      // Chrome compte pour ~7 Mo chacune dans le quota de stockage. Supabase
+      // autorise le CORS (Access-Control-Allow-Origin: *) : on la redemande en
+      // CORS pour garder une réponse normale, à sa vraie taille.
+      let res;
+      try { res = await fetch(request.url, { mode: 'cors', credentials: 'omit' }); }
+      catch { return fetch(request); }
+      if (res.ok) c.put(request, res.clone()).then(limiterPhotos).catch(() => {});
+      return res;
+    })());
+    return;
+  }
 
   if (url.hostname !== location.hostname) return; // pas Supabase / externes
   if (request.method !== 'GET') return;
