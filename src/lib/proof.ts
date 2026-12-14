@@ -43,6 +43,10 @@ export const PROFILES: string[] = [
   'https://www.linkedin.com/company/moncleanerpro/',
 ];
 
+// Application Android publiée sur Google Play (acceptée le 14/12/2026). La version
+// iOS n'est pas encore publiée : ne pas afficher de lien App Store avant.
+export const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=fr.moncleanerpro.app';
+
 // Année de début d'activité, affichée en pied de page. L'ancienneté est un
 // signal de confiance bien plus utile qu'un « © 2026 » qui ne dit rien —
 // et qui, généré depuis la date du jour, donnait l'impression d'un site créé

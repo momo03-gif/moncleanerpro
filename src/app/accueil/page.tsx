@@ -6,7 +6,7 @@ import Motion from './Motion';
 import { SEO_PAGES, SERVED_CITIES, getCityGeo } from '@/lib/seoPages';
 import TrustBar, { ReviewsInline } from '@/components/TrustBar';
 import QuickQuote from '@/components/QuickQuote';
-import { SINCE, ENTITY_ID, PROFILES, REVIEWS, CHIFFRES, AVIS_CHOISIS } from '@/lib/proof';
+import { SINCE, ENTITY_ID, PROFILES, REVIEWS, CHIFFRES, AVIS_CHOISIS, PLAY_STORE_URL } from '@/lib/proof';
 import CookieSettingsLink from '@/components/CookieSettingsLink';
 import FloatingContact from '@/components/FloatingContact';
 
@@ -729,6 +729,7 @@ export default function VitrinePage() {
             <Link href="/blog" className="mcp-link hover:opacity-80">Blog</Link>
             <Link href="/devis-en-ligne" className="mcp-link hover:opacity-80">Devis gratuit</Link>
             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-link hover:opacity-80">Espace client</a>
+            <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="mcp-link hover:opacity-80">Application Android</a>
           </div>
         </div>
         <div className="border-t" style={{ borderColor: 'rgba(255,255,255,0.08)' }}>
