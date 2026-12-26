@@ -209,7 +209,7 @@ function Detail({ m }: { m: Mission }) {
         <Bloc titre="L’argent">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8">
             <div>
-              <Info label={termine ? `Temps facturé${tauxClient ? ` (${money(tauxClient)}/h)` : ''}` : 'Temps (au réel, à la fin)'} valeur={termine ? money(Number(m.price) || 0) : '—'} />
+              <Info label={termine ? `Temps facturé${tauxClient ? ` (${money(tauxClient)}/h)` : ''}` : (m.service === 'repair' ? 'Temps accordé (facturé à la fin)' : 'Temps (au réel, à la fin)')} valeur={termine ? money(Number(m.price) || 0) : '—'} />
               <Info label="Matériel (prix du ticket)" valeur={materiel > 0 ? money(materiel) : 'Aucun'} />
               {materiel > 0 && <Info label="Payé par" valeur={avance} rouge={avance.endsWith('rembourser')} />}
               {termine && <Info label="Total facturé au client" valeur={money(prixClientTotal(m))} gras />}

@@ -211,7 +211,7 @@ export default function ProfitabilityPanel() {
                 className="w-full px-3 py-2.5 rounded-xl text-sm border" style={inputStyle} />
             </div>
             {/* Services hors ménage faits par l'équipe (intervention, course) :
-                facturés au temps réel à ce taux, le matériel en plus au prix du ticket. */}
+                facturés à ce taux (intervention au temps accordé, course au temps réel), le matériel en plus au prix du ticket. */}
             <div>
               <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={labelStyle}>Services (intervention, course) — taux client (€/h)</label>
               <input type="number" min={0} step={0.5} value={form.serviceClientRate ?? 0}

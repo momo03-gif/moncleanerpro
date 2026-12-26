@@ -159,7 +159,7 @@ export default function CreationMission({ cleaners, hotels, airbnbs, userId, onR
     serviceRate: formCleaner?.service_rate,
   });
 
-  // Intervention / course : facturées au TEMPS RÉEL × le taux client
+  // Intervention : au TEMPS ACCORDÉ ; course : au TEMPS RÉEL ; × le taux client
   // « services » (Statistiques › Rentabilité › Paramètres), le matériel en plus
   // au prix du ticket. Plus de budget : le prix se calcule à la fin.
   const [tauxClient, setTauxClient] = useState<number | null>(null);
@@ -179,9 +179,14 @@ export default function CreationMission({ cleaners, hotels, airbnbs, userId, onR
   const primeAffichee = form.errandBonus !== '' ? form.errandBonus : (primeDefaut ? String(primeDefaut) : '');
   const infoTemps = (
     <div className="md:col-span-2 px-3 py-2.5 rounded-xl text-xs leading-relaxed" style={{ backgroundColor: '#F8F6F2', color: '#7A7068' }}>
-      Facturé au client <b style={{ color: '#1A1A1A' }}>au temps réel</b> pointé par l&apos;intervenant
+      {form.service === 'repair'
+        ? <>Facturé au client et payé à l&apos;intervenant <b style={{ color: '#1A1A1A' }}>au temps accordé</b> ci-dessus</>
+        : <>Facturé au client <b style={{ color: '#1A1A1A' }}>au temps réel</b> pointé par l&apos;intervenant</>}
       {tauxClient ? <> à <b style={{ color: '#1A1A1A' }}>{money(tauxClient)}/h</b></> : <> — <b style={{ color: '#B85A50' }}>taux à régler</b> dans Statistiques › Rentabilité › Paramètres</>}
-      , + le matériel au prix du ticket saisi par l&apos;intervenant. La durée ci-dessus n&apos;est qu&apos;une estimation.
+      , + le matériel au prix du ticket saisi par l&apos;intervenant.
+      {form.service === 'repair'
+        ? <> Un dépassement de plus de 5 min devient une demande de temps en plus, que vous acceptez ou refusez.</>
+        : <> La durée ci-dessus n&apos;est qu&apos;une estimation.</>}
     </div>
   );
 

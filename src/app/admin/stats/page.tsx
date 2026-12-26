@@ -271,7 +271,7 @@ export default function StatsPage() {
           </div>
         )}
         <p className="text-[11px] mt-2" style={{ color: '#B0A795' }}>
-          Ménage : livraisons comprises (jamais facturées, leur coût compte dans les salaires). Interventions et courses : facturées au temps réel.
+          Ménage : livraisons comprises (jamais facturées, leur coût compte dans les salaires). Interventions : facturées au temps accordé ; courses : au temps réel.
         </p>
       </div>
 

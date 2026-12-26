@@ -166,13 +166,26 @@ export async function cloturerArgent(db: SupabaseClient, missionId: string, actu
   const mesure = m.actual_duration_minutes != null ? Number(m.actual_duration_minutes) : actualMinutes;
   const svc = (m.service ?? 'cleaning') as string;
 
-  // Intervention / course faite par l'équipe : on mesure le temps de chaque
-  // mission. Le client paie le temps RÉEL x le taux horaire « services » (le
-  // matériel au prix du ticket s'ajoute à part) ; le cleaner est payé ce même
-  // temps à son taux « services ».
+  // Intervention / course faite par l'équipe : le client paie le temps retenu
+  // x le taux horaire « services » (le matériel au prix du ticket s'ajoute à
+  // part) ; le cleaner est payé ce même temps à son taux « services ». Temps
+  // retenu : accordé pour une intervention, réel pour une course.
   if (auTempsEquipe(m)) {
-    const mins = Math.max(0, Math.round(mesure));
+    // Intervention (bricolage) : au TEMPS ACCORDÉ, comme un ménage. Plus de 5 min
+    // au-delà : le dépassement attend l'admin, qui l'ajoute s'il l'accepte
+    // (cf. tempsRetenu). La course reste au temps réel.
+    const plannedSvc = Number(m.mission_duration_minutes) || 0;
+    const { payees: minsSvc, aValider: aValiderSvc } = svc === 'repair'
+      ? tempsRetenu(plannedSvc, mesure)
+      : { payees: Math.max(0, Math.round(mesure)), aValider: 0 };
+    const mins = minsSvc;
     const p: Record<string, unknown> = { mission_duration_minutes: mins, hours_worked: Math.round(mins / 60 * 100) / 100 };
+    if (aValiderSvc > 0 && m.extra_time_status !== 'pending') {
+      p.extra_time_minutes = aValiderSvc;
+      p.extra_time_reason = `Dépassement pointé : ${Math.round(mesure)} min pour ${plannedSvc} min accordées.`;
+      p.extra_time_status = 'pending';
+      p.extra_time_requested_at = new Date().toISOString();
+    }
     const tc = m.service_client_rate != null ? Number(m.service_client_rate) : await tauxClientServices(db);
     if (tc > 0) p.price = prixAuTemps(tc, mins);
     if (m.cleaner_id && m.no_show !== true) {
@@ -182,6 +195,7 @@ export async function cloturerArgent(db: SupabaseClient, missionId: string, actu
     }
     const { error } = await db.from('missions').update(p).eq('id', missionId);
     if (error) { console.error('cloturerArgent:', error.message); return { error: 'Enregistrement impossible.' }; }
+    if (p.extra_time_status === 'pending') await notifyExtraTimeRequested(missionId, aValiderSvc);
     return { error: null };
   }
   const planned = Number(m.mission_duration_minutes) || 0;
