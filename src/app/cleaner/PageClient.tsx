@@ -217,6 +217,19 @@ function MissionCard({ mission, userId, onUpdate, highlight, terrain }: { missio
     .filter(Boolean).join(', ');
 
   async function finish() {
+    // Démarrer et terminer d'un même geste, à la fin, efface l'heure de passage :
+    // 11 ménages clôturés en moins de 2 min en décembre 2026. Cette heure est la
+    // preuve donnée au client en cas de réclamation. On le rappelle sans bloquer,
+    // et sans afficher de durée (le cleaner ne voit pas de chrono).
+    const debut = mission.startedAt ? new Date(mission.startedAt).getTime() : NaN;
+    if (hasCleaning && Number.isFinite(debut) && Date.now() - debut < 5 * 60_000) {
+      const ok = await confirm({
+        title: 'Vous venez de démarrer cette mission',
+        message: 'Est-elle vraiment terminée ? La prochaine fois, appuyez sur « Démarrer la mission » dès votre arrivée : l’heure de passage sert de preuve au client.',
+        confirmLabel: 'Oui, c’est terminé', cancelLabel: 'Pas encore',
+      });
+      if (!ok) return;
+    }
     setBusy(true); setGeoError('');
     const pos = await getApproxPosition();
     const res = await submitFinish({ missionId: mission.id, userId, coords: pos });
