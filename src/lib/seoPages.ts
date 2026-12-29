@@ -382,7 +382,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'ménage location courte durée Lyon',
     eyebrow: 'Location saisonnière',
     h1: 'Ménage de location courte durée à Lyon',
-    title: "Ménage location courte durée à Lyon — MonCleanerPro",
+    title: "Ménage location courte durée et saisonnière à Lyon",
     description: "Ménage de location saisonnière à Lyon, toutes plateformes : rotations, moyenne durée, remise en état de fin de saison. Rapport photo. Devis sous 24h.",
     intro:
       "Airbnb n’est qu’une plateforme parmi d’autres. Beaucoup de propriétaires lyonnais diffusent le même bien sur Booking, Abritel ou en direct, louent parfois au mois à des salariés en mission, et alternent avec des périodes d’occupation personnelle. Le ménage doit suivre cette réalité-là, pas un modèle unique. MonCleanerPro assure l’entretien des locations courte et moyenne durée à Lyon quel que soit le canal de réservation, avec des prestations calibrées sur le type de séjour plutôt que sur le nom du site.",
@@ -2585,7 +2585,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage fin de bail Lyon',
     eyebrow: 'Fin de bail',
     h1: 'Nettoyage de fin de bail à Lyon',
-    title: "Nettoyage fin de bail à Lyon — déménagement, état des lieux",
+    title: "Nettoyage fin de bail à Lyon avant l'état des lieux de sortie",
     description: "Nettoyage de fin de bail à Lyon avant état des lieux de sortie : cuisine, sanitaires, vitres, sols, traces. Intervention rapide, devis sous 24h.",
     intro:
       "Un état des lieux de sortie se joue sur des détails que personne ne regarde le reste de l'année : l'intérieur du four, le joint de la douche, les traces au-dessus des radiateurs, la vitre côté rue. Vous avez déménagé, vous rendez les clés dans quelques jours, et le temps qu'il reste ne suffit plus. Nous intervenons à Lyon et dans la métropole pour remettre le logement dans l'état attendu par le bailleur ou l'agence, avant le rendez-vous de sortie.",
@@ -6605,8 +6605,162 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Intervenez-vous dans un logement très sale ?', a: "Oui, sans jugement et avec discrétion. Nous vous demandons simplement de décrire l’état réel du logement, pour prévoir les bons produits et le bon effectif." },
       { q: 'Proposez-vous un entretien régulier ?', a: "Oui, avec un intervenant attitré et la fréquence de votre choix. Voir notre page ménage à domicile à Lyon." },
     ],
-    related: ['nettoyage-fin-de-bail-lyon', 'grand-menage-lyon', 'menage-domicile-lyon', 'nettoyage-apres-travaux-lyon', 'nettoyage-vitres-lyon', 'avis-moncleanerpro'],
+    related: ['nettoyage-maison-lyon', 'nettoyage-demenagement-lyon', 'nettoyage-fin-de-bail-lyon', 'grand-menage-lyon', 'menage-domicile-lyon', 'avis-moncleanerpro'],
     relatedPosts: ['checklist-menage-maison-hebdomadaire'],
+  },
+  {
+    slug: 'nettoyage-maison-lyon',
+    keyword: 'nettoyage maison Lyon',
+    eyebrow: 'Maisons',
+    h1: 'Nettoyage de maison à Lyon et dans la métropole',
+    title: "Nettoyage de maison à Lyon : entretien, grand ménage, devis 24h",
+    description: "Nettoyage de maison à Lyon et alentours : entretien régulier ou ménage en profondeur, étage par étage, escaliers, salles de bains, vitres. Devis gratuit sous 24h.",
+    intro:
+      "Une maison ne se nettoie pas comme un appartement agrandi. Il y a les escaliers, plusieurs salles de bains, des pièces qu'on n'occupe qu'une partie de l'année, une entrée qui reçoit tout ce qui vient du jardin, et souvent des surfaces vitrées bien plus grandes. MonCleanerPro nettoie les maisons de Lyon et de la métropole — Écully, Tassin, Caluire, Sainte-Foy, Limonest, l'Ouest lyonnais — en entretien régulier comme en ménage complet ponctuel, avec un devis établi niveau par niveau.",
+    highlights: [
+      { title: 'Devis niveau par niveau', text: "Rez-de-chaussée, étage, combles aménagés, sous-sol : chaque niveau est décrit dans le devis, avec ce qui est inclus et ce qui ne l'est pas." },
+      { title: 'Le même intervenant à chaque passage', text: "Pour un entretien régulier, la même personne revient : elle connaît votre maison, vos habitudes et vos surfaces fragiles." },
+      { title: 'Photos et suivi en ligne', text: "Chaque passage est enregistré avec des photos du résultat, que vous consultez sans être sur place." },
+      { title: 'Reprise sous 48h', text: "Un point ne vous convient pas ? Signalez-le sous 48h, nous repassons sans frais." },
+    ],
+    includes: [
+      "Dépoussiérage de toutes les pièces, y compris les points hauts accessibles",
+      "Escaliers : marches, contremarches, rampe et main courante",
+      "Salles de bains et WC de chaque niveau : détartrage, joints, robinetterie, miroirs",
+      "Cuisine : plans de travail, façades, plaques, évier, extérieur de l'électroménager",
+      "Sols de toutes les pièces, plinthes et angles",
+      "Entrée, buanderie et pièces de passage",
+      "Vitres et baies vitrées sur demande",
+    ],
+    cluster: 'particuliers',
+    sections: [
+      {
+        h2: "Ce qui change vraiment quand on passe de l'appartement à la maison",
+        paragraphs: [
+          "Le premier écart, c'est la circulation. Dans une maison, la poussière et la terre voyagent d'un niveau à l'autre par l'escalier, et c'est lui qui se salit le plus vite, bien avant les pièces de vie. Un nettoyage qui commence en bas et finit en haut redépose ce qu'il vient d'enlever : nous travaillons toujours du niveau le plus haut vers le plus bas, et l'escalier en dernier.",
+          "Le second, ce sont les pièces d'eau. Deux ou trois salles de bains, un WC par étage, une buanderie : chacune s'entartre à son rythme, et celle qu'on utilise peu n'est pas celle qui reste propre — l'eau qui stagne dans un siphon peu sollicité est souvent la première source d'odeur. Nous les traitons toutes, pas seulement celle de l'étage principal.",
+        ],
+      },
+      {
+        h2: "Entretien régulier ou ménage complet : deux prestations différentes",
+        paragraphs: [
+          "L'entretien régulier — chaque semaine ou tous les quinze jours — maintient la maison dans un état stable : sols, sanitaires, cuisine, poussière, linge si vous le souhaitez. Il suppose une base propre au départ. Si la maison n'a pas été faite à fond depuis longtemps, nous commençons par un ménage complet, puis l'entretien prend le relais : c'est ce qui permet de tenir le même résultat à chaque passage.",
+          "Le ménage complet ponctuel, lui, va chercher ce que l'entretien ne touche pas : intérieur des placards et de l'électroménager, dessus des meubles hauts, radiateurs, portes et encadrements, joints noircis, vitres. C'est la bonne prestation avant une réception, au retour d'une longue absence, au changement de saison ou avant de mettre la maison en vente.",
+        ],
+      },
+      {
+        h2: "Les surfaces d'une maison qui demandent de l'attention",
+        list: [
+          "Les parquets anciens et les tomettes, qui ne supportent ni l'excès d'eau ni les produits agressifs.",
+          "Les pierres naturelles — marbre, travertin, granit — sensibles aux acides et au vinaigre.",
+          "Les grandes baies vitrées et les vérandas, longues à traiter et souvent oubliées côté rails.",
+          "Les inox de cuisine et les robinetteries noires ou dorées, qui marquent au moindre mauvais produit.",
+          "Les escaliers en bois vernis ou cirés, glissants si l'on se trompe de produit.",
+        ],
+        paragraphs: [
+          "Signalez-nous ces surfaces au moment du devis : l'intervenant vient avec les produits adaptés, ou utilise les vôtres si vous préférez.",
+        ],
+      },
+      {
+        h2: "Le crédit d'impôt sur l'entretien de votre maison",
+        paragraphs: [
+          "Le ménage régulier à domicile chez un particulier ouvre droit au crédit d'impôt de 50 % des services à la personne. Avec l'avance immédiate, vous ne payez que la moitié du montant au moment du règlement, sans attendre votre déclaration. Les conditions et les démarches sont détaillées sur notre page consacrée au crédit d'impôt.",
+        ],
+      },
+      {
+        h2: "Comment se déroule le premier passage",
+        paragraphs: [
+          "Vous décrivez votre maison en ligne ou par téléphone : nombre de niveaux, de pièces et de salles de bains, surfaces particulières, fréquence souhaitée. Nous vous envoyons un devis écrit sous 24h. Pour une grande maison ou un ménage complet, nous pouvons passer la voir avant.",
+          "Vous n'avez pas besoin d'être présent : remise de clés, boîte à clés ou code, comme vous le souhaitez. Nos intervenants sont déclarés et assurés, et travaillent avec une liste de contrôle par pièce. MonCleanerPro nettoie des logements à Lyon depuis 2017.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Intervenez-vous en dehors de Lyon ?", a: "Oui, dans toute la métropole et l'Ouest lyonnais : Écully, Tassin-la-Demi-Lune, Caluire-et-Cuire, Sainte-Foy-lès-Lyon, Limonest, Champagne-au-Mont-d'Or, et au-delà sur demande." },
+      { q: "Nettoyez-vous les combles, le sous-sol et le garage ?", a: "Les combles aménagés et le sous-sol habitable, oui. Le garage et les dépendances se traitent à part : précisez-le au moment du devis, nous l'indiquons comme une ligne distincte." },
+      { q: "Faites-vous aussi les vitres et les baies vitrées ?", a: "Oui, sur demande, à l'intérieur et à l'extérieur pour les vitrages accessibles sans nacelle. Les grandes baies et les vérandas sont prévues dans le devis." },
+      { q: "Peut-on avoir toujours le même intervenant ?", a: "Oui, pour un entretien régulier. En cas d'absence, un remplaçant prend le relais avec les consignes de votre maison." },
+      { q: "Le ménage de ma maison est-il éligible au crédit d'impôt ?", a: "Le ménage régulier à domicile chez un particulier l'est, à hauteur de 50 %. Avec l'avance immédiate, la réduction s'applique dès le paiement." },
+      { q: "Apportez-vous le matériel et les produits ?", a: "Oui. Si vous avez des produits spécifiques pour certaines surfaces, nous les utilisons volontiers." },
+    ],
+    related: ['nettoyage-appartement-lyon', 'menage-domicile-lyon', 'grand-menage-lyon', 'nettoyage-vitres-lyon', 'credit-impot-menage-domicile', 'avis-moncleanerpro'],
+    updatedAt: '2026-12-29',
+  },
+  {
+    slug: 'nettoyage-demenagement-lyon',
+    keyword: 'nettoyage déménagement Lyon',
+    eyebrow: 'Déménagement',
+    h1: 'Nettoyage avant et après déménagement à Lyon',
+    title: "Nettoyage avant ou après déménagement à Lyon — devis 24h",
+    description: "Nettoyage de déménagement à Lyon : logement que vous quittez ou logement où vous emménagez, vide ou presque. Cuisine, sanitaires, placards, vitres. Devis gratuit sous 24h.",
+    intro:
+      "Un déménagement, c'est deux logements à nettoyer au pire moment : celui que vous quittez, pendant que les cartons s'empilent, et celui où vous arrivez, avant d'y ranger quoi que ce soit. MonCleanerPro intervient à Lyon et dans la métropole des deux côtés du déménagement — pour rendre un logement, le vendre, ou emménager dans un lieu propre — sur un logement vide, le moment où le nettoyage est le plus efficace.",
+    highlights: [
+      { title: 'Le bon moment : logement vide', text: "Nous intervenons une fois les meubles partis, ou avant leur arrivée : c'est là qu'on atteint tout, derrière comme dessous." },
+      { title: 'Calé sur votre calendrier', text: "Remise des clés, signature chez le notaire, arrivée du camion : nous plaçons l'intervention dans la bonne fenêtre." },
+      { title: 'Intérieur des rangements inclus', text: "Placards, tiroirs, réfrigérateur, four : ce qu'on remplit en premier en arrivant, et ce qu'on oublie en partant." },
+      { title: 'Devis écrit sous 24h', text: "Un montant ferme avant l'intervention, sans supplément découvert sur place." },
+    ],
+    includes: [
+      "Intérieur et extérieur des placards, tiroirs et rangements",
+      "Cuisine : four, plaques, hotte, réfrigérateur, évier, crédences",
+      "Salles de bains et WC : détartrage, joints, parois, robinetterie",
+      "Sols de toutes les pièces, plinthes et angles",
+      "Traces sur les murs, portes, interrupteurs et poignées",
+      "Vitres, encadrements et rails de fenêtres",
+      "Aspiration des poussières de chantier légères (après petits travaux)",
+    ],
+    cluster: 'particuliers',
+    sections: [
+      {
+        h2: "Avant d'emménager : le seul moment où tout est accessible",
+        paragraphs: [
+          "Un logement neuf pour vous ne l'est pas pour les autres. L'ancien occupant a fait le ménage — ou pas — et il reste presque toujours la même chose : l'intérieur des placards de cuisine, le dessus des meubles hauts, le fond du four, le joint de la douche, les rails de fenêtres. Une fois les cartons déballés, plus personne ne videra un placard pour le nettoyer.",
+          "Nous passons donc entre la remise des clés et l'arrivée des meubles. Cuisine et salles de bains à fond, rangements désinfectés, sols et plinthes, vitres : vous rangez vos affaires dans un logement propre, et vous n'avez plus à y revenir.",
+        ],
+      },
+      {
+        h2: "Après votre départ : rendre ou vendre le logement",
+        paragraphs: [
+          "Vous êtes locataire et vous rendez les clés ? Le nettoyage se cale sur l'état des lieux de sortie, et notre page fin de bail détaille les points que regarde un bailleur. Vous êtes propriétaire et vous vendez ? L'acheteur visite une dernière fois avant la signature : un logement remis propre évite les discussions de dernière minute et donne une bonne image de la vente.",
+          "Dans les deux cas, l'idéal est d'intervenir le jour où le logement est entièrement vidé. Un logement encore à moitié meublé se nettoie moins bien et plus lentement : si un délai de quelques jours permet d'attendre le départ des derniers meubles, nous vous le conseillons au moment du devis.",
+        ],
+      },
+      {
+        h2: "Ce qui reste presque toujours après un déménagement",
+        list: [
+          "Les traces au sol et sur les murs laissées par les meubles déplacés et les cartons.",
+          "Les trous et les marques des fixations murales — à reboucher avant le nettoyage, pas après.",
+          "La poussière accumulée derrière et sous les meubles, invisible tant qu'ils étaient en place.",
+          "L'intérieur du réfrigérateur et du congélateur, à dégivrer et nettoyer portes ouvertes.",
+          "Le four et la hotte, le poste le plus long à rattraper.",
+          "Les vitres, rendues ternes par les allées et venues du déménagement.",
+        ],
+      },
+      {
+        h2: "Un nettoyage, pas une remise en état",
+        paragraphs: [
+          "Un nettoyage de déménagement rend un logement propre. Il ne repeint pas un mur, ne remplace pas un joint abîmé et ne répare pas un sol rayé. Si des petits travaux sont prévus — rebouchage, peinture, remplacement d'équipements — faites-les avant notre passage : nous traitons ensuite les poussières qu'ils laissent. Pour un chantier plus important, c'est notre prestation de nettoyage après travaux qui convient.",
+        ],
+      },
+      {
+        h2: "Comment organiser l'intervention",
+        paragraphs: [
+          "Décrivez-nous le logement — surface, nombre de pièces, état, date de remise des clés ou d'emménagement — en ligne ou par téléphone. Le devis écrit arrive sous 24h. Vous n'avez pas besoin d'être présent : une remise de clés, une boîte à clés ou un passage par l'agence suffit.",
+          "En fin d'intervention, des photos du résultat sont prises pièce par pièce. Elles vous servent de trace, notamment si le logement est rendu à un bailleur. Un point ne vous convient pas ? Signalez-le sous 48h, nous repassons sans frais. MonCleanerPro nettoie des logements à Lyon depuis 2017.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Pouvez-vous intervenir le jour même du déménagement ?", a: "C'est possible, mais rarement idéal : le camion, les cartons et les allées et venues salissent ce qui vient d'être fait. Nous préférons intervenir juste après le départ des meubles, ou juste avant leur arrivée." },
+      { q: "Faut-il que le logement soit entièrement vide ?", a: "Ce n'est pas obligatoire, mais c'est nettement plus efficace. Si quelques meubles restent, indiquez-le dans votre demande : nous nettoyons autour et dessus, et nous les déplaçons s'ils sont légers." },
+      { q: "Intervenez-vous pour une vente immobilière ?", a: "Oui, avant les visites, avant la visite finale de l'acheteur ou avant la signature. Nous pouvons aussi passer à la demande de l'agence, avec son accès." },
+      { q: "Quelle différence avec un nettoyage de fin de bail ?", a: "Le fin de bail est un cas particulier du déménagement, centré sur l'état des lieux de sortie et les points contrôlés par le bailleur. Notre page fin de bail les détaille." },
+      { q: "Le nettoyage inclut-il l'intérieur du four et du réfrigérateur ?", a: "Oui : sur un logement vidé, ce sont des postes systématiques. Pensez à débrancher le réfrigérateur la veille pour qu'il soit dégivré." },
+      { q: "Intervenez-vous dans toute la métropole ?", a: "Oui, à Lyon, Villeurbanne, Vénissieux, Caluire, Bron, Écully, Tassin et dans les autres communes de la métropole." },
+    ],
+    related: ['nettoyage-fin-de-bail-lyon', 'nettoyage-appartement-lyon', 'nettoyage-maison-lyon', 'nettoyage-apres-travaux-lyon', 'nettoyage-vitres-lyon', 'avis-moncleanerpro'],
+    updatedAt: '2026-12-29',
   },
 ];
 
