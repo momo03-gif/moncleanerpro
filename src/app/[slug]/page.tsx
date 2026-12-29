@@ -38,7 +38,7 @@ const COUVERTURES: Record<string, { src: string; alt: string }> = {
   'nettoyage-ecole-creche-lyon': { src: '/photos/secteurs/ecole.jpg', alt: 'Salle de classe rangée, tables alignées' },
   'nettoyage-salle-de-sport-lyon': { src: '/photos/secteurs/salle-de-sport.jpg', alt: 'Salle de sport lumineuse avec appareils' },
   'nettoyage-studio-yoga-pilates-lyon': { src: '/photos/secteurs/salle-de-sport.jpg', alt: 'Salle de sport lumineuse' },
-  'nettoyage-copropriete-lyon': { src: '/photos/secteurs/copropriete.jpg', alt: 'Hall d’immeuble avec ascenseurs et sol en marbre' },
+  'nettoyage-copropriete-lyon': { src: '/photos/secteurs/copropriete-hall.jpg', alt: 'Hall d’immeuble avec ascenseurs et sol en marbre' },
   'nettoyage-hotel-lyon': { src: '/photos/secteurs/hotel.jpg', alt: 'Chambre d’hôtel préparée' },
 };
 const GOLD = '#C9A84C', INK = '#1A1A1A', VOID = '#0D0D0D', CREAM = '#FAFAF8', MUTED = '#7A7068', BORDER = '#E8E4DC';
