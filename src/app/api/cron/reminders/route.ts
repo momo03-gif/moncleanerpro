@@ -7,6 +7,7 @@ import { genererRecurrents } from '@/lib/recurringServer';
 import { runFunnelHealthCheck } from '@/lib/funnelHealth';
 import { aujourdhuiParis, dansJoursParis } from '@/lib/dateParis';
 import { purgerVieillesNotifications } from '@/lib/purgeNotifications';
+import { envoyerPointAdmin } from '@/lib/pointAdmin';
 
 export const runtime = 'nodejs';
 
@@ -116,5 +117,13 @@ export async function GET(req: NextRequest) {
     catch (e) { console.error('purge notifications (piggyback):', e); }
   }
 
-  return NextResponse.json({ ok: true, when, date, notified: results.length, results, photosDeleted, reservationsSync, recurringGenerated, funnelHealth, notificationsPurgees });
+  // Point du soir pour l'admin (run « tomorrow », 18 h), APRÈS la synchro :
+  // ménages de demain sans intervenant, missions passées jamais clôturées.
+  let pointAdmin: Awaited<ReturnType<typeof envoyerPointAdmin>> | null = null;
+  if (when === 'tomorrow') {
+    try { pointAdmin = await envoyerPointAdmin(supabase); }
+    catch (e) { console.error('point admin (piggyback):', e); }
+  }
+
+  return NextResponse.json({ ok: true, when, date, notified: results.length, results, photosDeleted, reservationsSync, recurringGenerated, funnelHealth, notificationsPurgees, pointAdmin });
 }
