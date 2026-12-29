@@ -28,19 +28,73 @@ const APP_URL = 'https://app.moncleanerpro.fr';
 const PHONE = '07 83 43 17 00';
 const PHONE_HREF = 'tel:+33783431700';
 const EMAIL = 'info@moncleanerpro.fr';
-// Illustrations libres de droits (docs/photos-secteurs-sources.md). Ce ne
-// sont PAS des photos de nos interventions : aucune légende ne doit le laisser croire.
-const COUVERTURES: Record<string, { src: string; alt: string }> = {
-  'nettoyage-bureaux-lyon': { src: '/photos/secteurs/bureaux.jpg', alt: 'Plateau de bureaux lumineux' },
-  'prix-nettoyage-bureaux-lyon': { src: '/photos/secteurs/bureaux.jpg', alt: 'Plateau de bureaux lumineux' },
-  'contrat-nettoyage-entreprise-lyon': { src: '/photos/secteurs/bureaux.jpg', alt: 'Plateau de bureaux lumineux' },
-  'entreprise-nettoyage-lyon': { src: '/photos/secteurs/bureaux.jpg', alt: 'Plateau de bureaux lumineux' },
-  'nettoyage-ecole-creche-lyon': { src: '/photos/secteurs/ecole.jpg', alt: 'Salle de classe rangée, tables alignées' },
-  'nettoyage-salle-de-sport-lyon': { src: '/photos/secteurs/salle-de-sport.jpg', alt: 'Salle de sport lumineuse avec appareils' },
-  'nettoyage-studio-yoga-pilates-lyon': { src: '/photos/secteurs/salle-de-sport.jpg', alt: 'Salle de sport lumineuse' },
-  'nettoyage-copropriete-lyon': { src: '/photos/secteurs/copropriete-hall.jpg', alt: 'Hall d’immeuble avec ascenseurs et sol en marbre' },
-  'nettoyage-hotel-lyon': { src: '/photos/secteurs/hotel.jpg', alt: 'Chambre d’hôtel préparée' },
+// Photo en tête de chaque page. Deux sources :
+//  - /photos/airbnb/ : VRAIES photos prises par nos intervenants (logements) ;
+//  - /photos/secteurs/ : illustrations libres de droits (docs/photos-secteurs-sources.md).
+// Les illustrations ne sont jamais légendées comme nos interventions.
+type Couverture = { src: string; alt: string };
+const S = (f: string, alt: string): Couverture => ({ src: `/photos/secteurs/${f}.jpg`, alt });
+const A = (f: string, alt: string): Couverture => ({ src: `/photos/airbnb/${f}.jpg`, alt });
+const BUREAUX = S('bureaux', 'Plateau de bureaux lumineux');
+const PAR_SLUG: Record<string, Couverture> = {
+  'nettoyage-bureaux-lyon': BUREAUX,
+  'prix-nettoyage-bureaux-lyon': BUREAUX,
+  'contrat-nettoyage-entreprise-lyon': BUREAUX,
+  'entreprise-nettoyage-lyon': BUREAUX,
+  'meilleure-entreprise-nettoyage-lyon': S('vitres', 'Salle de réunion baignée de lumière'),
+  'nettoyage-ecole-creche-lyon': S('ecole', 'Salle de classe rangée, tables alignées'),
+  'nettoyage-salle-de-sport-lyon': S('salle-de-sport', 'Salle de sport lumineuse avec appareils'),
+  'nettoyage-studio-yoga-pilates-lyon': S('salle-de-sport', 'Salle de sport lumineuse'),
+  'nettoyage-copropriete-lyon': S('copropriete-hall', 'Hall d’immeuble avec ascenseurs et sol en marbre'),
+  'nettoyage-hotel-lyon': S('hotel', 'Chambre d’hôtel préparée'),
+  'nettoyage-ehpad-lyon': S('ehpad', 'Résidents d’une résidence seniors autour d’un jeu d’échecs'),
+  'nettoyage-commerce-lyon': S('commerce', 'Boutique claire et rangée'),
+  'nettoyage-restaurant-lyon': S('restaurant', 'Salle de restaurant dressée'),
+  'nettoyage-cabinet-medical-lyon': S('cabinet-medical', 'Salle d’attente d’un cabinet médical'),
+  'nettoyage-clinique-lyon': S('cabinet-medical', 'Salle d’attente d’un établissement de santé'),
+  'nettoyage-laboratoire-lyon': S('laboratoire', 'Paillasse de laboratoire et appareils'),
+  'nettoyage-lyon-gerland': S('laboratoire', 'Paillasse de laboratoire'),
+  'nettoyage-vitres-lyon': S('vitres', 'Grandes baies vitrées d’une salle de réunion'),
+  'nettoyage-entrepot-lyon': S('entrepot', 'Entrepôt vide au sol propre'),
+  'nettoyage-industriel-lyon': S('entrepot', 'Grand local d’activité au sol propre'),
+  'nettoyage-salon-de-the-lyon': S('salon-de-the', 'Salle d’un café, tables et comptoir'),
+  'nettoyage-agence-bancaire-lyon': S('agence', 'Hall d’accueil lumineux'),
+  'nettoyage-de-nuit-lyon': S('nuit', 'Immeuble de bureaux éclairé en soirée'),
+  'nettoyage-eglise-lieu-de-culte-lyon': S('eglise', 'Nef d’une église, bancs alignés'),
+  'nettoyage-fin-de-chantier-lyon': S('fin-de-chantier', 'Logement neuf, vide et propre après travaux'),
+  'nettoyage-apres-travaux-lyon': S('logement-vide', 'Pièce rénovée, vide et propre'),
+  'prix-nettoyage-fin-de-chantier-lyon': S('fin-de-chantier', 'Logement neuf après travaux'),
+  'nettoyage-fin-de-bail-lyon': S('logement-vide', 'Pièce vide prête pour l’état des lieux'),
+  'nettoyage-demenagement-lyon': S('logement-vide', 'Pièce vide après déménagement'),
+  'nettoyage-maison-lyon': S('cuisine-maison', 'Cuisine de maison propre et lumineuse'),
+  'nettoyage-livraison-programme-neuf': S('immeuble-neuf', 'Immeuble neuf'),
+  'nettoyage-lyon-part-dieu': BUREAUX,
+  'nettoyage-lyon-vaise': BUREAUX,
+  'nettoyage-vieux-lyon': S('lyon-quais', 'Quais de Saône et Vieux Lyon'),
+  'nettoyage-croix-rousse': S('lyon-vue-aerienne', 'Lyon vue du ciel'),
+  'nettoyage-lyon-confluence': S('lyon-vue-aerienne', 'Lyon vue du ciel, Saône et Rhône'),
+  'nettoyage-lyon-6-tete-dor': S('lyon-fourviere', 'Toits de Lyon et colline de Fourvière'),
 };
+// Vraies photos de logements, en rotation stable selon la page.
+const LOGEMENTS: Couverture[] = [
+  A('salon-lumineux', 'Salon remis en ordre après un passage'),
+  A('cuisine-ilot', 'Cuisine nettoyée, plan de travail dégagé'),
+  A('chambre-lit-fait', 'Lit fait avec linge propre'),
+  A('salle-de-bain', 'Salle de bain nettoyée'),
+  A('salon-vert', 'Séjour rangé et aéré'),
+  A('chambre-serviettes', 'Chambre préparée avec linge propre'),
+];
+function couverture(p: { slug: string; cluster?: string; scope?: string }): Couverture {
+  if (PAR_SLUG[p.slug]) return PAR_SLUG[p.slug];
+  if (p.scope === 'national') return p.slug.startsWith('nettoyage-fin-de-chantier-') && !['nettoyage-fin-de-chantier-france'].includes(p.slug)
+    ? S('chantier-en-cours', 'Immeuble en fin de construction') : S('immeuble-neuf', 'Immeuble neuf');
+  if (p.cluster === 'fin-de-chantier') return S('fin-de-chantier', 'Logement neuf après travaux');
+  if (p.cluster === 'communes') return S('lyon-fourviere', 'Lyon et sa métropole');
+  if (p.cluster === 'quartiers-lyon') return S('lyon-vue-aerienne', 'Lyon vue du ciel');
+  if (p.cluster === 'entreprises') return BUREAUX;
+  const h = [...p.slug].reduce((n, c) => n + c.charCodeAt(0), 0);
+  return LOGEMENTS[h % LOGEMENTS.length];
+}
 const GOLD = '#C9A84C', INK = '#1A1A1A', VOID = '#0D0D0D', CREAM = '#FAFAF8', MUTED = '#7A7068', BORDER = '#E8E4DC';
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -98,6 +152,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
   const { slug } = await params;
   const p = getSeoPage(slug);
   if (!p) notFound();
+  const couv = couverture(p);
 
   const url = `https://moncleanerpro.fr/${p.slug}`;
   // Maillage interne : on privilégie les liens curatés (`related`), puis les pages
@@ -202,7 +257,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
 
       {/* Hero */}
       <section className="mcp-hero" style={{ backgroundColor: VOID, color: '#FFFFFF' }}>
-        <div className={`relative mx-auto px-5 py-20 md:py-24 ${COUVERTURES[p.slug] ? 'max-w-7xl grid mcp-hero-grid gap-12 items-center' : 'max-w-5xl'}`}>
+        <div className="relative mx-auto px-5 py-20 md:py-24 max-w-7xl grid mcp-hero-grid gap-12 items-center">
           <div>
           <p className="mcp-rise text-xs font-semibold uppercase tracking-[0.2em]" style={{ animationDelay: '0ms', color: GOLD }}>{p.eyebrow} · Lyon &amp; Rhône-Alpes</p>
           <h1 className="mcp-rise mt-4 text-4xl md:text-5xl font-bold leading-[1.08]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
@@ -216,11 +271,9 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
           {/* Preuve sociale au niveau du bouton : c'est là qu'elle lève l'hésitation. */}
           <div className="mcp-rise mt-6" style={{ animationDelay: '300ms' }}><ReviewsInline tone="dark" /></div>
           </div>
-          {COUVERTURES[p.slug] && (
-            <div className="mcp-rise relative hidden lg:block overflow-hidden rounded-2xl" style={{ aspectRatio: '4 / 5', animationDelay: '200ms' }}>
-              <Image src={COUVERTURES[p.slug].src} alt={COUVERTURES[p.slug].alt} fill priority sizes="440px" style={{ objectFit: 'cover' }} />
-            </div>
-          )}
+          <div className="mcp-rise relative hidden lg:block overflow-hidden rounded-2xl" style={{ aspectRatio: '4 / 5', animationDelay: '200ms' }}>
+            <Image src={couv.src} alt={couv.alt} fill priority sizes="440px" style={{ objectFit: 'cover' }} />
+          </div>
         </div>
       </section>
 
