@@ -85,13 +85,7 @@ function Icon({ path, size = 24 }: { path: React.ReactNode; size?: number }) {
       strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round">{path}</svg>
   );
 }
-const IconHotel = <><path d="M3 21h18" /><path d="M5 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16" /><path d="M16 8h3a1 1 0 0 1 1 1v12" /><path d="M9 8h.01M12 8h.01M9 12h.01M12 12h.01M9 16h.01M12 16h.01" /></>;
-const IconKey = <><circle cx="7.5" cy="15.5" r="4.5" /><path d="m10.7 12.3 8.3-8.3M17 6l2 2M15 8l2 2" /></>;
 const IconCheck = <><path d="M20 6 9 17l-5-5" /></>;
-const IconOffice = <><rect x="4" y="3" width="16" height="18" rx="1" /><path d="M9 21v-4h6v4" /><path d="M8 7h.01M12 7h.01M16 7h.01M8 11h.01M12 11h.01M16 11h.01" /></>;
-const IconSchool = <><path d="m2 9 10-5 10 5-10 5Z" /><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5" /></>;
-const IconGym = <><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12" /></>;
-const IconBuilding = <><path d="M4 21V8l8-5 8 5v13" /><path d="M9 21v-5h6v5M9 11h.01M15 11h.01" /></>;
 const IconPin = <><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></>;
 const IconPhone = <><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" /></>;
 const IconMail = <><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m2 7 10 6 10-6" /></>;
@@ -110,12 +104,12 @@ const creditPoints = [
 // Les clients réguliers d'abord : c'est l'activité que l'entreprise veut
 // développer (29/12/2026). Les autres métiers restent dans le pied de page.
 const sectors = [
-  { icon: IconOffice, title: 'Bureaux et entreprises', href: '/nettoyage-bureaux-lyon', text: "Entretien de vos locaux tôt le matin ou après la fermeture, au rythme convenu : sols, sanitaires, cuisine, poubelles, vitrages." },
-  { icon: IconSchool, title: 'Écoles et crèches', href: '/nettoyage-ecole-creche-lyon', text: "Classes, dortoirs, sanitaires et cantine remis en état hors présence des enfants, avec des produits adaptés aux tout-petits." },
-  { icon: IconGym, title: 'Salles de sport', href: '/nettoyage-salle-de-sport-lyon', text: "Vestiaires, douches, plateaux et machines : un entretien quotidien calé sur vos horaires, sans gêner vos adhérents." },
-  { icon: IconBuilding, title: 'Copropriétés', href: '/nettoyage-copropriete-lyon', text: "Halls, escaliers, ascenseurs et locaux poubelles. Chaque passage est photographié : la preuve est faite pour le syndic." },
-  { icon: IconKey, title: 'Conciergeries et Airbnb', href: '/menage-airbnb-lyon', text: "Ménage entre voyageurs planifié depuis votre calendrier, linge et consommables, photos et rapport après chaque départ." },
-  { icon: IconHotel, title: 'Hôtels et résidences', href: '/nettoyage-hotel-lyon', text: "Chambres, parties communes et résidences seniors, avec la cadence et la discrétion qu'exige l'accueil du public." },
+  { title: 'Bureaux et entreprises', href: '/nettoyage-bureaux-lyon', img: '/photos/secteurs/bureaux.jpg', alt: 'Plateau de bureaux lumineux', text: "Entretien de vos locaux tôt le matin ou après la fermeture, au rythme convenu : sols, sanitaires, cuisine, poubelles, vitrages." },
+  { title: 'Écoles et crèches', href: '/nettoyage-ecole-creche-lyon', img: '/photos/secteurs/ecole.jpg', alt: 'Salle de classe rangée, tables alignées', text: "Classes, dortoirs, sanitaires et cantine remis en état hors présence des enfants, avec des produits adaptés aux tout-petits." },
+  { title: 'Salles de sport', href: '/nettoyage-salle-de-sport-lyon', img: '/photos/secteurs/salle-de-sport.jpg', alt: 'Salle de sport lumineuse avec appareils', text: "Vestiaires, douches, plateaux et machines : un entretien quotidien calé sur vos horaires, sans gêner vos adhérents." },
+  { title: 'Copropriétés', href: '/nettoyage-copropriete-lyon', img: '/photos/secteurs/copropriete.jpg', alt: 'Cage d’escalier d’immeuble', text: "Halls, escaliers, ascenseurs et locaux poubelles. Chaque passage est photographié : la preuve est faite pour le syndic." },
+  { title: 'Conciergeries et Airbnb', href: '/menage-airbnb-lyon', img: '/photos/airbnb/salon-lumineux.jpg', alt: 'Salon d’un logement en location courte durée', text: "Ménage entre voyageurs planifié depuis votre calendrier, linge et consommables, photos et rapport après chaque départ." },
+  { title: 'Hôtels et résidences', href: '/nettoyage-hotel-lyon', img: '/photos/secteurs/hotel.jpg', alt: 'Chambre d’hôtel préparée', text: "Chambres, parties communes et résidences seniors, avec la cadence et la discrétion qu'exige l'accueil du public." },
 ];
 
 // Trois portes d'entrée en haut de page : l'accueil parlait à tout le monde à
@@ -368,13 +362,15 @@ export default function VitrinePage() {
         </div>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {sectors.map((s, i) => (
-            <a key={s.title} href={s.href} data-reveal className="mcp-card block rounded-2xl border p-7" style={{ backgroundColor: '#FFFFFF', borderColor: BORDER, transitionDelay: `${i * 70}ms` }}>
-              <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5" style={{ backgroundColor: 'rgba(201,168,76,0.12)', color: GOLD }}>
-                <Icon path={s.icon} size={24} />
+            <a key={s.title} href={s.href} data-reveal className="mcp-card block overflow-hidden rounded-2xl border" style={{ backgroundColor: '#FFFFFF', borderColor: BORDER, transitionDelay: `${i * 70}ms` }}>
+              <div className="relative" style={{ aspectRatio: '16 / 10' }}>
+                <Image src={s.img} alt={s.alt} fill sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw" style={{ objectFit: 'cover' }} />
               </div>
-              <h3 className="text-lg font-bold">{s.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed" style={{ color: MUTED }}>{s.text}</p>
-              <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold" style={{ color: GOLD_TXT }}>En savoir plus <span aria-hidden>→</span></span>
+              <div className="p-7">
+                <h3 className="text-lg font-bold">{s.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed" style={{ color: MUTED }}>{s.text}</p>
+                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold" style={{ color: GOLD_TXT }}>En savoir plus <span aria-hidden>→</span></span>
+              </div>
             </a>
           ))}
         </div>

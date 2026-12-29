@@ -28,6 +28,19 @@ const APP_URL = 'https://app.moncleanerpro.fr';
 const PHONE = '07 83 43 17 00';
 const PHONE_HREF = 'tel:+33783431700';
 const EMAIL = 'info@moncleanerpro.fr';
+// Illustrations libres de droits (docs/photos-secteurs-sources.md). Ce ne
+// sont PAS des photos de nos interventions : aucune légende ne doit le laisser croire.
+const COUVERTURES: Record<string, { src: string; alt: string }> = {
+  'nettoyage-bureaux-lyon': { src: '/photos/secteurs/bureaux.jpg', alt: 'Plateau de bureaux lumineux' },
+  'prix-nettoyage-bureaux-lyon': { src: '/photos/secteurs/bureaux.jpg', alt: 'Plateau de bureaux lumineux' },
+  'contrat-nettoyage-entreprise-lyon': { src: '/photos/secteurs/bureaux.jpg', alt: 'Plateau de bureaux lumineux' },
+  'entreprise-nettoyage-lyon': { src: '/photos/secteurs/bureaux.jpg', alt: 'Plateau de bureaux lumineux' },
+  'nettoyage-ecole-creche-lyon': { src: '/photos/secteurs/ecole.jpg', alt: 'Salle de classe rangée, tables alignées' },
+  'nettoyage-salle-de-sport-lyon': { src: '/photos/secteurs/salle-de-sport.jpg', alt: 'Salle de sport lumineuse avec appareils' },
+  'nettoyage-studio-yoga-pilates-lyon': { src: '/photos/secteurs/salle-de-sport.jpg', alt: 'Salle de sport lumineuse' },
+  'nettoyage-copropriete-lyon': { src: '/photos/secteurs/copropriete.jpg', alt: 'Cage d’escalier d’immeuble' },
+  'nettoyage-hotel-lyon': { src: '/photos/secteurs/hotel.jpg', alt: 'Chambre d’hôtel préparée' },
+};
 const GOLD = '#C9A84C', INK = '#1A1A1A', VOID = '#0D0D0D', CREAM = '#FAFAF8', MUTED = '#7A7068', BORDER = '#E8E4DC';
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -59,6 +72,7 @@ function Check({ size = 18 }: { size?: number }) {
 }
 
 const STYLES = `
+@media (min-width:1024px){.mcp-hero-grid{grid-template-columns:1.2fr .8fr}}
 .mcp-js [data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.16,.84,.24,1),transform .8s cubic-bezier(.16,.84,.24,1)}
 .mcp-js [data-reveal].mcp-in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.mcp-js [data-reveal]{opacity:1!important;transform:none!important;transition:none}}
@@ -188,7 +202,8 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
 
       {/* Hero */}
       <section className="mcp-hero" style={{ backgroundColor: VOID, color: '#FFFFFF' }}>
-        <div className="relative max-w-5xl mx-auto px-5 py-20 md:py-24">
+        <div className={`relative mx-auto px-5 py-20 md:py-24 ${COUVERTURES[p.slug] ? 'max-w-7xl grid mcp-hero-grid gap-12 items-center' : 'max-w-5xl'}`}>
+          <div>
           <p className="mcp-rise text-xs font-semibold uppercase tracking-[0.2em]" style={{ animationDelay: '0ms', color: GOLD }}>{p.eyebrow} · Lyon &amp; Rhône-Alpes</p>
           <h1 className="mcp-rise mt-4 text-4xl md:text-5xl font-bold leading-[1.08]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
             {p.h1}
@@ -200,6 +215,12 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
           </div>
           {/* Preuve sociale au niveau du bouton : c'est là qu'elle lève l'hésitation. */}
           <div className="mcp-rise mt-6" style={{ animationDelay: '300ms' }}><ReviewsInline tone="dark" /></div>
+          </div>
+          {COUVERTURES[p.slug] && (
+            <div className="mcp-rise relative hidden lg:block overflow-hidden rounded-2xl" style={{ aspectRatio: '4 / 5', animationDelay: '200ms' }}>
+              <Image src={COUVERTURES[p.slug].src} alt={COUVERTURES[p.slug].alt} fill priority sizes="440px" style={{ objectFit: 'cover' }} />
+            </div>
+          )}
         </div>
       </section>
 
