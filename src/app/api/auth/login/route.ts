@@ -36,9 +36,18 @@ export async function POST(req: Request) {
   if (!identifiant.includes('@') && !telephone) return NextResponse.json(INVALID, { status: 401 });
 
   const db = serverDb();
-  const { data: u, error } = telephone
+  const { data: trouve, error } = telephone
     ? await db.from('users').select('*').eq('login_phone', telephone).maybeSingle()
     : await db.from('users').select('*').eq('email', identifiant).maybeSingle();
+  let u = trouve;
+  // Seuls les prestataires avaient un numéro de connexion : intervenants,
+  // conciergeries et hôtels ne pouvaient pas se connecter avec le numéro de
+  // leur fiche (29/12/2026). Repli sur ce numéro, s'il désigne UN seul compte.
+  if (!error && !u && telephone) {
+    const { data: avecTel } = await db.from('users').select('*').not('phone', 'is', null).is('deleted_at', null);
+    const memes = (avecTel ?? []).filter(x => normalizePhone(x.phone as string) === telephone);
+    if (memes.length === 1) u = memes[0];
+  }
   if (error || !u) return NextResponse.json(INVALID, { status: 401 });
 
   // Compte supprimé par son titulaire : il ne se rouvre jamais, même si un
