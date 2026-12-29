@@ -92,7 +92,6 @@ const IconOffice = <><rect x="4" y="3" width="16" height="18" rx="1" /><path d="
 const IconSchool = <><path d="m2 9 10-5 10 5-10 5Z" /><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5" /></>;
 const IconGym = <><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12" /></>;
 const IconBuilding = <><path d="M4 21V8l8-5 8 5v13" /><path d="M9 21v-5h6v5M9 11h.01M15 11h.01" /></>;
-const IconSpark = <><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2" /></>;
 const IconPin = <><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></>;
 const IconPhone = <><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" /></>;
 const IconMail = <><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m2 7 10 6 10-6" /></>;
@@ -231,6 +230,7 @@ const STYLES = `
 .mcp-js .mcp-rise{opacity:0;transform:translateY(24px);animation:mcpRise .9s cubic-bezier(.16,.84,.24,1) forwards}
 @keyframes mcpRise{to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.mcp-glow{animation:none}.mcp-js .mcp-rise{opacity:1;transform:none;animation:none}}
+@media (min-width:1024px){.mcp-hero-grid{grid-template-columns:1.15fr .85fr}}
 details.mcp-faq summary::-webkit-details-marker{display:none}
 .mcp-chip{transition:transform .35s cubic-bezier(.16,.84,.24,1),box-shadow .35s ease}
 .mcp-chip:hover{transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(26,26,26,.25)}
@@ -288,16 +288,14 @@ export default function VitrinePage() {
 
       {/* ── HERO ──────────────────────────────────────────────────────────── */}
       <section id="top" className="mcp-hero" style={{ backgroundColor: VOID, color: '#FFFFFF' }}>
-        <div className="mcp-glow mcp-glow-1" aria-hidden />
-        <div className="mcp-glow mcp-glow-2" aria-hidden />
-        <div className="relative max-w-7xl mx-auto px-5 py-24 md:py-32">
+        <div className="relative max-w-7xl mx-auto px-5 py-24 md:py-28 grid mcp-hero-grid gap-12 items-center">
           <div className="max-w-3xl">
             <div className="mcp-rise inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium mb-7" style={{ animationDelay: '0ms', backgroundColor: 'rgba(201,168,76,0.12)', color: GOLD, border: '1px solid rgba(201,168,76,0.25)' }}>
               <span style={{ color: GOLD }}><Icon path={IconPin} size={14} /></span> Lyon &amp; Rhône-Alpes
             </div>
             <h1 className="mcp-rise text-4xl md:text-6xl font-bold leading-[1.05]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
               Votre société de nettoyage à Lyon<br />
-              <span className="mcp-gold-grad">qui tient ses promesses.</span>
+              <span style={{ color: GOLD }}>qui tient ses promesses.</span>
             </h1>
             <p className="mcp-rise mt-6 text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>
               Entretien régulier de bureaux, d’écoles, de salles de sport et de copropriétés,
@@ -305,7 +303,7 @@ export default function VitrinePage() {
               et chaque intervention consignée avec photos.
             </p>
             <div className="mcp-rise mt-9 flex flex-wrap gap-3" style={{ animationDelay: '240ms' }}>
-              <Btn href="/devis-en-ligne" variant="gold"><Icon path={IconSpark} size={18} /> Demander un devis gratuit</Btn>
+              <Btn href="/devis-en-ligne" variant="gold">Demander un devis gratuit</Btn>
               <a href={PHONE_HREF} className="mcp-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: 'transparent', color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>
                 <Icon path={IconPhone} size={18} /> {PHONE}
               </a>
@@ -326,6 +324,23 @@ export default function VitrinePage() {
               </div>
             </div>
           </div>
+          {/* Vraies photos, prises par nos intervenants à la fin d'un passage.
+              Pas de banque d'images : un visiteur reconnaît tout de suite une
+              photo de stock, et c'est ce qui donne l'impression d'un site « modèle ». */}
+          <figure className="mcp-rise hidden lg:block" style={{ animationDelay: '200ms' }}>
+            <div className="grid grid-cols-2 gap-3">
+              <div className="relative overflow-hidden rounded-2xl col-span-2" style={{ aspectRatio: '16 / 10' }}>
+                <Image src="/photos/airbnb/salon-lumineux.jpg" alt="Salon remis en ordre après le passage de notre intervenante" fill priority sizes="480px" style={{ objectFit: 'cover' }} />
+              </div>
+              <div className="relative overflow-hidden rounded-2xl" style={{ aspectRatio: '1 / 1' }}>
+                <Image src="/photos/airbnb/cuisine-ilot.jpg" alt="Cuisine nettoyée, plan de travail dégagé" fill sizes="240px" style={{ objectFit: 'cover' }} />
+              </div>
+              <div className="relative overflow-hidden rounded-2xl" style={{ aspectRatio: '1 / 1' }}>
+                <Image src="/photos/airbnb/chambre-serviettes.jpg" alt="Chambre préparée avec linge propre" fill sizes="240px" style={{ objectFit: 'cover' }} />
+              </div>
+            </div>
+            <figcaption className="mt-3 text-xs" style={{ color: '#8A857C' }}>Photos prises par nos intervenants à la fin de leur passage.</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -380,6 +395,14 @@ export default function VitrinePage() {
               de chaque intervention sont consignées dans votre espace client, que vous gériez
               des bureaux, une copropriété ou des logements en location.
             </p>
+            <div className="mt-8 grid grid-cols-3 gap-2 max-w-sm" aria-label="Exemples de photos de fin de passage">
+              {['four-nettoye', 'coin-repas', 'salon-vert'].map(n => (
+                <div key={n} className="relative overflow-hidden rounded-lg" style={{ aspectRatio: '1 / 1', border: '1px solid rgba(255,255,255,0.12)' }}>
+                  <Image src={`/photos/airbnb/${n}.jpg`} alt="Photo de fin de passage, telle que le client la reçoit" fill sizes="120px" style={{ objectFit: 'cover' }} />
+                </div>
+              ))}
+            </div>
+            <p className="mt-2 text-xs" style={{ color: '#8A857C' }}>Ce que reçoit le client après un passage.</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Btn href="#devis" variant="gold">Demander un devis</Btn>
               <Link href="/menage-airbnb-lyon" className="mcp-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>
@@ -397,6 +420,49 @@ export default function VitrinePage() {
                 <p className="mt-2 text-sm leading-relaxed" style={{ color: '#B8B2A8' }}>{f.text}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── QUI NOUS SOMMES ─────────────────────────────────────────────────
+          Le côté humain : une équipe locale, des gens qui reviennent. Écrit en
+          « nous », jamais au nom d'une seule personne. */}
+      <section id="equipe" style={{ backgroundColor: CREAM }}>
+        <div className="max-w-7xl mx-auto px-5 py-20 md:py-28 grid lg:grid-cols-2 gap-14 items-center">
+          <div data-reveal className="grid grid-cols-3 gap-3 order-2 lg:order-1">
+            {[
+              { src: '/photos/airbnb/chambre-lit-fait.jpg', alt: 'Lit fait au carré avec linge blanc' },
+              { src: '/photos/airbnb/salle-de-bain.jpg', alt: 'Salle de bain nettoyée et séchée' },
+              { src: '/photos/airbnb/refrigerateur-nettoye.jpg', alt: 'Réfrigérateur vidé et nettoyé' },
+            ].map((ph, i) => (
+              <div key={ph.src} className="relative overflow-hidden rounded-2xl" style={{ aspectRatio: '3 / 4', marginTop: i === 1 ? 28 : 0 }}>
+                <Image src={ph.src} alt={ph.alt} fill sizes="(min-width: 1024px) 200px, 33vw" style={{ objectFit: 'cover' }} />
+              </div>
+            ))}
+          </div>
+          <div data-reveal className="order-1 lg:order-2">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: GOLD_TXT }}>Qui nous sommes</p>
+            <h2 className="mt-3 text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>Une équipe lyonnaise, les mêmes personnes à chaque passage</h2>
+            <div className="mt-5 space-y-4 leading-relaxed" style={{ color: '#4A443D' }}>
+              <p>
+                MonCleanerPro est né à Lyon en {SINCE}. Nous sommes une équipe d’intervenants
+                déclarés, formés chez nous, et nous travaillons dans la durée avec la plupart
+                de nos clients.
+              </p>
+              <p>
+                Chez vous, ce sont les mêmes personnes qui reviennent : elles connaissent vos
+                locaux, vos horaires et vos petites consignes. Quand l’une d’elles est absente,
+                c’est nous qui organisons le remplacement, pas vous.
+              </p>
+              <p>
+                Et si quelque chose ne va pas, vous avez un interlocuteur direct, qui répond
+                au téléphone.
+              </p>
+            </div>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Btn href={PHONE_HREF} variant="dark"><Icon path={IconPhone} size={18} /> Nous appeler</Btn>
+              <Btn href="#avis" variant="outline">Ce que disent nos clients</Btn>
+            </div>
           </div>
         </div>
       </section>
@@ -483,7 +549,7 @@ export default function VitrinePage() {
               ))}
             </ul>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Btn href="/devis-en-ligne" variant="gold"><Icon path={IconSpark} size={18} /> Estimer avec le crédit d’impôt</Btn>
+              <Btn href="/devis-en-ligne" variant="gold">Estimer avec le crédit d’impôt</Btn>
               <Btn href="/credit-impot-menage-domicile" variant="outline">Comment ça marche</Btn>
             </div>
           </div>
@@ -554,7 +620,7 @@ export default function VitrinePage() {
             Recevez un devis gratuit et transparent sous 24h, sans engagement.
           </p>
           <div data-reveal className="mt-9 flex flex-wrap justify-center gap-3">
-            <Btn href="/devis-en-ligne" variant="gold"><Icon path={IconSpark} size={18} /> Demander un devis gratuit</Btn>
+            <Btn href="/devis-en-ligne" variant="gold">Demander un devis gratuit</Btn>
             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: 'transparent', color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>
               <Icon path={IconUsers} size={18} /> Accéder à mon espace
             </a>

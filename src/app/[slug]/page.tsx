@@ -188,7 +188,6 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
 
       {/* Hero */}
       <section className="mcp-hero" style={{ backgroundColor: VOID, color: '#FFFFFF' }}>
-        <div className="mcp-glow" aria-hidden />
         <div className="relative max-w-5xl mx-auto px-5 py-20 md:py-24">
           <p className="mcp-rise text-xs font-semibold uppercase tracking-[0.2em]" style={{ animationDelay: '0ms', color: GOLD }}>{p.eyebrow} · Lyon &amp; Rhône-Alpes</p>
           <h1 className="mcp-rise mt-4 text-4xl md:text-5xl font-bold leading-[1.08]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
