@@ -19,7 +19,7 @@ import { confierAuPrestataireAttitre } from './prestataireConfier';
 import { creerLivraisonsAssociees, deplacerLivraisonsLiees, livraisonsLiees, retirerLivraisons } from './livraisonAuto';
 import type { MissionService } from './types';
 import {
-  departCredible, estRefletDUnSejour, nuitsAFermerAilleurs,
+  departCredible, departsCaches, disparitionEstAnnulation, estRefletDUnSejour, nuitsAFermerAilleurs,
   type Occupation, type OccupationSituee, type SejourVendu,
 } from './reservationDedupe';
 import { fetchSmoobuReservations } from './pms/smoobu';
@@ -319,7 +319,7 @@ export async function syncFeed(feed: {
     // Réservations futures encore « confirmed » mais absentes du flux → annulées.
     const { data: existing } = await db
       .from('reservations')
-      .select('id, external_uid, mission_id')
+      .select('id, external_uid, mission_id, check_in, raw')
       .eq('feed_id', feed.id)
       .eq('status', 'confirmed')
       .gte('check_out', today);
@@ -327,6 +327,16 @@ export async function syncFeed(feed: {
     let cancelled = 0;
     for (const r of existing ?? []) {
       if (seenUids.has(r.external_uid)) continue;
+      // Booking retire de son calendrier les séjours déjà commencés : le
+      // voyageur est là, il part quand prévu. On garde la ligne (et son ménage),
+      // marquée « disparue » pour ne plus la lire comme une nouvelle arrivée.
+      if (!disparitionEstAnnulation({ platform, checkIn: r.check_in }, today)) {
+        const raw = (r.raw ?? {}) as Record<string, unknown>;
+        if (!raw.disparu) {
+          await db.from('reservations').update({ raw: { ...raw, disparu: true } }).eq('id', r.id);
+        }
+        continue;
+      }
       await db.from('reservations').update({ status: 'cancelled', updated_at: new Date().toISOString() }).eq('id', r.id);
       cancelled++;
       // Mission auto liée : annulée si non assignée, sinon l'admin est alerté.
@@ -516,7 +526,38 @@ export async function materializeMissions(): Promise<MaterializeResult> {
   // supprimé à la main depuis (la clé étrangère s'efface, pas la date). On ne le
   // recrée pas en douce : « Forcer le ménage » le remet si c'était une erreur.
   // (Un départ repoussé, lui, efface les deux — cf. applyReservationDateChange.)
-  const { data: toutesDepartures } = await db
+  const { data: occupationsBrutes } = await db
+    .from('reservations')
+    .select('id, feed_id, airbnb_id, platform, status, check_in, check_out, mission_id, disparu:raw->>disparu, missions!reservations_mission_id_fkey(date_from)')
+    .or(FILTRE_OCCUPATION)
+    .gte('check_out', today)
+    .lte('check_in', horizon);
+
+  // ── Rotations cachées dans un calendrier Booking ──────────────────────────
+  // Booking termine chaque séjour à la fin du bloc de nuits fermées : deux
+  // voyageurs 26→28 puis 28→30 sortent en « 26→30 » et « 28→30 ». Le vrai
+  // départ du premier est l'arrivée du second (cf. departsCaches).
+  type OccRow = { id: string; feed_id: string | null; airbnb_id: string; platform: string | null; status: string; check_in: string;
+    check_out: string; mission_id: string | null; disparu: string | null; missions: { date_from: string } | null };
+  const occRows = (occupationsBrutes ?? []) as unknown as OccRow[];
+  const caches = departsCaches(occRows.map(o => ({
+    id: o.id, feedId: o.feed_id ?? undefined, platform: o.platform ?? undefined,
+    checkIn: o.check_in, checkOut: o.check_out, disparu: o.disparu === 'true',
+  })));
+  // Une période déjà rattachée au ménage de la FIN du bloc est détachée, pour
+  // recevoir le ménage de sa vraie date. Le ménage de fin de bloc reste porté
+  // par le séjour suivant.
+  for (const o of occRows) {
+    const vrai = caches.get(o.id);
+    if (!vrai || vrai < today || !o.mission_id) continue;
+    if (o.missions?.date_from && o.missions.date_from !== vrai) {
+      await db.from('reservations').update({ mission_id: null, mission_created_at: null }).eq('id', o.id);
+      o.mission_id = null;
+      console.warn('materialize: rotation Booking cachee, sejour detache du menage de fin de bloc', { reservation: o.id, vrai });
+    }
+  }
+
+  const { data: toutesDeparturesBrutes } = await db
     .from('reservations')
     .select('id, feed_id, airbnb_id, partner_id, platform, status, check_in, check_out, check_out_time')
     .or(FILTRE_OCCUPATION)
@@ -525,6 +566,10 @@ export async function materializeMissions(): Promise<MaterializeResult> {
     .gte('check_out', today)
     .lte('check_out', horizon)
     .order('check_out');
+  // Le départ retenu est le vrai : celui de la rotation cachée s'il y en a une.
+  const toutesDepartures = (toutesDeparturesBrutes ?? [])
+    .map(d => ({ ...d, check_out: caches.get(d.id) ?? d.check_out }))
+    .filter(d => d.check_out >= today);
 
   // ── On ne nettoie pas un logement qu'un AUTRE calendrier dit encore occupé ──
   // Deux calendriers décrivent souvent le même séjour avec des bornes
@@ -533,18 +578,12 @@ export async function materializeMissions(): Promise<MaterializeResult> {
   // l'intervenant pendant que le voyageur est encore là — bien pire qu'un
   // ménage oublié. On a besoin de TOUTES les occupations du logement pour en
   // juger, y compris celles qui portent déjà leur ménage.
-  const { data: occupationsBrutes } = await db
-    .from('reservations')
-    .select('feed_id, airbnb_id, platform, status, check_in, check_out')
-    .or(FILTRE_OCCUPATION)
-    .gte('check_out', today)
-    .lte('check_in', horizon);
 
   const occupationsParLogement = new Map<string, Occupation[]>();
   // Les séjours réellement VENDUS, par logement : ceux qu'une plateforme
   // annonce comme des réservations, pas comme des dates fermées.
   const vendusParLogement = new Map<string, SejourVendu[]>();
-  for (const o of occupationsBrutes ?? []) {
+  for (const o of occRows) {
     const liste = occupationsParLogement.get(o.airbnb_id) ?? [];
     liste.push({ feedId: o.feed_id ?? undefined, checkIn: o.check_in, checkOut: o.check_out });
     occupationsParLogement.set(o.airbnb_id, liste);

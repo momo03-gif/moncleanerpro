@@ -388,3 +388,67 @@ export function occupationsReelles<T extends {
     ),
   );
 }
+
+/** Une période d'un flux, telle que la synchro la garde. */
+export interface PeriodeFlux {
+  id: string;
+  feedId?: string;
+  platform?: string;
+  checkIn: string;
+  checkOut: string;
+  /** La ligne n'est plus dans le flux (Booking retire les nuits déjà commencées). */
+  disparu?: boolean;
+}
+
+/**
+ * Le VRAI départ d'une période Booking, quand une rotation s'y cache.
+ *
+ * Booking n'exporte pas un évènement par séjour avec ses propres bornes : chaque
+ * réservation commence à sa date d'arrivée mais se termine à la FIN du bloc de
+ * nuits fermées qui suit. Deux voyageurs qui s'enchaînent (26→28 puis 28→30)
+ * sortent donc en « 26→30 » et « 28→30 ». Lus tels quels, les deux partent le
+ * 30, et le ménage du 28 — entre les deux voyageurs — disparaît (Casa Sol,
+ * 28/12/2026).
+ *
+ * La règle : dans un même flux Booking, une période qui COMMENCE strictement à
+ * l'intérieur d'une autre marque une arrivée, donc le départ du voyageur
+ * précédent. Le départ de la période englobante est le plus tôt de ces débuts.
+ *
+ * Une ligne disparue du flux ne compte ni comme arrivée ni comme période
+ * englobante : quand Booking retire les nuits déjà commencées, il republie le
+ * reste du séjour avec un nouvel identifiant (27→30 au lieu de 26→30). Ce n'est
+ * pas un nouveau voyageur. Le ménage de la rotation, lui, a été créé avant.
+ *
+ * Renvoie, par identifiant de ligne, la date de départ corrigée — uniquement
+ * pour les lignes qui en ont une.
+ */
+export function departsCaches(periodes: PeriodeFlux[]): Map<string, string> {
+  const out = new Map<string, string>();
+  const booking = periodes.filter(p => p.platform === 'booking' && !p.disparu);
+  for (const a of booking) {
+    let depart: string | undefined;
+    for (const b of booking) {
+      if (b.id === a.id || b.feedId !== a.feedId) continue;
+      if (a.checkIn < b.checkIn && b.checkIn < a.checkOut && (!depart || b.checkIn < depart)) {
+        depart = b.checkIn;
+      }
+    }
+    if (depart) out.set(a.id, depart);
+  }
+  return out;
+}
+
+/**
+ * Une période Booking qui disparaît du flux est-elle vraiment annulée ?
+ *
+ * Non si le séjour a déjà commencé : Booking retire de son calendrier les nuits
+ * passées, puis le séjour entier le jour de sa dernière nuit. Le voyageur est
+ * pourtant là, et il part le lendemain. L'annuler supprimait le ménage de son
+ * départ (Casa Sol, 20/12/2026). Une annulation se fait avant l'arrivée.
+ */
+export function disparitionEstAnnulation(
+  r: { platform?: string | null; checkIn: string },
+  today: string,
+): boolean {
+  return !(r.platform === 'booking' && r.checkIn <= today);
+}

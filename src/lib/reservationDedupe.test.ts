@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  chevauchements, dedupeStays, departCredible, doublonsSejours,
+  chevauchements, dedupeStays, departCredible, departsCaches, disparitionEstAnnulation, doublonsSejours,
   estOccupation, estRefletDUnSejour, nuitsAFermerAilleurs, occupationsReelles,
   type OccupationSituee, type SejourVendu,
 } from './reservationDedupe';
@@ -338,5 +338,49 @@ describe('occupationsReelles — le calendrier doit voir ce que le moteur décid
 
   it('un blocage Airbnb n’occupe toujours pas', () => {
     expect(occupationsReelles([r({ platform: 'airbnb' })])).toEqual([]);
+  });
+});
+
+
+describe('departsCaches (Booking)', () => {
+  const p = (id: string, checkIn: string, checkOut: string, extra: Record<string, unknown> = {}) =>
+    ({ id, feedId: 'f', platform: 'booking', checkIn, checkOut, ...extra });
+
+  it('trouve la rotation cachée entre deux voyageurs (Casa Sol 28/12)', () => {
+    const r = departsCaches([p('a', '2026-12-26', '2026-12-30'), p('b', '2026-12-28', '2026-12-30')]);
+    expect(r.get('a')).toBe('2026-12-28');
+    expect(r.has('b')).toBe(false);
+  });
+  it('prend la première arrivée quand trois séjours s’enchaînent', () => {
+    const r = departsCaches([p('a', '2027-01-21', '2027-01-24'), p('b', '2027-01-22', '2027-01-24'), p('c', '2027-01-23', '2027-01-24')]);
+    expect(r.get('a')).toBe('2027-01-22');
+    expect(r.get('b')).toBe('2027-01-23');
+  });
+  it('ignore une ligne disparue (nuits passées retirées par Booking)', () => {
+    const r = departsCaches([p('a', '2026-12-28', '2026-12-30'), p('b', '2026-12-29', '2026-12-30', { disparu: true })]);
+    expect(r.size).toBe(0);
+    const r2 = departsCaches([p('a', '2026-12-28', '2026-12-30', { disparu: true }), p('b', '2026-12-29', '2026-12-30')]);
+    expect(r2.size).toBe(0);
+  });
+  it('ne touche ni Airbnb ni deux flux différents', () => {
+    expect(departsCaches([
+      { id: 'a', feedId: 'f', platform: 'airbnb', checkIn: '2026-12-26', checkOut: '2026-12-30' },
+      { id: 'b', feedId: 'f', platform: 'airbnb', checkIn: '2026-12-28', checkOut: '2026-12-30' },
+    ]).size).toBe(0);
+    expect(departsCaches([p('a', '2026-12-26', '2026-12-30'), p('b', '2026-12-28', '2026-12-30', { feedId: 'g' })]).size).toBe(0);
+  });
+  it('un départ le jour d’une arrivée n’est pas imbriqué', () => {
+    expect(departsCaches([p('a', '2026-12-26', '2026-12-28'), p('b', '2026-12-28', '2026-12-30')]).size).toBe(0);
+  });
+});
+
+describe('disparitionEstAnnulation', () => {
+  it('un séjour Booking commencé qui disparaît n’est pas annulé', () => {
+    expect(disparitionEstAnnulation({ platform: 'booking', checkIn: '2026-12-19' }, '2026-12-19')).toBe(false);
+    expect(disparitionEstAnnulation({ platform: 'booking', checkIn: '2026-12-18' }, '2026-12-19')).toBe(false);
+  });
+  it('avant l’arrivée, ou sur Airbnb, c’est une annulation', () => {
+    expect(disparitionEstAnnulation({ platform: 'booking', checkIn: '2026-12-20' }, '2026-12-19')).toBe(true);
+    expect(disparitionEstAnnulation({ platform: 'airbnb', checkIn: '2026-12-18' }, '2026-12-19')).toBe(true);
   });
 });
