@@ -1,9 +1,10 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import PlanDuSite from '@/components/PlanDuSite';
 import type { Metadata } from 'next';
 import { VITRINE_VIEWPORT } from '@/lib/vitrineViewport';
 import Motion from './Motion';
-import { SEO_PAGES, SERVED_CITIES, getCityGeo } from '@/lib/seoPages';
+import { SERVED_CITIES } from '@/lib/seoPages';
 import TrustBar, { ReviewsInline } from '@/components/TrustBar';
 import QuickQuote from '@/components/QuickQuote';
 import { SINCE, ENTITY_ID, PROFILES, REVIEWS, CHIFFRES, AVIS_CHOISIS, PLAY_STORE_URL } from '@/lib/proof';
@@ -95,7 +96,6 @@ const IconSpark = <><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2 2M16 16l2 2M18
 const IconPin = <><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></>;
 const IconPhone = <><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" /></>;
 const IconMail = <><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m2 7 10 6 10-6" /></>;
-const IconWhatsApp = <><path d="M12 3a8.5 8.5 0 0 0-7.3 12.9L3.5 21l5.3-1.3A8.5 8.5 0 1 0 12 3Z" /><path d="M9 8.9c-.2 1.6.4 3.2 1.6 4.4s2.8 1.8 4.4 1.6c.3 0 .5-.3.5-.6v-1c0-.3-.2-.5-.5-.6l-1.3-.3c-.2 0-.4 0-.6.2l-.4.5a6 6 0 0 1-2.3-2.3l.5-.4c.2-.2.2-.4.2-.6l-.3-1.3c0-.3-.3-.5-.6-.5h-1c-.3 0-.6.2-.6.5Z" /></>;
 const IconUsers = <><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><path d="M16 5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6" /></>;
 
 // Bénéfices du crédit d'impôt listés sur la vitrine. Aucun chiffre de tarif :
@@ -251,39 +251,6 @@ function Btn({ href, children, variant = 'gold', external = false }: {
     </a>
   );
 }
-
-// ── Plan du site (pied de page) ─────────────────────────────────────────────
-// Toutes les pages de référencement, rangées par métier avec un libellé
-// humain. Le titre de la page sert de libellé, débarrassé de « à Lyon » quand
-// la colonne le dit déjà.
-type LienPlan = { slug: string; libelle: string };
-type PageSeo = (typeof SEO_PAGES)[number];
-const sansLyon = (t: string) => t.replace(/\s*:.*$/, '').replace(/\s+(à|de|sur) Lyon\b.*$/, '').replace(/^Nettoyage de fin de chantier/, 'Fin de chantier');
-const villeDe = (slug: string) => getCityGeo(slug)?.city ?? slug;
-const estVille = (slug: string) => !!getCityGeo(slug);
-const pagesOu = (f: (p: PageSeo) => boolean, libelle: (p: PageSeo) => string): LienPlan[] =>
-  SEO_PAGES.filter(f).map(p => ({ slug: p.slug, libelle: libelle(p) }));
-const PLAN_DU_SITE: { titre: string; groupes: { titre?: string; pages: LienPlan[] }[] }[] = [
-  { titre: 'Entreprises et établissements', groupes: [
-    { pages: pagesOu(p => p.cluster === 'entreprises' && !estVille(p.slug), p => sansLyon(p.h1)) },
-  ] },
-  { titre: 'Particuliers', groupes: [
-    { pages: pagesOu(p => (p.cluster === 'particuliers' || !p.cluster) && !estVille(p.slug) && p.slug !== 'avis-moncleanerpro' && p.scope !== 'national', p => sansLyon(p.h1)) },
-  ] },
-  { titre: 'Locations et conciergeries', groupes: [
-    { pages: pagesOu(p => p.cluster === 'airbnb' && !estVille(p.slug), p => sansLyon(p.h1)) },
-    { titre: 'Autour de Lyon', pages: pagesOu(p => p.cluster === 'airbnb' && estVille(p.slug), p => villeDe(p.slug)) },
-  ] },
-  { titre: 'Chantiers', groupes: [
-    { pages: pagesOu(p => p.cluster === 'fin-de-chantier' && !estVille(p.slug), p => sansLyon(p.h1)) },
-    { titre: 'Autour de Lyon', pages: pagesOu(p => p.cluster === 'fin-de-chantier' && estVille(p.slug), p => villeDe(p.slug)) },
-    { titre: 'Partout en France', pages: pagesOu(p => p.scope === 'national', p => estVille(p.slug) ? villeDe(p.slug) : sansLyon(p.h1).replace(/^Nettoyage (de |d’)?/, '').replace(/^./, c => c.toUpperCase())) },
-  ] },
-  { titre: 'Lyon et sa métropole', groupes: [
-    { titre: 'Quartiers de Lyon', pages: pagesOu(p => !!getCityGeo(p.slug)?.withinCity, p => villeDe(p.slug)) },
-    { titre: 'Communes', pages: pagesOu(p => p.cluster === 'communes', p => villeDe(p.slug)) },
-  ] },
-];
 
 export default function VitrinePage() {
   return (
@@ -601,27 +568,7 @@ export default function VitrinePage() {
 
       {/* ── FOOTER ────────────────────────────────────────────────────────── */}
       <footer style={{ backgroundColor: INK, color: '#B8B2A8' }}>
-        {/* Maillage interne vers TOUTES les pages de référencement, rangé comme
-            un plan du site : des colonnes par métier, des libellés lisibles
-            (« Salle de sport », pas « nettoyage salle de sport Lyon »). Aucune
-            page n'est retirée : c'est la présentation qui faisait « spam ». */}
-        <nav aria-label="Plan du site" className="max-w-7xl mx-auto px-5 pt-14 pb-4 grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
-          {PLAN_DU_SITE.map(col => (
-            <div key={col.titre}>
-              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] mb-4" style={{ color: GOLD }}>{col.titre}</p>
-              {col.groupes.map((gr, gi) => (
-                <div key={gi} className="mb-5">
-                  {gr.titre && <p className="text-xs font-semibold mb-2" style={{ color: '#E9E2D2' }}>{gr.titre}</p>}
-                  <ul className="space-y-1.5 text-[13px]">
-                    {gr.pages.map(pg => (
-                      <li key={pg.slug}><Link href={`/${pg.slug}`} className="mcp-link hover:opacity-80" style={{ color: '#9A948A' }}>{pg.libelle}</Link></li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          ))}
-        </nav>
+        <PlanDuSite />
 
         <div className="max-w-7xl mx-auto px-5 py-12 flex flex-wrap items-center justify-between gap-6">
           <div className="flex items-center gap-3">

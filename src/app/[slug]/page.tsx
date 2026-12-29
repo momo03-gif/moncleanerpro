@@ -10,6 +10,7 @@ import { SINCE, ENTITY_ID, PROFILES, REVIEWS, AVIS_CHOISIS } from '@/lib/proof';
 import CookieSettingsLink from '@/components/CookieSettingsLink';
 import QuickQuote from '@/components/QuickQuote';
 import FloatingContact from '@/components/FloatingContact';
+import PlanDuSite from '@/components/PlanDuSite';
 import { VITRINE_VIEWPORT } from '@/lib/vitrineViewport';
 
 // Page publique : zoom autorisé (cf. lib/vitrineViewport.ts).
@@ -167,7 +168,16 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
             <Image src="/logo-mark.png" alt="MonCleanerPro" width={34} height={34} style={{ width: 34, height: 34, borderRadius: 8 }} />
             <span className="font-bold text-[15px]" style={{ letterSpacing: '-0.01em' }}>MonCleaner<span style={{ color: GOLD }}>Pro</span></span>
           </Link>
-          <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit</Link>
+          <nav aria-label="Navigation principale" className="hidden md:flex items-center gap-7 text-sm" style={{ color: MUTED }}>
+            <Link href="/#secteurs" className="hover:opacity-70">Secteurs</Link>
+            <Link href="/#process" className="hover:opacity-70">Méthode</Link>
+            <Link href="/avis-moncleanerpro" className="hover:opacity-70">Avis</Link>
+            <Link href="/blog" className="hover:opacity-70">Blog</Link>
+          </nav>
+          <div className="flex items-center gap-2">
+            <a href={PHONE_HREF} className="hidden sm:inline-flex items-center px-3 py-2 text-sm font-semibold" style={{ color: INK }}>{PHONE}</a>
+            <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit</Link>
+          </div>
         </div>
       </header>
 
@@ -182,7 +192,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
         <div className="relative max-w-5xl mx-auto px-5 py-20 md:py-24">
           <p className="mcp-rise text-xs font-semibold uppercase tracking-[0.2em]" style={{ animationDelay: '0ms', color: GOLD }}>{p.eyebrow} · Lyon &amp; Rhône-Alpes</p>
           <h1 className="mcp-rise mt-4 text-4xl md:text-5xl font-bold leading-[1.08]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
-            {p.h1} <span className="mcp-gold-grad">par MonCleanerPro</span>
+            {p.h1}
           </h1>
           <p className="mcp-rise mt-6 max-w-2xl text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>{p.intro}</p>
           <div className="mcp-rise mt-8 flex flex-wrap gap-3" style={{ animationDelay: '240ms' }}>
@@ -278,7 +288,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
 
       {/* FAQ */}
       <section className="max-w-5xl mx-auto px-5 pb-16 md:pb-20">
-        <h2 data-reveal className="text-2xl font-bold" style={{ letterSpacing: '-0.02em' }}>Questions fréquentes — {p.eyebrow.toLowerCase()}</h2>
+        <h2 data-reveal className="text-2xl font-bold" style={{ letterSpacing: '-0.02em' }}>Questions fréquentes</h2>
         <div data-reveal className="mt-6">
           {p.faq.map(f => (
             <details key={f.q} className="group py-5 border-b" style={{ borderColor: BORDER }}>
@@ -343,8 +353,8 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
       {/* CTA */}
       <section style={{ backgroundColor: VOID, color: '#FFFFFF' }}>
         <div className="max-w-5xl mx-auto px-5 py-16 md:py-20 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>Un devis pour votre {p.eyebrow.toLowerCase()} ?</h2>
-          <p className="mt-4 max-w-xl mx-auto" style={{ color: '#B8B2A8' }}>Estimation immédiate en ligne, devis confirmé sous 24h, sans engagement.</p>
+          <h2 className="text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>Parlons de votre besoin</h2>
+          <p className="mt-4 max-w-xl mx-auto" style={{ color: '#B8B2A8' }}>Un devis écrit sous 24h, gratuit et sans engagement. Pour des locaux professionnels, nous passons voir les lieux avant de chiffrer.</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Demander un devis gratuit</Link>
             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-btn inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>Espace client</a>
@@ -354,7 +364,8 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
 
       {/* Footer */}
       <footer style={{ backgroundColor: INK, color: '#B8B2A8' }}>
-        <div className="max-w-5xl mx-auto px-5 py-10 flex flex-wrap items-center justify-between gap-5">
+        <PlanDuSite />
+        <div className="max-w-7xl mx-auto px-5 py-10 border-t flex flex-wrap items-center justify-between gap-5" style={{ borderColor: 'rgba(255,255,255,0.08)' }}>
           <Link href="/" className="flex items-center gap-3">
             <Image src="/logo-mark.png" alt="MonCleanerPro" width={36} height={36} style={{ width: 36, height: 36, borderRadius: 9 }} />
             <span className="font-bold" style={{ color: '#FFFFFF' }}>MonCleaner<span style={{ color: GOLD }}>Pro</span></span>
