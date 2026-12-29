@@ -92,6 +92,10 @@ export async function POST(req: Request) {
         number: b.number, partner_label: b.partnerLabel, partner_type: b.partnerType,
         period_from: b.periodFrom, period_to: b.periodTo, total: b.total, lines: b.lines,
         status: 'issued',
+        // Échéance à 30 jours par défaut : sans elle, une facture n'est jamais
+        // « en retard » et les relances automatiques ne partent pas.
+        due_date: b.dueDate || new Date(Date.now() + 30 * 86400000).toISOString().slice(0, 10),
+        recipient_email: typeof b.recipientEmail === 'string' && b.recipientEmail.includes('@') ? b.recipientEmail.trim() : null,
       });
       return NextResponse.json({ ok: !error, error: error?.message ?? null });
     }

@@ -53,6 +53,8 @@ export async function getInvoicesDB(): Promise<InvoiceRecord[]> {
       dueDate: (f.due_date as string) ?? null,
       paidAt: (f.paid_at as string) ?? null,
       hasFile: !!f.hasFile,
+      relance1At: (f.relance1_at as string) ?? null,
+      relance2At: (f.relance2_at as string) ?? null,
     }));
   } catch {
     // Repli sur l'ancienne route, qui porte le détail des lignes.
@@ -88,6 +90,8 @@ export async function setInvoicePaidDB(invoiceId: string, paid: boolean): Promis
 export async function saveInvoiceDB(fields: {
   number: string; partnerLabel: string; partnerType: string;
   periodFrom: string; periodTo: string; total: number; lines: InvoiceLine[];
+  /** Adresse à laquelle la facture est envoyée : celle des relances automatiques. */
+  recipientEmail?: string;
 }): Promise<{ error: string | null }> {
   try { const d = await postServer('/api/admin/finance', { type: 'invoice', ...fields }); return { error: d.error ?? null }; }
   catch (e: any) { return { error: e?.message ?? 'Erreur' }; }

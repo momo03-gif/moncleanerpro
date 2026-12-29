@@ -8,6 +8,7 @@ import { runFunnelHealthCheck } from '@/lib/funnelHealth';
 import { aujourdhuiParis, dansJoursParis } from '@/lib/dateParis';
 import { purgerVieillesNotifications } from '@/lib/purgeNotifications';
 import { envoyerPointAdmin } from '@/lib/pointAdmin';
+import { envoyerRelancesFactures } from '@/lib/relancesFactures';
 
 export const runtime = 'nodejs';
 
@@ -117,6 +118,13 @@ export async function GET(req: NextRequest) {
     catch (e) { console.error('purge notifications (piggyback):', e); }
   }
 
+  // Relances des factures impayées (run « today », le matin). Best-effort.
+  let relancesFactures: Awaited<ReturnType<typeof envoyerRelancesFactures>> | null = null;
+  if (when === 'today') {
+    try { relancesFactures = await envoyerRelancesFactures(supabase); }
+    catch (e) { console.error('relances factures (piggyback):', e); }
+  }
+
   // Point du soir pour l'admin (run « tomorrow », 18 h), APRÈS la synchro :
   // ménages de demain sans intervenant, missions passées jamais clôturées.
   let pointAdmin: Awaited<ReturnType<typeof envoyerPointAdmin>> | null = null;
@@ -125,5 +133,5 @@ export async function GET(req: NextRequest) {
     catch (e) { console.error('point admin (piggyback):', e); }
   }
 
-  return NextResponse.json({ ok: true, when, date, notified: results.length, results, photosDeleted, reservationsSync, recurringGenerated, funnelHealth, notificationsPurgees, pointAdmin });
+  return NextResponse.json({ ok: true, when, date, notified: results.length, results, photosDeleted, reservationsSync, recurringGenerated, funnelHealth, notificationsPurgees, pointAdmin, relancesFactures });
 }

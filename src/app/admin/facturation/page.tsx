@@ -304,7 +304,7 @@ export default function FacturationPage() {
     const lines: InvoiceLine[] = liveLines.map(({ date, label, type, amount, apartment, cleaner, qty, unitPrice, horsTva }) =>
       ({ date, label, type, amount, apartment, cleaner, qty, unitPrice, ...(horsTva ? { horsTva } : {}), prixHT: true }));
     const { saveInvoiceDB, getInvoicesDB } = await loadDb();
-    const res = await saveInvoiceDB({ number: invoiceNo, partnerLabel: partner, partnerType, periodFrom: from, periodTo: to, total, lines });
+    const res = await saveInvoiceDB({ number: invoiceNo, partnerLabel: partner, partnerType, periodFrom: from, periodTo: to, total, lines, recipientEmail: recipient || undefined });
     if (res.error) { setSavedMsg('Erreur : ' + res.error); return; }
     setSavedMsg('Facture enregistrée dans l\'historique ✓');
     setInvoices(await getInvoicesDB());
@@ -475,6 +475,11 @@ export default function FacturationPage() {
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-semibold" style={{ color: '#1A1A1A' }}>{inv.partnerLabel}</p>
                       <p className="text-xs" style={{ color: '#A8A09A' }}>{inv.number} · {fmtDateFR(inv.periodFrom)} → {fmtDateFR(inv.periodTo)}{inv.lines.length > 0 ? ` · ${inv.lines.length} mission${inv.lines.length > 1 ? 's' : ''}` : ''}</p>
+                      {(inv.relance2At || inv.relance1At) && v.etat !== 'payee' && (
+                        <p className="text-[11px] mt-0.5" style={{ color: '#B85A50' }}>
+                          {inv.relance2At ? `2 relances envoyées (dernière le ${fmtDateFR(inv.relance2At.slice(0, 10))})` : `Relancée le ${fmtDateFR(inv.relance1At!.slice(0, 10))}`}
+                        </p>
+                      )}
                     </div>
                     {/* Même code couleur que chez le client : vert réglé, rouge dû. */}
                     <span className="text-[11px] font-semibold px-2.5 py-1 rounded-full shrink-0"

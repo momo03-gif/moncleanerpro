@@ -455,6 +455,9 @@ export interface InvoiceRecord {
   dueDate?: string | null;
   paidAt?: string | null;
   hasFile?: boolean;
+  /** Dates des relances automatiques envoyées (admin uniquement). */
+  relance1At?: string | null;
+  relance2At?: string | null;
   partnerId?: string | null;
 }
 

@@ -29,7 +29,7 @@ export async function GET() {
 
   const db = getSupabaseAdmin();
   let q = db.from('invoices')
-    .select('id, number, partner_label, partner_type, period_from, period_to, total, status, due_date, paid_at, file_path, created_at')
+    .select('id, number, partner_label, partner_type, period_from, period_to, total, status, due_date, paid_at, file_path, created_at, relance1_at, relance2_at')
     .order('created_at', { ascending: false });
 
   // Un partenaire ne voit QUE les siennes. L'administration voit tout.
@@ -43,6 +43,8 @@ export async function GET() {
     const ligne = f as Record<string, unknown>;
     const chemin = ligne.file_path as string | null;
     delete ligne.file_path;
+    // Le suivi des relances est une affaire interne : le client ne le voit pas.
+    if (appelant!.role !== 'admin') { delete ligne.relance1_at; delete ligne.relance2_at; }
     return { ...ligne, hasFile: !!chemin };
   });
   return NextResponse.json({ factures });
