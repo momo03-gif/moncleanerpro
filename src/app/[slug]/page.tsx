@@ -39,7 +39,7 @@ const BUREAUX = S('bureaux', 'Plateau de bureaux lumineux');
 const PAR_SLUG: Record<string, Couverture> = {
   'nettoyage-bureaux-lyon': BUREAUX,
   'prix-nettoyage-bureaux-lyon': BUREAUX,
-  'contrat-nettoyage-entreprise-lyon': S('lavage-sol', 'Lavage d’un sol de bureaux à la frange'),
+  'contrat-nettoyage-entreprise-lyon': BUREAUX,
   'entreprise-nettoyage-lyon': S('agent-bureaux', 'Agent d’entretien dans des bureaux'),
   'meilleure-entreprise-nettoyage-lyon': S('vitres', 'Salle de réunion baignée de lumière'),
   'nettoyage-ecole-creche-lyon': S('ecole', 'Salle de classe rangée, tables alignées'),
@@ -68,9 +68,6 @@ const PAR_SLUG: Record<string, Couverture> = {
   'nettoyage-demenagement-lyon': S('logement-vide', 'Pièce vide après déménagement'),
   'femme-de-menage-lyon': S('menage-salon', 'Lavage du sol d’un salon lumineux'),
   'menage-domicile-lyon': S('menage-cuisine', 'Ménage dans une cuisine'),
-  'aide-menagere-domicile-lyon': S('lit-fait', 'Lit refait avec une couette propre'),
-  'grand-menage-lyon': S('aspiration-canape', 'Aspiration en profondeur d’un canapé'),
-  'prix-menage-domicile-lyon': S('gants-surface', 'Surface essuyée avec des gants'),
   'nettoyage-maison-lyon': S('cuisine-maison', 'Cuisine de maison propre et lumineuse'),
   'nettoyage-livraison-programme-neuf': S('immeuble-neuf', 'Immeuble neuf'),
   'nettoyage-lyon-part-dieu': BUREAUX,
