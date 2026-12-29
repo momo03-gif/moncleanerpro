@@ -25,7 +25,7 @@ const EMAIL = 'info@moncleanerpro.fr';
 
 const TITLE = 'Société de nettoyage à Lyon, entreprise pro — MonCleanerPro';
 const DESC =
-  "Société de nettoyage à Lyon : hôtellerie, EHPAD, conciergeries et Airbnb, bureaux, fin de chantier. Équipes formées, contrôle qualité, devis sous 24h.";
+  "Société de nettoyage à Lyon : bureaux, écoles, salles de sport, copropriétés, conciergeries et Airbnb, hôtels. Mêmes équipes à chaque passage, suivi photo, devis sous 24h.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -85,19 +85,17 @@ function Icon({ path, size = 24 }: { path: React.ReactNode; size?: number }) {
   );
 }
 const IconHotel = <><path d="M3 21h18" /><path d="M5 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16" /><path d="M16 8h3a1 1 0 0 1 1 1v12" /><path d="M9 8h.01M12 8h.01M9 12h.01M12 12h.01M9 16h.01M12 16h.01" /></>;
-const IconHeart = <><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></>;
 const IconKey = <><circle cx="7.5" cy="15.5" r="4.5" /><path d="m10.7 12.3 8.3-8.3M17 6l2 2M15 8l2 2" /></>;
-const IconHome = <><path d="m3 10 9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z" /><path d="M9 20v-6h6v6" /></>;
-const IconTool = <><path d="M14.5 5.5a3.5 3.5 0 0 0-4.9 4.5L3 16.6 5.4 19l6.6-6.6a3.5 3.5 0 0 0 4.5-4.9l-2.3 2.3-2-2 2.3-2.3Z" /></>;
 const IconCheck = <><path d="M20 6 9 17l-5-5" /></>;
-const IconShield = <><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" /><path d="m9 12 2 2 4-4" /></>;
-const IconClock = <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>;
+const IconOffice = <><rect x="4" y="3" width="16" height="18" rx="1" /><path d="M9 21v-4h6v4" /><path d="M8 7h.01M12 7h.01M16 7h.01M8 11h.01M12 11h.01M16 11h.01" /></>;
+const IconSchool = <><path d="m2 9 10-5 10 5-10 5Z" /><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5" /></>;
+const IconGym = <><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12" /></>;
+const IconBuilding = <><path d="M4 21V8l8-5 8 5v13" /><path d="M9 21v-5h6v5M9 11h.01M15 11h.01" /></>;
 const IconSpark = <><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2" /></>;
 const IconPin = <><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></>;
 const IconPhone = <><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z" /></>;
 const IconMail = <><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m2 7 10 6 10-6" /></>;
 const IconWhatsApp = <><path d="M12 3a8.5 8.5 0 0 0-7.3 12.9L3.5 21l5.3-1.3A8.5 8.5 0 1 0 12 3Z" /><path d="M9 8.9c-.2 1.6.4 3.2 1.6 4.4s2.8 1.8 4.4 1.6c.3 0 .5-.3.5-.6v-1c0-.3-.2-.5-.5-.6l-1.3-.3c-.2 0-.4 0-.6.2l-.4.5a6 6 0 0 1-2.3-2.3l.5-.4c.2-.2.2-.4.2-.6l-.3-1.3c0-.3-.3-.5-.6-.5h-1c-.3 0-.6.2-.6.5Z" /></>;
-const IconMonitor = <><rect x="2" y="3" width="20" height="14" rx="2" /><path d="M8 21h8M12 17v4" /></>;
 const IconUsers = <><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><path d="M16 5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6" /></>;
 
 // Bénéfices du crédit d'impôt listés sur la vitrine. Aucun chiffre de tarif :
@@ -110,37 +108,24 @@ const creditPoints = [
   'Attestation fiscale annuelle fournie',
 ];
 
+// Les clients réguliers d'abord : c'est l'activité que l'entreprise veut
+// développer (29/12/2026). Les autres métiers restent dans le pied de page.
 const sectors = [
-  { icon: IconHotel, title: 'Hôtellerie', href: '/nettoyage-hotel-lyon', text: "Ménage des chambres et parties communes, remise en état entre les séjours, cadence soutenue et exigences de standing hôtelier." },
-  { icon: IconHeart, title: 'EHPAD & résidences', href: '/nettoyage-ehpad-lyon', text: "Entretien rigoureux d'établissements accueillant du public sensible : protocoles d'hygiène stricts, régularité et discrétion." },
-  { icon: IconKey, title: 'Conciergeries & Airbnb', href: '/menage-airbnb-lyon', text: "Ménage entre voyageurs, gestion du linge et check-list de mise en place. Idéal pour conciergeries et propriétaires de locations courte durée." },
-  { icon: IconHome, title: 'Particuliers', href: '/grand-menage-lyon', text: "Grand ménage, nettoyage en profondeur et prestations ponctuelles pour les particuliers de la métropole lyonnaise." },
-  { icon: IconTool, title: 'Fin de chantier', href: '/nettoyage-fin-de-chantier-lyon', text: "Nettoyage de fin de travaux et finitions avant livraison ou mise en vente, pour un bien impeccable dès la remise des clés." },
-];
-
-const services = [
-  'Ménage entre voyageurs (Airbnb / courte durée)',
-  'Nettoyage récurrent hôtellerie & EHPAD',
-  'Grand ménage et nettoyage en profondeur',
-  'Nettoyage de fin de chantier',
-  'Changement et lavage du linge de maison',
-  'Interventions ponctuelles (one-shot)',
-];
-
-const values = [
-  { icon: IconShield, title: 'Fiabilité', text: 'Des équipes formées, encadrées et présentes au rendez-vous, intervention après intervention.' },
-  { icon: IconCheck, title: 'Qualité contrôlée', text: 'Check-list systématique et contrôle des finitions pour un résultat impeccable à chaque passage.' },
-  { icon: IconClock, title: 'Réactivité', text: 'Devis gratuit sous 24h et planification rapide, y compris pour les cadences hôtelières.' },
-  { icon: IconMonitor, title: 'Suivi digital', text: 'Chaque mission est planifiée et suivie sur notre plateforme : traçabilité complète et rapports d’intervention.' },
+  { icon: IconOffice, title: 'Bureaux et entreprises', href: '/nettoyage-bureaux-lyon', text: "Entretien de vos locaux tôt le matin ou après la fermeture, au rythme convenu : sols, sanitaires, cuisine, poubelles, vitrages." },
+  { icon: IconSchool, title: 'Écoles et crèches', href: '/nettoyage-ecole-creche-lyon', text: "Classes, dortoirs, sanitaires et cantine remis en état hors présence des enfants, avec des produits adaptés aux tout-petits." },
+  { icon: IconGym, title: 'Salles de sport', href: '/nettoyage-salle-de-sport-lyon', text: "Vestiaires, douches, plateaux et machines : un entretien quotidien calé sur vos horaires, sans gêner vos adhérents." },
+  { icon: IconBuilding, title: 'Copropriétés', href: '/nettoyage-copropriete-lyon', text: "Halls, escaliers, ascenseurs et locaux poubelles. Chaque passage est photographié : la preuve est faite pour le syndic." },
+  { icon: IconKey, title: 'Conciergeries et Airbnb', href: '/menage-airbnb-lyon', text: "Ménage entre voyageurs planifié depuis votre calendrier, linge et consommables, photos et rapport après chaque départ." },
+  { icon: IconHotel, title: 'Hôtels et résidences', href: '/nettoyage-hotel-lyon', text: "Chambres, parties communes et résidences seniors, avec la cadence et la discrétion qu'exige l'accueil du public." },
 ];
 
 // Trois portes d'entrée en haut de page : l'accueil parlait à tout le monde à
 // la fois (hôtels, EHPAD, conciergeries, particuliers), personne ne s'y
 // reconnaissait. Chaque profil mène à SA page, avec SON argumentaire.
 const profils = [
+  { titre: 'Entreprise ou établissement', href: '/entreprise-nettoyage-lyon' },
   { titre: 'Conciergerie ou propriétaire Airbnb', href: '/menage-airbnb-lyon' },
   { titre: 'Particulier', href: '/menage-domicile-lyon' },
-  { titre: 'Entreprise ou hôtel', href: '/entreprise-nettoyage-lyon' },
 ];
 
 // Ce que la plateforme montre de chaque ménage : le vrai avantage, jusqu'ici
@@ -157,9 +142,9 @@ const plateforme = [
 ];
 
 const steps = [
-  { n: '01', title: 'Vous décrivez votre besoin', text: 'En ligne en 2 minutes, ou par téléphone. Type de bien, surface, fréquence : notre assistant intelligent vous propose une estimation immédiate.' },
-  { n: '02', title: 'On valide ensemble le devis', text: 'Un devis clair, transparent et sans engagement, ajusté à votre réalité et confirmé sous 24h.' },
-  { n: '03', title: 'Nos équipes interviennent', text: 'Un(e) intervenant(e) formé(e) prend en charge la mission, avec check-list qualité et rapport d’intervention à la clé.' },
+  { n: '01', title: 'Nous visitons vos locaux', text: 'Un échange par téléphone, puis une visite si nécessaire : surfaces, horaires, points sensibles. Le devis écrit suit sous 24h.' },
+  { n: '02', title: 'Une équipe attitrée démarre', text: 'Les mêmes intervenants à chaque passage, avec les consignes de votre site. En cas d’absence, un remplaçant prend le relais.' },
+  { n: '03', title: 'Vous suivez chaque passage', text: 'Heure, photos et remarques de chaque intervention dans votre espace en ligne. Un point ne va pas ? Nous repassons sous 48h.' },
 ];
 
 // Les trois premières répondent comme un assistant IA a besoin qu'on lui
@@ -168,10 +153,10 @@ const faq = [
   { q: 'Qui est MonCleanerPro ?', a: `MonCleanerPro est une société de nettoyage professionnel basée à Lyon depuis ${SINCE}. Nous intervenons pour les conciergeries et propriétaires Airbnb, les hôtels et EHPAD, les entreprises, les chantiers et les particuliers, à Lyon, dans toute la métropole et le Rhône.` },
   { q: 'Faites-vous le ménage Airbnb entre deux voyageurs ?', a: "Oui. Nous synchronisons votre calendrier (Airbnb, Booking ou votre logiciel de gestion) pour planifier chaque ménage automatiquement après le départ, avec check-list, photos et rapport d’état à chaque passage. Le linge et les consommables peuvent être fournis." },
   { q: 'Le ménage à domicile ouvre-t-il droit au crédit d’impôt ?', a: "Oui, pour les particuliers : le ménage à domicile relève des services à la personne, avec l’avance immédiate gérée par Interservices, la coopérative de services à la personne qui facture nos prestations à domicile : une fois inscrit chez eux, vous ne réglez que la moitié au moment de la prestation. Les locations touristiques et les locaux professionnels n’y ouvrent pas droit." },
-  { q: 'Sous combien de temps ai-je mon devis ?', a: "Une estimation immédiate en ligne via notre assistant, et un devis confirmé et personnalisé sous 24h." },
-  { q: 'Intervenez-vous pour les professionnels comme pour les particuliers ?', a: "Oui : hôtels, EHPAD, conciergeries et propriétaires Airbnb, ainsi que les particuliers pour du grand ménage ou des interventions ponctuelles." },
+  { q: 'Sous combien de temps ai-je mon devis ?', a: "Sous 24h, par écrit. Pour des locaux professionnels, nous proposons une visite avant de chiffrer. Une estimation en ligne est aussi disponible pour le ménage des logements." },
+  { q: 'Proposez-vous des contrats d’entretien réguliers ?', a: "Oui, c’est l’essentiel de notre activité : bureaux, écoles et crèches, salles de sport, copropriétés, commerces, avec la fréquence de votre choix et une équipe attitrée." },
   { q: 'Quelle est votre zone d’intervention ?', a: "Lyon, Villeurbanne et l’ensemble de la métropole lyonnaise, plus une large partie du Rhône-Alpes. Vérifiez votre zone au moment du devis." },
-  { q: 'Vos intervenants sont-ils formés et encadrés ?', a: "Oui, nos équipes sont formées, encadrées et suivent une check-list qualité systématique. Chaque mission fait l’objet d’un rapport d’intervention." },
+  { q: 'Vos intervenants sont-ils déclarés et assurés ?', a: "Oui. Nos intervenants sont déclarés, formés et travaillent avec une liste de contrôle par site. Chaque passage est enregistré avec son heure et des photos." },
 ];
 
 // ── Données structurées (SEO) ───────────────────────────────────────────────────
@@ -267,6 +252,39 @@ function Btn({ href, children, variant = 'gold', external = false }: {
   );
 }
 
+// ── Plan du site (pied de page) ─────────────────────────────────────────────
+// Toutes les pages de référencement, rangées par métier avec un libellé
+// humain. Le titre de la page sert de libellé, débarrassé de « à Lyon » quand
+// la colonne le dit déjà.
+type LienPlan = { slug: string; libelle: string };
+type PageSeo = (typeof SEO_PAGES)[number];
+const sansLyon = (t: string) => t.replace(/\s*:.*$/, '').replace(/\s+(à|de|sur) Lyon\b.*$/, '').replace(/^Nettoyage de fin de chantier/, 'Fin de chantier');
+const villeDe = (slug: string) => getCityGeo(slug)?.city ?? slug;
+const estVille = (slug: string) => !!getCityGeo(slug);
+const pagesOu = (f: (p: PageSeo) => boolean, libelle: (p: PageSeo) => string): LienPlan[] =>
+  SEO_PAGES.filter(f).map(p => ({ slug: p.slug, libelle: libelle(p) }));
+const PLAN_DU_SITE: { titre: string; groupes: { titre?: string; pages: LienPlan[] }[] }[] = [
+  { titre: 'Entreprises et établissements', groupes: [
+    { pages: pagesOu(p => p.cluster === 'entreprises' && !estVille(p.slug), p => sansLyon(p.h1)) },
+  ] },
+  { titre: 'Particuliers', groupes: [
+    { pages: pagesOu(p => (p.cluster === 'particuliers' || !p.cluster) && !estVille(p.slug) && p.slug !== 'avis-moncleanerpro' && p.scope !== 'national', p => sansLyon(p.h1)) },
+  ] },
+  { titre: 'Locations et conciergeries', groupes: [
+    { pages: pagesOu(p => p.cluster === 'airbnb' && !estVille(p.slug), p => sansLyon(p.h1)) },
+    { titre: 'Autour de Lyon', pages: pagesOu(p => p.cluster === 'airbnb' && estVille(p.slug), p => villeDe(p.slug)) },
+  ] },
+  { titre: 'Chantiers', groupes: [
+    { pages: pagesOu(p => p.cluster === 'fin-de-chantier' && !estVille(p.slug), p => sansLyon(p.h1)) },
+    { titre: 'Autour de Lyon', pages: pagesOu(p => p.cluster === 'fin-de-chantier' && estVille(p.slug), p => villeDe(p.slug)) },
+    { titre: 'Partout en France', pages: pagesOu(p => p.scope === 'national', p => estVille(p.slug) ? villeDe(p.slug) : sansLyon(p.h1).replace(/^Nettoyage (de |d’)?/, '').replace(/^./, c => c.toUpperCase())) },
+  ] },
+  { titre: 'Lyon et sa métropole', groupes: [
+    { titre: 'Quartiers de Lyon', pages: pagesOu(p => !!getCityGeo(p.slug)?.withinCity, p => villeDe(p.slug)) },
+    { titre: 'Communes', pages: pagesOu(p => p.cluster === 'communes', p => villeDe(p.slug)) },
+  ] },
+];
+
 export default function VitrinePage() {
   return (
     <main style={{ backgroundColor: CREAM, color: INK }}>
@@ -286,8 +304,8 @@ export default function VitrinePage() {
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm" style={{ color: MUTED }}>
             <a href="#secteurs" className="mcp-link hover:opacity-70">Secteurs</a>
-            <a href="#prestations" className="mcp-link hover:opacity-70">Prestations</a>
             <a href="#plateforme" className="mcp-link hover:opacity-70">Suivi en ligne</a>
+            <a href="#process" className="mcp-link hover:opacity-70">Méthode</a>
             <a href="#avis" className="mcp-link hover:opacity-70">Avis</a>
             <Link href="/blog" className="mcp-link hover:opacity-70">Blog</Link>
             <a href="#faq" className="mcp-link hover:opacity-70">FAQ</a>
@@ -315,9 +333,9 @@ export default function VitrinePage() {
               <span className="mcp-gold-grad">qui tient ses promesses.</span>
             </h1>
             <p className="mcp-rise mt-6 text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>
-              MonCleanerPro accompagne hôtels, EHPAD, conciergeries et particuliers
-              de la métropole lyonnaise. Des équipes formées, un contrôle qualité
-              systématique et un suivi digital de chaque intervention.
+              Entretien régulier de bureaux, d’écoles, de salles de sport et de copropriétés,
+              ménage des locations courte durée. Les mêmes intervenants à chaque passage,
+              et chaque intervention consignée avec photos.
             </p>
             <div className="mcp-rise mt-9 flex flex-wrap gap-3" style={{ animationDelay: '240ms' }}>
               <Btn href="/devis-en-ligne" variant="gold"><Icon path={IconSpark} size={18} /> Demander un devis gratuit</Btn>
@@ -360,10 +378,10 @@ export default function VitrinePage() {
       <section id="secteurs" className="max-w-7xl mx-auto px-5 py-20 md:py-28">
         <div data-reveal>
           <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: GOLD_TXT }}>Nos secteurs</p>
-          <h2 className="mt-3 text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>Un savoir-faire adapté à chaque activité</h2>
+          <h2 className="mt-3 text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>Des locaux entretenus, semaine après semaine</h2>
           <p className="mt-4 max-w-2xl" style={{ color: MUTED }}>
-            Du professionnel de l’hébergement au particulier, nous ajustons nos protocoles,
-            nos cadences et nos équipes à vos exigences.
+            Chaque type de lieu a ses horaires, ses contraintes et ses points sensibles.
+            Nous organisons l’entretien autour des vôtres.
           </p>
         </div>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -386,19 +404,19 @@ export default function VitrinePage() {
       <section id="plateforme" style={{ backgroundColor: VOID, color: '#FFFFFF' }}>
         <div className="max-w-7xl mx-auto px-5 py-20 md:py-28 grid lg:grid-cols-[0.9fr_1.1fr] gap-14 items-center">
           <div data-reveal>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: GOLD }}>Conciergeries &amp; propriétaires Airbnb</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: GOLD }}>Suivi en ligne</p>
             <h2 className="mt-3 text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>
-              Chaque ménage, visible depuis votre téléphone
+              Chaque passage, vérifiable depuis votre téléphone
             </h2>
             <p className="mt-4" style={{ color: '#B8B2A8' }}>
-              Plus besoin de nous prévenir à chaque réservation, ni de passer vérifier sur place.
-              Tout ce qui se passe dans votre logement est consigné sur notre plateforme et
-              accessible dans votre espace en ligne.
+              Vous n’avez pas besoin de passer vérifier. L’heure, les photos et les remarques
+              de chaque intervention sont consignées dans votre espace client, que vous gériez
+              des bureaux, une copropriété ou des logements en location.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Btn href="/menage-airbnb-lyon" variant="gold">Le ménage Airbnb en détail</Btn>
-              <Link href="/devis-en-ligne" className="mcp-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>
-                Estimer mon ménage
+              <Btn href="#devis" variant="gold">Demander un devis</Btn>
+              <Link href="/menage-airbnb-lyon" className="mcp-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>
+                Conciergeries et Airbnb
               </Link>
             </div>
           </div>
@@ -521,37 +539,11 @@ export default function VitrinePage() {
         </div>
       </section>
 
-      {/* ── PRESTATIONS ───────────────────────────────────────────────────── */}
-      <section id="prestations" style={{ backgroundColor: '#FFFFFF', borderTop: `1px solid ${BORDER}`, borderBottom: `1px solid ${BORDER}` }}>
-        <div className="max-w-7xl mx-auto px-5 py-20 md:py-28 grid lg:grid-cols-2 gap-14 items-center">
-          <div data-reveal>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: GOLD_TXT }}>Nos prestations</p>
-            <h2 className="mt-3 text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>Des interventions sur mesure, un standard constant</h2>
-            <p className="mt-4" style={{ color: MUTED }}>
-              Chaque prestation est cadrée, planifiée et contrôlée. Vous obtenez un
-              résultat régulier, quel que soit le volume ou la fréquence.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Btn href="/devis-en-ligne" variant="gold"><Icon path={IconSpark} size={18} /> Obtenir mon devis</Btn>
-              <Btn href="#contact" variant="outline">Nous contacter</Btn>
-            </div>
-          </div>
-          <ul className="grid sm:grid-cols-2 gap-3">
-            {services.map((s, i) => (
-              <li key={s} data-reveal className="mcp-chip flex items-start gap-3 rounded-xl border p-4" style={{ borderColor: BORDER, backgroundColor: CREAM, transitionDelay: `${i * 60}ms` }}>
-                <span className="mt-0.5 shrink-0" style={{ color: GOLD }}><Icon path={IconCheck} size={18} /></span>
-                <span className="text-sm font-medium">{s}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       {/* ── COMMENT ÇA MARCHE ─────────────────────────────────────────────── */}
       <section id="process" className="max-w-7xl mx-auto px-5 py-20 md:py-28">
         <div data-reveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: GOLD_TXT }}>Comment ça marche</p>
-          <h2 className="mt-3 text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>De la demande à l’intervention, en 3 étapes</h2>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: GOLD_TXT }}>Méthode</p>
+          <h2 className="mt-3 text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>Comment nous travaillons</h2>
         </div>
         <div className="mt-12 grid gap-5 md:grid-cols-3">
           {steps.map((s, i) => (
@@ -561,40 +553,6 @@ export default function VitrinePage() {
               <p className="mt-2 text-sm leading-relaxed" style={{ color: MUTED }}>{s.text}</p>
             </div>
           ))}
-        </div>
-        <p data-reveal className="mt-8 text-sm" style={{ color: MUTED }}>
-          Estimation immédiate grâce à notre <span className="font-semibold" style={{ color: INK }}>assistant de devis intelligent</span> — testez-le en ligne, sans engagement.
-        </p>
-      </section>
-
-      {/* ── POURQUOI NOUS ─────────────────────────────────────────────────── */}
-      <section id="pourquoi" className="max-w-7xl mx-auto px-5 pb-20 md:pb-28">
-        <div data-reveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: GOLD_TXT }}>Pourquoi MonCleanerPro</p>
-          <h2 className="mt-3 text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>Un service premium, pensé pour durer</h2>
-        </div>
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {values.map((v, i) => (
-            <div key={v.title} data-reveal className="mcp-card rounded-2xl p-7" style={{ backgroundColor: '#FFFFFF', border: `1px solid ${BORDER}`, transitionDelay: `${i * 70}ms` }}>
-              <div className="w-11 h-11 rounded-xl flex items-center justify-center mb-5" style={{ backgroundColor: INK, color: GOLD }}>
-                <Icon path={v.icon} size={22} />
-              </div>
-              <h3 className="font-bold">{v.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed" style={{ color: MUTED }}>{v.text}</p>
-            </div>
-          ))}
-        </div>
-        <div data-reveal className="mt-12 rounded-2xl border p-8 flex flex-wrap items-center gap-6 justify-between" style={{ borderColor: BORDER, backgroundColor: '#FFFFFF' }}>
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 rounded-xl flex items-center justify-center" style={{ backgroundColor: 'rgba(201,168,76,0.12)', color: GOLD }}>
-              <Icon path={IconPin} size={24} />
-            </div>
-            <div>
-              <p className="font-bold">Zone d’intervention</p>
-              <p className="text-sm" style={{ color: MUTED }}>Lyon, Villeurbanne et l’ensemble de la métropole lyonnaise &amp; Rhône-Alpes.</p>
-            </div>
-          </div>
-          <Btn href="/devis-en-ligne" variant="dark">Vérifier ma zone</Btn>
         </div>
       </section>
 
@@ -641,79 +599,29 @@ export default function VitrinePage() {
         </div>
       </section>
 
-      {/* ── ZONES DESSERVIES (SEO local longue traîne) ────────────────────── */}
-      <section aria-label="Zones desservies" style={{ backgroundColor: CREAM, borderTop: `1px solid ${BORDER}` }}>
-        <div className="max-w-7xl mx-auto px-5 py-12">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: GOLD_TXT }}>Zones desservies</p>
-          <h2 className="mt-2 text-lg font-bold">Nettoyage professionnel à Lyon, dans la métropole et le Beaujolais</h2>
-          <p className="mt-3 text-sm leading-relaxed" style={{ color: MUTED }}>
-            {['Lyon 1er', 'Lyon 2e', 'Lyon 3e', 'Lyon 4e', 'Lyon 5e', 'Lyon 6e', 'Lyon 7e', 'Lyon 8e', 'Lyon 9e'].join(' · ')}
-          </p>
-          {/* Les quartiers qui ont leur page : c'est le grain le plus fin du
-              référencement local, et la liste d'arrondissements ci-dessus ne
-              pointait nulle part. */}
-          <p className="mt-2 text-sm leading-relaxed" style={{ color: MUTED }}>
-            {SEO_PAGES.filter(p => getCityGeo(p.slug)?.withinCity).map((p, i, arr) => (
-              <span key={p.slug}>
-                <Link href={`/${p.slug}`} className="mcp-link hover:opacity-75" style={{ color: INK, textDecorationLine: 'underline', textDecorationColor: BORDER, textUnderlineOffset: 3 }}>
-                  {getCityGeo(p.slug)!.city}
-                </Link>
-                {i < arr.length - 1 ? ' · ' : ''}
-              </span>
-            ))}
-          </p>
-          {/* Les communes qui ont leur page deviennent des liens : c'est le maillage
-              interne le plus utile de la page, il pousse chaque page locale. */}
-          <p className="mt-2 text-sm leading-relaxed" style={{ color: MUTED }}>
-            {SEO_PAGES.filter(p => p.cluster === 'communes').map((p, i, arr) => (
-              <span key={p.slug}>
-                <Link href={`/${p.slug}`} className="mcp-link hover:opacity-75" style={{ color: INK, textDecorationLine: 'underline', textDecorationColor: BORDER, textUnderlineOffset: 3 }}>
-                  {getCityGeo(p.slug)!.city}
-                </Link>
-                {i < arr.length - 1 ? ' · ' : ''}
-              </span>
-            ))}
-            {' '}— ainsi que les communes du Beaujolais et des Pierres Dorées, et l’ensemble du Rhône-Alpes.
-          </p>
-        </div>
-      </section>
-
       {/* ── FOOTER ────────────────────────────────────────────────────────── */}
       <footer style={{ backgroundColor: INK, color: '#B8B2A8' }}>
-        {/* Maillage interne vers les pages SEO (crawlabilité + référencement).
-            Séparé prestations / communes : un bloc unique mélangeant les deux
-            envoie un signal thématique flou et vieillit mal quand les pages
-            se multiplient. */}
-        <div className="max-w-7xl mx-auto px-5 pt-12 pb-2 grid gap-8 md:grid-cols-2">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] mb-3" style={{ color: GOLD }}>Nos prestations à Lyon</p>
-            <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
-              {SEO_PAGES.filter(p => !getCityGeo(p.slug) && p.scope !== 'national').map(p => (
-                <Link key={p.slug} href={`/${p.slug}`} className="mcp-link hover:opacity-80" style={{ color: '#B8B2A8' }}>{p.keyword}</Link>
+        {/* Maillage interne vers TOUTES les pages de référencement, rangé comme
+            un plan du site : des colonnes par métier, des libellés lisibles
+            (« Salle de sport », pas « nettoyage salle de sport Lyon »). Aucune
+            page n'est retirée : c'est la présentation qui faisait « spam ». */}
+        <nav aria-label="Plan du site" className="max-w-7xl mx-auto px-5 pt-14 pb-4 grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
+          {PLAN_DU_SITE.map(col => (
+            <div key={col.titre}>
+              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] mb-4" style={{ color: GOLD }}>{col.titre}</p>
+              {col.groupes.map((gr, gi) => (
+                <div key={gi} className="mb-5">
+                  {gr.titre && <p className="text-xs font-semibold mb-2" style={{ color: '#E9E2D2' }}>{gr.titre}</p>}
+                  <ul className="space-y-1.5 text-[13px]">
+                    {gr.pages.map(pg => (
+                      <li key={pg.slug}><Link href={`/${pg.slug}`} className="mcp-link hover:opacity-80" style={{ color: '#9A948A' }}>{pg.libelle}</Link></li>
+                    ))}
+                  </ul>
+                </div>
               ))}
             </div>
-          </div>
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] mb-3" style={{ color: GOLD }}>Nos interventions par commune</p>
-            <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
-              {SEO_PAGES.filter(p => getCityGeo(p.slug) && !getCityGeo(p.slug)!.withinCity && p.scope !== 'national').map(p => (
-                <Link key={p.slug} href={`/${p.slug}`} className="mcp-link hover:opacity-80" style={{ color: '#B8B2A8' }}>{p.keyword}</Link>
-              ))}
-            </div>
-          </div>
-        </div>
-
-        {/* Bloc distinct pour l'activité « gros chantiers » nationale : la mélanger
-            aux prestations lyonnaises brouillerait les deux signaux — le local
-            porte le récurrent, le national porte les grosses opérations. */}
-        <div className="max-w-7xl mx-auto px-5 pt-8 pb-2">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] mb-3" style={{ color: GOLD }}>Gros chantiers — France entière</p>
-          <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
-            {SEO_PAGES.filter(p => p.scope === 'national').map(p => (
-              <Link key={p.slug} href={`/${p.slug}`} className="mcp-link hover:opacity-80" style={{ color: '#B8B2A8' }}>{p.keyword}</Link>
-            ))}
-          </div>
-        </div>
+          ))}
+        </nav>
 
         <div className="max-w-7xl mx-auto px-5 py-12 flex flex-wrap items-center justify-between gap-6">
           <div className="flex items-center gap-3">
@@ -725,7 +633,7 @@ export default function VitrinePage() {
           </div>
           <div className="flex flex-wrap items-center gap-x-7 gap-y-2 text-sm">
             <a href="#secteurs" className="mcp-link hover:opacity-80">Secteurs</a>
-            <a href="#prestations" className="mcp-link hover:opacity-80">Prestations</a>
+            <Link href="/avis-moncleanerpro" className="mcp-link hover:opacity-80">Avis clients</Link>
             <Link href="/blog" className="mcp-link hover:opacity-80">Blog</Link>
             <Link href="/devis-en-ligne" className="mcp-link hover:opacity-80">Devis gratuit</Link>
             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-link hover:opacity-80">Espace client</a>
