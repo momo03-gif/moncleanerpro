@@ -29,3 +29,10 @@ Ce sont des ILLUSTRATIONS : ne jamais les légender comme des photos de nos inte
 | lyon-fourviere.jpg | photo-1768324628746-c08afc79e99b |
 | lyon-vue-aerienne.jpg | photo-1682249301492-c117bddca579 |
 | lyon-quais.jpg | photo-1602087594298-706ccc894bfd |
+| agent-bureaux.jpg | photo-1781637590564-01c65dbf2039 |
+| lavage-sol.jpg | photo-1669101602108-fa5ba89507ee |
+| menage-salon.jpg | photo-1758273238415-01ec03d9ef27 |
+| menage-cuisine.jpg | photo-1647381518264-97ff1835026f |
+| lit-fait.jpg | photo-1686828751885-040f0a0fb77a |
+| aspiration-canape.jpg | photo-1686178827149-6d55c72d81df |
+| gants-surface.jpg | photo-1585421514284-efb74c2b69ba |
