@@ -815,7 +815,7 @@ export const SEO_PAGES: SeoPage[] = [
       {
         "h2": "Quelles photos joindre à votre demande de devis ?",
         "paragraphs": [
-          "Pour obtenir un [devis de nettoyage de fin de chantier](https://moncleanerpro.fr/devis-en-ligne), indiquez la commune, la surface approximative, les niveaux et la date de livraison. Ajoutez une vue depuis l’entrée de chaque pièce concernée, puis un gros plan des résidus difficiles à identifier. Si possible, montrez aussi le matériau autour de la trace.",
+          "Pour obtenir un [devis de nettoyage de fin de chantier](/devis-en-ligne), indiquez la commune, la surface approximative, les niveaux et la date de livraison. Ajoutez une vue depuis l’entrée de chaque pièce concernée, puis un gros plan des résidus difficiles à identifier. Si possible, montrez aussi le matériau autour de la trace.",
           "Précisez si les photos ont été prises avant le retrait des protections ou le départ des artisans. Nous pourrons distinguer ce que l’entreprise de travaux doit encore emporter de ce qui restera à traiter lors de notre passage."
         ]
       }
@@ -3243,7 +3243,7 @@ export const SEO_PAGES: SeoPage[] = [
         "paragraphs": [
           "Servez-vous du document comme d’un guide pour faire le tour du logement. Si la cuisine y figure comme équipée, retrouvez la liste des appareils. Le four encastré, la hotte et le réfrigérateur sont faciles à repérer. Pensez aussi aux accessoires rangés à part, comme la plaque du four posée dans le tiroir sous la cuisinière.",
           "Relisez les observations sur les murs et les sols. Une trace de main sur une porte peinte et un éclat dans la peinture peuvent se ressembler sur une photo prise de loin. Envoyez-nous une vue de la porte entière et une vue rapprochée de la marque. Nous pourrons vous dire ce qui paraît relever du ménage et ce qu’il faudra examiner sur place.",
-          "Si vos affaires sont encore réparties entre plusieurs adresses, notre page sur le [nettoyage avant et après déménagement à Lyon](https://moncleanerpro.fr/nettoyage-demenagement-lyon) vous aide à choisir le moment où les pièces seront libres. Gardez une marge entre notre passage et la visite de sortie pour pouvoir vérifier vous-même le résultat."
+          "Si vos affaires sont encore réparties entre plusieurs adresses, notre page sur le [nettoyage avant et après déménagement à Lyon](/nettoyage-demenagement-lyon) vous aide à choisir le moment où les pièces seront libres. Gardez une marge entre notre passage et la visite de sortie pour pouvoir vérifier vous-même le résultat."
         ]
       },
       {
@@ -3288,7 +3288,7 @@ export const SEO_PAGES: SeoPage[] = [
       {
         "h2": "Que préciser dans votre demande de devis ?",
         "paragraphs": [
-          "Dans le [devis en ligne](https://moncleanerpro.fr/devis-en-ligne), indiquez la surface, les pièces d’eau, les appareils qui restent et la date de sortie. Ajoutez des photos de la cuisine et de la douche si la graisse ou le calcaire se sont accumulés. Indiquez si le rendez-vous avec le bailleur est confirmé ou si vous attendez encore une proposition de date.",
+          "Dans le [devis en ligne](/devis-en-ligne), indiquez la surface, les pièces d’eau, les appareils qui restent et la date de sortie. Ajoutez des photos de la cuisine et de la douche si la graisse ou le calcaire se sont accumulés. Indiquez si le rendez-vous avec le bailleur est confirmé ou si vous attendez encore une proposition de date.",
           "Si l’agence vous a remis une liste de points à vérifier, transmettez-la avec votre demande. Nous précisons sur le devis les tâches retenues et les éventuels travaux à prévoir séparément, comme reboucher les trous de fixation ou repeindre un pan de mur."
         ]
       },
@@ -7335,7 +7335,7 @@ export const SEO_PAGES: SeoPage[] = [
         "h2": "Quelles fenêtres peut-on atteindre depuis l’appartement ?",
         "paragraphs": [
           "À la Croix-Rousse, une fenêtre haute peut comporter une partie fixe au-dessus des battants. Pour nous montrer sa configuration, prenez une photo de l’ensemble depuis la pièce, en incluant le bas de la fenêtre. Indiquez quels panneaux s’ouvrent vers vous et si un meuble empêche de les ouvrir en grand.",
-          "Sur une baie coulissante, précisez si les vantaux donnent sur un balcon accessible ou sur un garde-corps. Nous distinguons les faces que nous pouvons laver depuis le sol et celles qui restent hors de portée. Si les rails sont encombrés de poussière, pensez à les mentionner dans votre demande de [nettoyage de vitres à Lyon](https://moncleanerpro.fr/nettoyage-vitres-lyon)."
+          "Sur une baie coulissante, précisez si les vantaux donnent sur un balcon accessible ou sur un garde-corps. Nous distinguons les faces que nous pouvons laver depuis le sol et celles qui restent hors de portée. Si les rails sont encombrés de poussière, pensez à les mentionner dans votre demande de [nettoyage de vitres à Lyon](/nettoyage-vitres-lyon)."
         ]
       },
       {
@@ -7349,9 +7349,9 @@ export const SEO_PAGES: SeoPage[] = [
       {
         "h2": "Définir les tâches régulières et les demandes ponctuelles",
         "paragraphs": [
-          "Dans votre [demande de devis en ligne](https://moncleanerpro.fr/devis-en-ligne), séparez les tâches à reprendre à chaque visite de celles que vous souhaitez prévoir ponctuellement. Vous pouvez par exemple demander l’entretien courant des sanitaires et des sols, avec un nettoyage des vitrages avant une réception.",
+          "Dans votre [demande de devis en ligne](/devis-en-ligne), séparez les tâches à reprendre à chaque visite de celles que vous souhaitez prévoir ponctuellement. Vous pouvez par exemple demander l’entretien courant des sanitaires et des sols, avec un nettoyage des vitrages avant une réception.",
           "Pour un entretien partagé entre colocataires, vous pouvez nous donner une liste commune très simple. Par exemple, nous entretenons la cuisine, le couloir, les toilettes et la salle de bains à chaque visite. Les chambres restent fermées. Si une seconde salle d’eau communique uniquement avec une chambre, précisez comment y accéder.",
-          "Ajoutez le nom qui apparaît sur l’interphone si vous nous accueillez sur place. Dans une résidence avec plusieurs entrées, indiquez la bonne cage d’escalier et l’étage desservi par l’ascenseur. Si vous souhaitez aussi nous confier une autre habitation, consultez aussi le [nettoyage de maison à Lyon](https://moncleanerpro.fr/nettoyage-maison-lyon)."
+          "Ajoutez le nom qui apparaît sur l’interphone si vous nous accueillez sur place. Dans une résidence avec plusieurs entrées, indiquez la bonne cage d’escalier et l’étage desservi par l’ascenseur. Si vous souhaitez aussi nous confier une autre habitation, consultez aussi le [nettoyage de maison à Lyon](/nettoyage-maison-lyon)."
         ]
       }
     ],
@@ -7448,22 +7448,22 @@ export const SEO_PAGES: SeoPage[] = [
       {
         "h2": "Baies vitrées et véranda côté jardin",
         "paragraphs": [
-          "Regardez la baie depuis votre canapé en plein jour. Si des traces restent visibles, repérez le panneau concerné et la face à laver. Pour une ouverture coulissante, indiquez aussi si les rails retiennent du sable ou des feuilles. Nous pouvons prévoir le [nettoyage des vitrages](https://moncleanerpro.fr/nettoyage-vitres-lyon) sur demande, en précisant les faces accessibles.",
+          "Regardez la baie depuis votre canapé en plein jour. Si des traces restent visibles, repérez le panneau concerné et la face à laver. Pour une ouverture coulissante, indiquez aussi si les rails retiennent du sable ou des feuilles. Nous pouvons prévoir le [nettoyage des vitrages](/nettoyage-vitres-lyon) sur demande, en précisant les faces accessibles.",
           "Une véranda peut réunir des panneaux fixes, des portes et des fenêtres ouvrantes. Une vue d’ensemble nous permet de distinguer ces éléments et de voir où se trouvent les meubles. Précisez si vous souhaitez également le nettoyage du sol intérieur et des rebords derrière les plantes. Nous convenons des pots que vous pourrez écarter avant notre passage."
         ]
       },
       {
         "h2": "Entretenir la maison au fil des saisons",
         "paragraphs": [
-          "Pour un [ménage régulier à domicile](https://moncleanerpro.fr/menage-domicile-lyon), nous définissons ensemble les tâches qui reviennent à chaque visite. En hiver, vous pouvez donner la priorité au vestibule, au passage depuis le garage et au bas de l’escalier. Quand vous ouvrez davantage les portes du jardin, les seuils du séjour et les rails des baies peuvent demander plus d’attention.",
-          "Vous rouvrez la maison après une longue absence ? Faites le tour des pièces en commençant par celles où vous comptez dormir et prendre vos repas. Pour un [grand ménage](https://moncleanerpro.fr/grand-menage-lyon), nous pouvons ajouter le dessus des armoires accessibles, les radiateurs, les encadrements de portes et l’intérieur des meubles de cuisine que vous aurez vidés."
+          "Pour un [ménage régulier à domicile](/menage-domicile-lyon), nous définissons ensemble les tâches qui reviennent à chaque visite. En hiver, vous pouvez donner la priorité au vestibule, au passage depuis le garage et au bas de l’escalier. Quand vous ouvrez davantage les portes du jardin, les seuils du séjour et les rails des baies peuvent demander plus d’attention.",
+          "Vous rouvrez la maison après une longue absence ? Faites le tour des pièces en commençant par celles où vous comptez dormir et prendre vos repas. Pour un [grand ménage](/grand-menage-lyon), nous pouvons ajouter le dessus des armoires accessibles, les radiateurs, les encadrements de portes et l’intérieur des meubles de cuisine que vous aurez vidés."
         ]
       },
       {
         "h2": "Préparer une intervention dans l’Ouest lyonnais et les Monts d’Or",
         "paragraphs": [
           "À Sainte-Foy-lès-Lyon comme à Limonest, une maison sur un terrain en pente peut avoir deux entrées à des niveaux différents. Si l’adresse donne sur le garage et que la porte principale se trouve dans une autre rue, précisez le chemin à suivre avec le matériel. Indiquez aussi la sonnette à utiliser si plusieurs logements partagent le portail.",
-          "Pour une maison à Champagne-au-Mont-d’Or ou à Saint-Cyr-au-Mont-d’Or, vous pouvez décrire chaque étage en une phrase dans le [devis en ligne](https://moncleanerpro.fr/devis-en-ligne). Par exemple, au niveau du jardin, vous souhaitez le séjour et la cuisine ouverte. À l’étage, vous demandez les chambres et la salle de bains, en laissant le bureau fermé. Ajoutez l’escalier qui relie les deux et les éventuelles annexes."
+          "Pour une maison à Champagne-au-Mont-d’Or ou à Saint-Cyr-au-Mont-d’Or, vous pouvez décrire chaque étage en une phrase dans le [devis en ligne](/devis-en-ligne). Par exemple, au niveau du jardin, vous souhaitez le séjour et la cuisine ouverte. À l’étage, vous demandez les chambres et la salle de bains, en laissant le bureau fermé. Ajoutez l’escalier qui relie les deux et les éventuelles annexes."
         ]
       }
     ],
@@ -7553,14 +7553,14 @@ export const SEO_PAGES: SeoPage[] = [
           "Une armoire qui occupait tout un mur laisse parfois une ligne de poussière à hauteur de son plateau supérieur. Nous retirons les poussières accessibles et examinons les marques sur la peinture. Si la couleur du mur a évolué autour du meuble, une différence de teinte peut subsister après le nettoyage.",
           "Au sol, nous aspirons les débris qui se sont glissés sous les meubles et le long des plinthes. Dans le coin repas, les traces autour des pieds de table sont plus faciles à repérer une fois les chaises parties. Nous adaptons le lavage au revêtement et vous signalons les rayures visibles lorsque la surface est dégagée.",
           "Nous reprenons les poignées de portes, les interrupteurs et les encadrements sur le trajet des cartons. Pour les fenêtres, nous nettoyons les vitrages prévus, les rebords et les rails. Nous gardons pour la fin le couloir et le seuil par lesquels sont passés les meubles.",
-          "Dans une location, vous avez peut-être une liste de vérifications fournie par l’agence. Notre page consacrée au [nettoyage de fin de bail à Lyon](https://moncleanerpro.fr/nettoyage-fin-de-bail-lyon) détaille la préparation de l’état des lieux de sortie et la restitution des clés."
+          "Dans une location, vous avez peut-être une liste de vérifications fournie par l’agence. Notre page consacrée au [nettoyage de fin de bail à Lyon](/nettoyage-fin-de-bail-lyon) détaille la préparation de l’état des lieux de sortie et la restitution des clés."
         ]
       },
       {
         "h2": "Comment faire si les livraisons et les petits travaux se chevauchent ?",
         "paragraphs": [
           "Un lit arrive avant le reste du mobilier ? Demandez si les colis peuvent rester regroupés contre un mur libre, en laissant la porte de la chambre et les placards accessibles. Indiquez-nous où le lit sera monté. Nous pouvons donner la priorité à cet espace et au passage entre la chambre et l’entrée.",
-          "Si vous faites poser des étagères, prévoyez les perçages avant le nettoyage de la pièce. Nous pouvons aspirer les poussières légères laissées par ces petits travaux. Si les murs ont été poncés ou si des projections de peinture couvrent les vitrages, décrivez leur étendue. Nous vérifierons si un [nettoyage après travaux](https://moncleanerpro.fr/nettoyage-apres-travaux-lyon) convient mieux.",
+          "Si vous faites poser des étagères, prévoyez les perçages avant le nettoyage de la pièce. Nous pouvons aspirer les poussières légères laissées par ces petits travaux. Si les murs ont été poncés ou si des projections de peinture couvrent les vitrages, décrivez leur étendue. Nous vérifierons si un [nettoyage après travaux](/nettoyage-apres-travaux-lyon) convient mieux.",
           "Vous vendez votre logement à Bron et une dernière visite est prévue avec l’acheteur ? Indiquez les meubles et appareils qui font partie de la vente. Si un dressing reste installé, nous pouvons nettoyer ses rangements dès que vous avez retiré vos affaires. Pour les éléments emportés, nous prévoyons les emplacements libérés avant la visite."
         ]
       },
@@ -7574,7 +7574,7 @@ export const SEO_PAGES: SeoPage[] = [
       {
         "h2": "Une demande de devis pour deux adresses",
         "paragraphs": [
-          "Dans votre [demande de devis en ligne](https://moncleanerpro.fr/devis-en-ligne), consacrez un paragraphe au départ et un autre à l’arrivée. Pour chaque logement, indiquez la commune, la surface, les pièces d’eau, les appareils présents et les conditions d’accès. Si vous joignez des photos, précisez à quel logement elles correspondent.",
+          "Dans votre [demande de devis en ligne](/devis-en-ligne), consacrez un paragraphe au départ et un autre à l’arrivée. Pour chaque logement, indiquez la commune, la surface, les pièces d’eau, les appareils présents et les conditions d’accès. Si vous joignez des photos, précisez à quel logement elles correspondent.",
           "Pour le départ, notez le dernier enlèvement prévu, même si la majorité des meubles part plus tôt. Pour l’arrivée, mentionnez la première livraison, y compris celle d’un appareil électroménager commandé séparément. Ces repères nous permettent de vous proposer un ordre de passage qui tient compte des deux adresses."
         ]
       }

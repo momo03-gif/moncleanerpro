@@ -61,7 +61,7 @@ Dans une maison à Saint-Priest, vous pouvez avoir continué à vivre à l’ét
 
 ## Quelles photos joindre à votre demande de devis ?
 
-Pour obtenir un [devis de nettoyage de fin de chantier](https://moncleanerpro.fr/devis-en-ligne), indiquez la commune, la surface approximative, les niveaux et la date de livraison. Ajoutez une vue depuis l’entrée de chaque pièce concernée, puis un gros plan des résidus difficiles à identifier. Si possible, montrez aussi le matériau autour de la trace.
+Pour obtenir un [devis de nettoyage de fin de chantier](/devis-en-ligne), indiquez la commune, la surface approximative, les niveaux et la date de livraison. Ajoutez une vue depuis l’entrée de chaque pièce concernée, puis un gros plan des résidus difficiles à identifier. Si possible, montrez aussi le matériau autour de la trace.
 
 Précisez si les photos ont été prises avant le retrait des protections ou le départ des artisans. Nous pourrons distinguer ce que l’entreprise de travaux doit encore emporter de ce qui restera à traiter lors de notre passage.
 

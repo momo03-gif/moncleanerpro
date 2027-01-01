@@ -41,13 +41,13 @@ Au sol, nous aspirons les débris qui se sont glissés sous les meubles et le lo
 
 Nous reprenons les poignées de portes, les interrupteurs et les encadrements sur le trajet des cartons. Pour les fenêtres, nous nettoyons les vitrages prévus, les rebords et les rails. Nous gardons pour la fin le couloir et le seuil par lesquels sont passés les meubles.
 
-Dans une location, vous avez peut-être une liste de vérifications fournie par l’agence. Notre page consacrée au [nettoyage de fin de bail à Lyon](https://moncleanerpro.fr/nettoyage-fin-de-bail-lyon) détaille la préparation de l’état des lieux de sortie et la restitution des clés.
+Dans une location, vous avez peut-être une liste de vérifications fournie par l’agence. Notre page consacrée au [nettoyage de fin de bail à Lyon](/nettoyage-fin-de-bail-lyon) détaille la préparation de l’état des lieux de sortie et la restitution des clés.
 
 ## Comment faire si les livraisons et les petits travaux se chevauchent ?
 
 Un lit arrive avant le reste du mobilier ? Demandez si les colis peuvent rester regroupés contre un mur libre, en laissant la porte de la chambre et les placards accessibles. Indiquez-nous où le lit sera monté. Nous pouvons donner la priorité à cet espace et au passage entre la chambre et l’entrée.
 
-Si vous faites poser des étagères, prévoyez les perçages avant le nettoyage de la pièce. Nous pouvons aspirer les poussières légères laissées par ces petits travaux. Si les murs ont été poncés ou si des projections de peinture couvrent les vitrages, décrivez leur étendue. Nous vérifierons si un [nettoyage après travaux](https://moncleanerpro.fr/nettoyage-apres-travaux-lyon) convient mieux.
+Si vous faites poser des étagères, prévoyez les perçages avant le nettoyage de la pièce. Nous pouvons aspirer les poussières légères laissées par ces petits travaux. Si les murs ont été poncés ou si des projections de peinture couvrent les vitrages, décrivez leur étendue. Nous vérifierons si un [nettoyage après travaux](/nettoyage-apres-travaux-lyon) convient mieux.
 
 Vous vendez votre logement à Bron et une dernière visite est prévue avec l’acheteur ? Indiquez les meubles et appareils qui font partie de la vente. Si un dressing reste installé, nous pouvons nettoyer ses rangements dès que vous avez retiré vos affaires. Pour les éléments emportés, nous prévoyons les emplacements libérés avant la visite.
 
@@ -59,7 +59,7 @@ Vous quittez un appartement sur les pentes de la Croix-Rousse pour une maison à
 
 ## Une demande de devis pour deux adresses
 
-Dans votre [demande de devis en ligne](https://moncleanerpro.fr/devis-en-ligne), consacrez un paragraphe au départ et un autre à l’arrivée. Pour chaque logement, indiquez la commune, la surface, les pièces d’eau, les appareils présents et les conditions d’accès. Si vous joignez des photos, précisez à quel logement elles correspondent.
+Dans votre [demande de devis en ligne](/devis-en-ligne), consacrez un paragraphe au départ et un autre à l’arrivée. Pour chaque logement, indiquez la commune, la surface, les pièces d’eau, les appareils présents et les conditions d’accès. Si vous joignez des photos, précisez à quel logement elles correspondent.
 
 Pour le départ, notez le dernier enlèvement prévu, même si la majorité des meubles part plus tôt. Pour l’arrivée, mentionnez la première livraison, y compris celle d’un appareil électroménager commandé séparément. Ces repères nous permettent de vous proposer un ordre de passage qui tient compte des deux adresses.
 

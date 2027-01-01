@@ -13,7 +13,7 @@ Servez-vous du document comme d’un guide pour faire le tour du logement. Si la
 
 Relisez les observations sur les murs et les sols. Une trace de main sur une porte peinte et un éclat dans la peinture peuvent se ressembler sur une photo prise de loin. Envoyez-nous une vue de la porte entière et une vue rapprochée de la marque. Nous pourrons vous dire ce qui paraît relever du ménage et ce qu’il faudra examiner sur place.
 
-Si vos affaires sont encore réparties entre plusieurs adresses, notre page sur le [nettoyage avant et après déménagement à Lyon](https://moncleanerpro.fr/nettoyage-demenagement-lyon) vous aide à choisir le moment où les pièces seront libres. Gardez une marge entre notre passage et la visite de sortie pour pouvoir vérifier vous-même le résultat.
+Si vos affaires sont encore réparties entre plusieurs adresses, notre page sur le [nettoyage avant et après déménagement à Lyon](/nettoyage-demenagement-lyon) vous aide à choisir le moment où les pièces seront libres. Gardez une marge entre notre passage et la visite de sortie pour pouvoir vérifier vous-même le résultat.
 
 ## Dans la cuisine, nous ouvrons les placards et les appareils qui restent
 
@@ -55,7 +55,7 @@ Vous avez conservé des photos prises à votre arrivée ? Elles peuvent vous aid
 
 ## Que préciser dans votre demande de devis ?
 
-Dans le [devis en ligne](https://moncleanerpro.fr/devis-en-ligne), indiquez la surface, les pièces d’eau, les appareils qui restent et la date de sortie. Ajoutez des photos de la cuisine et de la douche si la graisse ou le calcaire se sont accumulés. Indiquez si le rendez-vous avec le bailleur est confirmé ou si vous attendez encore une proposition de date.
+Dans le [devis en ligne](/devis-en-ligne), indiquez la surface, les pièces d’eau, les appareils qui restent et la date de sortie. Ajoutez des photos de la cuisine et de la douche si la graisse ou le calcaire se sont accumulés. Indiquez si le rendez-vous avec le bailleur est confirmé ou si vous attendez encore une proposition de date.
 
 Si l’agence vous a remis une liste de points à vérifier, transmettez-la avec votre demande. Nous précisons sur le devis les tâches retenues et les éventuels travaux à prévoir séparément, comme reboucher les trous de fixation ou repeindre un pan de mur.
 

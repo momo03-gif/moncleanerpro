@@ -15,7 +15,7 @@ import { VITRINE_VIEWPORT } from '@/lib/vitrineViewport';
 import type React from 'react';
 
 // Liens internes écrits en Markdown dans les textes ([libellé](/chemin)) → vrais liens.
-const LIEN_MD = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+const LIEN_MD = /\[([^\]]+)\]\((?:https?:\/\/(?:www\.)?moncleanerpro\.fr)?(\/[^)\s]*)\)/g;
 function texteRiche(t: string) {
   const out: React.ReactNode[] = [];
   let last = 0;

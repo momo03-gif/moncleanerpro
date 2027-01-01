@@ -43,7 +43,7 @@ Dans une salle d’eau étroite, un panier à linge peut masquer le bas de la pa
 
 À la Croix-Rousse, une fenêtre haute peut comporter une partie fixe au-dessus des battants. Pour nous montrer sa configuration, prenez une photo de l’ensemble depuis la pièce, en incluant le bas de la fenêtre. Indiquez quels panneaux s’ouvrent vers vous et si un meuble empêche de les ouvrir en grand.
 
-Sur une baie coulissante, précisez si les vantaux donnent sur un balcon accessible ou sur un garde-corps. Nous distinguons les faces que nous pouvons laver depuis le sol et celles qui restent hors de portée. Si les rails sont encombrés de poussière, pensez à les mentionner dans votre demande de [nettoyage de vitres à Lyon](https://moncleanerpro.fr/nettoyage-vitres-lyon).
+Sur une baie coulissante, précisez si les vantaux donnent sur un balcon accessible ou sur un garde-corps. Nous distinguons les faces que nous pouvons laver depuis le sol et celles qui restent hors de portée. Si les rails sont encombrés de poussière, pensez à les mentionner dans votre demande de [nettoyage de vitres à Lyon](/nettoyage-vitres-lyon).
 
 ## Préparer notre venue dans un logement vide ou habité
 
@@ -55,11 +55,11 @@ Pour les propriétaires et les agences, nous pouvons convenir d’un accès par 
 
 ## Définir les tâches régulières et les demandes ponctuelles
 
-Dans votre [demande de devis en ligne](https://moncleanerpro.fr/devis-en-ligne), séparez les tâches à reprendre à chaque visite de celles que vous souhaitez prévoir ponctuellement. Vous pouvez par exemple demander l’entretien courant des sanitaires et des sols, avec un nettoyage des vitrages avant une réception.
+Dans votre [demande de devis en ligne](/devis-en-ligne), séparez les tâches à reprendre à chaque visite de celles que vous souhaitez prévoir ponctuellement. Vous pouvez par exemple demander l’entretien courant des sanitaires et des sols, avec un nettoyage des vitrages avant une réception.
 
 Pour un entretien partagé entre colocataires, vous pouvez nous donner une liste commune très simple. Par exemple, nous entretenons la cuisine, le couloir, les toilettes et la salle de bains à chaque visite. Les chambres restent fermées. Si une seconde salle d’eau communique uniquement avec une chambre, précisez comment y accéder.
 
-Ajoutez le nom qui apparaît sur l’interphone si vous nous accueillez sur place. Dans une résidence avec plusieurs entrées, indiquez la bonne cage d’escalier et l’étage desservi par l’ascenseur. Si vous souhaitez aussi nous confier une autre habitation, consultez aussi le [nettoyage de maison à Lyon](https://moncleanerpro.fr/nettoyage-maison-lyon).
+Ajoutez le nom qui apparaît sur l’interphone si vous nous accueillez sur place. Dans une résidence avec plusieurs entrées, indiquez la bonne cage d’escalier et l’étage desservi par l’ascenseur. Si vous souhaitez aussi nous confier une autre habitation, consultez aussi le [nettoyage de maison à Lyon](/nettoyage-maison-lyon).
 
 ## Questions fréquentes
 

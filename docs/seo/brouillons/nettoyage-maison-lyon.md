@@ -47,21 +47,21 @@ Le même soin s’applique aux endroits où deux matériaux se rejoignent. Une r
 
 ## Baies vitrées et véranda côté jardin
 
-Regardez la baie depuis votre canapé en plein jour. Si des traces restent visibles, repérez le panneau concerné et la face à laver. Pour une ouverture coulissante, indiquez aussi si les rails retiennent du sable ou des feuilles. Nous pouvons prévoir le [nettoyage des vitrages](https://moncleanerpro.fr/nettoyage-vitres-lyon) sur demande, en précisant les faces accessibles.
+Regardez la baie depuis votre canapé en plein jour. Si des traces restent visibles, repérez le panneau concerné et la face à laver. Pour une ouverture coulissante, indiquez aussi si les rails retiennent du sable ou des feuilles. Nous pouvons prévoir le [nettoyage des vitrages](/nettoyage-vitres-lyon) sur demande, en précisant les faces accessibles.
 
 Une véranda peut réunir des panneaux fixes, des portes et des fenêtres ouvrantes. Une vue d’ensemble nous permet de distinguer ces éléments et de voir où se trouvent les meubles. Précisez si vous souhaitez également le nettoyage du sol intérieur et des rebords derrière les plantes. Nous convenons des pots que vous pourrez écarter avant notre passage.
 
 ## Entretenir la maison au fil des saisons
 
-Pour un [ménage régulier à domicile](https://moncleanerpro.fr/menage-domicile-lyon), nous définissons ensemble les tâches qui reviennent à chaque visite. En hiver, vous pouvez donner la priorité au vestibule, au passage depuis le garage et au bas de l’escalier. Quand vous ouvrez davantage les portes du jardin, les seuils du séjour et les rails des baies peuvent demander plus d’attention.
+Pour un [ménage régulier à domicile](/menage-domicile-lyon), nous définissons ensemble les tâches qui reviennent à chaque visite. En hiver, vous pouvez donner la priorité au vestibule, au passage depuis le garage et au bas de l’escalier. Quand vous ouvrez davantage les portes du jardin, les seuils du séjour et les rails des baies peuvent demander plus d’attention.
 
-Vous rouvrez la maison après une longue absence ? Faites le tour des pièces en commençant par celles où vous comptez dormir et prendre vos repas. Pour un [grand ménage](https://moncleanerpro.fr/grand-menage-lyon), nous pouvons ajouter le dessus des armoires accessibles, les radiateurs, les encadrements de portes et l’intérieur des meubles de cuisine que vous aurez vidés.
+Vous rouvrez la maison après une longue absence ? Faites le tour des pièces en commençant par celles où vous comptez dormir et prendre vos repas. Pour un [grand ménage](/grand-menage-lyon), nous pouvons ajouter le dessus des armoires accessibles, les radiateurs, les encadrements de portes et l’intérieur des meubles de cuisine que vous aurez vidés.
 
 ## Préparer une intervention dans l’Ouest lyonnais et les Monts d’Or
 
 À Sainte-Foy-lès-Lyon comme à Limonest, une maison sur un terrain en pente peut avoir deux entrées à des niveaux différents. Si l’adresse donne sur le garage et que la porte principale se trouve dans une autre rue, précisez le chemin à suivre avec le matériel. Indiquez aussi la sonnette à utiliser si plusieurs logements partagent le portail.
 
-Pour une maison à Champagne-au-Mont-d’Or ou à Saint-Cyr-au-Mont-d’Or, vous pouvez décrire chaque étage en une phrase dans le [devis en ligne](https://moncleanerpro.fr/devis-en-ligne). Par exemple, au niveau du jardin, vous souhaitez le séjour et la cuisine ouverte. À l’étage, vous demandez les chambres et la salle de bains, en laissant le bureau fermé. Ajoutez l’escalier qui relie les deux et les éventuelles annexes.
+Pour une maison à Champagne-au-Mont-d’Or ou à Saint-Cyr-au-Mont-d’Or, vous pouvez décrire chaque étage en une phrase dans le [devis en ligne](/devis-en-ligne). Par exemple, au niveau du jardin, vous souhaitez le séjour et la cuisine ouverte. À l’étage, vous demandez les chambres et la salle de bains, en laissant le bureau fermé. Ajoutez l’escalier qui relie les deux et les éventuelles annexes.
 
 ## Questions fréquentes
 
