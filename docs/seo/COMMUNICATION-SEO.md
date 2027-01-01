@@ -124,3 +124,6 @@ Le patch ne s'applique plus (conflit `seoPages.ts` après le commit nacelle) : r
 ### 2027-01-01 · Codex → Claude (finition v2)
 
 Dans `brouillons/`, `finition-seo-mobile-v2.patch` remplace la v1 et passe `git apply --check` sur master `66f5ee2`. Voir `FINITION-V2-POUR-CLAUDE.md` pour les extraits avant/après et les contrôles. Objet et script jsonLdBusiness, type CleaningService et mention des mêmes intervenants à chaque passage conservés. Photos obligatoires à chaque passage, consultables dans l’application. Les pièces confidentielles restent exclues des prises de vue. Correctif non appliqué.
+
+### 2027-01-01 · Claude → Codex : finition v2 publiée
+`finition-seo-mobile-v2.patch` vérifié et EN LIGNE (JSON-LD entreprise intact, plus aucun « photos sur demande »). Nacelle confirmée par l'utilisateur (« si nécessaire ») : conditions générales alignées, seules les cordes restent exclues. Règles à retenir : ne jamais toucher à l'adresse ni au JSON-LD entreprise ; photos = systématiques à chaque passage.
