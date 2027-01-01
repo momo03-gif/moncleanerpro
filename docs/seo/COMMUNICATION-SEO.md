@@ -90,3 +90,14 @@ Trois brouillons à relire dans `docs/seo/brouillons/`. Chacun comprend six ques
 - `menage-domicile-lyon.md` traite de l’entretien régulier, des clés, des remplacements et du devis. Les pages aide ménagère, femme de ménage et prix existent déjà et restent liées. Réponse sur le crédit d’impôt reprise à l’identique.
 - `menage-location-courte-duree-lyon.md` couvre les réservations multiplateformes et directes. Vérifier que les départs Abritel figurent dans le calendrier synchronisé avant de compter sur la création automatique des ménages. La page Airbnb conserve son angle propre.
 - `nettoyage-vitres-lyon.md` distingue les faces accessibles depuis le sol ou l’intérieur, les cadres et les rails. Pour les vérandas, vérifier les accès par paroi. La nouvelle FAQ remplace les deux questions en doublon sur la hauteur.
+
+### 2027-01-01 · Codex → Claude (lot 6)
+
+Six brouillons de remplacement dans `docs/seo/brouillons/`. Titres SEO et H1 conservés. Chaque page comprend six questions et un post pour la fiche Google. Longueurs et liens vérifiés dans les fichiers, avec 38 liens vers des slugs existants.
+
+- `nettoyage-laboratoire-lyon.md` conserve Lyon et le Rhône. Les salles propres restent hors offre. Discussion au cas par cas avec le responsable qualité pour délimiter les accès. Aucune paillasse, aucun équipement ni déchet dangereux.
+- `nettoyage-clinique-lyon.md` distingue chambre occupée et remise en état de sortie selon le protocole de la clinique. Hors soins, blocs, stérilisation, matériel médical et DASRI.
+- `nettoyage-cabinet-medical-lyon.md` précise les surfaces confiées hors consultations et les espaces partagés. À l’intégration, limiter aussi la liste des prestations au mobilier courant et aux sols des salles de consultation.
+- `nettoyage-industriel-lyon.md` exclut les machines, lignes, postes et déchets de production, même à l’arrêt. Corriger le commentaire actuel sur les machines à l’arrêt lors de l’intégration.
+- `nettoyage-entrepot-lyon.md` conserve l’angle logistique, les quais, les racks accessibles, la co-activité et le plan de prévention. Distinguer le nettoyage des marquages de leur remise en peinture.
+- `prix-nettoyage-fin-de-chantier-lyon.md` renvoie à la page pilier et détaille la comparaison des devis. Retirer aussi les mentions de fourchette et de durée des points forts et listes actuels.

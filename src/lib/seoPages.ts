@@ -944,11 +944,11 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'fin-de-chantier',
     keyword: 'prix nettoyage fin de chantier',
     eyebrow: 'Prix & devis',
-    h1: 'Prix d’un nettoyage de fin de chantier à Lyon',
+    h1: "Prix d’un nettoyage de fin de chantier à Lyon",
     title: "Prix nettoyage fin de chantier : ce qui fait varier le devis",
-    description: "Prix et devis d’un nettoyage de fin de chantier : surface, état après travaux, vitrage, délai. Ce qui fait varier le tarif, et estimation en ligne immédiate.",
+    description: "Prix d’un nettoyage de fin de chantier à Lyon. Surface, état des pièces, vitrages, accès, évacuation et date de livraison. Préparez et comparez votre devis.",
     intro:
-      "« Combien coûte un nettoyage de fin de chantier ? » est la première question qu’on nous pose — et la seule à laquelle personne ne peut répondre honnêtement sans savoir de quel chantier il s’agit. Deux appartements de même surface peuvent demander du simple au double de travail selon l’ampleur des travaux et l’état dans lequel les entreprises ont laissé les lieux. Plutôt qu’un tarif affiché qui ne correspondrait à personne, voici précisément ce qui fait varier le devis — et comment obtenir votre chiffre en quelques minutes.",
+      "Vous venez de refaire la cuisine. Sur le plan, les travaux occupent une seule pièce. Pourtant, les artisans ont traversé l’entrée et le séjour pour accéder à la cour, et de la poussière s’est déposée jusque sur les rails de la baie vitrée. Quelle surface faut-il indiquer pour obtenir un devis de nettoyage de fin de chantier ? Décrivez la cuisine et ajoutez les endroits où vous avez retrouvé des traces. Précisez pour chacun ce qu’il reste à faire. Le séjour a peut-être besoin d’un lavage de sol et d’une reprise des rails, alors que dans la cuisine il faut aussi dépoussiérer les placards et retirer les résidus de finition. Chez MonCleanerPro, nous évaluons le prix d’un nettoyage de fin de chantier à Lyon à partir de ces opérations, de l’état des lieux et des conditions de livraison. Vous pouvez préparer une estimation en ligne, puis vérifier avec nous le détail de la prestation avant de vous engager.",
     highlights: [
       { title: 'Estimation immédiate', text: "Décrivez votre bien et vos besoins en ligne : vous obtenez une fourchette tout de suite, sans attendre un rappel." },
       { title: 'Devis confirmé sous 24h', text: "Un devis écrit, détaillé et sans engagement, ajusté après vérification de votre situation réelle." },
@@ -964,51 +964,101 @@ export const SEO_PAGES: SeoPage[] = [
     ],
     sections: [
       {
-        h2: 'Les six critères qui déterminent le prix',
-        paragraphs: [
-          "Un devis de fin de chantier sérieux repose sur une estimation du temps de travail réel, pas sur un simple calcul de surface. Voici ce que nous regardons.",
-        ],
-        list: [
-          "La surface et le nombre de pièces — la base du calcul, mais jamais le seul critère.",
-          "L’ampleur des travaux — un rafraîchissement de peinture n’a rien à voir avec une rénovation lourde avec démolition, où la poussière de plâtre a envahi le volume entier.",
-          "L’état laissé par les entreprises — certains chantiers sont rendus balayés et rangés, d’autres avec protections, gravats et projections partout. C’est le facteur qui fait le plus varier le temps passé.",
-          "La surface vitrée — baies, verrières et grandes fenêtres demandent un traitement spécifique, sans traces, qui pèse vite dans la durée.",
-          "Le délai souhaité — une intervention à caler en urgence avant une livraison mobilise plus d’intervenants sur une journée.",
-          "L’accessibilité — étage sans ascenseur, absence d’eau ou d’électricité sur place, stationnement difficile : autant de contraintes qui allongent le chantier.",
-        ],
+        "h2": "Quelle surface retenir pour le devis ?",
+        "paragraphs": [
+          "Commencez par les pièces où les entreprises ont travaillé. Relevez leur surface et indiquez leur usage. Un plateau de bureaux vide se parcourt facilement. La même surface divisée en sanitaires, réserves, bureaux et salles de réunion multiplie les portes, les plinthes, les angles et les équipements fixes à contourner.",
+          "Ajoutez le chemin emprunté pour les livraisons et les sorties de matériaux. Dans une maison, pensez à l’escalier entre l’étage rénové et la porte d’entrée. Dans un immeuble, vérifiez si la protection du palier et de l’ascenseur sera retirée par l’entreprise de travaux et qui est chargé de rendre ces parties communes propres.",
+          "Si certaines pièces sont restées fermées et protégées, ouvrez-les avant de finaliser la demande. Regardez le rebord des fenêtres et le sol au seuil. Vous pourrez ainsi préciser quelles pièces laisser de côté et lesquelles reprendre uniquement à l’entrée."
+        ]
       },
       {
-        h2: 'Pourquoi nous n’affichons pas de grille tarifaire',
-        paragraphs: [
-          "Un prix au m² affiché en ligne est rassurant, mais il est presque toujours faux. Soit il est calé sur le pire des cas, et vous payez pour un état de chantier qui n’est pas le vôtre. Soit il est calé sur le meilleur, et il sert de prix d’appel avant une révision à la hausse une fois l’intervenant sur place. Les deux nous paraissent malhonnêtes.",
-          "Nous préférons une estimation construite sur votre situation réelle. Vous décrivez votre bien et vos besoins dans notre outil d’estimation, vous obtenez une fourchette immédiate, et nous confirmons par un devis écrit sous 24h. C’est plus rapide qu’un rappel commercial, et le chiffre correspond à votre chantier.",
-        ],
+        "h2": "Peinture, rénovation complète ou construction neuve",
+        "paragraphs": [
+          "Après une remise en peinture, le travail peut se concentrer sur les projections près des plinthes, les poignées et les encadrements. Si les sols ont été protégés et les adhésifs retirés proprement, signalez-le. Précisez aussi si les portes et les fenêtres ont été repeintes.",
+          "Après la démolition d’une cloison ou le ponçage des enduits, regardez en hauteur. Le dessus des portes, les étagères ouvertes et les rebords des menuiseries peuvent être couverts de poussière fine alors que le sol vient d’être balayé. Indiquez si les meubles étaient présents pendant les travaux et si les placards seront vides.",
+          "Dans un logement neuf, le détail des finitions compte particulièrement. Une cuisine équipée, des rangements intégrés et des parois de douche ajoutent des surfaces à contrôler avant la livraison. Vérifiez ce que le constructeur prévoit déjà de nettoyer pour éviter de demander deux fois la même prestation.",
+          "Pour retrouver les opérations pièce par pièce, consultez notre page consacrée au [nettoyage de fin de chantier à Lyon](/nettoyage-fin-de-chantier-lyon)."
+        ]
       },
       {
-        h2: 'Ce qui peut faire baisser la note',
-        list: [
-          "Faire évacuer les gravats et encombrants par l’entreprise de travaux avant notre passage",
-          "Attendre que tous les corps de métier soient réellement sortis, retouches comprises",
-          "Nous prévenir tôt : une date planifiée coûte moins cher qu’une intervention en urgence",
-          "Regrouper plusieurs biens ou plusieurs lots sur une même intervention",
-          "Cadrer précisément le périmètre : toutes les pièces n’ont pas toujours besoin du même niveau de traitement",
-        ],
+        "h2": "Dans quel état les entreprises laisseront-elles les lieux ?",
+        "paragraphs": [
+          "La mention « chantier balayé » laisse plusieurs questions ouvertes. Les films de protection sont-ils encore collés sur les fenêtres ? Les cartons de la cuisine ont-ils été emportés ? Reste-t-il des traces de joint sur le carrelage ou des gouttes de peinture sur le parquet ?",
+          "Demandez au responsable des travaux ce que chaque entreprise enlèvera avant son départ. Pour les traces qui resteront, indiquez le support et, si vous le connaissez, le produit en cause. Une trace de colle sur une vitre et une trace sur une façade de meuble laquée demandent des précautions différentes.",
+          "Si vous préparez le devis avant la fin des travaux, séparez ce que vous constatez aujourd’hui de ce qui est prévu à la livraison. Une photo d’ensemble montre l’encombrement de la pièce. Une vue rapprochée permet de distinguer une projection isolée de traces réparties sur tout un mur carrelé."
+        ]
       },
       {
-        h2: 'Comment obtenir votre chiffre',
-        paragraphs: [
-          "Notre estimation en ligne vous guide par catégories : vous cochez les prestations qui correspondent à votre chantier, vous précisez les surfaces, et l’estimation s’affiche une fois votre sélection terminée. Rien à installer, aucune obligation, et vous gardez la main pour ajuster.",
-          "Si votre chantier sort de l’ordinaire — grande surface, local professionnel, programme neuf à livrer en plusieurs lots — appelez-nous directement. Ces cas se cadrent mieux en deux minutes de conversation qu’avec un formulaire.",
-        ],
+        "h2": "Les vitrages à compter séparément",
+        "paragraphs": [
+          "Pour décrire les fenêtres, faites le tour du bien et notez les ouvertures par pièce. Distinguez les fenêtres courantes, les baies coulissantes, les portes vitrées, les verrières et les cloisons intérieures. Une verrière divisée en petits carreaux comporte de nombreux bords à reprendre, même lorsque la surface totale de verre paraît modeste.",
+          "Précisez les faces à laver. Sur une baie, la face extérieure peut donner sur une terrasse accessible ou se trouver au-dessus du vide. Une partie fixe peut rester hors de portée depuis l’intérieur. Signalez ces différences pour que nous puissions confirmer les faces accessibles et les limites de la prestation.",
+          "Regardez enfin les cadres, les rails et les rebords. Les rainures peuvent encore contenir de la poussière de perçage alors que le verre semble propre. Faites apparaître ces éléments dans la demande si vous souhaitez les inclure dans le [nettoyage des vitres](/nettoyage-vitres-lyon)."
+        ]
       },
+      {
+        "h2": "Qui retire les protections et évacue les déchets ?",
+        "paragraphs": [
+          "Nous retirons les petits déchets et les résidus de finition prévus au devis. Pour les protections, précisez ce qui reste à déposer, de quel matériau il s’agit et où les déchets peuvent être déposés. Un film au bas d’une fenêtre et une protection qui recouvre tous les sols représentent des opérations différentes.",
+          "Les gravats en volume nécessitent une évacuation spécialisée avec une benne. Organisez leur enlèvement avec l’entreprise de travaux avant le nettoyage. Faites également préciser le sort des encombrants, des chutes de matériaux et des palettes. Des cartons à conserver pour un retour fournisseur peuvent facilement être confondus avec des emballages à jeter."
+        ]
+      },
+      {
+        "h2": "Accès au chantier dans Lyon et la métropole",
+        "paragraphs": [
+          "Dans un appartement en étage, indiquez si l’ascenseur fonctionne et si son utilisation est autorisée pour le matériel. Une entrée sur rue et un accès par une cour puis un escalier de service ne permettent pas le même déchargement. Précisez où il est possible de stationner et comment rejoindre le logement depuis ce point.",
+          "Vérifiez également l’eau et l’électricité. Dans un programme neuf, un point d’eau peut être disponible dans les communs alors que les appartements ne sont pas encore alimentés. Sur un local commercial, la seule entrée accessible peut dépendre des horaires du gestionnaire de la galerie."
+        ]
+      },
+      {
+        "h2": "Date de livraison et dernières retouches",
+        "paragraphs": [
+          "Pour fixer la date, partez de la remise des clés et vérifiez quand se terminent les derniers travaux qui produisent de la poussière. Une reprise d’enduit après le ménage peut obliger à dépoussiérer à nouveau les meubles et à relaver les sols jusqu’à la sortie.",
+          "Une livraison urgente peut nécessiter de mobiliser davantage d’intervenants sur le même créneau. Cette organisation entre dans le devis. Communiquez-nous la date dès qu’elle est connue, en précisant les pièces qui seront vraiment libres et celles où une entreprise doit encore revenir.",
+          "Pour plusieurs logements, indiquez les lots qui peuvent être regroupés et ceux qui seront réceptionnés séparément. Si le couloir commun sert encore à approvisionner les derniers appartements, prévoyez sa finition après ces livraisons. Vous éviterez de programmer une reprise qui pouvait être anticipée."
+        ]
+      },
+      {
+        "h2": "Comment comparer des devis de nettoyage de fin de chantier ?",
+        "paragraphs": [
+          "Prenez une pièce témoin et relisez chaque proposition en suivant le même parcours. Dans la cuisine, commencez par les placards. Le devis mentionne-t-il uniquement les façades ou également les étagères intérieures et les tiroirs vides ? Passez ensuite à la fenêtre, aux rails et au sol sous les meubles accessibles.",
+          "Faites le même exercice pour les prestations communes à tout le chantier. Vérifiez la liste des pièces, les faces vitrées, le retrait des protections, la destination des déchets et les conditions d’accès retenues. Repérez les tâches laissées aux artisans et celles qui figurent en option.",
+          "Comparez enfin le moment où le résultat est attendu. Une remise en état avant la visite de réception et une intervention après la levée des réserves correspondent à des étapes distinctes. Si des retouches sont déjà annoncées, demandez à quel passage elles seront prises en compte. Faites préciser par écrit toute différence avant de choisir."
+        ]
+      },
+      {
+        "h2": "De l’estimation en ligne au devis écrit",
+        "paragraphs": [
+          "Sélectionnez les prestations dans notre outil en ligne et renseignez les surfaces. L’estimation s’affiche une fois votre sélection terminée. Vous pouvez ajuster votre demande si le menuisier confirme par exemple qu’il enlèvera lui-même les protections des fenêtres.",
+          "Nous vérifions avec vous les conditions réelles du chantier et précisons les opérations incluses, les exclusions et l’effectif prévu dans un devis écrit. Pour une grande surface, un local professionnel ou un programme neuf livré par lots, vous pouvez aussi nous appeler pour reprendre le planning avec un interlocuteur dédié."
+        ]
+      }
     ],
     faq: [
-      { q: 'Le nettoyage de fin de chantier se facture-t-il au m² ?', a: "C’est une base de calcul courante, mais elle est insuffisante seule. Deux logements de même surface peuvent demander un temps de travail très différent selon l’ampleur des travaux et l’état laissé par les entreprises. Notre devis part du temps réel estimé." },
-      { q: 'Le devis est-il gratuit et sans engagement ?', a: "Oui. L’estimation en ligne est immédiate et gratuite, et le devis confirmé sous 24h ne vous engage à rien." },
-      { q: 'Le prix annoncé peut-il changer après l’état des lieux ?', a: "Le devis est établi à partir de ce que vous décrivez. Si la réalité diffère nettement — surface plus grande, chantier bien plus encrassé que décrit — nous vous le signalons avant de commencer, jamais après. Aucune facturation surprise." },
-      { q: 'L’évacuation des gravats est-elle comprise ?', a: "Nous retirons les résidus de finition et les petits déchets. L’évacuation de gravats en volume nécessite une benne et relève d’un prestataire spécialisé : ce point est cadré explicitement dans le devis." },
-      { q: 'Facturez-vous plus cher en urgence ?', a: "Une intervention à caler dans un délai très court mobilise davantage d’intervenants sur une même journée, ce qui se répercute sur le devis. Anticiper de quelques jours suffit généralement à l’éviter." },
-      { q: 'Proposez-vous des conditions pour les professionnels ?', a: "Oui. Artisans, entreprises générales, promoteurs et agences qui nous confient des chantiers réguliers bénéficient de conditions adaptées et d’un interlocuteur dédié. Contactez-nous pour en parler." },
+      {
+        "q": "La surface suffit-elle pour connaître le prix du nettoyage ?",
+        "a": "Non. Elle sert à situer l’ampleur du chantier. L’état des supports, le cloisonnement, les vitrages et les accès déterminent ensuite le travail à prévoir. Ajoutez une description des finitions restantes même si vous disposez déjà d’un plan coté."
+      },
+      {
+        "q": "Le devis est-il gratuit et sans engagement ?",
+        "a": "Oui. L’estimation en ligne et le devis sont gratuits et sans engagement. Vous pouvez vérifier le détail des pièces et des prestations avec nous avant de confirmer votre demande."
+      },
+      {
+        "q": "Que se passe-t-il si l’état du chantier a changé ?",
+        "a": "Si nous constatons un écart important avec la description initiale, nous vous le signalons avant de commencer. Nous revoyons ensemble les opérations concernées et vous soumettons les éventuels ajustements avant l’intervention."
+      },
+      {
+        "q": "Les gravats sont-ils compris dans le nettoyage ?",
+        "a": "Les petits résidus de finition sont à distinguer des gravats en volume. Ces derniers relèvent d’une évacuation spécialisée. Précisez ce que les entreprises auront déjà emporté pour que les déchets restant à notre charge soient clairement identifiés."
+      },
+      {
+        "q": "Comment limiter les reprises avant la remise des clés ?",
+        "a": "Attendez la fin des retouches salissantes, faites libérer les pièces et confirmez le départ des artisans. Si une entreprise doit revenir, identifiez son trajet et les surfaces concernées pour convenir avec nous de l’ordre des finitions."
+      },
+      {
+        "q": "Proposez-vous des conditions pour les chantiers réguliers ?",
+        "a": "Oui. Nous proposons des conditions adaptées aux artisans, entreprises générales, promoteurs et agences qui nous confient des chantiers réguliers. Indiquez les types de biens, les communes et les dates de livraison prévues pour en discuter avec votre interlocuteur dédié."
+      }
     ],
     related: [
       'nettoyage-fin-de-chantier-lyon',
@@ -1016,6 +1066,7 @@ export const SEO_PAGES: SeoPage[] = [
       'nettoyage-fin-de-chantier-villeurbanne',
     ],
     relatedPosts: ['etapes-nettoyage-fin-de-chantier', 'difference-fin-de-chantier-apres-travaux'],
+    updatedAt: "2027-01-01",
   },
   {
     slug: 'grand-menage-lyon',
@@ -1728,11 +1779,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-cabinet-medical-lyon',
     keyword: 'nettoyage cabinet médical Lyon',
     eyebrow: 'Santé & cabinets',
-    h1: 'Nettoyage de cabinet médical à Lyon',
+    h1: "Nettoyage de cabinet médical à Lyon",
     title: "Nettoyage de cabinet médical à Lyon — hors consultations",
-    description: "Nettoyage de cabinet médical à Lyon : salle d’attente, salles de soins, points de contact et sanitaires. Hors consultation. Devis gratuit sous 24h.",
+    description: "Nettoyage de cabinets médicaux à Lyon hors consultations. Salle d’attente, accueil, surfaces des salles de consultation et sanitaires. Devis en ligne.",
     intro:
-      "Un cabinet de santé accueille chaque jour des patients dont certains sont fragiles, dans des locaux où les surfaces sont touchées en permanence. L’entretien y demande plus de méthode qu’ailleurs : un ordre de nettoyage qui évite les transferts, une attention constante aux points de contact, et une discrétion absolue. MonCleanerPro entretient les cabinets médicaux, dentaires et paramédicaux de Lyon et de la métropole, hors des heures de consultation.",
+      "À quelle heure le dernier patient quitte-t-il vraiment le cabinet ? Dans une maison de santé, le secrétariat peut fermer alors que le kiné reçoit encore et que des patients attendent devant le bureau du médecin. Pour organiser le ménage, nous partons de l’heure à laquelle chacun libère les lieux. MonCleanerPro assure le nettoyage de cabinets médicaux à Lyon et dans la métropole, avant l’ouverture ou après la dernière consultation. Nous entretenons les cabinets de médecins et de dentistes, les cabinets de kinésithérapie, les maisons de santé et les centres paramédicaux. Nous convenons avec les praticiens des surfaces à reprendre dans chaque salle.",
     highlights: [
       { title: 'Points de contact systématiques', text: "Poignées, interrupteurs, accoudoirs, comptoir d’accueil, terminaux de paiement : traités à chaque passage, pas une fois par semaine." },
       { title: 'Du plus propre au plus sale', text: "Un ordre d’intervention strict et du matériel distinct par zone, pour ne jamais transférer de contamination d’une pièce à l’autre." },
@@ -1750,51 +1801,94 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: "La salle d’attente est la pièce la plus observée de votre cabinet",
-        paragraphs: [
-          "C’est le seul endroit d’un établissement de santé où quelqu’un reste assis vingt minutes sans rien faire d’autre que regarder autour de lui. Un patient en salle d’attente examine ce que personne d’autre ne remarque jamais : le dessous des sièges, les plinthes, les traces sur les murs à hauteur d’épaule, la poussière sur le plafonnier, l’état des jouets s’il y en a.",
-          "C’est aussi là que se forme son jugement sur l’hygiène de tout le cabinet — y compris sur la salle de soins qu’il n’a pas encore vue. Une salle d’attente négligée jette un doute rétrospectif sur l’ensemble, et ce doute est difficile à rattraper ensuite. Nous la traitons donc avec le même niveau d’exigence que les salles de soins, alors que beaucoup de contrats la considèrent comme un simple espace de circulation.",
-        ],
+        "h2": "La salle d’attente vue depuis un fauteuil",
+        "paragraphs": [
+          "Asseyez-vous près de la porte. De cette place, on distingue les traces de chaussures sur le bas du mur d’en face, la poussière le long des plinthes et les moutons sous le radiateur. Près de la fenêtre, la lumière fait ressortir les marques sur la table basse et les doigts sur la vitre.",
+          "Nous entretenons les sièges, les tables et les sols, y compris sous les assises accessibles. Nous reprenons les pieds des chaises, les bords de la pièce et les espaces entre les rangées. Lors de la visite, nous repérons également les traces à hauteur d’épaule derrière les fauteuils et les dépôts sur les luminaires accessibles pour prévoir les reprises périodiques.",
+          "Si vous laissez des livres ou des jeux à disposition des enfants, indiquez où les ranger avant notre venue pour libérer les tables. Leur entretien reste à préciser séparément. Nous aérons la pièce selon les possibilités d’ouverture et vos consignes, en tenant compte des fenêtres à refermer avant notre départ."
+        ]
       },
       {
-        h2: "Un plan de nettoyage écrit, et sa traçabilité",
-        paragraphs: [
-          "Dans un cabinet, « c’est propre » ne suffit pas : il faut pouvoir dire ce qui a été fait, où et quand. C’est utile en cas de contrôle, dans une démarche qualité, et tout simplement pour que le praticien sache ce sur quoi il peut compter sans avoir à vérifier lui-même.",
-          "Nous travaillons donc à partir d’un plan écrit, local par local : ce qui est traité à chaque passage, ce qui l’est périodiquement, avec quel produit et à quelle fréquence. Chaque intervention est tracée. C’est ce document qui permet aussi de trancher les zones grises — qui nettoie le fauteuil entre deux patients, qui traite le petit matériel — plutôt que de laisser chacun supposer que l’autre s’en charge.",
-        ],
+        "h2": "De la porte d’entrée au comptoir du secrétariat",
+        "paragraphs": [
+          "Un patient pousse la porte, s’installe dans la salle d’attente, entre en consultation puis revient régler sa visite. Ce parcours aide à repérer les surfaces que plusieurs personnes touchent à la suite. Une poignée intérieure ou l’accoudoir du fauteuil devant le secrétariat peuvent facilement échapper à une visite faite debout derrière le comptoir.",
+          "À chaque passage, nous désinfectons les points de contact convenus avec vous. Ils comprennent notamment les poignées, les interrupteurs, les accoudoirs et le bord du comptoir. Pour la surface extérieure du terminal de paiement, nous suivons les consignes d’entretien de l’appareil. Nous vérifions avec vous quels éléments du guichet sont accessibles une fois le volet du secrétariat fermé."
+        ]
       },
       {
-        h2: 'Cabinet seul, cabinet de groupe ou maison de santé',
-        paragraphs: [
-          "Un cabinet de médecin seul et une maison de santé pluriprofessionnelle n’ont pas les mêmes besoins. Dans le premier cas, l’enjeu est la régularité : un passage fiable, toujours au même moment, sans que le praticien ait à y penser. Dans le second, plusieurs professionnels partagent un accueil, une salle d’attente et des sanitaires, avec des horaires qui se chevauchent et des attentes qui ne sont pas toujours les mêmes.",
-          "Pour les structures partagées, nous établissons un plan commun pour les espaces partagés et, si besoin, des consignes propres à chaque cabinet. Un interlocuteur unique côté structure suffit : il centralise les remarques, et nous adaptons le plan sans que chaque praticien ait à négocier de son côté. La facturation peut suivre la répartition que vous avez entre vous.",
-        ],
+        "h2": "Que nettoyons-nous dans la salle de consultation ?",
+        "paragraphs": [
+          "Dans un cabinet de médecine générale, nous reprenons le sol, les chaises des patients, le mobilier courant et les parties libres du bureau. Vous nous montrez quelles surfaces vous réservez à l’examen et où commence votre espace de travail médical. Nous laissons en place les instruments et les fournitures, même lorsqu’ils se trouvent sur un meuble ordinaire.",
+          "Le praticien garde la responsabilité des gestes d’hygiène liés à la consultation et de la préparation de la salle entre deux patients. Pour l’entretien hors consultations, nous distinguons sur le plan les opérations de chaque passage et celles à programmer quand le mobilier est dégagé, comme la reprise des plinthes derrière un caisson.",
+          "Si vous partagez une salle avec un confrère, vérifiez ensemble ce qui reste sur le bureau à la fermeture. Une consigne commune nous permet de retrouver la même surface libre quel que soit le praticien présent ce jour-là."
+        ]
       },
       {
-        h2: 'Dentaire, kinésithérapie, paramédical : ce qui change',
-        paragraphs: [
-          "Chaque spécialité a ses zones sensibles. En cabinet dentaire, la désinfection du fauteuil et des instruments entre deux patients relève de votre protocole et de votre équipe ; nous traitons les sols, les surfaces, le mobilier, l’accueil et les sanitaires, avec une attention particulière aux traces d’aérosols sur les surfaces hautes. En kinésithérapie, les tables, les tapis et le matériel de rééducation sont touchés en permanence : nous définissons avec vous ce que nous traitons et à quelle fréquence. Chez les infirmiers, orthophonistes, psychologues ou podologues, les locaux sont souvent petits et très fréquentés : la fréquence compte plus que la durée du passage.",
-          "Dans tous les cas, la frontière entre ce qui relève de nous et ce qui relève de votre protocole de soins est écrite dans le plan de nettoyage. C’est elle qui évite les angles morts, ces surfaces que chacun croit traitées par l’autre.",
-        ],
+        "h2": "Chez le dentiste, le kiné ou l’orthophoniste",
+        "paragraphs": [
+          "Dans un cabinet dentaire, nous entretenons les sols, les surfaces dégagées du mobilier courant, l’accueil et les sanitaires. Nous repérons avec vous les traces de projections sur les surfaces hautes accessibles. Le fauteuil dentaire, les instruments, le matériel et la stérilisation restent entièrement à votre équipe.",
+          "En kinésithérapie, le plan de la salle change selon les exercices. Montrez-nous où vous rangez les tapis et les accessoires pour libérer le sol. Nous précisons ensemble les surfaces accessibles autour des tables et la fréquence du lavage. Vos praticiens conservent l’entretien des tables de soin, des tapis thérapeutiques et du matériel de rééducation.",
+          "Chez un orthophoniste ou un psychologue, une table peut servir à plusieurs activités. Une fois les dossiers, jeux et supports de travail rangés, nous pouvons en reprendre le plateau. Pour les cabinets infirmiers et de podologie, nous identifions avec vous le mobilier ordinaire à entretenir et les espaces réservés aux soins."
+        ]
       },
       {
-        h2: 'Où nous intervenons',
-        paragraphs: [
-          "Nous entretenons des cabinets dans tout Lyon, de la Presqu’île à la Croix-Rousse, de la Part-Dieu à Gerland, et dans la métropole : Villeurbanne, Caluire-et-Cuire, Écully, Tassin-la-Demi-Lune, Sainte-Foy-lès-Lyon, Bron, Vénissieux et les communes voisines. Les passages se font avant l’ouverture ou après la dernière consultation, selon vos horaires.",
-        ],
+        "h2": "Les sanitaires des patients et du personnel",
+        "paragraphs": [
+          "Les toilettes de la salle d’attente peuvent aussi servir aux accompagnants et aux patients de plusieurs praticiens. Précisez-nous si les sanitaires du personnel se trouvent derrière une porte réservée au secrétariat et si les deux pièces utilisent la même réserve de consommables.",
+          "Nous nettoyons et désinfectons les sanitaires, des appareils aux points de contact, et assurons le réassort convenu. Nous repérons avec vous les réserves de papier, de savon et d’essuie-mains. Pour une maison de santé, indiquez qui prévenir lorsqu’une référence vient à manquer dans les espaces communs."
+        ]
       },
+      {
+        "h2": "Un plan écrit pour chaque local",
+        "paragraphs": [
+          "En parcourant le cabinet avec vous, nous relevons les surfaces, les produits à employer et les fréquences. Nous suivons un ordre d’intervention du plus propre au plus sale. Le matériel destiné aux sanitaires reste séparé de celui des espaces communs et des salles de consultation.",
+          "Le plan permet de répondre à des questions très concrètes. Qui s’occupe de la chaise de l’accompagnant ? Le dessus des armoires accessibles figure-t-il au programme périodique ? Le ménage de la salle d’attente comprend-il le petit couloir qui dessert les toilettes ? Nous consignons les réponses là où elles serviront, sur la fiche du local concerné.",
+          "Chaque intervention est tracée. Vous pouvez retrouver les opérations prévues et les passages effectués lors d’un contrôle ou d’un point sur la qualité. Si vous réaménagez une pièce, nous revoyons avec vous la fiche correspondante."
+        ]
+      },
+      {
+        "h2": "Cabinet individuel ou maison de santé pluriprofessionnelle",
+        "paragraphs": [
+          "Un cabinet de médecin seul et une maison de santé pluriprofessionnelle n’ont pas les mêmes besoins. Dans le premier cas, l’enjeu est de maintenir un créneau régulier qui s’intègre au planning du praticien. Dans le second, plusieurs professionnels partagent un accueil, une salle d’attente et des sanitaires, avec des horaires qui se chevauchent et des attentes qui ne sont pas toujours les mêmes.",
+          "Pour les structures partagées, nous établissons un plan commun pour les espaces partagés et, si besoin, des consignes propres à chaque cabinet. Un interlocuteur unique côté structure centralise les remarques, et nous adaptons le plan sans que chaque praticien ait à négocier de son côté. La facturation peut suivre la répartition que vous avez entre vous.",
+          "Pour préparer le [contrat d’entretien](/contrat-nettoyage-entreprise-lyon), réunissez les jours de présence des praticiens. Un bureau utilisé uniquement certains jours peut avoir un programme différent de celui du secrétariat. Si un remplaçant consulte un jour habituellement fermé, pensez à transmettre le changement pour que le passage reste en dehors des consultations."
+        ]
+      },
+      {
+        "h2": "Nettoyage de cabinets médicaux à Lyon et dans la métropole",
+        "paragraphs": [
+          "Nous entretenons des cabinets dans tout Lyon, de la Presqu’île à la Croix-Rousse, de la Part-Dieu à Gerland, et dans la métropole, notamment à Villeurbanne, Caluire-et-Cuire, Écully, Tassin-la-Demi-Lune, Sainte-Foy-lès-Lyon, Bron, Vénissieux et les communes voisines. Les passages se font avant l’ouverture ou après la dernière consultation, selon vos horaires.",
+          "Dans un immeuble partagé, regardez aussi où commence la partie privative du cabinet. Un palier commun à plusieurs professions ou un escalier desservant des logements peut déjà relever de l’[entretien de la copropriété](/nettoyage-copropriete-lyon). Nous fixons avec vous la limite au seuil du cabinet ou à l’entrée de votre espace d’attente commun."
+        ]
+      }
     ],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-12-10',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Prenez-vous en charge les déchets de soins (DASRI) ?', a: "Non. Les déchets d’activités de soins à risques infectieux relèvent d’une filière réglementée et d’un prestataire agréé. Nous gérons uniquement les déchets non médicaux, et nos intervenants sont formés à ne jamais manipuler les contenants dédiés." },
-      { q: 'Intervenez-vous en dehors des consultations ?', a: "Oui, systématiquement : tôt le matin avant l’ouverture ou en soirée après le dernier patient, selon vos horaires." },
-      { q: 'Utilisez-vous du matériel distinct par zone ?', a: "Oui. Le matériel est différencié entre salle de soins, sanitaires et espaces communs, et nous respectons un ordre d’intervention du plus propre vers le plus sale." },
-      { q: 'Vos intervenants sont-ils sensibilisés à la confidentialité ?', a: "Oui. Ils sont encadrés et formés à la discrétion propre à ces lieux : aucun document n’est déplacé ni consulté, et rien de ce qui est vu sur place n’est commenté à l’extérieur." },
-      { q: "Traitez-vous la salle d’attente comme une simple circulation ?", a: "Non, avec le même niveau d’exigence que les salles de soins. C’est le seul endroit où un patient reste assis vingt minutes à tout observer — dessous des sièges, plinthes, plafonnier — et où se forme son jugement sur l’hygiène de l’ensemble du cabinet." },
-      { q: "Fournissez-vous un plan de nettoyage écrit ?", a: "Oui, local par local : ce qui est traité à chaque passage, ce qui l’est périodiquement, avec quel produit et à quelle fréquence, et une traçabilité des interventions. C’est ce qui permet aussi de clarifier les zones grises entre votre équipe et la nôtre." },
-      { q: "Intervenez-vous dans les maisons de santé et les cabinets de groupe ?", a: "Oui. Nous établissons un plan commun pour les espaces partagés (accueil, salle d’attente, sanitaires) et des consignes par cabinet si besoin, avec un interlocuteur unique côté structure." },
-      { q: "Nettoyez-vous le fauteuil dentaire et les instruments ?", a: "Non. La désinfection du fauteuil et des instruments entre deux patients relève de votre protocole de soins et de votre équipe. Nous traitons les sols, les surfaces, le mobilier, l’accueil et les sanitaires." },
+      {
+        "q": "Pouvez-vous intervenir avant le premier rendez-vous ?",
+        "a": "Oui, tôt le matin ou en soirée après le départ du dernier patient. Indiquez-nous les horaires réels du cabinet, y compris les consultations décalées et les jours où le secrétariat est fermé. Nous vérifions que l’accès à l’immeuble est possible au créneau retenu."
+      },
+      {
+        "q": "Comment protégez-vous la confidentialité des dossiers ?",
+        "a": "Nos intervenants sont encadrés et formés à la discrétion. Nous ne consultons ni ne déplaçons aucun document et nous ne commentons pas à l’extérieur ce que nous voyons sur place. Si un dossier recouvre une partie du bureau, nous la laissons en l’état."
+      },
+      {
+        "q": "Videz-vous les corbeilles des salles de consultation ?",
+        "a": "Oui, uniquement les corbeilles identifiées pour les déchets non médicaux. Les déchets d’activités de soins à risques infectieux (DASRI) suivent votre filière dédiée. Nous ne manipulons jamais les collecteurs réservés à ces déchets, même si vous les laissez près de la porte."
+      },
+      {
+        "q": "Peut-on prévoir des passages différents selon les cabinets ?",
+        "a": "Oui. Nous tenons compte du nombre de jours de consultation, de la fréquentation et des locaux partagés. Si un praticien est absent, les autres peuvent continuer à recevoir leurs patients. Le programme de l’accueil et des sanitaires communs reste adapté à cette activité."
+      },
+      {
+        "q": "Qui nettoie la table d’examen entre deux patients ?",
+        "a": "Cette opération appartient au praticien ou à son équipe. Notre passage se déroule hors consultations. Nous précisons par écrit les surfaces de mobilier courant confiées à MonCleanerPro et les éléments réservés à votre personnel, y compris lorsque la salle accueille plusieurs spécialités."
+      },
+      {
+        "q": "Comment demander un devis pour un centre paramédical ?",
+        "a": "Décrivez en ligne le nombre de salles, les surfaces et les jours d’ouverture. Précisez les parties communes, les pièces privatives et les horaires de la dernière consultation. Si les praticiens se répartissent les dépenses, indiquez la répartition souhaitée pour préparer la facturation avec nous."
+      }
     ],
     related: ['nettoyage-ehpad-lyon', 'nettoyage-bureaux-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-tassin-la-demi-lune', 'nettoyage-copropriete-lyon', 'nettoyage-clinique-lyon', 'nettoyage-laboratoire-lyon'],
   },
@@ -1804,9 +1898,9 @@ export const SEO_PAGES: SeoPage[] = [
     eyebrow: "Santé & établissements de soins",
     h1: "Nettoyage de clinique à Lyon",
     title: "Nettoyage de clinique à Lyon : chambres, accueil, couloirs",
-    description: "Nettoyage de cliniques à Lyon : chambres, circulations, accueil, sanitaires et bureaux, selon votre protocole d’hygiène. Devis sous 24h.",
+    description: "Nettoyage de cliniques à Lyon selon le protocole de l’établissement. Chambres occupées ou libérées, accueil, circulations, sanitaires et bureaux.",
     intro:
-      "Dans une clinique, la propreté ne se voit pas seulement : elle se vérifie. Les patients la jugent dès le hall d’accueil, les équipes soignantes en dépendent dans chaque chambre, et la direction doit pouvoir montrer à tout moment ce qui a été fait. MonCleanerPro assure l’entretien des cliniques et établissements de soins à Lyon et dans la métropole — chambres, circulations, espaces d’accueil, sanitaires et locaux administratifs — en appliquant votre protocole d’hygiène, avec des intervenants encadrés et une traçabilité écrite.",
+      "Le service des admissions annonce une arrivée. Dans l’unité, le patient précédent a quitté sa chambre, mais l’équipe soignante doit encore retirer du matériel. Qui prévient l’équipe de nettoyage que la chambre est libre ? Et qui indique au service que la remise en état est terminée ? Ces échanges font partie des premiers points que nous réglons avec votre encadrement. MonCleanerPro assure le nettoyage de cliniques à Lyon et dans la métropole selon le protocole de chaque établissement. Nous intervenons dans les chambres, les circulations, les espaces d’accueil, les sanitaires et les bureaux. Chaque passage fait l’objet d’un suivi écrit.",
     highlights: [
       { title: "Votre protocole, appliqué à la lettre", text: "Produits, fréquences, ordre d’intervention : nous travaillons à partir des consignes de votre équipe d’hygiène, pas d’une routine générique." },
       { title: "Du plus propre au plus sale", text: "Matériel distinct par zone et ordre d’intervention strict, pour ne jamais transférer de contamination d’un secteur à l’autre." },
@@ -1828,53 +1922,100 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: "Ce qu’une clinique attend d’un prestataire de nettoyage",
-        paragraphs: [
-          "Une clinique ne cherche pas une équipe qui « fait le ménage ». Elle cherche un prestataire capable d’appliquer un protocole écrit, de tenir une cadence sans faille et de rendre des comptes. Le geste compte, mais ce qui fait la différence au quotidien, c’est la régularité : la même chambre traitée de la même façon, quel que soit l’intervenant, quel que soit le jour.",
-          "C’est pourquoi nous démarrons toujours par un état des lieux avec votre encadrement : secteurs, fréquences, produits validés par votre équipe d’hygiène, circuits propre et sale, horaires de passage compatibles avec les soins. Ce cadre est écrit, et c’est lui que suivent nos intervenants.",
-        ],
+        "h2": "Le plan de nettoyage de votre clinique",
+        "paragraphs": [
+          "Nous commençons par un état des lieux avec votre encadrement. Dans chaque service, vous nous présentez les locaux, les horaires de soins et les circuits du propre et du sale. Votre équipe d’hygiène précise les produits validés, le matériel à réserver à chaque zone, l’ordre des opérations et les fréquences à respecter.",
+          "Nous distinguons dans le plan écrit les consignes qui s’appliquent à tout l’établissement et celles qui changent selon le secteur. Le personnel chargé des admissions peut ainsi retrouver les dispositions prévues pour le hall, tandis que le responsable d’étage dispose du détail des passages dans les chambres.",
+          "Prenons le cas d’une salle d’attente qui dessert plusieurs consultations. Si elle dépend du service d’accueil pour son entretien, nous la désignons comme telle dans le plan. Nous précisons aussi qui s’occupe des sanitaires attenants, même si leur entrée se trouve dans le couloir d’un autre service."
+        ]
       },
       {
-        h2: "Ce que nous prenons en charge, et ce qui reste à vos équipes",
-        paragraphs: [
-          "Dans un établissement de soins, la frontière entre l’entretien des locaux et l’hygiène des actes de soin doit être claire. Elle évite les angles morts — ces surfaces que chacun croit traitées par l’autre — et elle protège les patients.",
-        ],
-        list: [
-          "Nous prenons en charge : chambres, circulations, accueil, salles d’attente et de consultation, sanitaires, bureaux, locaux du personnel et vitrerie intérieure accessible.",
-          "Restent à vos équipes ou à vos prestataires spécialisés : blocs opératoires et zones à environnement maîtrisé, stérilisation, dispositifs et matériel médical.",
-          "Les déchets d’activités de soins à risques infectieux (DASRI) suivent leur filière réglementée ; nous ne gérons que les déchets non médicaux.",
-        ],
+        "h2": "L’entretien quotidien d’une chambre occupée",
+        "paragraphs": [
+          "Avant d’entrer, nous tenons compte des indications du personnel de l’étage et de la présence du patient. Une porte ouverte ne suffit pas à confirmer que nous pouvons passer. Si un soin est en cours, nous voyons avec le service quand revenir. Nous préservons l’intimité du patient et laissons ses affaires personnelles en place.",
+          "Votre protocole détermine les points de contact à reprendre. Outre les poignées et les interrupteurs, il peut prévoir les surfaces extérieures de la sonnette, de la table adaptable et des barrières de lit que votre équipe identifie comme relevant de l’entretien courant. Nous ne manipulons aucun dispositif médical.",
+          "Selon l’ordre prévu par l’établissement, nous poursuivons avec les surfaces dégagées et le mobilier, puis les sanitaires et enfin les sols. Nous travaillons du plus propre au plus sale avec du matériel distinct par zone. Si une partie de la chambre reste inaccessible, nous en informons le service pour organiser la suite du passage."
+        ]
       },
       {
-        h2: "La chambre, cœur de l’entretien",
-        paragraphs: [
-          "La chambre est à la fois le lieu de vie du patient et un lieu de soins. L’entretien quotidien y suit un ordre précis : points de contact d’abord — poignées, barrières de lit, adaptable, sonnette, interrupteurs —, puis surfaces et mobilier, sanitaires, et les sols en dernier.",
-          "À la sortie du patient, la remise en état est complète : literie retirée selon votre circuit, mobilier et équipements de la chambre traités, sanitaires, sols. L’objectif est simple : que la chambre puisse être réattribuée sans délai, dans un état irréprochable.",
-        ],
+        "h2": "Après le départ du patient",
+        "paragraphs": [
+          "À la sortie, nous reprenons l’ensemble de la chambre selon la fiche de remise en état de votre clinique. Votre personnel nous confirme que la pièce est disponible et retire le matériel médical. Nous suivons votre circuit pour le retrait du linge de lit prévu au plan.",
+          "Une fois les effets personnels emportés, certaines surfaces redeviennent accessibles. C’est le cas du fond des rangements, de l’intérieur de la table de chevet ou du sol à l’emplacement des bagages. Nous vérifions avec vous dès la visite lesquelles figurent dans la remise en état de sortie.",
+          "Nous reprenons les points de contact, le mobilier convenu, la salle d’eau et les sols. Nous signalons la fin de notre intervention selon le mode de transmission choisi par le service. Votre établissement dispose ainsi de l’information nécessaire pour organiser l’accueil du patient suivant."
+        ]
       },
       {
-        h2: "Accueil, circulations, salles d’attente : ce que voient les patients",
-        paragraphs: [
-          "Le hall et les salles d’attente sont les premiers endroits que découvrent les patients et leurs proches. Ils y passent du temps, souvent dans l’inquiétude, et remarquent tout : le dessous des sièges, les plinthes, les traces sur les portes vitrées. Nous les traitons avec le même niveau d’exigence que les chambres, avec une attention particulière aux points de contact les plus sollicités — boutons d’ascenseur, rampes, comptoirs, bornes.",
-        ],
+        "h2": "Du hall des admissions aux étages",
+        "paragraphs": [
+          "Au comptoir, les visiteurs posent leurs dossiers, s’appuient sur le rebord et repartent vers la salle d’attente. Nous nettoyons les surfaces libres du comptoir, les points de contact des bornes prévus au protocole et les portes vitrées. Nous laissons les dossiers et les documents du secrétariat à leur place.",
+          "Dans les espaces d’attente, les traces sont parfois plus visibles depuis un siège que depuis l’entrée. Nous reprenons les accoudoirs, le dessous des assises, les pieds des rangées de chaises et les plinthes. Le lavage de la [vitrerie intérieure accessible](/nettoyage-vitres-lyon) peut comprendre les cloisons qui séparent l’attente de l’accueil.",
+          "À l’étage, nous suivons le trajet convenu pour les couloirs, les ascenseurs et les escaliers. Boutons d’appel, rampes et poignées des portes de passage figurent parmi les points à repérer. Indiquez-nous les moments où le transport des patients mobilise un ascenseur ou une circulation pour que nous adaptions l’ordre des passages."
+        ]
       },
       {
-        h2: "Cliniques à Lyon et dans la métropole",
-        paragraphs: [
-          "Nous intervenons dans les cliniques et établissements de soins de tout Lyon — du 8e arrondissement à la Croix-Rousse, de la Part-Dieu à Gerland — et dans la métropole : Villeurbanne, Bron, Vénissieux, Caluire-et-Cuire, Écully, Tassin-la-Demi-Lune, Sainte-Foy-lès-Lyon. Nous travaillons aussi pour les centres de soins, de rééducation et les cabinets de groupe qui partagent les mêmes exigences.",
-        ],
+        "h2": "Sanitaires publics et salles d’eau privatives",
+        "paragraphs": [
+          "Les sanitaires proches des admissions restent parfois très fréquentés alors que les consultations d’un étage sont terminées. Nous fixons leur fréquence avec vous en tenant compte des visites, des horaires d’ouverture et de la répartition des sanitaires dans le bâtiment.",
+          "Nous assurons le nettoyage, la désinfection et le réapprovisionnement des sanitaires publics selon vos consignes. Précisez où se trouvent les réserves de savon, de papier et d’essuie-mains et à qui signaler un distributeur vide dont la recharge manque. Pour une salle d’eau privative, nous suivons la fiche de la chambre correspondante."
+        ]
       },
+      {
+        "h2": "Consultations, secrétariats et locaux du personnel",
+        "paragraphs": [
+          "Dans une salle de consultation libérée par le praticien, nous entretenons les sols et les surfaces de mobilier courant inscrites au protocole. Les gestes liés aux soins, les instruments et le matériel médical restent entièrement à votre équipe. Pour des locaux indépendants, nous détaillons aussi le [nettoyage de cabinet médical](/nettoyage-cabinet-medical-lyon).",
+          "Les secrétariats peuvent rester occupés après le départ des patients. Nous convenons avec les responsables du passage dans les bureaux et les salles de réunion. Les tables dégagées, les sols et les corbeilles ordinaires sont faciles à identifier lors de la visite. Pensez également aux salles de pause utilisées par les équipes qui prennent le relais en soirée."
+        ]
+      },
+      {
+        "h2": "Une aile ferme temporairement aux visiteurs",
+        "paragraphs": [
+          "Le déplacement d’un service peut modifier le ménage bien au-delà des chambres concernées. Si les familles attendent désormais sur un autre palier, les sièges de ce palier et les sanitaires les plus proches accueillent davantage de monde. Nous revoyons avec votre encadrement le passage dans ces espaces pendant le changement.",
+          "Lors de la réouverture, signalez les locaux qui ont changé d’usage. Une ancienne salle d’attente devenue bureau demande de nouvelles consignes pour les meubles et les documents. Nous vérifions aussi quelle entrée utiliser si le secrétariat a changé de côté. Ces repères permettent de mettre à jour le plan avant de reprendre les passages habituels."
+        ]
+      },
+      {
+        "h2": "Comment retrouver le passage dans une chambre précise ?",
+        "paragraphs": [
+          "Nous traçons chaque intervention local par local. Pour vérifier la remise en état d’une chambre, votre encadrement peut rapprocher le numéro de chambre et la date du passage de la prestation prévue. Le suivi distingue l’entretien courant de la remise en état après une sortie.",
+          "Un interlocuteur unique fait le point avec vos responsables. Si des remarques reviennent sur une même pièce, nous reprenons avec vous les conditions de passage. Le ménage d’un salon des familles peut par exemple coïncider systématiquement avec les visites. Une modification de créneau inscrite dans le plan donne alors la même consigne à toute l’équipe."
+        ]
+      },
+      {
+        "h2": "Cliniques et centres de rééducation à Lyon",
+        "paragraphs": [
+          "Nous intervenons du 8e arrondissement à la Croix-Rousse, de la Part-Dieu à Gerland, ainsi qu’à Villeurbanne, Bron, Vénissieux et Caluire-et-Cuire. Dans l’ouest lyonnais, nous couvrons notamment Écully, Tassin-la-Demi-Lune et Sainte-Foy-lès-Lyon.",
+          "Nous entretenons également les locaux des centres de soins et de rééducation et des cabinets de groupe. Pour un établissement réparti sur plusieurs pavillons, indiquez les services de chaque bâtiment et les accès disponibles aux heures souhaitées."
+        ]
+      }
     ],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-12-10',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: "Appliquez-vous le protocole d’hygiène de la clinique ?", a: "Oui. Nous partons des consignes de votre équipe d’hygiène — produits, fréquences, ordre d’intervention, circuits — et nous les formalisons dans un plan de nettoyage écrit, secteur par secteur." },
-      { q: "Intervenez-vous dans les blocs opératoires ?", a: "Non. Les blocs opératoires, la stérilisation et les zones à environnement maîtrisé relèvent de protocoles spécifiques et de vos équipes ou prestataires spécialisés. Nous prenons en charge les chambres, les circulations, l’accueil, les sanitaires et les locaux administratifs." },
-      { q: "Prenez-vous en charge les DASRI ?", a: "Non. Les déchets d’activités de soins à risques infectieux suivent une filière réglementée avec un prestataire agréé. Nous gérons uniquement les déchets non médicaux." },
-      { q: "Remettez-vous les chambres en état à la sortie des patients ?", a: "Oui. La remise en état complète de la chambre à la sortie du patient fait partie de nos prestations, pour qu’elle puisse être réattribuée sans attendre." },
-      { q: "Comment suivez-vous la qualité ?", a: "Chaque passage est tracé local par local, et un interlocuteur unique fait le point avec votre encadrement. Les remarques sont intégrées au plan de nettoyage, pas simplement notées." },
-      { q: "Vos intervenants sont-ils formés au milieu de soins ?", a: "Ils sont encadrés et formés aux règles propres aux établissements de soins : ordre d’intervention, matériel distinct par zone, discrétion vis-à-vis des patients et des soignants." },
-      { q: "Comment obtenir un devis ?", a: "Décrivez votre établissement — surfaces, nombre de chambres, secteurs, fréquences souhaitées — dans la demande en ligne. Nous organisons une visite si nécessaire et vous remettons un devis écrit sous 24h." },
+      {
+        "q": "Pouvez-vous suivre un protocole différent selon les étages ?",
+        "a": "Oui. Votre équipe d’hygiène valide les produits, les circuits et les fréquences par secteur. Nous reportons les consignes sur le plan écrit avec les particularités de chaque étage. Une salle commune ouverte aux visiteurs peut ainsi avoir son propre programme au sein d’une unité."
+      },
+      {
+        "q": "Quelles zones restent exclues du nettoyage de la clinique ?",
+        "a": "Nous n’intervenons jamais dans les blocs opératoires ni dans les zones à environnement maîtrisé. Nous n’assurons ni les soins ni la stérilisation. Les dispositifs et équipements médicaux restent sous la responsabilité de l’établissement, y compris dans une chambre entièrement libérée."
+      },
+      {
+        "q": "Prenez-vous en charge les DASRI ?",
+        "a": "Non. Les déchets d’activités de soins à risques infectieux restent dans la filière dédiée de la clinique. Nous ne touchons pas aux collecteurs. Vous nous désignez les corbeilles réservées aux déchets non médicaux que nous pouvons vider dans les locaux concernés."
+      },
+      {
+        "q": "Comment assurez-vous la continuité en cas d’absence ?",
+        "a": "Nous organisons les remplacements selon les horaires convenus. Nos intervenants sont encadrés et formés aux règles du milieu de soins, à la séparation du matériel et à la discrétion. Le plan écrit leur permet de retrouver les instructions du service et les personnes à prévenir."
+      },
+      {
+        "q": "Peut-on vous confier seulement l’accueil et les circulations ?",
+        "a": "Oui. Identifiez les limites du secteur avec nous, notamment les paliers, les cabines d’ascenseur et les portes d’accès aux unités. Précisez si les sanitaires des visiteurs et les salles d’attente font partie de la demande. Vos équipes peuvent conserver l’entretien des chambres."
+      },
+      {
+        "q": "Quels éléments faut-il pour un devis de nettoyage de clinique ?",
+        "a": "Indiquez en ligne les surfaces, les services, le nombre de chambres et les fréquences prévues. Précisez si vous souhaitez l’entretien des chambres occupées, les remises en état de sortie ou les deux. Nous pouvons organiser une visite pour compléter ces éléments avant de vous remettre un devis écrit."
+      }
     ],
     related: ['nettoyage-cabinet-medical-lyon', 'nettoyage-ehpad-lyon', 'nettoyage-laboratoire-lyon', 'contrat-nettoyage-entreprise-lyon', 'entreprise-nettoyage-lyon'],
   },
@@ -1884,9 +2025,9 @@ export const SEO_PAGES: SeoPage[] = [
     eyebrow: "Laboratoires",
     h1: "Nettoyage de laboratoire à Lyon",
     title: "Nettoyage de laboratoire à Lyon : sols, locaux et bureaux",
-    description: "Nettoyage de laboratoires à Lyon et dans le Rhône : sols, circulations, vestiaires, sanitaires et bureaux, selon vos consignes. Hors paillasses et équipements.",
+    description: "Nettoyage de laboratoires à Lyon et dans le Rhône. Sols, circulations, vestiaires et bureaux selon vos consignes. Hors paillasses et équipements.",
     intro:
-      "Un laboratoire a deux visages : des zones techniques où chaque surface compte, et des locaux plus ordinaires — circulations, vestiaires, sanitaires, bureaux, salles de pause — qui doivent rester impeccables sans jamais interférer avec l’activité. MonCleanerPro assure le nettoyage des laboratoires d’analyses, de recherche et de contrôle qualité à Lyon et dans le Rhône, en suivant vos consignes d’accès et d’hygiène, avec une règle simple : vos manipulations, vos paillasses et vos équipements restent à vos équipes.",
+      "Dans votre laboratoire, une même porte peut être ouverte au personnel d’entretien le matin et réservée à vos techniciens pendant une campagne d’analyses. Au moment de préparer le ménage, nous vous demandons qui peut nous donner accès au local et jusqu’où nous pouvons aller une fois la porte franchie. MonCleanerPro assure le nettoyage de laboratoires à Lyon et dans le Rhône. Nous entretenons les sols autorisés, les circulations et les locaux du personnel dans les laboratoires d’analyses médicales, de recherche et de contrôle qualité. Vos équipes gardent la main sur les manipulations, les produits et les échantillons.",
     highlights: [
       { title: "Vos consignes d’abord", text: "Zones accessibles, tenues, sas, produits autorisés : nous travaillons à partir des règles de votre laboratoire, formalisées dans un plan écrit." },
       { title: "Sols et circulations", text: "Sols des laboratoires, couloirs, escaliers et ascenseurs entretenus avec des méthodes adaptées aux revêtements techniques." },
@@ -1907,46 +2048,99 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: "Ce que nous faisons, et ce qui reste à vos équipes",
-        paragraphs: [
-          "Dans un laboratoire, la première question n’est pas « que nettoyez-vous ? » mais « que ne touchez-vous pas ? ». La réponse doit être écrite avant la première intervention : c’est elle qui protège vos manipulations, vos échantillons et vos résultats.",
-        ],
-        list: [
-          "Nous prenons en charge : sols, circulations, vestiaires, sanitaires, salles de pause, bureaux, accueil, points de contact et vitrerie intérieure accessible.",
-          "Restent à vos équipes : paillasses, hottes, équipements d’analyse et instruments, produits chimiques et biologiques, échantillons.",
-          "Les déchets chimiques, biologiques ou à risques suivent leurs filières réglementées ; nous ne gérons que les déchets non dangereux.",
-          "Les salles propres et zones classées relèvent de protocoles spécifiques : nous en discutons au cas par cas avec votre responsable qualité, sans engagement par défaut.",
-        ],
+        "h2": "Où s’arrête le ménage dans une salle de laboratoire ?",
+        "paragraphs": [
+          "Lors de la visite, faites le trajet avec nous depuis l’entrée du personnel. Vous pourrez nous montrer le vestiaire à utiliser, les sas que nous pouvons franchir et les portes devant lesquelles nous devons nous arrêter. Nous relevons les consignes de tenue et les produits autorisés pour chaque secteur.",
+          "Dans une pièce où vous nous confiez uniquement le sol, nous inscrivons cette limite sur le plan de nettoyage. Nous laissons en place tout ce qui repose sur les surfaces de travail. Si du matériel encombre le passage, nous vous indiquons la partie du sol qui reste inaccessible. Vous décidez avec vos techniciens du moment où elle pourra être dégagée.",
+          "Un exemple utile à préciser concerne les portes de communication. Vous pouvez nous confier la poignée côté couloir tout en réservant l’intérieur du local à votre personnel. La consigne reste compréhensible même pour un intervenant qui découvre le bâtiment."
+        ]
       },
       {
-        h2: "Laboratoire d’analyses, de recherche ou de contrôle qualité",
-        paragraphs: [
-          "Un laboratoire d’analyses médicales reçoit du public : l’accueil, la salle d’attente, les salles de prélèvement et les sanitaires doivent être irréprochables à l’ouverture, avec une attention particulière aux points de contact. Nous intervenons avant l’arrivée des patients ou après la fermeture.",
+        "h2": "Avant l’arrivée des patients au laboratoire d’analyses",
+        "paragraphs": [
+          "Depuis les sièges de la salle d’attente, on voit les pieds du mobilier, les plinthes et les traces au bas des cloisons vitrées. Nous reprenons ces endroits avec le sol de la pièce. À l’entrée, nous nettoyons les poignées et la vitrerie intérieure accessible. Au comptoir, vous nous indiquez les surfaces à laisser libres pour le secrétariat.",
+          "Suivez aussi le trajet des patients après leur passage à l’accueil. Les portes qui donnent sur le couloir de prélèvement et les sanitaires peuvent être bien plus sollicitées que celles des bureaux. Nous repérons les interrupteurs, les rampes et les poignées à reprendre sur ce parcours.",
+          "Dans les salles de prélèvement que vous ouvrez à notre équipe, le ménage se limite au sol accessible convenu avec vous. Le fauteuil, les instruments et les surfaces utilisées pour le prélèvement restent à votre personnel. Nous passons avant l’arrivée des patients ou après la fermeture, une fois les salles libérées."
+        ]
+      },
+      {
+        "h2": "Recherche et contrôle qualité pendant une campagne",
+        "paragraphs": [
           "Un laboratoire de recherche ou de contrôle qualité vit au rythme de ses campagnes. Les horaires de passage, les zones accessibles et les tenues exigées sont fixés avec vous, et nous les adaptons quand votre activité change. Un interlocuteur unique centralise les consignes de vos équipes.",
-        ],
+          "Si une campagne se prolonge dans une aile du bâtiment, indiquez-nous quelles circulations restent ouvertes. Nous pouvons maintenir le passage dans les bureaux et les vestiaires si leur accès est indépendant. Si la seule entrée passe par la zone fermée, il faudra convenir d’un autre créneau pour les pièces concernées.",
+          "Dans un laboratoire intégré à une usine, le couloir qui dessert le contrôle qualité peut aussi servir d’accès aux locaux sociaux. Avec le responsable du site, nous vérifions où se termine le parcours prévu pour le [nettoyage industriel](/nettoyage-industriel-lyon) et qui reprend le seuil côté laboratoire."
+        ]
       },
       {
-        h2: "Sols techniques et circulations",
-        paragraphs: [
-          "Les sols de laboratoire — résines, PVC soudés, carrelages techniques — ne s’entretiennent pas comme un sol de bureau. Le choix du produit et de la méthode compte autant que la fréquence : un produit inadapté laisse un film, dégrade le revêtement ou contrarie vos exigences de propreté. Nous définissons la méthode revêtement par revêtement, avec du matériel distinct pour les zones de laboratoire et les zones communes.",
-        ],
+        "h2": "Résine, PVC soudé et carrelage technique",
+        "paragraphs": [
+          "Le revêtement peut changer dès la sortie de l’ascenseur. Pour chaque sol, nous rapprochons les consignes d’entretien du revêtement de la liste des produits admis dans votre laboratoire. Un produit mal adapté peut laisser un film sur une résine ou altérer la finition du sol. Signalez-nous les parties refaites récemment, surtout si elles ressemblent au revêtement voisin.",
+          "Nous utilisons du matériel distinct pour les zones de laboratoire et les parties communes. Dans les circulations, nous incluons les paliers, les escaliers et le sol des ascenseurs confiés à notre équipe. Pour les boutons et les mains courantes, nous suivons les consignes prévues pour les points de contact."
+        ]
       },
       {
-        h2: "Laboratoires à Lyon et dans le Rhône",
-        paragraphs: [
-          "Nous intervenons dans les laboratoires de tout Lyon — Gerland, le 8e arrondissement, la Part-Dieu — et dans la métropole : Villeurbanne et le campus de la Doua, Bron, Vénissieux, Saint-Priest, Écully, Dardilly. Pour les sites situés plus loin dans le Rhône, nous organisons les passages selon la fréquence convenue.",
-        ],
+        "h2": "Vestiaires et sanitaires du personnel",
+        "paragraphs": [
+          "Pour organiser le passage dans un vestiaire, nous regardons où les équipes se changent, où elles laissent leurs affaires et par quelle porte elles ressortent. Les bancs et les rangées de casiers réduisent la surface libre, mais multiplient les recoins où la poussière se dépose. Nous convenons avec vous des parties à dégager pour accéder au sol.",
+          "Les sanitaires du personnel et ceux du public peuvent avoir des horaires d’utilisation très différents. Nous précisons pour chacun les passages à prévoir, les appareils sanitaires à entretenir et les points de contact, y compris les verrous des cabines et les poignées côté sortie."
+        ]
       },
+      {
+        "h2": "Que prévoir pour la salle de pause et les bureaux ?",
+        "paragraphs": [
+          "Une table de pause débarrassée permet de nettoyer le plateau et de reprendre les miettes au sol sous les chaises. Si plusieurs équipes se succèdent, indiquez-nous à quel moment la salle est libre. Son entretien peut rester régulier même lorsque l’accès au laboratoire varie d’une campagne à l’autre.",
+          "Pour les [bureaux](/nettoyage-bureaux-lyon) et les salles de réunion, nous repérons les tables dégagées, les sols, les portes vitrées et les corbeilles ordinaires. Précisez si le bureau du responsable qualité se trouve derrière un accès réservé. Sa fonction administrative ne suffit pas à déterminer par où notre équipe peut entrer."
+        ]
+      },
+      {
+        "h2": "Quand le laboratoire partage son entrée avec un cabinet médical",
+        "paragraphs": [
+          "Une salle d’attente peut desservir à la fois le laboratoire et un [cabinet médical](/nettoyage-cabinet-medical-lyon). Dans ce cas, vérifiez qui nous ouvre le bâtiment et qui se charge du hall une fois les prélèvements terminés. Les patients du cabinet peuvent encore utiliser les sièges et les sanitaires alors que le laboratoire a déjà fermé.",
+          "Nous distinguons sur le plan la partie commune et le parcours réservé au laboratoire. Prenons une porte vitrée entre les deux accueils. Si votre contrat porte uniquement sur la partie privative, précisez avec le gestionnaire qui reprend la face donnant sur le hall. La même question se pose pour le tapis d’entrée et les marches entre le trottoir et la salle d’attente."
+        ]
+      },
+      {
+        "h2": "Un suivi par zone pour vos audits",
+        "paragraphs": [
+          "Le plan écrit rassemble les locaux confiés, les restrictions d’accès, les tenues, les produits et les fréquences. Nous traçons les passages par zone. Vous pouvez ainsi rapprocher le programme prévu de ce qui a réellement été fait, notamment si une salle est restée fermée.",
+          "Pour faciliter la lecture du suivi, donnez-nous les noms que vos équipes utilisent sur place. Deux couloirs peuvent porter le même nom dans des bâtiments différents. Un repère d’étage ou un numéro de porte permet à votre référent de retrouver le secteur concerné sans avoir à reconstituer le parcours de l’intervenant."
+        ]
+      },
+      {
+        "h2": "Nettoyage de laboratoires à Lyon et dans le Rhône",
+        "paragraphs": [
+          "Nous intervenons à Gerland, dans le 8e arrondissement et à la Part-Dieu, ainsi qu’à Villeurbanne, notamment sur le campus de la Doua. Nous couvrons également Bron, Vénissieux, Saint-Priest, Écully et Dardilly. Pour les sites plus éloignés dans le Rhône, nous organisons les déplacements en fonction de la fréquence convenue.",
+          "Sur un campus, précisez le bâtiment et l’entrée à utiliser en dehors des heures d’accueil. Si les bureaux et les locaux de recherche ont des adresses distinctes, indiquez les besoins de chaque implantation dans votre demande."
+        ]
+      }
     ],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-12-10',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: "Nettoyez-vous les paillasses et les équipements ?", a: "Non. Les paillasses, hottes, équipements d’analyse et instruments restent à vos équipes, qui seules savent ce qui peut être déplacé ou traité. Nous prenons en charge les sols, les circulations, les locaux du personnel et les bureaux." },
-      { q: "Suivez-vous nos règles d’accès et de tenue ?", a: "Oui. Zones accessibles, sas, tenues, horaires et produits autorisés sont fixés avec vous avant la première intervention et formalisés dans un plan écrit que suivent nos intervenants." },
-      { q: "Prenez-vous en charge les déchets de laboratoire ?", a: "Non pour les déchets chimiques, biologiques ou à risques, qui suivent leurs filières réglementées. Nous gérons uniquement les corbeilles et déchets non dangereux." },
-      { q: "Intervenez-vous en salle propre ?", a: "Les salles propres et zones classées relèvent de protocoles spécifiques. Nous en discutons au cas par cas avec votre responsable qualité ; elles ne sont jamais incluses par défaut." },
-      { q: "Pouvez-vous intervenir en dehors des heures d’activité ?", a: "Oui : tôt le matin, en soirée ou selon un planning calé sur vos campagnes, pour ne jamais croiser une manipulation en cours." },
-      { q: "Comment obtenir un devis ?", a: "Indiquez la surface, les zones à entretenir, vos contraintes d’accès et la fréquence souhaitée dans la demande en ligne. Nous organisons une visite si nécessaire et vous remettons un devis écrit sous 24h." },
+      {
+        "q": "Nettoyez-vous les paillasses et les équipements d’analyse ?",
+        "a": "Non. Nous ne touchons ni aux paillasses, ni aux hottes, ni aux instruments ou équipements du laboratoire. Même si une paillasse est vide à notre arrivée, elle reste sous la responsabilité de vos équipes. Cette limite vaut aussi lors d’une fermeture du laboratoire."
+      },
+      {
+        "q": "Les salles propres font-elles partie du devis ?",
+        "a": "Les zones à environnement maîtrisé sont exclues de notre prestation. Pour une salle propre ou une zone classée, nous examinons au cas par cas avec votre responsable qualité les limites d’accès et les locaux attenants à entretenir. Cet échange ne vaut pas engagement d’intervention dans la salle."
+      },
+      {
+        "q": "Quelles corbeilles pouvez-vous vider ?",
+        "a": "Uniquement celles que vous identifiez pour les déchets ordinaires non dangereux. Les déchets chimiques, biologiques et tout déchet à risque suivent vos filières dédiées. Si un contenant prête à confusion, nous le laissons en place et demandons une précision à votre référent."
+      },
+      {
+        "q": "Comment communiquer un changement de tenue ou d’accès ?",
+        "a": "Transmettez la modification à notre interlocuteur en précisant le secteur, la date d’application et les personnes autorisées à ouvrir le local. Nous reprenons ces consignes dans le plan écrit. Une modification limitée à un sas peut changer le trajet vers plusieurs pièces."
+      },
+      {
+        "q": "Peut-on prévoir un passage en soirée ?",
+        "a": "Oui. Nous pouvons aussi venir tôt le matin. Vérifiez avec nous si les portes accessibles en journée le restent après la fermeture de l’accueil et qui peut confirmer la fin des manipulations. Nous adaptons le planning aux campagnes annoncées par votre équipe."
+      },
+      {
+        "q": "Comment demander un devis pour plusieurs secteurs ?",
+        "a": "Indiquez en ligne la surface des locaux concernés, leur usage et la fréquence souhaitée. Distinguez les salles où vous nous confiez le sol seul des espaces communs à entretenir dans leur ensemble. Ajoutez les contraintes d’accès et de tenue. Nous organisons une visite si nécessaire pour préciser le devis écrit."
+      }
     ],
     related: ['nettoyage-industriel-lyon', 'nettoyage-clinique-lyon', 'nettoyage-cabinet-medical-lyon', 'nettoyage-bureaux-lyon', 'contrat-nettoyage-entreprise-lyon'],
   },
@@ -3066,11 +3260,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-entrepot-lyon',
     keyword: 'nettoyage entrepôt Lyon',
     eyebrow: 'Entrepôts & locaux industriels',
-    h1: 'Nettoyage d’entrepôt et de local industriel à Lyon',
+    h1: "Nettoyage d’entrepôt et de local industriel à Lyon",
     title: "Nettoyage d’entrepôt à Lyon — logistique, quais, racks",
-    description: "Nettoyage d’entrepôts et de locaux industriels à Lyon : sols mécanisés, quais, poussière en hauteur, co-activité et plan de prévention. Devis sous 24h.",
+    description: "Nettoyage d’entrepôts à Lyon et dans le Rhône. Allées à l’autolaveuse, quais, racks et hauteurs accessibles. Co-activité et plan de prévention.",
     intro:
-      "Un entrepôt ne se nettoie pas avec les méthodes du tertiaire à plus grande échelle. Les surfaces se comptent en milliers de mètres carrés, le sol supporte des engins et non des chaussures, la poussière se loge en hauteur dans les racks et les charpentes, et l’activité ne s’arrête pas pour vous laisser passer. MonCleanerPro intervient sur des entrepôts logistiques, des ateliers et des locaux industriels de Lyon et de l’est lyonnais, en entretien régulier comme en remise en état ponctuelle.",
+      "À la réception, le dernier camion vient de repartir. Le quai est libre, mais les palettes en attente de contrôle occupent encore toute la travée. De l’autre côté de l’entrepôt, les préparateurs ont terminé leurs prélèvements et les allées sont dégagées. Par où commencer le nettoyage ? Chez MonCleanerPro, nous préparons le passage avec votre responsable d’exploitation à partir des mouvements réels de marchandises. Nous assurons le nettoyage d’entrepôts à Lyon et dans le Rhône, en entretien régulier ou pour une remise en état ponctuelle. Nous intervenons aussi dans les locaux industriels et les ateliers attenants, sur les surfaces que vous nous ouvrez.",
     highlights: [
       { title: 'Sols traités mécaniquement', text: "Autolaveuse adaptée à la surface et au revêtement. Au-delà de quelques centaines de mètres carrés, le manuel ne tient ni le délai ni le résultat." },
       { title: 'La poussière traitée en hauteur', text: "Racks, poutres, gaines, luminaires, grilles de ventilation : c’est là qu’elle se reconstitue, et donc là qu’il faut aller la chercher." },
@@ -3088,44 +3282,98 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: 'La poussière d’entrepôt ne vient pas du sol',
-        paragraphs: [
-          "C’est l’erreur d’analyse la plus fréquente. On fait passer une autolaveuse, le sol est net, et trois jours plus tard le voile gris est revenu sur les palettes et les cartons. Rien n’a été mal fait : la poussière n’était simplement pas au sol. Elle est dans les racks, sur les poutres, sur les gaines, sur les luminaires et dans les grilles de ventilation, et chaque passage d’engin la remet en circulation.",
-          "Un entretien qui ne traite que le sol s’épuise à courir après un dépôt qu’il ne supprime jamais. Nous programmons donc le dépoussiérage des hauteurs à une fréquence propre, distincte de celle du sol — souvent une à deux fois par an selon l’activité, en nacelle ou à la perche télescopique, avec aspiration plutôt que soufflage. Souffler déplace le problème et le fait retomber ailleurs, généralement sur ce que vous stockez.",
-        ],
+        "h2": "Quelle surface de stockage peut-on réellement nettoyer ?",
+        "paragraphs": [
+          "Sur le plan du bâtiment, les allées paraissent toutes aussi larges. Sur place, il faut compter avec les protections en bout de rack, les poteaux, les palettes qui débordent et les emplacements de préparation au sol. Lors de la visite, nous parcourons avec vous une allée de stockage, une zone de préparation et les passages qui relient les deux.",
+          "Nous relevons les largeurs utiles, les possibilités de faire demi-tour et les endroits où il faut reprendre les bordures à part. Vous nous indiquez les emplacements habituellement occupés et ceux qui se libèrent après les expéditions. Nous choisissons l’autolaveuse en fonction de ces accès, du revêtement et de la surface à traiter.",
+          "Un emplacement vide au moment de la visite peut être plein le jour prévu. Distinguez sur le plan les allées qui doivent rester libres et les surfaces que vous souhaitez faire reprendre à l’occasion d’un déstockage. Nous pouvons alors dimensionner l’équipe et le matériel en fonction du créneau disponible."
+        ]
       },
       {
-        h2: 'Nettoyer un site qui ne s’arrête pas',
-        paragraphs: [
+        "h2": "Sols des allées et marquages de circulation",
+        "paragraphs": [
+          "Dans les grandes allées, nous assurons le lavage mécanisé du sol. Nous regardons aussi les virages où les roues laissent des traces, les croisements entre les cheminements piétons et les voies des chariots, ainsi que les pieds des protections. La saleté s’y accumule différemment du milieu de l’allée.",
+          "Le nettoyage des zones de sécurité et des bandes de circulation aide à retrouver les limites peintes au sol. Lors de la visite, nous distinguons les marquages masqués par la saleté de ceux dont la peinture est usée. Si vous prévoyez une reprise du marquage, précisez les surfaces à dégager et la date à laquelle le sol doit être disponible.",
+          "Une trace grasse ancienne sur un béton poreux demande un examen particulier. Nous la repérons avec vous avant de prévoir la remise en état. Un lavage courant à l’autolaveuse ne suffit pas toujours à retirer une trace d’huile incrustée ou une marque de pneu."
+        ]
+      },
+      {
+        "h2": "Quais de chargement, sas et abords immédiats",
+        "paragraphs": [
+          "À la réception, suivez avec nous le chemin emprunté par les roues depuis le seuil du quai. Par temps de pluie, les traces peuvent traverser le sas et aller jusqu’à la première rangée de stockage. Côté expédition, les petits morceaux de carton et les chutes de film ont tendance à rester dans les angles après le départ des commandes.",
+          "Nous délimitons le sol du quai, les seuils, les sas et les abords immédiats à entretenir. Vous nous indiquez quelle porte peut être neutralisée et où se termine la partie accessible de plain-pied. Les mécanismes des portes et les équipements de quai restent à votre service technique.",
+          "Si les arrivages se chevauchent, une porte libre peut servir au camion suivant. Nous attendons la confirmation de l’exploitation avant d’engager le ménage du secteur. Précisez aussi où passent les chauffeurs pour rejoindre l’accueil et les sanitaires pendant les opérations."
+        ]
+      },
+      {
+        "h2": "Pourquoi la poussière revient-elle sur les cartons ?",
+        "paragraphs": [
+          "Quand un voile gris réapparaît sur les palettes malgré un sol bien entretenu, il faut regarder au-dessus du stock. La poussière se dépose sur les parties horizontales des racks, les poutres de la charpente, les gaines, les luminaires et les faces extérieures des grilles de ventilation. Les mouvements d’air et le passage des engins peuvent la remettre en circulation.",
+          "Nous programmons le dépoussiérage des hauteurs séparément du lavage des sols. Nous intervenons par aspiration sur les surfaces accessibles, à la perche télescopique ou en nacelle selon la configuration. Le soufflage risquerait de faire retomber la poussière sur les cartons et les marchandises des travées voisines.",
+          "Pour les racks, indiquez quelles faces restent accessibles lorsque les emplacements sont chargés. Nous limitons l’intervention aux surfaces dégagées. Votre personnel organise les mouvements de palettes nécessaires. Si une travée se vide lors d’un inventaire, c’est l’occasion de reprendre les lisses jusque-là masquées par le stock, puis le sol au pied de la structure."
+        ]
+      },
+      {
+        "h2": "Co-activité avec les caristes et les préparateurs",
+        "paragraphs": [
           "La plupart des entrepôts ne peuvent pas se permettre une fermeture. Il faut donc intervenir en co-activité, au milieu des chariots élévateurs et des flux de préparation — ce qui est une question de sécurité avant d’être une question d’organisation.",
-          "Concrètement : nous travaillons par zones balisées et fermées une à une plutôt qu’en balayage continu, nos intervenants portent les équipements de protection imposés par le site, et les créneaux sont calés avec votre responsable d’exploitation sur les périodes de moindre flux. Lorsque l’intervention relève d’une entreprise extérieure sur votre site, un plan de prévention est établi avec vous avant le démarrage : ce n’est pas une formalité administrative, c’est le document qui détermine qui circule où, et à quel moment.",
-        ],
+          "Nous choisissons avec votre responsable les moments où les flux diminuent. Nous travaillons par secteurs, fermés et balisés successivement. Avant de libérer une nouvelle allée pour le nettoyage, nous vérifions avec l’exploitation le parcours que les caristes et les piétons peuvent encore emprunter.",
+          "Une allée secondaire peut par exemple constituer le seul accès à une référence en préparation. Si vous attendez une commande sur cette référence, dites-nous quel itinéraire doit rester libre. Nous pouvons revoir l’ordre des secteurs avec votre responsable avant de déplacer le balisage.",
+          "Nos intervenants portent les équipements de protection imposés par votre site. Lorsque le plan de prévention est requis, nous l’établissons avec vous avant le démarrage. Il précise notamment les circulations, les risques liés aux activités simultanées, les mesures prévues et les responsabilités de chacun."
+        ]
       },
       {
-        h2: 'Restituer ou reprendre un local industriel',
-        paragraphs: [
-          "Le changement d’exploitant est le moment où l’état réel du bâtiment devient une question financière. Un bail commercial ou industriel impose une restitution en bon état, et les points de litige sont toujours les mêmes : traces d’huile et de pneus incrustées dans le sol béton, marquages illisibles, quais encrassés, vestiaires laissés en l’état, déchets et palettes abandonnés dans un coin.",
-          "Nous traitons ces remises en état comme un chantier, avec un état des lieux en amont et une liste écrite des points repris. La méthode est celle de la fin de chantier, pas celle de l’entretien courant : un sol béton chargé d’huile ne se rattrape pas à l’autolaveuse en un passage. Si votre besoin porte sur une livraison de bâtiment neuf ou une sortie de travaux, notre page de nettoyage de fin de chantier en site industriel traite ce cas précis.",
-        ],
-      },
-      {
-        h2: 'Les zones sociales comptent autant que la surface de stockage',
-        paragraphs: [
+        "h2": "Vestiaires, réfectoire et bureaux de l’entrepôt",
+        "paragraphs": [
           "Sur un site logistique, les vestiaires, le réfectoire et les sanitaires concentrent une fréquentation intense sur des surfaces réduites, avec des rotations d’équipes qui s’enchaînent. Ce sont aussi les premières zones que le personnel juge, et les premières à remonter en réunion.",
-          "Nous les traitons avec une fréquence propre, souvent quotidienne, indépendante de celle des zones de stockage. Les regrouper dans un forfait global au mètre carré donne mécaniquement le résultat inverse de celui attendu : la surface de stockage écrase tout, et les quelques dizaines de mètres carrés qui pèsent le plus dans le ressenti passent en dernier.",
-        ],
+          "Nous fixons une fréquence propre aux locaux sociaux, souvent quotidienne, en tenant compte des prises de poste. Les sanitaires des chauffeurs peuvent avoir leur propre entrée et rester ouverts en dehors des horaires des bureaux. Pensez à les faire figurer sur le plan si vous souhaitez les inclure.",
+          "Pour les [bureaux du site](/nettoyage-bureaux-lyon), nous distinguons l’administration, le bureau d’exploitation et l’accueil des transporteurs. Le comptoir où les chauffeurs présentent leurs documents peut rester en service après le départ des équipes administratives. Nous organisons son entretien en conséquence."
+        ]
       },
+      {
+        "h2": "Restituer un entrepôt ou reprendre une cellule vide",
+        "paragraphs": [
+          "Au départ d’un locataire, les dernières palettes enlevées révèlent parfois des dépôts anciens le long des murs ou des traces sous les racks démontés. Nous faisons avec vous un état des lieux et dressons une liste écrite des points à reprendre avant la restitution.",
+          "Cette liste peut comprendre le dégraissage localisé du béton, le nettoyage des marquages, les quais, les vestiaires et le réfectoire. Pour les palettes abandonnées et les encombrants, identifiez ce que vous conservez et ce dont il faut prévoir l’évacuation. Nous précisons ensemble la part à inclure au devis.",
+          "Si des entreprises terminent encore l’aménagement de la cellule ou si vous réceptionnez un bâtiment neuf, consultez notre page sur le [nettoyage de fin de chantier en site industriel](/nettoyage-fin-de-chantier-industriel). Pour un atelier en activité, nous détaillons séparément le [nettoyage industriel à Lyon](/nettoyage-industriel-lyon)."
+        ]
+      },
+      {
+        "h2": "Entrepôts de Lyon, de l’Est lyonnais et du Rhône",
+        "paragraphs": [
+          "Nous intervenons dans le bassin logistique de Corbas, Vénissieux et Saint-Priest, ainsi qu’à Chassieu et Genas dans le secteur de Mi-Plaine. Nous couvrons aussi Meyzieu, Décines et le nord de la métropole.",
+          "Dans un parc qui regroupe plusieurs exploitants, donnez-nous le numéro de la cellule et l’entrée réservée aux entreprises extérieures. Vérifiez avec le gestionnaire les parties communes comprises dans votre demande, notamment si plusieurs entrepôts partagent les abords des quais."
+        ]
+      }
     ],
     related: ['nettoyage-industriel-lyon', 'nettoyage-fin-de-chantier-industriel', 'entreprise-nettoyage-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-bureaux-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-09-13',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Pouvez-vous intervenir sans arrêter l’exploitation ?', a: "Oui, en co-activité : travail par zones balisées fermées une à une, équipements de protection imposés par le site, et créneaux calés avec votre responsable d’exploitation sur les périodes de moindre flux." },
-      { q: 'Un plan de prévention est-il nécessaire ?', a: "Dès lors qu’une entreprise extérieure intervient sur votre site dans les cas prévus par la réglementation, oui. Nous l’établissons avec vous avant le démarrage : c’est lui qui fixe qui circule où et quand." },
-      { q: 'Traitez-vous les hauteurs et les racks ?', a: "Oui, à une fréquence distincte de celle du sol, en nacelle ou à la perche, par aspiration. Souffler la poussière la déplace et la fait retomber sur ce que vous stockez." },
-      { q: 'Quelle surface pouvez-vous traiter ?', a: "Nous dimensionnons l’équipe et le matériel sur la surface réelle et la fenêtre disponible. Le sol est traité mécaniquement à l’autolaveuse ; au-delà de quelques centaines de mètres carrés, le manuel ne tient ni le délai ni le résultat." },
-      { q: 'Intervenez-vous pour une remise en état avant restitution ?', a: "Oui, avec un état des lieux préalable et une liste écrite des points repris : sols béton chargés d’huile, marquages, quais, vestiaires, évacuation des encombrants. La méthode est celle d’un chantier, pas de l’entretien courant." },
-      { q: 'Couvrez-vous l’est lyonnais et la périphérie ?', a: "Oui : Saint-Priest, Vénissieux, Meyzieu, Décines, Corbas, Genas et l’ensemble du bassin logistique lyonnais, ainsi que le nord de la métropole." },
+      {
+        "q": "Faut-il fermer tout l’entrepôt pour laver les allées ?",
+        "a": "Non, si vous pouvez isoler successivement les secteurs concernés. Nous préparons avec vous les déviations et les accès nécessaires aux commandes en cours. Lorsque le seul itinéraire disponible traverse la zone à nettoyer, nous recherchons un créneau où vous pouvez interrompre la circulation sur ce passage."
+      },
+      {
+        "q": "Que préparer pour le plan de prévention ?",
+        "a": "Prévoyez le plan de circulation, les horaires des flux importants, les règles d’accès et les coordonnées du responsable présent. Signalez les opérations qui coïncideront avec notre passage, notamment un inventaire ou le déplacement de racks. Nous examinons ensemble les risques de co-activité sur place."
+      },
+      {
+        "q": "Peut-on nettoyer les racks sans déplacer le stock ?",
+        "a": "Oui pour les faces accessibles depuis les emplacements autorisés. Une tablette entièrement chargée restera hors d’atteinte. Si vous prévoyez une rotation du stock, indiquez-nous les travées qui se libéreront afin de coordonner le dépoussiérage avec votre équipe."
+      },
+      {
+        "q": "À quelle fréquence faut-il dépoussiérer les hauteurs ?",
+        "a": "La fréquence dépend des dépôts observés sur les structures, de la nature des emballages et des mouvements de marchandises. Selon l’activité, un ou deux passages par an peuvent être envisagés. Nous vérifions avec vous les secteurs où le dépôt revient le plus vite."
+      },
+      {
+        "q": "Intervenez-vous pendant la fermeture annuelle ?",
+        "a": "Oui. Une fermeture ou un changement d’exploitant permet de reprendre les zones difficiles à libérer en activité. Précisez si les racks seront encore en place et si des entreprises de maintenance ont réservé une partie du bâtiment."
+      },
+      {
+        "q": "Comment demander un devis de nettoyage d’entrepôt dans le Rhône ?",
+        "a": "Indiquez en ligne la commune, la surface du bâtiment, les allées accessibles, les quais et les locaux sociaux. Pour les hauteurs, précisez ce que vous souhaitez dépoussiérer et les accès disponibles. Joignez à votre description les contraintes de circulation et les dates de mise à disposition des zones."
+      }
     ],
   },
   // ── Nettoyage industriel : la Search Console (déc. 2026) montrait l'accueil en
@@ -3136,11 +3384,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-industriel-lyon',
     keyword: 'nettoyage industriel Lyon',
     eyebrow: 'Industrie & ateliers',
-    h1: 'Nettoyage industriel à Lyon : ateliers, usines et sites de production',
-    title: 'Nettoyage industriel à Lyon — ateliers et usines',
-    description: "Nettoyage industriel à Lyon : sols d’atelier gras, circulations, hauteurs, arrêts techniques, vestiaires et réfectoire. Plan de prévention. Devis 24h.",
+    h1: "Nettoyage industriel à Lyon : ateliers, usines et sites de production",
+    title: "Nettoyage industriel à Lyon — ateliers et usines",
+    description: "Nettoyage industriel à Lyon. Dégraissage des sols d’atelier, circulations, hauteurs accessibles, vestiaires et bureaux. Hors machines et lignes de production.",
     intro:
-      "Un site de production ne se salit pas comme un bureau, ni même comme un entrepôt. Les sols reçoivent de l’huile, du liquide de coupe, des copeaux et des résidus de process ; la poussière de process se dépose sur les structures et les hauteurs ; et la propreté y est d’abord une question de sécurité — un sol glissant est un accident de travail en attente. MonCleanerPro intervient dans les ateliers, usines et sites industriels de Lyon et de sa périphérie, en entretien régulier comme pendant vos arrêts techniques, sur un périmètre écrit avec vous avant le premier passage.",
+      "À la sortie de l’atelier, une trace de roue traverse l’allée piétonne et se prolonge jusqu’à la porte des vestiaires. Le sol paraît sec au milieu du passage. Pourtant, dans le virage, un film gras persiste sur le béton. C’est un endroit à nous montrer lors de la visite, tout comme les seuils que les chariots franchissent à chaque rotation. MonCleanerPro assure le nettoyage industriel à Lyon et dans sa périphérie. Nous entretenons les locaux des ateliers et des usines, en activité ou pendant un arrêt technique. Notre périmètre comprend les sols autorisés, les circulations, les hauteurs accessibles du bâtiment, les locaux sociaux et les bureaux. Les machines et les lignes de production restent entièrement à vos équipes.",
     highlights: [
       { title: 'Sols industriels dégraissés', text: "Autolaveuse et produits adaptés au béton, à la résine ou au carrelage antidérapant. Un sol gras n’est pas sale : il est dangereux." },
       { title: 'Votre production reste à vos équipes', text: "Machines, postes de travail et déchets de production restent à vous. Notre périmètre est écrit avant le premier passage." },
@@ -3158,58 +3406,98 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: 'Un sol d’atelier se juge à son adhérence, pas à son aspect',
-        paragraphs: [
-          "Sur un site de production, la première fonction du nettoyage n’est pas esthétique. Un film d’huile ou de liquide de coupe sur un sol béton ne se voit presque pas, mais il suffit à faire glisser un opérateur qui porte une charge ou à faire déraper un chariot. Les glissades et les chutes de plain-pied restent l’une des premières causes d’accidents du travail : le sol de l’atelier est donc d’abord un sujet de sécurité.",
-          "C’est pourquoi nous ne lavons pas un sol industriel comme un sol de bureau. Un sol gras exige un dégraissant adapté au revêtement, un temps d’action, puis un lavage mécanisé avec récupération des eaux sales. Passer une serpillière sur un sol huilé étale le film au lieu de le retirer, et le sol paraît propre tout en restant glissant. Les résines et les peintures de sol ont leurs propres contraintes : certains produits trop agressifs les ternissent ou les décollent, et nous adaptons la chimie à ce qui est posé.",
-        ],
+        "h2": "Quels sols nous confier dans un atelier en activité ?",
+        "paragraphs": [
+          "Avec votre responsable de production, nous parcourons le trajet qui mène de l’entrée de l’atelier aux différentes allées. Vous nous montrez où passent les opérateurs, où les chariots tournent et où s’arrêtent les voies de circulation. Nous reportons les limites sur le plan d’entretien avant le premier passage.",
+          "Prenons une allée qui longe une rangée de postes. Le sol peut être libre sur toute sa longueur à la visite, puis occupé par des bacs de pièces lors d’un changement de série. Vous précisez qui peut les retirer et jusqu’à quelle limite notre équipe peut avancer. Si les bacs restent sur place, nous nous en tenons à la partie dégagée et autorisée.",
+          "Nous incluons les cheminements piétons, les abords accessibles des portes et les zones de sécurité convenues. Nous reprenons la saleté qui recouvre les marquages et signalons les endroits où la peinture elle-même semble usée. Un nettoyage peut rendre une bande visible lorsqu’elle est encrassée. Il ne reconstitue pas la peinture manquante."
+        ]
       },
       {
-        h2: 'Les machines restent à vos équipes',
-        paragraphs: [
+        "h2": "Dégraisser un sol en béton, en résine ou en carrelage",
+        "paragraphs": [
+          "Une fine pellicule d’huile ou de liquide de coupe peut être difficile à distinguer sur un sol sombre. Signalez-nous les endroits où vos équipes remarquent que le sol glisse, même si les traces ont disparu au moment de la visite. Nous regardons avec vous la nature du dépôt et celle du revêtement.",
+          "Sur les surfaces dégagées des déchets de production par vos équipes, nous prévoyons selon le besoin un balayage mécanisé, un dégraissage et un lavage à l’autolaveuse. Nous laissons agir le dégraissant adapté au sol avant le lavage mécanique et la récupération des eaux sales. Une simple serpillière risque d’étaler le film gras sur la voie voisine.",
+          "Une résine, une peinture de sol et un carrelage antidérapant demandent chacun une méthode adaptée. Indiquez-nous si une partie de l’atelier a été refaite ou si vous disposez de consignes particulières pour son entretien. Un produit trop agressif peut ternir la finition ou détériorer la peinture.",
+          "Pour un béton marqué de longue date, nous distinguons avec vous la saleté en surface et la coloration qui a pénétré dans le support. Nous en tenons compte lors de la vérification du sol après nettoyage. Une marque ancienne peut rester visible même lorsque le dépôt superficiel a été retiré."
+        ]
+      },
+      {
+        "h2": "Ce qui reste à la production et à la maintenance",
+        "paragraphs": [
           "Nous ne nettoyons pas les machines ni les postes de production. Une machine se nettoie selon les consignes de son fabricant et les procédures de votre site, par des personnes qui la connaissent : c’est une question de sécurité et de qualité de production, pas seulement de propreté.",
-          "Notre périmètre est tout ce qui entoure la production : sols des ateliers et des circulations, hauteurs accessibles, locaux sociaux, bureaux. Cette frontière est écrite avant le premier passage. Elle évite le pire des scénarios : un intervenant qui déplace une pièce en cours de fabrication, touche à un réglage ou jette quelque chose qui n’était pas un déchet.",
-        ],
+          "Cette limite s’applique aussi aux lignes de production à l’arrêt. Nos intervenants ne déplacent aucune pièce en cours de fabrication et ne touchent ni aux commandes ni aux réglages. Votre personnel libère les abords convenus avant de nous donner accès au sol.",
+          "Les copeaux, huiles usagées, restes de fabrication et emballages souillés suivent vos filières de déchets industriels. Nous ne les collectons pas. Nous évacuons uniquement les déchets ordinaires assimilés aux ordures ménagères. Nous n’assurons pas non plus de désamiantage."
+        ]
       },
       {
-        h2: 'Profiter des arrêts techniques pour la remise en état lourde',
-        paragraphs: [
-          "En production, les fenêtres de nettoyage en profondeur sont rares : maintenance programmée, arrêt de ligne, changement de série, fermeture estivale ou de fin d’année. Ce sont pourtant les seuls moments où l’on peut traiter à fond les sols, les circulations et les hauteurs sans gêner personne.",
-          "Nous planifions ces interventions avec votre responsable de production plusieurs semaines à l’avance, en dimensionnant l’équipe sur la durée réelle de l’arrêt. Le jour du redémarrage, la ligne doit repartir à l’heure : nous terminons par une vérification avec vous, zone par zone, avant de rendre le site.",
-        ],
+        "h2": "Les hauteurs accessibles du bâtiment",
+        "paragraphs": [
+          "Sur une poutre ou le dessus d’une gaine, la poussière s’accumule à des endroits qu’on voit mal depuis l’allée. Pour préparer le dépoussiérage, nous repérons les structures du bâtiment, les faces extérieures des gaines et les luminaires accessibles. Nous vérifions avec votre responsable ce qui se trouve en dessous.",
+          "Une portion de charpente peut surplomber une allée libre puis se prolonger au-dessus de la production. Le premier tronçon et le second présentent des conditions d’accès différentes. Nous retenons uniquement les parties que vous pouvez nous ouvrir en sécurité, sans intervention sur les installations de production.",
+          "Pour une zone de stockage attenante, l’accès aux racks dépend aussi des emplacements occupés par les palettes. Nous détaillons le traitement des allées, des quais et des surfaces de racks accessibles sur la page [nettoyage d’entrepôt à Lyon](/nettoyage-entrepot-lyon)."
+        ]
       },
       {
-        h2: 'Les locaux sociaux, que tout le monde juge',
-        paragraphs: [
-          "Sur un site industriel, les vestiaires, douches, sanitaires et le réfectoire accueillent tout le personnel à chaque prise de poste. Ce sont des surfaces réduites, mais à très forte fréquentation, et ce sont elles qui remontent en premier dans les réunions du personnel quand l’entretien décroche.",
-          "Nous les traitons avec une fréquence propre, souvent quotidienne et calée sur les changements d’équipe, indépendamment du rythme des zones de production. Les regrouper avec l’atelier dans un forfait global les fait passer en dernier, alors qu’elles comptent le plus dans le ressenti des équipes.",
-        ],
+        "h2": "Accueil sécurité et plan de prévention",
+        "paragraphs": [
+          "Avant le démarrage, nous examinons avec votre responsable hygiène, sécurité et environnement les risques du site et les autres activités prévues pendant notre présence. Lorsque le plan de prévention est requis, nous l’établissons ensemble. Il précise les secteurs, les horaires, les mesures prévues et le rôle de chaque équipe.",
+          "Nos intervenants suivent l’accueil sécurité de votre établissement et portent les équipements imposés selon les zones, notamment les chaussures de sécurité, le gilet et les protections auditives ou oculaires. Pendant l’activité, nous travaillons par secteurs balisés sur les surfaces que vous nous ouvrez.",
+          "Montrez-nous aussi les itinéraires empruntés par la maintenance et les entreprises extérieures. Une voie secondaire peut devenir leur accès principal pendant un arrêt. Nous en tenons compte pour organiser le passage de l’autolaveuse et l’accès aux autres locaux."
+        ]
       },
       {
-        h2: 'Intervenir dans les règles du site',
-        paragraphs: [
-          "Une entreprise de nettoyage est une entreprise extérieure sur votre site. Dans les cas prévus par la réglementation, un plan de prévention est établi avant le démarrage : il fixe les zones, les horaires, les risques et les mesures de chacun. Nos intervenants suivent l’accueil sécurité que vous prévoyez et portent les équipements imposés : chaussures de sécurité, gilet, protections auditives ou oculaires selon les zones.",
-          "Certaines zones demandent des habilitations particulières : atmosphères explosives, process chimiques, salles propres sous protocole. Nous les examinons avec votre service HSE lors de la visite, et nous vous disons clairement ce qui entre dans notre périmètre. Comme sur toutes nos prestations, nous ne faisons ni désamiantage, ni élimination de déchets industriels : copeaux, huiles usagées et emballages souillés suivent vos filières réglementées.",
-        ],
+        "h2": "Préparer une remise en état pendant un arrêt technique",
+        "paragraphs": [
+          "Une maintenance programmée, un changement de série ou une fermeture estivale ou de fin d’année peuvent libérer des sols habituellement occupés. Nous préparons la remise en état en amont avec la production. Pour chaque secteur, nous vérifions la date de libération effective et l’ordre de remise à disposition attendu pour la reprise.",
+          "Si les techniciens doivent traverser un atelier pour sortir leur matériel, mieux vaut garder cette voie pour le dernier lavage. À l’inverse, un secteur indépendant peut être rendu en priorité si vos équipes doivent y réinstaller des postes. Nous dimensionnons l’équipe et le matériel en fonction de ce calendrier.",
+          "Avant le redémarrage, nous vérifions avec vous les zones traitées et les points convenus lors de la visite. Si l’arrêt comprend des travaux d’aménagement ou la livraison d’une extension, précisez les locaux qui relèvent d’un [nettoyage de fin de chantier industriel](/nettoyage-fin-de-chantier-industriel)."
+        ]
       },
       {
-        h2: 'Les zones industrielles que nous couvrons',
-        paragraphs: [
-          "Nous intervenons sur l’ensemble du bassin industriel lyonnais : l’est lyonnais (Saint-Priest, Corbas, Vénissieux, Chassieu et Mi-Plaine, Meyzieu, Genas, Décines), le sud avec Saint-Fons et Feyzin, le nord vers Rillieux-la-Pape, Neuville-sur-Saône et Villefranche-sur-Saône, ainsi que les zones d’activité de l’ouest. Pour un site plus éloigné ou une remise en état ponctuelle de grande ampleur, l’équipe se déplace avec son matériel.",
-        ],
+        "h2": "Vestiaires, douches et réfectoire aux changements d’équipe",
+        "paragraphs": [
+          "Les salariés d’une équipe quittent les vestiaires quand ceux de la suivante viennent de prendre leur poste. C’est en regardant les horaires de relève que nous déterminons avec vous à quel moment les bancs, les douches et les sanitaires sont libres. Nous réservons à ces locaux une fréquence propre, souvent quotidienne.",
+          "Dans le vestiaire, nous reprenons notamment les sols le long des casiers et sous les bancs accessibles. Pour le réfectoire, nous repérons les tables débarrassées, les chaises et les circulations entre la porte et l’espace de repas. Les pauses successives peuvent justifier un passage différent de celui prévu pour les douches.",
+          "Les [bureaux administratifs](/nettoyage-bureaux-lyon), les salles de réunion et l’accueil suivent les horaires du personnel concerné. Nous pouvons intervenir avant l’arrivée de l’administration. Précisez si le bureau d’atelier dépend des horaires de production et par quelle porte y accéder lorsque l’accueil est fermé."
+        ]
       },
+      {
+        "h2": "Les zones industrielles desservies autour de Lyon",
+        "paragraphs": [
+          "Dans l’Est lyonnais, nous intervenons à Saint-Priest, Corbas, Vénissieux, Chassieu et dans le secteur de Mi-Plaine, ainsi qu’à Meyzieu, Genas et Décines. Au sud de Lyon, nous couvrons notamment Saint-Fons et Feyzin.",
+          "Nous nous déplaçons également dans les zones d’activité de l’ouest et au nord, vers Rillieux-la-Pape, Neuville-sur-Saône et Villefranche-sur-Saône. Pour un site plus éloigné ou une remise en état importante, indiquez l’accès prévu pour l’arrivée de l’équipe avec son matériel."
+        ]
+      }
     ],
     related: ['nettoyage-entrepot-lyon', 'nettoyage-fin-de-chantier-industriel', 'nettoyage-chassieu', 'nettoyage-saint-priest', 'contrat-nettoyage-entreprise-lyon', 'entreprise-nettoyage-lyon', 'nettoyage-laboratoire-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon', 'changer-entreprise-nettoyage-sans-coupure'],
-    updatedAt: '2026-12-10',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Nettoyez-vous les machines de production ?', a: "Non. Les machines et les postes de travail se nettoient selon les consignes du fabricant et votre organisation, par vos équipes. Nous traitons les sols, les circulations, les hauteurs et les locaux sociaux du site." },
-      { q: 'Comment traitez-vous un sol d’atelier gras ?', a: "Avec un dégraissant adapté au revêtement, un temps d’action, puis un lavage mécanisé à l’autolaveuse avec récupération des eaux sales. Une serpillière étale le film d’huile au lieu de le retirer : le sol paraît propre mais reste glissant." },
-      { q: 'Pouvez-vous intervenir pendant la production ?', a: "Oui, sur les zones que vous nous ouvrez, par secteurs balisés et dans le cadre du plan de prévention. Les remises en état lourdes se font de préférence pendant vos arrêts techniques." },
-      { q: 'Prenez-vous en charge les déchets industriels ?', a: "Non. Copeaux, huiles usagées et emballages souillés suivent vos filières réglementées. Nous évacuons uniquement les déchets assimilés aux ordures ménagères." },
-      { q: 'Intervenez-vous en zone ATEX ou en salle propre ?', a: "Ces zones demandent des habilitations et des protocoles particuliers. Nous les examinons avec votre service HSE lors de la visite et vous disons clairement ce qui entre dans notre périmètre." },
-      { q: 'Faites-vous aussi les bureaux et les vestiaires du site ?', a: "Oui, avec leur propre fréquence : vestiaires, douches et réfectoire souvent tous les jours, calés sur les changements d’équipe ; bureaux avant l’arrivée de l’administration." },
-      { q: 'Quelles zones industrielles couvrez-vous ?', a: "Tout le bassin lyonnais : Saint-Priest, Corbas, Vénissieux, Chassieu, Meyzieu, Genas, Saint-Fons, Feyzin, Rillieux-la-Pape, Neuville-sur-Saône, Villefranche-sur-Saône et les zones de l’ouest." },
+      {
+        "q": "Nettoyez-vous une ligne de production pendant la fermeture de l’usine ?",
+        "a": "Non. Même pendant la fermeture, les machines, les lignes et les postes de travail restent exclus. Nous pouvons profiter de l’arrêt pour reprendre les sols et les circulations que votre personnel a rendus accessibles dans les limites fixées à la visite."
+      },
+      {
+        "q": "Peut-on prévoir un dégraissage plus fréquent dans une seule allée ?",
+        "a": "Oui. Repérez avec nous le trajet où le film gras revient et les seuils par lesquels il se propage. Le programme peut prévoir un traitement localisé de ces zones à une fréquence différente du lavage général de l’atelier."
+      },
+      {
+        "q": "Que faire si la maintenance occupe encore une zone prévue au planning ?",
+        "a": "Prévenez notre interlocuteur dès que vous connaissez le changement. Nous regardons avec votre responsable quels secteurs sont effectivement libres et si nous pouvons modifier l’ordre des passages tout en respectant les accès réservés aux techniciens."
+      },
+      {
+        "q": "Les zones ATEX et les salles propres sont-elles comprises ?",
+        "a": "Ces secteurs restent en dehors de l’entretien courant. Nous examinons avec votre service HSE les limites des zones à atmosphère explosive, des locaux de procédés chimiques et des salles propres. Nous précisons par écrit les locaux accessibles en tenant compte des habilitations et protocoles particuliers."
+      },
+      {
+        "q": "Peut-on commencer par les seuls locaux sociaux ?",
+        "a": "Oui. Décrivez les vestiaires, les douches, les sanitaires et les espaces de repas par bâtiment. Indiquez les changements d’équipe et les jours de fonctionnement. Nous vérifions notamment si le trajet vers ces locaux passe par une zone de production à accès limité."
+      },
+      {
+        "q": "Comment obtenir un devis de nettoyage industriel à Lyon ?",
+        "a": "Indiquez en ligne les surfaces accessibles, les revêtements et les salissures observées. Distinguez l’entretien régulier des travaux prévus pour un arrêt technique. Ajoutez les dates de reprise, les contraintes de circulation et les coordonnées de la personne qui pourra parcourir le site avec nous."
+      }
     ],
   },
   // ── Fin de bail : requête très transactionnelle (le locataire cherche à
