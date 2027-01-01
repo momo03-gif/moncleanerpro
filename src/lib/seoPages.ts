@@ -595,14 +595,14 @@ export const SEO_PAGES: SeoPage[] = [
   {
     slug: 'nettoyage-fin-de-chantier-lyon',
     cluster: 'fin-de-chantier',
-    updatedAt: '2026-12-10',
+    updatedAt: "2027-01-01",
     keyword: 'nettoyage fin de chantier Lyon',
     eyebrow: 'Fin de chantier',
-    h1: 'Nettoyage de fin de chantier à Lyon',
-    title: "Nettoyage fin de chantier Lyon — entreprise, devis 24h",
-    description: "Nettoyage de fin de chantier à Lyon : poussières fines, traces, vitres et finitions avant livraison ou état des lieux. Équipe formée. Devis sous 24h.",
+    h1: "Nettoyage de fin de chantier à Lyon avant livraison",
+    title: "Nettoyage fin de chantier à Lyon | Devis avant livraison",
+    description: "Nettoyage de fin de chantier à Lyon avant la remise des clés. Nous retirons poussières, adhésifs et traces sur les vitres et les sols. Devis en ligne.",
     intro:
-      "Un chantier qui se termine laisse toujours deux choses derrière lui : des résidus visibles, et une poussière fine qui s’est infiltrée partout — dans les rainures de parquet, sur les rails de placard, au-dessus des portes. Tant qu’elle n’est pas éliminée méthodiquement, elle continue de retomber pendant des semaines. MonCleanerPro réalise le nettoyage de fin de chantier à Lyon et dans la métropole pour les particuliers, les artisans, les promoteurs et les agences : un logement ou un local livrable, présentable et sain dès la remise des clés.",
+      "Le peintre a terminé, les outils sont partis et le sol a été balayé. En ouvrant la baie vitrée, vous trouvez encore du plâtre dans le rail. Un trait de poussière apparaît sur la porte du placard dès qu’on la fait coulisser. Avant de faire entrer les meubles ou de présenter le bien à un acquéreur, il reste à nettoyer tout ce que les travaux ont laissé derrière eux. Chez MonCleanerPro, nous organisons le nettoyage de fin de chantier à Lyon et dans la métropole en fonction de la prochaine utilisation des lieux. Pour préparer notre intervention, indiquez-nous ce qui vient d’être posé, ce que vous avez conservé et quels artisans doivent encore revenir.",
     highlights: [
       { title: 'La poussière traitée à la source', text: "Dépoussiérage de haut en bas, points hauts et recoins compris — pas un simple passage d’aspirateur qui la remet en suspension." },
       { title: 'Traces, projections, adhésifs', text: "Peinture, plâtre, colle, silicone, étiquettes et films de protection retirés sans abîmer les supports neufs." },
@@ -624,96 +624,92 @@ export const SEO_PAGES: SeoPage[] = [
     ],
     sections: [
       {
-        h2: 'Pourquoi le nettoyage de fin de chantier ne s’improvise pas',
-        paragraphs: [
-          "Beaucoup de maîtres d’ouvrage découvrent le problème le jour de la livraison : le bien a été « balayé » par l’entreprise de travaux, mais il n’est pas propre. La différence tient à la nature de la salissure. La poussière de chantier n’est pas de la poussière domestique : c’est un mélange abrasif de plâtre, de ciment et de bois, extrêmement fin et volatil. Un aspirateur classique la rejette en partie dans l’air, où elle retombe quelques heures plus tard sur les surfaces qu’on venait de nettoyer.",
-          "S’ajoutent des salissures qui ne partent pas au chiffon : projections de peinture sèche, résidus de colle de carrelage, traces de silicone, voile de ciment sur les sols. Chacune demande un produit et un geste adaptés — et surtout adaptés à des matériaux neufs qu’on ne peut pas rayer ni ternir. C’est précisément là qu’un nettoyage improvisé coûte cher : une plaque de cuisson rayée ou un parquet terni au mauvais produit se répare rarement.",
-        ],
+        "h2": "À quel moment nous confier les clés ?",
+        "paragraphs": [
+          "Pour une rénovation de cuisine, pensez au dernier perçage nécessaire pour fixer la hotte ou les étagères. Si le menuisier doit encore ajuster une porte sur place, prévoyez le nettoyage final après sa venue. La sciure risque de se déposer jusque dans les tiroirs déjà posés.",
+          "Vous pouvez demander un devis dès que vous connaissez les grandes étapes du chantier. Nous repérons avec vous la dernière opération qui produira de la poussière et la date à laquelle le logement doit être prêt. Pensez à nous prévenir si une séance photo pour l’agence précède la remise des clés. C’est alors la séance qui détermine notre calendrier.",
+          "Pour les artisans qui organisent le nettoyage de chantiers en plusieurs phases, nous pouvons prévoir une intervention intermédiaire. Par exemple, nous dégageons les surfaces dans une partie achevée du bâtiment pendant que les travaux continuent dans une autre aile. Nous convenons ensemble des circulations qui restent utilisées et des finitions à garder pour la livraison."
+        ]
       },
       {
-        h2: 'Notre méthode : trois passages, dans le bon ordre',
-        paragraphs: [
-          "Nous ne faisons jamais un seul passage. L’ordre des opérations est ce qui garantit qu’on ne redéplace pas la saleté d’une pièce à l’autre — et c’est aussi ce qui distingue une remise en état professionnelle d’un grand ménage un peu poussé.",
-        ],
-        list: [
-          "Premier passage — évacuation : gros résidus, protections, films, adhésifs et étiquettes sont retirés. Rien ne doit gêner l’accès aux surfaces.",
-          "Deuxième passage — dépoussiérage descendant : plafonds, luminaires, points hauts, dessus de portes, menuiseries, rails, plinthes. On finit toujours par les sols, puisque la poussière retombe.",
-          "Troisième passage — détail et finitions : traces de peinture et de colle, vitres et encadrements, sanitaires, cuisine, points de contact, puis lavage des sols et contrôle pièce par pièce.",
-        ],
+        "h2": "Ce que vous pouvez préparer avant notre arrivée",
+        "paragraphs": [
+          "Faites le tour des pièces avec la personne qui suit les travaux. Mettez de côté les chutes de parquet que vous souhaitez garder, les poignées en attente de pose et les cartons qui contiennent encore des accessoires. Un emballage ouvert sous un évier peut très bien contenir les pièces nécessaires au prochain raccordement.",
+          "Précisez quelles protections peuvent être enlevées. Une baie vitrée peut être prête à nettoyer alors que le sol devant elle doit rester couvert pour le passage des livreurs. Nous retirons les films, étiquettes, adhésifs et petits déchets de finition prévus au devis. L’évacuation de gravats en volume est à organiser séparément.",
+          "Vérifiez que l’eau et l’électricité fonctionnent dans les locaux et que nous pouvons accéder aux pièces convenues. Dans une copropriété, indiquez-nous quel ascenseur utiliser et où déposer le matériel. Si le syndic souhaite inclure le palier ou le hall emprunté par les artisans, nous délimitons avec lui les parties communes concernées."
+        ]
       },
       {
-        h2: 'Quand programmer l’intervention',
-        paragraphs: [
-          "Le bon moment, c’est une fois tous les corps de métier sortis — y compris le dernier passage de retouche peinture, qui est souvent celui qu’on oublie. Intervenir avant, c’est nettoyer deux fois. Nous calons donc la date au plus près de l’échéance qui compte pour vous : livraison, état des lieux d’entrée, séance photo, première visite ou emménagement.",
-          "Sur les chantiers de rénovation lourde, nous proposons aussi un nettoyage intermédiaire en cours de travaux, puis la remise en état finale. C’est utile quand le chantier s’étale et que les artisans doivent travailler dans un environnement praticable.",
-        ],
+        "h2": "Comment nous retirons la poussière de chantier",
+        "paragraphs": [
+          "Nous commençons par les points hauts accessibles. Nous dépoussiérons les luminaires, les dessus de portes et les moulures avant de descendre le long des encadrements. Dans un appartement ancien de la Croix-Rousse, précisez la hauteur sous plafond et envoyez une vue d’ensemble des fenêtres pour que nous puissions évaluer les accès.",
+          "Dans le séjour et les chambres, nous passons sur les portes, les poignées, les interrupteurs et les plinthes. Nous ouvrons les portes coulissantes pour atteindre les extrémités des rails. Nous aspirons les rainures où les particules se sont accumulées avant de passer un chiffon sur les surfaces qui le permettent.",
+          "Les pièces voisines méritent aussi un coup d’œil. Si les artisans ont traversé le couloir pour rejoindre la salle de bains, regardez les rebords des portes et le dessus des radiateurs le long du trajet. Signalez les dépôts visibles pour que nous intégrions ces espaces à la demande."
+        ]
       },
       {
-        h2: "Logement neuf, rénovation, local professionnel : ce qui change",
-        paragraphs: [
-          "Sur une livraison de programme neuf, le défi est le volume et la régularité : des dizaines de logements construits sur le même plan, à rendre tous au même niveau, souvent par cages d’escalier et selon un calendrier de réception imposé. Nous organisons l’intervention logement par logement, en suivant l’ordre de livraison, pour que chaque lot soit prêt au moment où l’acquéreur ou le bailleur le visite — y compris lors des visites de levée de réserves.",
-          "Sur une rénovation d’appartement ou de maison, la poussière s’est déplacée bien au-delà des pièces refaites : elle s’est glissée dans les placards, sur les rails de fenêtres, derrière les radiateurs. Le nettoyage porte donc sur tout le logement, pas seulement sur la cuisine ou la salle de bains rénovée, avec une attention particulière aux matériaux anciens conservés — parquets, tomettes, moulures — qui ne supportent pas les mêmes produits que le neuf.",
-          "Sur un local commercial ou des bureaux après aménagement, tout est tourné vers la date d’ouverture : vitrine et vitrages impeccables, sols prêts à recevoir le public, sanitaires et coin repas utilisables. Nous intervenons après le dernier corps de métier et avant l’installation du mobilier ou de la marchandise quand c’est possible, pour accéder à toutes les surfaces.",
-        ],
+        "h2": "Cuisine et salle de bains après la pose",
+        "paragraphs": [
+          "Dans une cuisine neuve, ouvrez le meuble sous l’évier. La découpe du plan de travail et les passages de tuyaux laissent souvent des copeaux dans les angles. Nous aspirons les caissons vides prévus au devis, essuyons les étagères et nettoyons les façades, y compris les prises de main sous les tiroirs.",
+          "Nous passons ensuite au plan de travail, à la crédence, à l’évier et à la robinetterie. Si vous avez gardé une partie de votre ancienne cuisine, indiquez les éléments qui demandent aussi un dégraissage. C’est notamment utile pour la hotte et les meubles proches des plaques.",
+          "Dans la salle de bains, nous nettoyons la vasque, le miroir, les sanitaires et les parois de douche. Nous examinons les raccords entre la faïence et le receveur pour distinguer les bavures à enlever du joint qui doit rester en place. Transmettez-nous les consignes du poseur si certains éléments viennent d’être scellés."
+        ]
       },
       {
-        h2: "Préparer l’intervention : ce dont nous avons besoin",
-        paragraphs: [
-          "Un nettoyage de fin de chantier se prépare en amont. Plus ces éléments sont réunis tôt, plus le devis est juste et l’intervention fluide :",
-        ],
-        list: [
-          "La surface approximative et le type de bien (logement, local, bureaux, nombre de niveaux)",
-          "Quelques photos de l’état actuel : c’est ce qui nous renseigne le mieux sur le volume de travail",
-          "La date butoir qui compte pour vous : livraison, état des lieux, mise en vente, ouverture",
-          "L’eau et l’électricité disponibles sur place le jour de l’intervention",
-          "Les conditions d’accès : clés, badge, code, étage, ascenseur, stationnement",
-          "Les surfaces fragiles ou les points à surveiller signalés par l’entreprise de travaux",
-        ],
+        "h2": "Des traces sur les vitres ou un voile sur le carrelage",
+        "paragraphs": [
+          "À contre-jour, une vitre peut révéler les contours d’une étiquette retirée ou des points de peinture sèche. Nous repérons les résidus, nettoyons les encadrements et les rebords, puis les vitrages accessibles convenus. Précisez si les fenêtres portent un film destiné à rester en place, notamment sur une vitrine ou une cloison de bureau.",
+          "Pour les traces de peinture, de colle ou de silicone, nous choisissons le geste en fonction du support. Une façade laquée et un carreau de grès ne se traitent pas de la même façon. Si une marque semble avoir entamé la finition, nous vous le signalons avant d’insister.",
+          "Nous terminons par les sols, en aspirant jusque dans les angles et au pied des huisseries. Après la pose d’un carrelage, un voile peut réapparaître au séchage. Une photo du sol sec nous aide à préparer le traitement. Sur un parquet ancien conservé pendant les travaux, nous limitons l’humidité au lavage."
+        ]
       },
       {
-        h2: "Fin de chantier à Lyon et dans la métropole",
-        paragraphs: [
-          "À Lyon, une grande partie des rénovations se fait dans l’ancien : immeubles de la Presqu’île, des pentes de la Croix-Rousse ou du 6e arrondissement, avec parquets anciens, moulures et grandes hauteurs sous plafond. Les programmes neufs se concentrent davantage à la Confluence, à Gerland, autour de la Part-Dieu et dans l’Est lyonnais. Les deux demandent une organisation différente, et nous adaptons l’équipe et le matériel à chaque cas.",
-          "Nous intervenons dans tout Lyon et dans la métropole — Villeurbanne, Vénissieux, Saint-Priest, Bron, Caluire-et-Cuire, Écully, Tassin-la-Demi-Lune — ainsi qu’au nord, à Villefranche-sur-Saône et dans le Beaujolais jusqu’à Anse. En centre-ville, l’accès et le stationnement sont anticipés dès le devis pour ne pas perdre de temps le jour J.",
-        ],
+        "h2": "Organiser la réception de plusieurs lots ou la réouverture d’un local",
+        "paragraphs": [
+          "Pour un programme neuf à Gerland ou à Villeurbanne, transmettez-nous l’ordre de livraison des logements avec les références des lots. Deux appartements du même étage peuvent être à des stades différents. Nous identifions ceux qui sont accessibles et ceux où des retouches restent prévues.",
+          "Pour des bureaux à la Part-Dieu ou un commerce à Bron, indiquez quand les postes de travail, les présentoirs ou les marchandises arriveront. Nous pouvons ainsi nettoyer les sols encore dégagés. Précisez aussi quelles surfaces vitrées seront habillées d’adhésifs et à quel moment le poseur intervient.",
+          "Avant de refermer chaque local, nous contrôlons les finitions pièce par pièce. Nous regardons les vitres en lumière rasante, vérifions les rails et les dessus de portes et reprenons les traces restantes qui relèvent du nettoyage. Nous pouvons transmettre des photos au propriétaire ou à l’agence qui prépare la visite."
+        ]
       },
       {
-        h2: "Avant de vous rendre le bien : le contrôle final",
-        paragraphs: [
-          "Une fin de chantier ne se juge pas à l’œil rapide : elle se juge à contre-jour sur une vitre, au doigt sur le dessus d’une porte, à genoux au pied d’une plinthe. Avant de rendre le bien, nous refaisons le tour pièce par pièce avec ces points de contrôle, et nous reprenons immédiatement ce qui ne va pas.",
-          "Les photos prises en fin d’intervention peuvent vous être transmises. Si vous n’êtes pas sur place — ce qui est fréquent pour un bailleur, un promoteur ou une agence —, elles vous permettent de vérifier l’état du bien avant la livraison ou la visite.",
-        ],
+        "h2": "Si une partie du logement reste occupée",
+        "paragraphs": [
+          "Dans une maison à Saint-Priest, vous pouvez avoir continué à vivre à l’étage pendant la rénovation du rez-de-chaussée. Précisez où les ouvriers ont stocké les matériaux et quel escalier ils ont utilisé. Nous pouvons inclure les marches, la rampe et le palier dans le nettoyage, tout en laissant les chambres occupées hors de la prestation."
+        ]
       },
       {
-        h2: 'Qui fait appel à nous à Lyon',
-        list: [
-          "Particuliers en fin de rénovation d’appartement ou de maison, avant emménagement",
-          "Propriétaires bailleurs qui doivent livrer un bien avant un état des lieux d’entrée",
-          "Agences immobilières et vendeurs qui veulent présenter un bien sous son meilleur jour",
-          "Artisans et entreprises générales qui livrent un chantier clé en main",
-          "Promoteurs et maîtres d’ouvrage sur des livraisons de programmes neufs",
-          "Commerces et bureaux rouvrant après des travaux d’aménagement",
-        ],
-      },
-      {
-        h2: 'Fin de chantier ou nettoyage après travaux : le même besoin ?',
-        paragraphs: [
-          "Les deux expressions désignent souvent la même prestation, mais pas toujours le même contexte. On parle plutôt de nettoyage de fin de chantier sur un chantier professionnel, encadré par une entreprise du bâtiment, avec une livraison à date. On parle plutôt de nettoyage après travaux chez un particulier qui a fait rénover sa cuisine, sa salle de bains ou l’ensemble de son logement.",
-          "La méthode reste la même ; ce qui change, c’est le volume, les délais et l’interlocuteur. Nous traitons les deux — et si vous hésitez sur la formulation, décrivez simplement votre situation dans l’estimation en ligne, nous saurons quoi proposer.",
-        ],
-      },
+        "h2": "Quelles photos joindre à votre demande de devis ?",
+        "paragraphs": [
+          "Pour obtenir un [devis de nettoyage de fin de chantier](https://moncleanerpro.fr/devis-en-ligne), indiquez la commune, la surface approximative, les niveaux et la date de livraison. Ajoutez une vue depuis l’entrée de chaque pièce concernée, puis un gros plan des résidus difficiles à identifier. Si possible, montrez aussi le matériau autour de la trace.",
+          "Précisez si les photos ont été prises avant le retrait des protections ou le départ des artisans. Nous pourrons distinguer ce que l’entreprise de travaux doit encore emporter de ce qui restera à traiter lors de notre passage."
+        ]
+      }
     ],
     faq: [
-      { q: 'Combien de temps dure un nettoyage de fin de chantier ?', a: "Cela dépend de la surface et surtout de l’état après travaux. Un appartement de taille moyenne se traite généralement sur une journée ; une rénovation lourde ou un local professionnel peut demander plusieurs intervenants ou plusieurs jours. Nous vous donnons une durée estimée avec le devis." },
-      { q: 'Intervenez-vous juste avant une livraison ou une visite ?', a: "Oui, c’est le cas le plus fréquent. Nous calons l’intervention au plus près de la livraison, de l’état des lieux, de la mise en vente ou de la première visite, pour que le bien soit à son meilleur au moment où il est vu." },
-      { q: 'Faut-il que tous les artisans aient terminé ?', a: "Idéalement oui, y compris les retouches de peinture. Intervenir avant la fin réelle du chantier oblige à repasser. Si le planning l’impose, nous pouvons organiser un nettoyage intermédiaire puis la remise en état finale." },
-      { q: 'Enlevez-vous les gravats et les déchets de chantier ?', a: "Nous retirons les résidus, protections, films et petits déchets liés aux finitions. L’évacuation de gravats en volume relève d’une benne et d’une entreprise spécialisée : dites-le nous en amont, nous cadrons ce qui est inclus." },
-      { q: 'Vos produits sont-ils adaptés aux surfaces neuves ?', a: "Oui. Parquet, carrelage neuf, inox, vitrage, plans de travail et menuiseries n’appellent pas les mêmes produits ni les mêmes gestes. Nos intervenants sont formés à ne pas rayer, ternir ni marquer des matériaux qui viennent d’être posés." },
-      { q: 'Travaillez-vous avec les entreprises du bâtiment ?', a: "Oui, nous accompagnons régulièrement artisans, entreprises générales, promoteurs et professionnels de l’immobilier, en prestation ponctuelle comme en partenariat régulier sur plusieurs chantiers." },
-      { q: "Faut-il l’eau et l’électricité sur place ?", a: "Oui, elles sont nécessaires pour laver les sols, les vitres et les sanitaires dans de bonnes conditions. Si le bien n’est pas encore raccordé, signalez-le dans votre demande : nous en tenons compte pour fixer la date." },
-      { q: "Pouvez-vous intervenir rapidement avant une livraison ?", a: "Indiquez votre date butoir dès la demande de devis : nous vous disons tout de suite si elle est tenable et comment nous organisons l’équipe pour la respecter. Plus la demande arrive tôt, plus nous avons de souplesse sur le créneau." },
-      { q: 'Comment obtenir un prix pour mon chantier ?', a: "Décrivez votre bien et vos besoins dans notre estimation en ligne : vous obtenez une estimation immédiate, puis un devis confirmé sous 24h. Le montant dépend surtout de la surface, de l’état après travaux et du délai souhaité." },
-      { q: 'Intervenez-vous en dehors de Lyon ?', a: "Oui, nous couvrons toute la métropole lyonnaise et une large partie du Rhône-Alpes, notamment Villeurbanne, Vénissieux, Saint-Priest et Villefranche-sur-Saône." },
+      {
+        "q": "Le chantier a déjà été balayé. Que reste-t-il à vérifier ?",
+        "a": "Ouvrez une fenêtre, faites coulisser un tiroir et passez le doigt sur le dessus d’une porte. Ces endroits permettent de repérer les dépôts que le balayage du sol laisse en place."
+      },
+      {
+        "q": "Peut-on garder des meubles dans les pièces rénovées ?",
+        "a": "Oui. Indiquez lesquels restent protégés et lesquels doivent être dépoussiérés. Une photo des espaces entre les meubles nous aide à voir quelles plinthes seront accessibles."
+      },
+      {
+        "q": "Les faces extérieures des vitres sont-elles comprises ?",
+        "a": "Précisez les faces souhaitées et le mode d’ouverture des fenêtres. Nous confirmons au devis les surfaces que nous pouvons atteindre, en particulier pour les parties fixes des grandes baies."
+      },
+      {
+        "q": "Que faire si une retouche est prévue après la réception ?",
+        "a": "Indiquez la pièce et la nature de la reprise. Nous pouvons étudier un passage ciblé après les travaux de levée de réserves et préciser les zones à reprendre."
+      },
+      {
+        "q": "Pouvez-vous faire disparaître une rayure sur une vitre ?",
+        "a": "Le nettoyage permet de retirer un dépôt en surface. Une rayure dans le verre reste visible une fois la vitre propre et relève d’une réparation."
+      },
+      {
+        "q": "Je suis artisan. Puis-je vous confier plusieurs adresses ?",
+        "a": "Oui. Communiquez-nous pour chaque chantier le contact sur place, l’accès, les travaux réalisés et la date de remise des clés. Nous organisons les interventions selon les livraisons prévues."
+      }
     ],
     related: [
       'nettoyage-apres-travaux-lyon',
@@ -968,11 +964,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-bureaux-lyon',
     keyword: 'nettoyage bureaux Lyon',
     eyebrow: 'Entreprises & bureaux',
-    h1: 'Nettoyage de bureaux à Lyon',
-    title: "Nettoyage de bureaux à Lyon — contrat sur mesure, devis 24h",
-    description: "Nettoyage de bureaux à Lyon : entretien récurrent hors horaires, sanitaires, points de contact et vitrages. Contrats sur mesure. Devis gratuit sous 24h.",
+    h1: "Nettoyage de bureaux à Lyon",
+    title: "Nettoyage de bureaux à Lyon | Entretien régulier",
+    description: "Nettoyage de bureaux à Lyon le matin, le soir ou en journée. Même équipe, planning par zone et photos de fin de passage dans notre application.",
     intro:
-      "Un bureau propre, c’est une image soignée pour vos clients et un cadre sain pour vos équipes. MonCleanerPro assure l’entretien des bureaux et locaux professionnels de Lyon et de la métropole : passages réguliers, tôt le matin ou en soirée pour ne pas gêner votre activité, avec la fiabilité et la discrétion qu’attend une entreprise.",
+      "À quelle heure se termine la dernière réunion de la semaine ? Quels jours vos équipes déjeunent-elles toutes sur place ? Ces repères nous aident à programmer le ménage de vos bureaux. Si vous recevez vos clients dès l’ouverture et que la salle de réunion sert encore le soir, nous pouvons commencer par les bureaux libres et garder la salle pour la fin du passage. Chez MonCleanerPro, nous organisons l’entretien régulier de vos bureaux à Lyon et dans la métropole avec la même équipe et un interlocuteur dédié. Dès la visite, nous préparons avec vous un planning que vous pourrez communiquer aux occupants. Chacun sait quel soir dégager son bureau et à qui signaler un changement.",
     highlights: [
       { title: 'Hors de vos horaires', text: "Interventions tôt le matin ou en soirée, sans perturber vos équipes ni vos rendez-vous." },
       { title: 'Contrat régulier', text: "Fréquence sur mesure (quotidienne, plusieurs fois par semaine) avec un interlocuteur dédié." },
@@ -988,50 +984,120 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: "Ce qu’un contrat de bureaux couvre vraiment",
-        paragraphs: [
-          "La déception, sur un contrat d’entretien, vient presque toujours d’un malentendu sur le périmètre plutôt que d’un travail mal fait. Le client suppose que tout est traité à chaque passage ; le contrat prévoit en réalité un socle quotidien ou hebdomadaire, et des postes périodiques beaucoup plus espacés.",
-          "Nous préférons l’écrire noir sur blanc. Le socle de chaque passage : sols de circulation, sanitaires, points de contact, corbeilles, point café, salles de réunion utilisées. Les postes périodiques, à fréquence définie : vitrages intérieurs, dessus d’armoires et points hauts, moquette en profondeur, luminaires et grilles de ventilation, intérieur du réfrigérateur. Quand ces deux listes sont explicites, il n’y a plus de discussion — et vous pouvez arbitrer en connaissance de cause.",
+        "h2": "Que nettoyons-nous à chaque passage ?",
+        "paragraphs": [
+          "Voici comment nous préparons la tournée avec vous. Pour chaque pièce, vous nous indiquez ce qui doit être prêt à l’arrivée des occupants. Nous précisons ensemble les gestes à effectuer et les équipements à laisser en place."
         ],
+        "list": [
+          "Postes de travail. Nous dépoussiérons et essuyons les surfaces dégagées, les rebords des bureaux et les accoudoirs. Sur les postes partagés, nous identifions avec vous les accessoires que nous pouvons nettoyer selon les consignes de votre service informatique.",
+          "Sols. Nous aspirons les moquettes, y compris sous les bureaux accessibles et autour des pieds de siège. Nous enlevons les poussières puis lavons les sols durs avec une méthode adaptée au revêtement. À l’entrée, nous vérifions aussi les tapis et les seuils.",
+          "Sanitaires. Nous nettoyons les cuvettes, les lavabos, les robinets, les miroirs et les sols. Nous désinfectons les points de contact, notamment les poignées, les verrous et les commandes de chasse. Si vous nous confiez le réassort, nous vérifions les distributeurs de savon et de papier.",
+          "Cuisine et coin café. Nous retirons les miettes sous les tables, nettoyons l’évier, la crédence et les plans de travail, puis essuyons les façades et les poignées des appareils. Nous retirons les traces de café autour de la machine et au sol.",
+          "Poubelles et tri. Nous vidons les corbeilles et les bacs de collecte prévus, remplaçons les sacs selon les besoins et déposons les déchets à l’endroit indiqué. Les bacs sécurisés destinés aux documents confidentiels restent à part.",
+          "Salles de réunion. Nous essuyons les tables et les poignées, aspirons sous les chaises et remettons les sièges dans la disposition convenue. Les notes inscrites au tableau restent en place sauf consigne explicite.",
+          "Accueil. Nous entretenons la banque d’accueil, les tables basses et les assises accessibles. Nous retirons les traces de doigts sur la porte vitrée, à hauteur de main, et vérifions le sol depuis l’entrée jusqu’à la salle d’attente."
+        ]
       },
       {
-        h2: "Les sanitaires et le point café décident de tout",
-        paragraphs: [
-          "C’est une réalité que tous les responsables de site finissent par constater : personne ne remonte jamais qu’un dessus d’armoire est poussiéreux. En revanche, un distributeur de savon vide, un rouleau manquant ou un micro-ondes sale déclenchent une remontée dans la journée. Ces deux endroits concentrent l’essentiel de la perception qu’ont vos équipes de la qualité de l’entretien.",
-          "Nous les traitons donc comme prioritaires, y compris sur le suivi des consommables : signaler un stock en fin de course avant la rupture fait partie du passage. C’est un détail qui ne coûte rien et qui évite la seule situation où un contrat d’entretien devient visible — quand il manque quelque chose.",
-        ],
+        "h2": "Les travaux à programmer séparément",
+        "paragraphs": [
+          "Pour les vitres intérieures, nous distinguons les traces du quotidien du lavage complet des cloisons vitrées et des portes sur leurs deux faces. Lors de la visite, nous repérons les salles à réserver pour accéder au vitrage et les meubles qui en gênent l’accès.",
+          "Nous programmons aussi à intervalles plus espacés le dépoussiérage en hauteur des dessus d’armoires et des autres surfaces accessibles. Pour une remise en état des sols ou un nettoyage en profondeur des moquettes, nous convenons avec vous des zones à libérer et de l’ordre dans lequel les rouvrir aux équipes.",
+          "L’entretien courant ne comprend pas le rangement des dossiers, la vaisselle, le nettoyage intérieur du réfrigérateur ni le déplacement de mobilier lourd. Si vous souhaitez faire nettoyer le réfrigérateur, nous fixons une date pour que les occupants puissent le vider. Nous ne décidons pas quels aliments jeter."
+        ]
       },
       {
-        h2: "Le flex office a changé ce qu'il faut nettoyer",
-        paragraphs: [
-          "Un plateau de bureaux ne se remplit plus de la même façon qu'il y a cinq ans. Avec le télétravail et les postes non attribués, l'occupation varie fortement d'un jour à l'autre : le mardi est plein, le vendredi est vide, et une partie des bureaux ne sert pas du tout certaines semaines. Un contrat qui applique la même prestation à tout le plateau, tous les jours, paie donc du nettoyage là où personne n'est passé — et en manque là où tout le monde s'est concentré.",
-          "Les zones qui souffrent ont changé, elles aussi. Les postes partagés concentrent les contacts : clavier, souris, accoudoirs, réglages de siège passent de main en main sans que personne ne s'en occupe. Les salles de réunion, devenues le vrai lieu de travail collectif, s'enchaînent toute la journée — table, télécommande, écran tactile, chaises. Les casiers et les espaces de dépôt, eux, n'existaient pas dans les contrats d'avant.",
-          "Nous construisons donc la prestation par zone et non en bloc : un socle quotidien sur les circulations, les sanitaires et les espaces communs, une fréquence propre aux salles de réunion et aux postes partagés, et une rotation sur les zones peu occupées. C'est la même enveloppe, mieux placée.",
-        ],
+        "h2": "Quel rythme choisir pour vos bureaux ?",
+        "paragraphs": [
+          "Un passage hebdomadaire peut convenir à de petits bureaux de profession libérale occupés sur rendez-vous. Pour une agence ouverte au public, nous pouvons intervenir plusieurs fois par semaine, en tenant compte des jours de permanence. Si les sanitaires et la cuisine servent tous les jours à une équipe nombreuse, nous pouvons y prévoir un entretien quotidien les jours d’ouverture.",
+          "Dans un open space, indiquez-nous les journées où les équipes se retrouvent sur place. Si la journée collective tombe le jeudi et que le vendredi se passe en télétravail, le jeudi soir est un bon créneau pour vider les poubelles de la cuisine et reprendre les tables du déjeuner. Les bureaux individuels peuvent suivre leur propre calendrier.",
+          "Dans des bureaux partagés, nous repérons les espaces dont vous avez la charge. Une salle de réunion peut dépendre du gestionnaire de l’immeuble alors que les cabines téléphoniques du même étage relèvent de votre équipe. Nous reportons cette répartition sur le plan de passage."
+        ]
       },
       {
-        h2: "Ce que nous demandons pour bien faire notre travail",
-        list: [
-          "Un accès convenu et stable, qui ne dépende pas de la présence de quelqu'un",
-          "Un interlocuteur identifié côté client, pour arbitrer sans passer par trois personnes",
-          "Le plan d'occupation réel des zones, même approximatif — il vaut mieux qu'une moyenne",
-          "Les contraintes de vos équipes : salles à ne pas ouvrir, bureaux sensibles, matériel à ne pas déplacer",
-          "Un point régulier, court, plutôt qu'un bilan annuel où tout remonte d'un coup",
-        ],
+        "h2": "Nettoyage des bureaux le soir, tôt le matin ou en journée",
+        "paragraphs": [
+          "Le soir, nous pouvons intervenir après le départ des équipes. Dans une agence, nous vérifions à quelle heure se termine le dernier rendez-vous. Dans un immeuble tertiaire, nous tenons aussi compte de la fermeture de l’accueil et des horaires d’accès au local à déchets.",
+          "Tôt le matin, nous commençons par les espaces où arrivent les premiers collaborateurs. Si l’accueil ouvre avant le reste du plateau, nous prévoyons le lavage du sol assez tôt pour que l’entrée soit sèche à l’arrivée des visiteurs.",
+          "Pendant les heures d’ouverture, nous intervenons discrètement dans les pièces libres. Nous réservons l’aspiration aux moments où elle ne gêne ni les appels ni les rendez-vous. Pour les sanitaires, nous convenons d’un ordre de passage qui laisse un autre bloc disponible quand la configuration le permet."
+        ]
       },
+      {
+        "h2": "Clés, badges et alarme en dehors des heures d’ouverture",
+        "paragraphs": [
+          "Sur un plateau à la Part-Dieu ou à Confluence, un badge qui ouvre le hall en journée peut laisser l’ascenseur bloqué le soir. Nous vérifions avec vous tout le trajet au créneau prévu, de la porte extérieure jusqu’à l’étage, puis du local ménage au point de collecte.",
+          "Nous convenons des modalités de remise et de restitution des clés et des badges. Vos consignes de sécurité précisent les pièces interdites, la procédure d’alarme, les portes à verrouiller et la personne à joindre en cas de difficulté. Si un salarié travaille encore dans un bureau fermé, qui se charge de la fermeture générale ? Nous réglons ce point avant la première intervention."
+        ]
+      },
+      {
+        "h2": "Comment démarre l’entretien régulier avec MonCleanerPro ?"
+      },
+      {
+        "h2": "La visite des bureaux",
+        "paragraphs": [
+          "Nous parcourons les locaux avec la personne qui connaît leur fonctionnement. Montrez-nous les endroits où les difficultés reviennent, par exemple une entrée qui garde les traces de pluie ou une salle de formation où les participants déjeunent. Nous vérifions aussi où trouver l’eau, ranger le matériel et prendre les consommables."
+        ]
+      },
+      {
+        "h2": "Le cahier des charges et le premier passage",
+        "paragraphs": [
+          "Nous reprenons les noms de pièces utilisés par vos équipes. Une indication comme « salle Rhône, après la formation du jeudi, tables en U à conserver » aide l’équipe à préparer la salle pour le lendemain. Vous validez les tâches, les jours et les horaires avant le démarrage.",
+          "Au premier passage, nous vérifions que l’ordre prévu fonctionne sur place. Si la salle Rhône est encore occupée à notre arrivée, nous cherchons un autre créneau avec vous. Votre interlocuteur met à jour la consigne pour les passages suivants."
+        ]
+      },
+      {
+        "h2": "Le contrôle et le suivi dans l’application",
+        "paragraphs": [
+          "Vous retrouvez dans notre application les tâches réalisées, les anomalies signalées et les photos de fin de passage pour les zones où vous les autorisez. Une photo de la salle remise en place peut être utile avant une formation. Nous évitons de photographier les écrans, les documents et les personnes.",
+          "Lors des contrôles sur place, nous reprenons avec vous les points convenus à la visite. Si vous retrouvez régulièrement des miettes sous la table après une réunion tardive, votre interlocuteur vérifie quand la salle a été nettoyée et ajuste la tournée avec l’équipe."
+        ]
+      },
+      {
+        "h2": "Changer de prestataire sans coupure",
+        "paragraphs": [
+          "Donnez-nous la date du dernier passage prévu et celle de la prochaine ouverture de vos bureaux. Nous réservons ensemble le créneau de reprise et vérifions que les nouveaux badges seront actifs à cette date. Pensez aussi aux clés des distributeurs de papier et au stock de sacs disponible sur place. Même avec un accès au plateau, l’équipe pourrait se retrouver devant des distributeurs impossibles à ouvrir."
+        ]
+      },
+      {
+        "h2": "Remise en état de bureaux en fin de bail à Lyon",
+        "paragraphs": [
+          "Avant la restitution des clés, envoyez-nous les consignes du bailleur et la date de départ du mobilier. Une fois les armoires et les caissons enlevés, nous pouvons accéder aux plinthes, aux angles et aux bandes de moquette jusque-là couvertes. Nous reprenons les sols, les cloisons vitrées, les placards vides, la cuisine et les sanitaires selon les besoins relevés sur place.",
+          "Nous vous signalons les défauts visibles qui relèvent d’une réparation, comme une dalle de moquette déchirée. Pour préparer la visite de sortie, consultez aussi notre page sur le [nettoyage de fin de bail à Lyon](/nettoyage-fin-de-bail-lyon)."
+        ]
+      }
     ],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-09-24',
+    updatedAt: "2027-01-01",
     related: ['prix-nettoyage-bureaux-lyon', 'entreprise-nettoyage-lyon', 'nettoyage-vitres-lyon', 'nettoyage-copropriete-lyon', 'nettoyage-de-nuit-lyon', 'nettoyage-agence-bancaire-lyon', 'nettoyage-lyon-part-dieu'],
     faq: [
-      { q: 'Intervenez-vous en dehors des heures de bureau ?', a: "Oui, la plupart de nos prestations en entreprise se font tôt le matin ou en soirée, hors présence des équipes." },
-      { q: 'Proposez-vous un contrat régulier ?', a: "Oui, nous mettons en place un planning régulier adapté à vos locaux, avec un interlocuteur dédié et un suivi qualité." },
-      { q: "Que comprend exactement un passage ?", a: "Un socle traité à chaque fois — sols de circulation, sanitaires, points de contact, corbeilles, point café, salles de réunion utilisées — et des postes périodiques à fréquence définie : vitrages intérieurs, points hauts, moquette en profondeur, luminaires. Les deux listes figurent au contrat." },
-      { q: "Gérez-vous les consommables sanitaires ?", a: "Le réassort et le suivi peuvent être inclus. Nous signalons de toute façon un stock en fin de course avant la rupture : un distributeur vide est ce qui rend un contrat d’entretien visible, et jamais en bien." },
-      { q: "Intervenez-vous en présence des équipes ?", a: "Nous le déconseillons. Un nettoyage réalisé en journée contourne les postes occupés et saute les bureaux fermés : une partie des surfaces reste intacte semaine après semaine. Tôt le matin ou en soirée, le coût est identique et le résultat sans commune mesure." },
-      { q: "Faut-il nettoyer tout le plateau tous les jours ?", a: "Rarement, et c'est le premier poste d'économie mal utilisé. Avec des postes non attribués et du télétravail, l'occupation varie beaucoup d'un jour à l'autre. Nous conseillons un socle quotidien sur circulations, sanitaires et espaces communs, une fréquence propre aux salles de réunion et aux postes partagés, et une rotation sur les zones peu occupées." },
-      { q: "Traitez-vous les postes de travail partagés ?", a: "Oui, et ils méritent une attention particulière : clavier, souris, accoudoirs et réglages de siège passent de main en main sans que personne ne s'en occupe. C'est un point de contact typique du flex office, absent des contrats conçus pour des bureaux attribués." },
-      { q: "Qu'attendez-vous de notre côté pour bien travailler ?", a: "Un accès stable qui ne dépende pas d'une présence, un interlocuteur identifié pour arbitrer, et vos contraintes réelles : salles à ne pas ouvrir, bureaux sensibles, matériel à ne pas déplacer. Un point court et régulier vaut mieux qu'un bilan annuel où tout remonte d'un coup." },
+      {
+        "q": "Faut-il débarrasser entièrement les bureaux le soir ?",
+        "a": "Il suffit de dégager les surfaces que vous souhaitez nous confier. Si un dossier doit rester ouvert, nous nettoyons autour sans déplacer les feuilles. Vous pouvez aussi désigner des bureaux où seul le sol est à entretenir."
+      },
+      {
+        "q": "Que se passe-t-il si une réunion se prolonge ?",
+        "a": "Nous poursuivons la tournée et revenons voir si la salle s’est libérée avant notre départ. Si elle reste occupée, nous le signalons dans le compte rendu pour que vous sachiez ce qui reste à faire."
+      },
+      {
+        "q": "Peut-on garder la même équipe si nos jours de présence changent ?",
+        "a": "Votre interlocuteur vérifie les disponibilités de l’équipe habituelle avant de vous proposer un nouveau planning. Indiquez-lui les jours impératifs et ceux où vous avez de la souplesse."
+      },
+      {
+        "q": "Qui prévient quand le stock de savon baisse ?",
+        "a": "Nous convenons avec vous du seuil auquel donner l’alerte et de la personne à prévenir. Si vos services généraux gèrent les commandes, indiquez-nous où se trouve la réserve pour que nous puissions vérifier le stock restant."
+      },
+      {
+        "q": "Peut-on exclure certaines pièces des photos de suivi ?",
+        "a": "Oui. Nous identifions ces pièces avec vous dès la visite. Pour un bureau de direction ou une salle réservée aux entretiens confidentiels, vous pouvez conserver un suivi écrit sans photo."
+      },
+      {
+        "q": "Comment signaler un oubli sans attendre le prochain contrôle ?",
+        "a": "Adressez à votre interlocuteur le nom de la pièce et le détail de l’oubli. Précisez si vous attendez des visiteurs dans cette salle. Nous vérifions le compte rendu et organisons la reprise avec vous."
+      },
+      {
+        "q": "Peut-on vous confier des bureaux répartis dans la métropole ?",
+        "a": "Oui. Si votre agence est à Vaise et vos bureaux à Écully ou dans le secteur de Techlid à Limonest, précisez les horaires propres à chaque adresse. Nous intervenons aussi à Gerland, à Villeurbanne et à Saint-Priest. Au Carré de Soie, indiquez-nous également l’entrée à utiliser si plusieurs bâtiments partagent la même adresse. Pour [demander un devis en ligne](/devis-en-ligne), indiquez l’adresse de vos bureaux, les jours de présence de vos équipes et le créneau souhaité. Si vous avez déjà un planning de ménage, nous pouvons le reprendre avec vous lors de la visite."
+      }
     ],
   },
   {
@@ -1179,11 +1245,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-commerce-lyon',
     keyword: 'nettoyage commerce Lyon',
     eyebrow: 'Commerces & boutiques',
-    h1: 'Nettoyage de commerce à Lyon',
-    title: "Nettoyage de commerce et surface de vente à Lyon",
-    description: "Nettoyage de commerces et surfaces de vente à Lyon : vitrines, sols, sanitaires et réserves. Passage avant ouverture, contrats réguliers. Devis sous 24h.",
+    h1: "Nettoyage de commerces, magasins et surfaces de vente à Lyon",
+    title: "Nettoyage de commerce et magasin à Lyon | Surface de vente",
+    description: "Nettoyage de commerces à Lyon avant ouverture ou après fermeture. Sols, vitrines, cabines et réserves de boutiques et de pharmacies. Devis en ligne.",
     intro:
-      "Dans un commerce, la propreté se voit avant le produit. Une vitrine marquée, un sol terne ou une cabine d’essayage négligée coûtent des ventes sans qu’aucun client ne vous le dise. MonCleanerPro entretient les boutiques, surfaces de vente et locaux commerciaux de Lyon et de la métropole, avec des passages calés avant l’ouverture ou après la fermeture pour ne jamais croiser votre clientèle.",
+      "À quelle heure la première livraison arrive-t-elle en boutique ? Si les cartons traversent le magasin pour rejoindre la réserve, mieux vaut laver l’allée centrale après leur passage. Si vous recevez la marchandise par l’arrière, nous pouvons commencer côté rue pendant que votre équipe vérifie les colis. MonCleanerPro assure le nettoyage commercial à Lyon et dans la métropole. Nous organisons le ménage de votre magasin avant l’ouverture, après la fermeture ou le dimanche, selon vos jours de vente. Lors de la visite, nous parcourons la boutique avec vous, depuis le seuil jusqu’à la réserve. Vous nous montrez où les traces reviennent et quels espaces doivent rester libres pour la mise en rayon.",
     highlights: [
       { title: 'Avant ouverture, après fermeture', text: "Nous intervenons hors des heures d’affluence : votre équipe arrive dans un magasin prêt à recevoir." },
       { title: 'La vitrine en priorité', text: "C’est le premier contact avec le passant. Vitrage, encadrements et devanture traités sans traces." },
@@ -1201,60 +1267,106 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: "L’entrée concentre l’essentiel de la salissure",
-        paragraphs: [
-          "Dans un commerce, la saleté n’est pas répartie : elle entre par la porte et se dépose sur les premiers mètres. Chaque client apporte sous ses semelles l’eau, la poussière et, l’hiver, le sel de déneigement qui ronge les sols. Résultat, la zone d’entrée est dans un état sans rapport avec le fond du magasin, et c’est précisément celle que tout le monde traverse en premier.",
-          "La conséquence pratique est contre-intuitive : sur un commerce, il vaut souvent mieux traiter intensivement les six premiers mètres à chaque passage que de repasser uniformément partout. C’est aussi pourquoi un bon tapis d’entrée, assez long pour que le client fasse trois pas dessus, est le meilleur investissement de propreté d’un magasin — il retient la salissure avant qu’elle ne s’étale sur toute la surface de vente.",
-        ],
+        "h2": "L’entrée du magasin par temps de pluie",
+        "paragraphs": [
+          "Une fois le tapis soulevé, on retrouve souvent du sable le long du cadre et de l’eau sous les bords. Nous aspirons les gravillons au seuil et dans les rainures de la porte. Si le tapis est amovible, nous nettoyons aussi le sol en dessous. Nous reprenons ensuite les traces de pas jusqu’au point où elles disparaissent, parfois bien au-delà du premier présentoir.",
+          "Regardez aussi où les clients déposent leurs parapluies. Dans une petite boutique, l’eau peut s’accumuler au pied du comptoir ou près du portemanteau des cabines. Indiquez-nous ces endroits lors de la visite pour que nous les vérifiions les jours de pluie. Si vous installez un tapis supplémentaire en hiver, nous prévoyons son entretien avec celui de l’entrée."
+        ]
       },
       {
-        h2: "Ce qu’un client ne pardonne pas",
-        paragraphs: [
-          "Un client tolère beaucoup de choses dans un commerce, mais pas trois : une odeur, des sanitaires douteux et une cabine d’essayage sale. Ces trois points ne relèvent pas de l’esthétique, ils touchent à l’intime — et ils déclenchent une réaction immédiate, souvent définitive.",
-          "L’odeur est la plus traître, parce que l’équipe qui travaille sur place ne la perçoit plus. Elle vient presque toujours du même endroit : réserve mal ventilée, poubelle non lavée, siphon asséché, textile humide. Un local qui « sent le renfermé » à l’ouverture le matin a un problème identifiable, pas une fatalité. C’est un point que nous signalons systématiquement, parce que personne à l’intérieur ne peut le voir.",
+        "h2": "Comment entretenons-nous les sols de la surface de vente ?",
+        "paragraphs": [
+          "Nous commençons par repérer les changements de revêtement. Dans un même magasin, le carrelage de l’entrée peut laisser place au parquet dans les rayons puis à la moquette dans les cabines. Si vous disposez des consignes d’entretien du sol, notamment après un réaménagement, vous pouvez nous les transmettre avec votre demande.",
+          "Le jour où vous déplacez un meuble de présentation, une bande de poussière peut apparaître à son ancien emplacement. Prévenez-nous du changement de collection pour que nous puissions nettoyer le sol dégagé avant l’installation du nouveau mobilier."
         ],
+        "list": [
+          "Carrelage. Nous retirons les poussières et lavons les allées en insistant sur les joints près des portes, les angles au pied des rayonnages et les marques laissées devant les caisses.",
+          "Parquet et stratifié. Nous aspirons les grains qui se glissent sous les portants, puis adaptons le lavage à la finition du sol en limitant l’humidité. Nous vérifions aussi les bords des tapis.",
+          "Sol souple. Nous repérons les traces de semelles et les marques de roues sur le trajet des livraisons. Nous choisissons le produit en fonction du revêtement et de sa protection de surface.",
+          "Moquette. Nous aspirons les fibres, les peluches et les poussières jusque dans les angles. Si une tache persiste, nous examinons avec vous ce qui peut être traité séparément."
+        ]
       },
       {
-        h2: "Un rythme différent selon le type de commerce",
-        paragraphs: [
-          "Il n’existe pas de fréquence standard pour un magasin. Ce qui la fixe, c’est le nombre de personnes qui passent la porte, ce qu’elles touchent et ce que vous vendez. Voici les cas que nous rencontrons le plus à Lyon, à titre de point de départ — la fréquence réelle se décide après la visite.",
-        ],
-        list: [
-          "Boutique de prêt-à-porter, concept store : deux à trois passages par semaine, avec cabines, miroirs et zone de caisse traités à chaque fois.",
-          "Épicerie fine, caviste, commerce de bouche : passages plus rapprochés, parce que les sols et le comptoir se marquent vite et que l’exigence d’hygiène est visible pour le client.",
-          "Pharmacie, parapharmacie, opticien, parfumerie : surfaces vitrées, présentoirs et comptoirs touchés en permanence, entretenus avant l’ouverture pour un magasin net dès le premier client.",
-          "Agence immobilière, banque, assurance : bureaux d’accueil et vitrine d’annonces, souvent deux passages par semaine et une attention particulière à la vitrine sur rue.",
-          "Showroom, magasin de décoration ou d’ameublement : grandes surfaces de sol et produits exposés à dépoussiérer sans les déplacer ni les abîmer.",
-        ],
+        "h2": "Des cabines d’essayage à la caisse",
+        "paragraphs": [
+          "Dans une cabine, les petits déchets se voient surtout une fois le rideau tiré. Nous vérifions le sol derrière la porte ou dans les plis au bas du rideau, sous le banc et autour de ses pieds. Nous retirons les étiquettes détachées et les fils, essuyons les assises et les patères, puis nettoyons les miroirs jusqu’en bas, là où les chaussures laissent des marques.",
+          "En caisse, nous entretenons la tablette où les clients posent leurs achats, la façade du comptoir, le rebord côté vendeur et le sol derrière le poste. Votre équipe garde la main sur le tiroir-caisse, les terminaux de paiement et les justificatifs. Une fois les retours rangés, nous pouvons aussi essuyer les étagères dégagées sous le comptoir."
+        ]
       },
       {
-        h2: "Les rues commerçantes de Lyon, et leurs contraintes",
-        paragraphs: [
-          "Nous intervenons dans les boutiques de la Presqu’île — rue de la République, rue Victor-Hugo, rue du Président-Édouard-Herriot, autour de Bellecour et des Cordeliers —, dans le Vieux Lyon, à la Croix-Rousse, aux Brotteaux, autour de la Part-Dieu, à Monplaisir, ainsi qu’à Villeurbanne, Caluire, Écully et dans le reste de la métropole.",
-          "Chaque secteur a ses contraintes. Dans les rues piétonnes et le Vieux Lyon, l’accès est limité en journée : intervenir tôt le matin règle la question, avant les livraisons et l’ouverture. Les pavés et les rues très passantes ramènent davantage de poussière et de gravillons vers l’entrée, d’où l’intérêt de renforcer la zone de la porte. Dans les centres et galeries, les horaires d’accès sont fixés par le gestionnaire : nous calons notre passage sur eux, pas l’inverse.",
-        ],
+        "h2": "Vitrines de magasin et portes vitrées",
+        "paragraphs": [
+          "Nous lavons les vitrines et les portes vitrées côté intérieur et côté extérieur, sur les parties accessibles depuis le sol. Nous nettoyons également les poignées, les encadrements et les rebords accessibles. Sur une porte à pousser, nous reprenons les empreintes sur le verre autour de la plaque et les marques en partie basse.",
+          "La porte peut nécessiter un nettoyage à chaque passage alors que la grande vitrine sur rue reste nette. Nous distinguons les deux dans le devis. Pour la face intérieure, le meilleur créneau correspond souvent au changement de décor, entre le retrait des anciens mannequins et la pose du nouveau fond de vitrine.",
+          "Si vous conservez un lettrage, des horaires adhésifs ou un film décoratif, montrez-nous les bords fragiles. Nous vérifions aussi avec vous quelles affiches doivent rester en place pendant les soldes."
+        ]
       },
       {
-        h2: "Comment démarre l’entretien de votre magasin",
-        list: [
-          "Une visite de quinze minutes sur place, à l’heure qui vous arrange, pour voir la surface, la vitrine, la réserve et les sanitaires.",
-          "Un devis écrit sous 24h, qui détaille ce qui est fait à chaque passage et ce qui l’est moins souvent (vitrine, réserve, dessous de présentoirs).",
-          "Un premier passage contrôlé, avec un point avec vous après les deux premières semaines pour ajuster ce qui doit l’être.",
-          "Un contrat sans durée d’engagement, avec un préavis court et réciproque. Et si un point ne convient pas, nous repassons sous 48h, sans frais.",
-        ],
+        "h2": "Pharmacies et parapharmacies à Lyon",
+        "paragraphs": [
+          "Pour le nettoyage d’une pharmacie, nous définissons avec le titulaire les espaces ouverts à notre équipe. Dans la zone de vente, nous entretenons les sols entre les rayons, les vitrages et les parties dégagées des présentoirs. Au comptoir, nous essuyons les surfaces libérées par votre personnel, la façade et les séparations vitrées accessibles.",
+          "En arrière-boutique, nous pouvons inclure les allées de la réserve, les sanitaires et les bureaux. Les documents et les commandes restent à leur place. Nous n’intervenons jamais dans le préparatoire et nous ne manipulons aucun produit de santé. Si des produits occupent une tablette, votre équipe peut la libérer avant notre passage ou la laisser hors du périmètre convenu."
+        ]
       },
+      {
+        "h2": "Coiffeurs, instituts de beauté, opticiens et showrooms",
+        "paragraphs": [
+          "Dans un salon de coiffure, les cheveux s’accumulent autour des socles des fauteuils, le long des plinthes et sous les repose-pieds. Nous aspirons ces zones avant le lavage et retirons les projections sur les miroirs. Dans un institut, nous convenons avec vous des cabines disponibles pour l’entretien des sols, des portes et du mobilier dégagé. Les instruments restent à la charge de votre personnel.",
+          "Chez un opticien, nous nettoyons les miroirs d’essayage, les tables de vente dégagées et les faces accessibles des vitrines de présentation. Vous pouvez prévoir le nettoyage des tablettes intérieures au moment où votre équipe renouvelle les montures.",
+          "Dans un showroom, nous suivons le parcours des visiteurs entre les meubles, les échantillons et les espaces de démonstration. Nous dépoussiérons les socles accessibles et entretenons les sols sous les débords du mobilier. Les pièces exposées restent dans la disposition choisie par votre équipe."
+        ]
+      },
+      {
+        "h2": "Réserve, arrière-boutique et sanitaires",
+        "paragraphs": [
+          "À la réception des colis, les morceaux de carton et les débris d’emballage se glissent sous les étagères. Nous aspirons les passages libres et les dessous accessibles, puis lavons le sol jusqu’à la porte de livraison. Nous vidons les corbeilles prévues et déposons les sacs au point de collecte indiqué. Signalez-nous les emballages que vous gardez pour les retours fournisseurs.",
+          "Dans les sanitaires du personnel et ceux ouverts aux clients, nous nettoyons les lavabos, les robinets, les miroirs, les cuvettes et les sols. Nous désinfectons les poignées, les verrous et les commandes de chasse. Si les clients empruntent un couloir pour y accéder, nous incluons ce trajet dans le circuit de nettoyage de la boutique."
+        ]
+      },
+      {
+        "h2": "Boutiques sur rue et enseignes en galerie marchande",
+        "paragraphs": [
+          "Sur la Presqu’île, nous intervenons de la place Carnot à Bellecour par la rue Victor-Hugo, ainsi que rue de la République et autour des Cordeliers. Pour une boutique en rue piétonne ou dans le Vieux Lyon, précisez où se trouve l’accès de service. Une entrée par la cour peut permettre de rejoindre la réserve sans traverser la vitrine en cours d’installation.",
+          "À la Part-Dieu ou à Confluence, nous pouvons intervenir pour une enseigne dans sa cellule de galerie marchande. Nous vérifions les horaires autorisés, la porte à emprunter et les conditions d’accès avant la levée du rideau. Nous entretenons le local de l’enseigne. Nous ne prenons en charge ni le centre commercial entier ni ses parties communes.",
+          "Pour plusieurs boutiques d’une même enseigne, par exemple à la Croix-Rousse, à Monplaisir, à Villeurbanne et à Caluire, nous coordonnons les plannings avec un interlocuteur unique. Chaque responsable peut préciser les particularités de son magasin, comme une réserve à l’étage ou une seconde vitrine sur une autre rue."
+        ]
+      },
+      {
+        "h2": "Soldes, inventaire et ouverture d’un nouveau magasin",
+        "paragraphs": [
+          "Pendant les soldes, les portants supplémentaires réduisent parfois la largeur des allées. Nous revoyons avec vous les passages disponibles et la fréquence de nettoyage des cabines, des miroirs et de la file d’attente en caisse. Si vous ouvrez exceptionnellement le dimanche, indiquez-nous les horaires dès que vous les connaissez.",
+          "Le soir de l’inventaire, les articles comptés peuvent rester au sol ou sur des tables. Nous convenons avec le responsable des rayons déjà libérés. Si le comptage occupe toute la boutique, nous pouvons prévoir le ménage après le rangement ou le lendemain avant l’ouverture.",
+          "Avant la première ouverture, précisez où en est l’installation. Une boutique vide permet de laver le sol jusqu’aux plinthes. Une fois les meubles montés et les cartons retirés, nous pouvons reprendre les poussières sur les tablettes, les miroirs, les cabines et les vitrines. Si des travaux viennent de se terminer, signalez les résidus de chantier pour les distinguer du nettoyage avant mise en rayon."
+        ]
+      }
     ],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-12-10',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Intervenez-vous avant l’ouverture du magasin ?', a: "Oui, c’est le cas le plus fréquent. Nous intervenons tôt le matin avant l’arrivée de votre équipe, ou le soir après la fermeture, selon ce qui vous arrange." },
-      { q: 'Nettoyez-vous la vitrine extérieure ?', a: "Oui, la vitrine et la devanture accessibles en sécurité sont traitées. C’est souvent la prestation qui a le plus d’impact visible sur la fréquentation." },
-      { q: 'Pouvez-vous gérer plusieurs boutiques d’une même enseigne ?', a: "Oui, nous organisons des tournées multi-sites avec un planning coordonné et un interlocuteur unique pour l’ensemble de vos points de vente." },
-      { q: 'Quelle fréquence recommandez-vous ?', a: "Cela dépend de votre flux. Un commerce à forte fréquentation gagne à un passage quotidien ; deux à trois passages hebdomadaires suffisent souvent pour une boutique plus calme." },
-      { q: "Faut-il nettoyer toute la surface à chaque passage ?", a: "Rarement, et ce n’est pas le plus efficace. La salissure entre par la porte : traiter intensivement la zone d’entrée à chaque passage et le fond du magasin plus espacé donne un résultat perçu bien meilleur, à temps égal." },
-      { q: "Mon local sent le renfermé, que faire ?", a: "C’est presque toujours identifiable : réserve mal ventilée, poubelle jamais lavée, siphon asséché ou textile humide. L’équipe sur place ne le perçoit plus, c’est pour cela que nous le signalons. Ce n’est pas une fatalité et cela se traite." },
-      { q: "Faut-il être présent pendant le ménage ?", a: "Non. La plupart de nos clients commerçants nous confient une clé ou un badge, inventorié et rangé à part. Nous intervenons avant votre arrivée et le magasin est prêt à l’ouverture." },
-      { q: "Intervenez-vous dans les rues piétonnes et le Vieux Lyon ?", a: "Oui. L’accès y est limité en journée, c’est pourquoi nous passons tôt le matin, avant les livraisons et l’ouverture des boutiques." },
+      {
+        "q": "Peut-on vous confier uniquement la surface de vente ?",
+        "a": "Oui. Vous pouvez garder la réserve et les locaux du personnel à votre charge. Nous précisons sur le devis si les cabines, la caisse, l’entrée et les vitrines font partie du passage prévu."
+      },
+      {
+        "q": "Faut-il retirer les articles des rayons chaque soir ?",
+        "a": "Non. Nous travaillons autour des articles en place. Pour dépoussiérer une étagère entière, indiquez-nous le jour où vous la videz. Nous pouvons alors intervenir avant que votre équipe ne la garnisse à nouveau."
+      },
+      {
+        "q": "Comment choisir la fréquence du ménage en magasin ?",
+        "a": "Observez la boutique à la fermeture, un jour calme puis un jour de forte affluence. Si les cabines et l’entrée demandent une reprise quotidienne, nous pouvons les privilégier et espacer le lavage intégral des vitrines ou l’entretien de la réserve."
+      },
+      {
+        "q": "Pouvez-vous passer après la fermeture sans le responsable ?",
+        "a": "Oui, si nous disposons de l’accès convenu. Nous vérifions avec vous la remise des clés ou du badge, les consignes pour le rideau métallique et l’alarme ainsi que la personne à joindre en cas de difficulté."
+      },
+      {
+        "q": "Que prévoir si la grille masque la vitrine le soir ?",
+        "a": "Nous pouvons dissocier le lavage extérieur du ménage intérieur. Indiquez-nous quand la grille est relevée et qui peut l’ouvrir. Nous cherchons avec vous un créneau qui laisse la devanture accessible depuis le sol."
+      },
+      {
+        "q": "Comment demander un devis pour le nettoyage de plusieurs magasins ?",
+        "a": "Dans votre demande de devis en ligne, indiquez les adresses, les surfaces de vente, les jours de fermeture et les prestations souhaitées par boutique. Précisez les accès en galerie et les éventuelles ouvertures du dimanche pour que nous puissions organiser les visites."
+      }
     ],
     related: ['nettoyage-vitres-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-restaurant-lyon', 'nettoyage-salon-de-the-lyon', 'nettoyage-vieux-lyon'],
   },
@@ -1262,11 +1374,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-restaurant-lyon',
     keyword: 'nettoyage restaurant Lyon',
     eyebrow: 'Restauration',
-    h1: 'Nettoyage de restaurant à Lyon',
-    title: "Nettoyage de restaurant à Lyon — salle et sanitaires, hors service",
-    description: "Nettoyage de restaurant à Lyon : salle, sanitaires, sols et surfaces, en appui de votre plan de maîtrise sanitaire. Hors service. Devis sous 24h.",
+    h1: "Nettoyage de restaurant à Lyon, de la salle à la cuisine",
+    title: "Nettoyage de restaurant à Lyon | Salle et cuisine",
+    description: "Nettoyage de restaurant à Lyon après le service ou avant l’ouverture. Salle, bar, terrasse, sanitaires et dégraissage en cuisine. Devis en ligne.",
     intro:
-      "En restauration, la propreté n’est pas qu’une question d’image : c’est une obligation quotidienne, contrôlée, et le premier motif d’avis négatif en ligne. MonCleanerPro accompagne restaurants, brasseries et bars de Lyon sur l’entretien de la salle, des sanitaires et des zones de production, en appui de votre plan de maîtrise sanitaire — avec des passages de nuit ou entre deux services pour ne jamais bloquer votre exploitation.",
+      "Le dernier client est parti, la salle est débarrassée et la plonge tourne encore. Nous pouvons commencer côté salle et garder le passage entre la cuisine et le bar pour la fin. Si votre brigade termine tard, nous pouvons aussi intervenir le matin avant les premières préparations. MonCleanerPro assure le nettoyage de restaurants, de bouchons et de brasseries à Lyon et dans la métropole. Vous pouvez nous confier l’entretien régulier de la salle et des sanitaires, le lessivage ponctuel de la cuisine professionnelle ou une remise en état avant la réouverture. En cuisine, nous suivons le plan de nettoyage de votre établissement et définissons avec vous les tâches qui restent à la brigade.",
     highlights: [
       { title: 'La nuit ou entre deux services', text: "Votre salle est rendue prête pour le service suivant, sans jamais empiéter sur vos heures d’ouverture." },
       { title: 'Salle et sanitaires', text: "Les deux zones que le client juge. Sols dégraissés, banquettes, sanitaires désinfectés et réapprovisionnés." },
@@ -1284,47 +1396,103 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: "Nous intervenons en appui de votre plan de maîtrise sanitaire, pas à sa place",
-        paragraphs: [
-          "La distinction est essentielle et nous la posons avant tout devis. Votre plan de maîtrise sanitaire couvre la cuisine, les surfaces de travail, le matériel de production et les protocoles que votre équipe applique en service : cela relève de votre responsabilité d’exploitant et ne peut pas être délégué à un prestataire de nettoyage.",
-          "Notre périmètre est celui qui l’entoure et que l’équipe n’a ni le temps ni les moyens de traiter en fin de service : la salle et son mobilier, les sanitaires accessibles au public, les sols et leurs plinthes, les vitrages et la devanture, les circulations, les abords. C’est ce partage clair qui rend la prestation utile — un prestataire qui prétend absorber votre plan de maîtrise sanitaire vous expose plutôt qu’il ne vous aide.",
-        ],
+        "h2": "Que reste-t-il à faire après le service du soir ?",
+        "paragraphs": [
+          "Lors de la visite, nous reprenons le déroulement de votre fermeture. Qui débarrasse le bar ? Où les serveurs rangent-ils les chaises de terrasse ? Par quelle porte sortent les poubelles ? Ces détails nous permettent de décider dans quel ordre nettoyer les pièces et à quel moment laver les sols.",
+          "Si les serveurs préparent les tables du lendemain le soir même, nous convenons du moment où les plateaux sont libres pour le nettoyage. Si vous préférez dresser le matin, nous pouvons remettre les tables et les chaises dans la disposition convenue après avoir lavé le sol. Précisez-nous les changements prévus pour un groupe ou une privatisation.",
+          "Certains restaurants reçoivent leurs livraisons par la salle avant l’ouverture. Dans ce cas, nous repérons le trajet des caisses jusqu’à la réserve. Selon l’horaire de réception, nous terminons par cette allée ou nous laissons le passage libre pendant que nous entretenons le reste de la salle."
+        ]
       },
       {
-        h2: "La graisse ne se nettoie pas comme la saleté",
-        paragraphs: [
-          "C’est ce qui distingue un restaurant de tout autre local recevant du public. La cuisson libère un aérosol gras qui ne reste pas en cuisine : il migre en salle et se dépose partout, en couche invisible, sur les luminaires, le haut des murs, les dossiers de chaises, les cadres et les grilles de ventilation. Cette couche capte ensuite la poussière, et c’est ce mélange qui donne au bout de quelques mois cet aspect terne que le lavage des sols ne corrige jamais.",
-          "Elle demande un dégraissant et un temps de pose, pas un passage rapide au chiffon — et un dosage adapté au support, une peinture mate et un inox n’acceptant pas le même produit. Nous distinguons donc, dans le devis, l’entretien courant de la salle et le dégraissage périodique des surfaces hautes, qui se traite quelques fois par an mais change complètement l’aspect général.",
-          "Une limite claire en revanche : le dégraissage des conduits et des systèmes d’extraction relève d’entreprises certifiées pour cette intervention, avec l’attestation qui l’accompagne. Ce n’est pas notre métier et nous ne le proposons pas.",
-        ],
+        "h2": "Salle de restaurant, banquettes et bar",
+        "paragraphs": [
+          "Sous une table à pied central, les miettes se logent contre le socle. Le long d’une banquette, elles glissent entre l’assise et le dossier. Nous aspirons les interstices accessibles et les bords de la salle, y compris sous les avancées des banquettes fixes. Nous nettoyons les assises selon leur revêtement et essuyons les dossiers de chaises, souvent saisis avec les mains en quittant la table.",
+          "Sur les tables débarrassées, nous reprenons les plateaux et leurs chants. Nous vérifions aussi les pieds et les traverses, où les projections de sauce ou de boisson peuvent passer inaperçues au moment du débarrassage. Pour les sols, nous adaptons le lavage au carrelage, au parquet ou au revêtement souple présent dans chaque pièce.",
+          "Au bar, un verre renversé laisse parfois une trace collante tout le long de la façade et jusque sous le repose-pieds. Nous nettoyons le comptoir dégagé, son rebord côté service, la façade, les pieds des tabourets et le sol derrière le bar. Vous nous indiquez où s’arrête notre intervention autour des tireuses, de la machine à café et de la verrerie.",
+          "Si la salle donne directement sur la cuisine, regardez les dessus de cadres, les appliques et les rebords des cloisons. Quand la poussière adhère à un dépôt gras, nous pouvons prévoir un dégraissage ponctuel des surfaces accessibles après vérification de leur finition."
+        ]
       },
       {
-        h2: "Bouchons, brasseries, bars : les contraintes lyonnaises",
-        paragraphs: [
-          "Nous intervenons dans les restaurants de la Presqu’île, du Vieux Lyon, de la Croix-Rousse, des quais de Saône et du Rhône, des Brotteaux et de la Part-Dieu, ainsi qu’à Villeurbanne et dans le reste de la métropole. Les contraintes se ressemblent d’un quartier à l’autre : des salles souvent petites et très occupées, des caves et des arrière-salles voûtées où l’humidité s’installe, des sanitaires en sous-sol que le client découvre en dernier et juge en premier.",
-          "Les terrasses ajoutent leur part : poussière, pollens et feuilles qui entrent avec chaque client, vitrages de véranda marqués par les mains et la pluie. Nous les intégrons au planning à la saison où elles servent, pas toute l’année.",
-        ],
+        "h2": "Terrasse et accès aux sanitaires",
+        "paragraphs": [
+          "À l’ouverture de la terrasse, nous retirons les feuilles et les débris entre les pieds de table, nettoyons le mobilier et reprenons les vitrages accessibles des séparations. Nous vérifions le seuil et le rail des baies coulissantes. Si le mobilier extérieur rentre en salle chaque soir, nous prévoyons avec vous un emplacement qui permette de nettoyer le sol des deux côtés de la baie.",
+          "Dans les sanitaires, nous nettoyons les cuvettes, les lavabos, les robinets, les miroirs et les sols. Nous désinfectons les points de contact, dont les verrous, les poignées et les commandes de chasse. Nous pouvons aussi réapprovisionner les distributeurs avec les consommables que vous mettez à disposition.",
+          "Lorsque les toilettes se trouvent en sous-sol ou au fond d’une autre salle, nous incluons dans le parcours les marches, la main courante, les paliers et les portes intermédiaires. Nous vérifions en particulier les angles du palier où s’accumulent les poussières poussées par les passages."
+        ]
       },
       {
-        h2: "Comment démarre l’entretien de votre restaurant",
-        list: [
-          "Une visite hors service, pour voir la salle, les sanitaires, les sols et poser par écrit ce qui relève de nous et ce qui reste dans votre plan de maîtrise sanitaire.",
-          "Un devis écrit sous 24h, qui sépare l’entretien courant du dégraissage périodique des surfaces hautes.",
-          "Des passages calés sur vos jours de fermeture et vos horaires : la nuit, tôt le matin ou entre deux services.",
-          "Un contrat sans durée d’engagement, et si un point ne convient pas, nous repassons sous 48h, sans frais.",
-        ],
+        "h2": "Nettoyage et lessivage d’une cuisine professionnelle à Lyon",
+        "paragraphs": [
+          "Nous examinons avec le chef les surfaces à traiter, les consignes prévues pour chacune et les postes qui seront disponibles à notre arrivée. Vous pouvez par exemple garder l’entretien des plans de travail en fin de service et nous confier le lessivage des murs, les abords de la plonge et le dégraissage des sols."
+        ]
       },
+      {
+        "h2": "Murs, crédences et cloisons",
+        "paragraphs": [
+          "Les projections derrière le piano et les coulures près de la plonge demandent un travail différent. Nous repérons les dépôts sur les carreaux, les joints, les crédences en inox et les peintures lessivables. Nous vérifions jusqu’où nous pouvons accéder derrière les postes fixes. Si une partie du mur est masquée, nous précisons avec vous ce qui pourra être dégagé pour le lessivage.",
+          "Nous travaillons des parties hautes accessibles vers les plinthes. Nous reprenons les rebords, les angles entre les cloisons et les retours de carrelage avant de passer au sol. Une cloison peinte dont la finition est fragile demande une vérification préalable avec votre équipe."
+        ]
+      },
+      {
+        "h2": "Plans de travail, plonge et piano de cuisson",
+        "paragraphs": [
+          "Nous nettoyons les plans libérés des denrées, des récipients et des ustensiles, en suivant les consignes de votre plan de nettoyage pour les surfaces en contact avec les aliments. Nous incluons les rebords, les raccords avec la crédence et les parties accessibles autour des bacs.",
+          "À la plonge, nous intervenons après le rangement de la vaisselle. Nous nettoyons les bacs, les égouttoirs, la robinetterie et les parois exposées aux éclaboussures. Sous les bacs, nous dégraissons les pieds et le sol accessible, jusque dans les angles le long du mur.",
+          "Sur le piano de cuisson, nous intervenons en surface, une fois le poste arrêté, refroidi et libéré par la brigade. Nous dégraissons les faces accessibles et les rebords convenus avec le chef. Le démontage et l’entretien des éléments internes restent hors prestation."
+        ]
+      },
+      {
+        "h2": "Chambres froides, sols et sortie des déchets",
+        "paragraphs": [
+          "Pour les chambres froides, nous nous limitons au nettoyage de surface des portes, poignées, parois et sols accessibles et dégagés. Votre équipe organise le déplacement des denrées et nous indique les compartiments disponibles. Nous ne touchons pas aux installations frigorifiques.",
+          "Au sol, nous insistons sur le trajet entre la cuisson et la plonge, les pieds des tables de préparation, les plinthes et les abords des siphons. Nous adaptons le dégraissage au relief du carrelage. Si vous nous confiez la sortie des déchets et l’entretien du local poubelles, nous prévoyons le dernier lavage du passage après la sortie des bacs."
+        ]
+      },
+      {
+        "h2": "Quelle partie de la hotte de cuisine pouvons-nous dégraisser ?",
+        "paragraphs": [
+          "Pour l’entretien d’une hotte de restaurant à Lyon, nous dégraissons uniquement les parties accessibles, à savoir la façade, la casquette et les filtres démontables. Lors de la visite, nous vérifions avec vous l’accès à ces éléments au-dessus de la ligne de cuisson. Le devis précise les pièces concernées.",
+          "Nous ne réalisons ni le nettoyage des conduits d’extraction ni le ramonage réglementaire. Pour ces interventions, faites appel à une entreprise spécialisée qui vous remettra le certificat correspondant. Le dégraissage des parties accessibles de la hotte par MonCleanerPro ne donne pas lieu à ce certificat.",
+          "Si vous programmez les deux interventions pendant la fermeture annuelle, indiquez-nous la date retenue pour les conduits. Nous pourrons organiser le lessivage des parois et le nettoyage final des surfaces de cuisine après le passage de l’entreprise spécialisée."
+        ]
+      },
+      {
+        "h2": "Remise en état avant un contrôle ou une réouverture",
+        "paragraphs": [
+          "Avant un contrôle sanitaire, vous pouvez nous transmettre les points de votre plan de nettoyage qui demandent une reprise. Lors de la visite, nous distinguons les dépôts accessibles, comme la graisse au pied du piano, des défauts du support, comme un joint détérioré. Vous savez ainsi ce que le nettoyage peut corriger et ce qui nécessite une réparation.",
+          "Nous intervenons sur les tâches convenues sous votre direction. Nous ne délivrons pas d’attestation de conformité HACCP et nous ne garantissons pas le résultat d’un contrôle sanitaire.",
+          "Pour une fermeture annuelle, profitez du rangement des réserves et des ustensiles pour nous signaler les étagères et les parois qui seront dégagées. Nous pouvons programmer le lessivage de la cuisine pendant que les postes sont libres, puis reprendre la salle, les vitrages et la terrasse avant la réouverture.",
+          "En cas de reprise d’un restaurant après travaux, précisez si des artisans doivent encore intervenir. Les poussières de perçage sur les banquettes et les dépôts gras anciens sur les murs de cuisine demandent des traitements différents. Nous les distinguons dans le devis pour organiser le passage après les dernières finitions."
+        ]
+      }
     ],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-12-10',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Intervenez-vous la nuit ou tôt le matin ?', a: "Oui, la restauration impose des créneaux décalés : nous intervenons après la fermeture ou très tôt le matin, selon votre organisation de service." },
-      { q: 'Remplacez-vous le nettoyage fait par la brigade ?', a: "Non. L’entretien courant des équipements de production et le respect de votre plan de maîtrise sanitaire restent de votre responsabilité. Nous intervenons en complément, sur la salle, les sanitaires et le dégraissage en profondeur." },
-      { q: 'Nettoyez-vous les hottes et conduits d’extraction ?', a: "Le dégraissage des conduits d’extraction relève d’une entreprise spécialisée et certifiée pour cette prestation. Nous traitons les surfaces accessibles et vous orientons pour le reste." },
-      { q: 'Pouvez-vous intervenir avant une ouverture ou une réouverture ?', a: "Oui, la remise en état complète avant une ouverture, une reprise de fonds ou une réouverture après travaux fait partie de nos prestations." },
-      { q: "Nettoyez-vous la cuisine ?", a: "La cuisine, les surfaces de travail et le matériel de production relèvent de votre plan de maîtrise sanitaire et de votre responsabilité d’exploitant. Nous intervenons sur ce qui l’entoure : salle, sanitaires, sols, vitrages, circulations et abords." },
-      { q: "Prenez-vous en charge les conduits d’extraction ?", a: "Non. Le dégraissage des conduits et systèmes d’extraction relève d’entreprises certifiées, avec l’attestation correspondante. Nous le disons au devis plutôt que de vous laisser le découvrir." },
-      { q: "Pourquoi ma salle paraît terne malgré un nettoyage quotidien ?", a: "Parce que l’aérosol gras de cuisson se dépose en couche invisible sur les luminaires, le haut des murs et les dossiers de chaises, puis capte la poussière. Un lavage des sols n’y change rien : il faut un dégraissage périodique des surfaces hautes, quelques fois par an." },
+      {
+        "q": "Peut-on vous confier seulement la salle et les sanitaires ?",
+        "a": "Oui. Si votre brigade entretient toute la cuisine, nous pouvons limiter nos passages aux espaces ouverts aux clients. Nous précisons ensemble si le comptoir, l’arrière du bar et la terrasse font partie de cette prestation."
+      },
+      {
+        "q": "Pouvez-vous intervenir entre les services du midi et du soir ?",
+        "a": "Oui, selon les espaces disponibles. Si la cuisine poursuit les préparations, nous pouvons reprendre la salle et les sanitaires entre les services et réserver le dégraissage de la cuisine pour le soir ou le jour de fermeture."
+      },
+      {
+        "q": "Faut-il vider toute la cuisine pour un lessivage des murs ?",
+        "a": "Nous repérons d’abord les parois concernées. Votre brigade dégage les plans et range les denrées et les ustensiles à proximité. Si un meuble fixe bloque l’accès à une paroi, nous délimitons la partie accessible avec le chef."
+      },
+      {
+        "q": "Pouvez-vous nettoyer une chambre froide encore en service ?",
+        "a": "Nous pouvons entretenir les faces extérieures et les poignées. Pour les surfaces intérieures, nous convenons avec vous des espaces que votre équipe pourra libérer selon vos consignes de stockage. La gestion des denrées reste entre vos mains."
+      },
+      {
+        "q": "Peut-on demander un dégraissage ponctuel sans contrat régulier ?",
+        "a": "Oui. Indiquez les surfaces concernées et l’occasion prévue, par exemple une fermeture annuelle ou une reprise de fonds. Nous vérifions sur place les accès, l’état des revêtements et la répartition des tâches avec votre équipe."
+      },
+      {
+        "q": "Quelles informations fournir pour un devis de nettoyage de restaurant à Lyon ?",
+        "a": "Précisez dans votre demande en ligne le quartier, les jours de service, les horaires de départ de la brigade et les pièces à entretenir. Pour un bouchon du Vieux Lyon avec une salle à l’étage ou une brasserie des Brotteaux avec terrasse, indiquez aussi les accès et l’emplacement du mobilier après la fermeture."
+      }
     ],
     related: ['nettoyage-commerce-lyon', 'nettoyage-vitres-lyon', 'nettoyage-fin-de-chantier-lyon', 'nettoyage-salon-de-the-lyon'],
   },
@@ -1488,7 +1656,7 @@ export const SEO_PAGES: SeoPage[] = [
     eyebrow: "Laboratoires",
     h1: "Nettoyage de laboratoire à Lyon",
     title: "Nettoyage de laboratoire à Lyon : sols, locaux et bureaux",
-    description: "Nettoyage de laboratoires à Lyon : sols, circulations, vestiaires, sanitaires et bureaux, selon vos consignes. Hors paillasses et équipements.",
+    description: "Nettoyage de laboratoires à Lyon et dans le Rhône : sols, circulations, vestiaires, sanitaires et bureaux, selon vos consignes. Hors paillasses et équipements.",
     intro:
       "Un laboratoire a deux visages : des zones techniques où chaque surface compte, et des locaux plus ordinaires — circulations, vestiaires, sanitaires, bureaux, salles de pause — qui doivent rester impeccables sans jamais interférer avec l’activité. MonCleanerPro assure le nettoyage des laboratoires d’analyses, de recherche et de contrôle qualité à Lyon et dans le Rhône, en suivant vos consignes d’accès et d’hygiène, avec une règle simple : vos manipulations, vos paillasses et vos équipements restent à vos équipes.",
     highlights: [
@@ -2584,11 +2752,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-fin-de-bail-lyon',
     keyword: 'nettoyage fin de bail Lyon',
     eyebrow: 'Fin de bail',
-    h1: 'Nettoyage de fin de bail à Lyon',
-    title: "Nettoyage fin de bail à Lyon avant l'état des lieux de sortie",
-    description: "Nettoyage de fin de bail à Lyon avant état des lieux de sortie : cuisine, sanitaires, vitres, sols, traces. Intervention rapide, devis sous 24h.",
+    h1: "Nettoyage de fin de bail à Lyon avant la remise des clés",
+    title: "Nettoyage de fin de bail à Lyon avant l’état des lieux",
+    description: "Préparez votre état des lieux de sortie à Lyon. Nous nettoyons la cuisine, les sanitaires, les vitres et les sols avant la remise des clés à l’agence.",
     intro:
-      "Un état des lieux de sortie se joue sur des détails que personne ne regarde le reste de l'année : l'intérieur du four, le joint de la douche, les traces au-dessus des radiateurs, la vitre côté rue. Vous avez déménagé, vous rendez les clés dans quelques jours, et le temps qu'il reste ne suffit plus. Nous intervenons à Lyon et dans la métropole pour remettre le logement dans l'état attendu par le bailleur ou l'agence, avant le rendez-vous de sortie.",
+      "L’agence vous a donné rendez-vous pour l’état des lieux de sortie. En relisant la fiche d’entrée, vous retrouvez la mention d’une rayure sur le parquet du séjour. Dans la cuisine, vous voyez aussi que la vitre du four a besoin d’être dégraissée. Le premier point mérite d’être rappelé lors de la visite. Nous pouvons nous charger du second. Nous préparons les logements en fin de bail à Lyon et dans la métropole. Pour organiser notre passage, donnez-nous la date de la visite avec le propriétaire ou son représentant et précisez jusqu’à quand vous avez accès au logement. Nous convenons avec vous des pièces et des équipements à nettoyer avant ce rendez-vous.",
     highlights: [
       { title: 'Sur le calendrier de l\'état des lieux', text: "Nous nous calons sur votre date de rendez-vous, pas l'inverse. L'intervention a lieu avant, jamais le matin même dans l'urgence." },
       { title: 'Les points réellement contrôlés', text: "Nous traitons en priorité ce que regarde un état des lieux : cuisine, sanitaires, vitrages, sols, traces et fixations murales." },
@@ -2605,43 +2773,94 @@ export const SEO_PAGES: SeoPage[] = [
     ],
     sections: [
       {
-        h2: 'Ce que regarde vraiment un état des lieux de sortie',
-        paragraphs: [
-          "Les retenues sur dépôt de garantie portent presque toujours sur les mêmes postes. Ce ne sont pas les plus visibles au quotidien, c'est justement pour ça qu'ils sont oubliés dans un déménagement.",
-        ],
-        list: [
-          "L'intérieur du four et la hotte — le poste numéro un, et le plus long à rattraper.",
-          "Les joints et parois de douche, entartrés ou noircis : un logement peut être impeccable partout ailleurs et se faire retenir là-dessus.",
-          "Les vitres, y compris les encadrements et les rails de fenêtres.",
-          "Les traces derrière les meubles déplacés, et les marques laissées par les fixations murales.",
-          "Les plinthes et les angles de sol, que le passage d'aspirateur ne prend jamais.",
-          "L'intérieur des placards et du réfrigérateur s'il reste en place.",
-        ],
+        "h2": "Reprendre l’état des lieux d’entrée pièce par pièce",
+        "paragraphs": [
+          "Servez-vous du document comme d’un guide pour faire le tour du logement. Si la cuisine y figure comme équipée, retrouvez la liste des appareils. Le four encastré, la hotte et le réfrigérateur sont faciles à repérer. Pensez aussi aux accessoires rangés à part, comme la plaque du four posée dans le tiroir sous la cuisinière.",
+          "Relisez les observations sur les murs et les sols. Une trace de main sur une porte peinte et un éclat dans la peinture peuvent se ressembler sur une photo prise de loin. Envoyez-nous une vue de la porte entière et une vue rapprochée de la marque. Nous pourrons vous dire ce qui paraît relever du ménage et ce qu’il faudra examiner sur place.",
+          "Si vos affaires sont encore réparties entre plusieurs adresses, notre page sur le [nettoyage avant et après déménagement à Lyon](https://moncleanerpro.fr/nettoyage-demenagement-lyon) vous aide à choisir le moment où les pièces seront libres. Gardez une marge entre notre passage et la visite de sortie pour pouvoir vérifier vous-même le résultat."
+        ]
       },
       {
-        h2: 'Nettoyage de fin de bail ou remise en état : ce n\'est pas la même chose',
-        paragraphs: [
-          "Un nettoyage de fin de bail rend un logement propre. Il ne répare pas ce qui est abîmé, et c'est une distinction qui compte au moment de comparer des devis.",
-          "Un mur à repeindre, un parquet rayé, une vitre fêlée, un joint de silicone à refaire relèvent de travaux — pas du nettoyage. Nous vous le signalons au moment du devis, avec ce que ça change ou non pour votre état des lieux. Promettre qu'un nettoyage effacera une dégradation, ce serait vous vendre une déception le jour du rendez-vous.",
-        ],
+        "h2": "Dans la cuisine, nous ouvrons les placards et les appareils qui restent",
+        "paragraphs": [
+          "Nous commençons par les dessus de meubles accessibles et les grilles de ventilation. Puis nous nettoyons les étagères, les fonds de tiroirs, les façades et les poignées. Autour de la zone de cuisson, nous dégraissons la crédence, les plaques et la hotte en prêtant attention au dessous des meubles hauts.",
+          "Pour le four, nous traitons l’intérieur, la porte et les bords où les projections s’accumulent. Si le réfrigérateur fait partie de la location, videz les bacs et les balconnets. Signalez la présence d’un compartiment encore givré pour que nous puissions convenir de sa préparation avec vous.",
+          "Nous terminons par le plan de travail, la robinetterie et l’évier. Avant de passer au sol, nous vérifions le meuble sous l’évier, souvent le dernier à être vidé puisque les sacs et les produits de ménage y restent jusqu’au départ."
+        ]
       },
       {
-        h2: 'Quand faire intervenir, et avec quel préavis',
-        paragraphs: [
-          "Le bon moment se situe une fois le logement entièrement vidé, et un à trois jours avant l'état des lieux. Trop tôt, la poussière du déménagement retombe ; le matin même, il ne reste aucune marge si un poste demande plus de temps que prévu.",
-          "Prévenez-nous dès que vous connaissez votre date de sortie, même si le déménagement n'est pas encore fait : nous bloquons le créneau. Les fins de mois sont les périodes les plus tendues — c'est là que tous les baux se terminent, et c'est là que les disponibilités partent en premier.",
-        ],
+        "h2": "Dans la salle de bains, distinguer le tartre de l’usure",
+        "paragraphs": [
+          "Sur une paroi de douche, les dépôts se voient surtout une fois le verre sec. Nous nettoyons les parois et leurs profils, la robinetterie, le receveur ou la baignoire. Nous insistons sur la base des robinets et sur les angles autour de la vasque, puis nous passons aux miroirs et aux sanitaires.",
+          "Dans les toilettes, nous traitons la cuvette, l’abattant, la commande de chasse et le pied des WC. Si la pièce comporte un lave-mains ou un rangement, pensez à retirer les derniers flacons pour nous laisser accès aux surfaces.",
+          "Un joint peut rester foncé après nettoyage. S’il se décolle ou se fend, il faut envisager son remplacement. Nous pouvons vous signaler ce point pour que vous en discutiez avec l’agence. La réfection des joints ne fait pas partie du ménage de fin de bail."
+        ]
       },
+      {
+        "h2": "Chambres et séjour, du haut des portes aux plinthes",
+        "paragraphs": [
+          "Nous dépoussiérons les luminaires accessibles, les encadrements et les dessus de portes. Nous nettoyons les poignées et les interrupteurs, puis nous examinons les traces sur les murs. Autour d’un bureau ou d’une tête de lit, la peinture peut avoir changé de teinte. Nous tenons compte de sa finition avant de travailler une marque.",
+          "Pour les fenêtres, le nettoyage comprend les vitres intérieures, les cadres et les rebords. Nous passons dans les rails des baies coulissantes. Si vous souhaitez faire nettoyer une face extérieure, signalez-la au devis avec une photo de la fenêtre ouverte pour montrer l’accès.",
+          "Une fois les meubles partis, nous pouvons suivre les plinthes sur toute leur longueur et aspirer les angles. Nous lavons les sols selon leur revêtement, en terminant par le couloir et l’entrée où les cartons ont circulé. Nous vérifions ensuite les pièces avec la liste des tâches convenues."
+        ]
+      },
+      {
+        "h2": "Qui ouvre le logement et qui restitue les clés ?",
+        "paragraphs": [
+          "Vous avez déjà quitté Lyon et l’agence conserve un double ? Vérifiez avec elle que nous pouvons le retirer et convenez du lieu où le rapporter. Si vous nous confiez votre propre trousseau, précisez qui doit le récupérer pour la visite. Prévoyez aussi le badge du hall et la clé du portillon si l’entrée se fait par une cour.",
+          "Si une agence gère la sortie, indiquez qui détient les clés et à qui les rendre. Nous pouvons vous envoyer des photos après le ménage. Signalez les détails que vous souhaitez voir, par exemple l’intérieur du four ou l’emplacement libéré par un meuble de cuisine.",
+          "Pour un propriétaire qui prépare une remise en location à Bron, l’ordre des interventions compte aussi. Si des reprises de peinture ou des perçages sont prévus entre les occupants, nous organisons les finitions après ces travaux pour éviter que les poussières se déposent sur les sols propres."
+        ]
+      },
+      {
+        "h2": "Avant de refermer la porte",
+        "paragraphs": [
+          "Si vous revenez pour l’état des lieux, gardez de quoi regrouper les clés, les télécommandes et les badges. Vérifiez les rangements en hauteur et les patères derrière les portes. Un trousseau oublié dans un tiroir oblige à rouvrir le logement après la remise des clés.",
+          "Vous avez conservé des photos prises à votre arrivée ? Elles peuvent vous aider à retrouver la disposition des meubles et des accessoires dans une location meublée. Indiquez-nous les éléments à laisser visibles pour le rendez-vous, comme les clayettes du réfrigérateur ou les grilles du four."
+        ]
+      },
+      {
+        "h2": "Que préciser dans votre demande de devis ?",
+        "paragraphs": [
+          "Dans le [devis en ligne](https://moncleanerpro.fr/devis-en-ligne), indiquez la surface, les pièces d’eau, les appareils qui restent et la date de sortie. Ajoutez des photos de la cuisine et de la douche si la graisse ou le calcaire se sont accumulés. Indiquez si le rendez-vous avec le bailleur est confirmé ou si vous attendez encore une proposition de date.",
+          "Si l’agence vous a remis une liste de points à vérifier, transmettez-la avec votre demande. Nous précisons sur le devis les tâches retenues et les éventuels travaux à prévoir séparément, comme reboucher les trous de fixation ou repeindre un pan de mur."
+        ]
+      },
+      {
+        "h2": "Que vérifier avec le propriétaire avant la sortie ?",
+        "paragraphs": [
+          "Si le bailleur vous demande de laisser un appareil débranché et ouvert, transmettez-nous sa consigne. Pour une cuisine meublée, demandez où ranger les ustensiles après le nettoyage des tiroirs. Cela vous permettra de retrouver les accessoires à leur place au moment de faire l’inventaire ensemble.",
+          "Lorsque vous repassez dans le logement, ouvrez les placards et les fenêtres dont vous avez demandé le nettoyage. Regardez les angles derrière les portes ouvertes et le dessous des étagères à hauteur des yeux. Si une zone prévue au devis vous semble avoir été oubliée, indiquez-nous la pièce et l’emplacement précis avant de rendre les clés."
+        ]
+      }
     ],
     related: ['grand-menage-lyon', 'menage-domicile-lyon', 'nettoyage-vitres-lyon', 'nettoyage-apres-travaux-lyon'],
-    updatedAt: '2026-08-31',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: "Le nettoyage garantit-il de récupérer mon dépôt de garantie ?", a: "Personne ne peut le garantir : la restitution dépend aussi de l'état du logement lui-même, et un nettoyage ne répare pas une dégradation. Ce que nous garantissons, c'est que la propreté ne sera pas le motif de retenue." },
-      { q: 'Faut-il que le logement soit vide ?', a: "Ce n'est pas obligatoire, mais c'est nettement préférable : un logement vidé permet de traiter les sols, les plinthes et l'arrière des meubles, exactement là où portent les remarques. Si le mobilier reste, nous le signalons sur le devis." },
-      { q: 'Dois-je être présent pendant l\'intervention ?', a: "Non. Beaucoup de nos clients ont déjà quitté Lyon au moment du nettoyage. Nous convenons d'une remise de clés et nous vous envoyons des photos une fois terminé." },
-      { q: 'Combien de temps faut-il prévoir ?', a: "Cela dépend de la surface et de l'état, mais comptez une demi-journée pour un studio ou un T2, une journée pour un T3 ou T4. Le devis annonce la durée prévue et le nombre d'intervenants." },
-      { q: 'Intervenez-vous en urgence ?', a: "Quand nos plannings le permettent, oui — mais les fins de mois sont saturées, tous les baux se terminant aux mêmes dates. Appelez dès que votre date de sortie est connue, même sans certitude sur le déménagement." },
-      { q: 'Travaillez-vous avec les agences immobilières ?', a: "Oui, régulièrement, aussi bien pour le compte du locataire sortant que pour celui du bailleur avant une remise en location." },
+      {
+        "q": "Puis-je vous contacter dès que je donne mon préavis ?",
+        "a": "Oui. Indiquez la date de sortie envisagée et le moment où vous pensez libérer les pièces. Nous vérifions les possibilités de passage avec vous dès que le rendez-vous se précise."
+      },
+      {
+        "q": "Intervenez-vous dans une colocation si je suis seul à partir ?",
+        "a": "Indiquez votre chambre et les espaces communs concernés. Nous définissons avec vous les zones à nettoyer et les rangements à laisser intacts pour les autres occupants."
+      },
+      {
+        "q": "Faut-il vider les placards d’une location meublée ?",
+        "a": "Retirez vos affaires personnelles. Pour la vaisselle et les équipements du propriétaire, convenons des étagères à libérer et de la place des objets après nettoyage."
+      },
+      {
+        "q": "Le balcon et la cave sont-ils compris ?",
+        "a": "Mentionnez chaque annexe dans votre demande avec une photo et ses conditions d’accès. Vérifiez les espaces retenus sur le devis avant de nous confier les clés."
+      },
+      {
+        "q": "Le nettoyage garantit-il la restitution du dépôt de garantie ?",
+        "a": "Non. Nous pouvons retirer les salissures accessibles, mais une rayure dans un parquet ou une porte abîmée restera visible. Nous ne pouvons pas garantir la décision du bailleur."
+      },
+      {
+        "q": "Je suis propriétaire et la visite de sortie a déjà eu lieu. Pouvez-vous intervenir ?",
+        "a": "Oui, nous pouvons préparer le logement pour le prochain locataire. Transmettez-nous les observations relatives à la propreté et précisez quels équipements seront conservés ou remplacés avant la nouvelle location."
+      }
     ],
   },
   // ── Requête « prix » sur le B2B : forte intention, même politique que les
@@ -3861,7 +4080,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage fin de chantier Villeurbanne',
     eyebrow: 'Fin de chantier · Villeurbanne',
     h1: 'Nettoyage de fin de chantier à Villeurbanne',
-    title: "Nettoyage fin de chantier à Villeurbanne — MonCleanerPro",
+    title: "Nettoyage fin de chantier à Villeurbanne : devis sous 24h",
     description: "Nettoyage de fin de chantier à Villeurbanne : appartements rénovés, bâti ancien, locaux commerciaux. Poussière de plâtre, traces, vitres. Devis sous 24h.",
     intro:
       "Villeurbanne rénove beaucoup, et rarement du neuf : appartements des Gratte-Ciel, immeubles d’avant-guerre, copropriétés des années soixante remises au goût du jour pour de la location. Ces chantiers ont une signature — beaucoup de poussière de plâtre, des parquets anciens fragiles, des menuiseries à ne pas abîmer. MonCleanerPro assure le nettoyage de fin de chantier à Villeurbanne avec les gestes que ce bâti demande, pour livrer un logement prêt à louer ou à habiter.",
@@ -6531,14 +6750,14 @@ export const SEO_PAGES: SeoPage[] = [
   {
     slug: 'nettoyage-appartement-lyon',
     cluster: 'particuliers',
-    updatedAt: '2026-12-12',
+    updatedAt: "2027-01-01",
     keyword: 'nettoyage appartement Lyon',
     eyebrow: 'Appartement & maison',
-    h1: 'Nettoyage d’appartement et de maison à Lyon',
-    title: "Nettoyage appartement et maison à Lyon | MonCleanerPro",
-    description: "Nettoyage d’appartement ou de maison à Lyon : emménagement, déménagement, logement vide ou meublé, entretien régulier. Une prestation adaptée, devis sous 24h.",
+    h1: "Nettoyage d’appartement à Lyon, du studio au logement familial",
+    title: "Nettoyage d’appartement à Lyon | Ponctuel ou régulier",
+    description: "Nettoyage d’appartement à Lyon, du studio au grand logement familial. Cuisine, salle de bains, parquets et vitres selon vos besoins. Devis en ligne.",
     intro:
-      "« Nettoyer un appartement » recouvre des demandes très différentes : un logement vide à rendre avant un état des lieux, un appartement à préparer avant d’emménager, une maison à remettre d’aplomb après des mois difficiles, ou simplement un ménage régulier pour ne plus y penser. MonCleanerPro intervient dans tous ces cas à Lyon et dans la métropole. Cette page vous aide à identifier la bonne prestation — c’est ce qui évite de payer trop, ou de ne pas obtenir le résultat attendu.",
+      "Dans un studio, il suffit parfois de dégraisser le coin cuisine et de reprendre la douche pour retrouver un espace agréable à vivre. Dans un appartement en colocation, vous cherchez peut-être surtout à confier à une équipe l’entretien des pièces partagées. Quelles portes devons-nous ouvrir et que souhaitez-vous trouver propre à votre retour ? Nous intervenons à Lyon et dans la métropole pour un passage ponctuel ou un entretien régulier. Décrivez-nous une pièce qui vous pose problème, même si vous hésitez encore sur la formule. Nous pouvons partir de cette pièce pour établir le devis et y ajouter le reste de l’appartement selon vos priorités.",
     highlights: [
       { title: 'La prestation selon la situation', text: "Emménagement, déménagement, logement encrassé ou entretien courant : chaque cas a sa méthode et son périmètre." },
       { title: 'Appartement ou maison', text: "Étages sans ascenseur, parquets anciens, maison sur plusieurs niveaux : nous préparons l’intervention en fonction du logement réel." },
@@ -6554,56 +6773,86 @@ export const SEO_PAGES: SeoPage[] = [
     ],
     sections: [
       {
-        h2: 'Quelle prestation pour quelle situation ?',
-        paragraphs: [
-          "La première question n’est pas la surface, c’est la raison du nettoyage. Elle détermine ce qui doit être traité, avec quel niveau d’exigence, et souvent à quelle date. Voici les cas que nous rencontrons le plus souvent à Lyon.",
-        ],
-        list: [
-          "Vous quittez un logement loué : l’enjeu est l’état des lieux de sortie et la restitution du dépôt de garantie. C’est un nettoyage complet de logement vide, calé juste avant le rendez-vous — voir notre page dédiée au nettoyage de fin de bail.",
-          "Vous emménagez : le logement est vide, tout est accessible, c’est le meilleur moment pour un nettoyage en profondeur des placards, de la cuisine et des salles d’eau avant de poser vos affaires.",
-          "Le logement est très encrassé : après un locataire indélicat, une longue période d’inoccupation ou une situation personnelle difficile. Nous parlons alors de remise en état, avec un temps de pose des produits et un ordre de travail précis — voir notre page grand ménage.",
-          "Vous sortez de travaux : poussière fine, traces de peinture et de colle relèvent d’une autre méthode — voir le nettoyage après travaux.",
-          "Vous voulez un entretien régulier : un passage hebdomadaire ou bimensuel, avec un intervenant attitré — voir le ménage à domicile.",
-          "Vous louez en courte durée : le ménage entre deux voyageurs a ses propres règles (linge, consommables, horaires serrés) — voir le ménage Airbnb à Lyon.",
-        ],
+        "h2": "Par où commencer si vous hésitez entre plusieurs prestations ?",
+        "paragraphs": [
+          "Prenez la cuisine comme repère. Si les plaques, le plan de travail et le sol ont besoin d’un entretien fréquent, nous pouvons les inscrire à chaque passage. Si la graisse s’est déposée sur le dessus des meubles et que vous voulez aussi vider les placards pour en nettoyer les étagères, prévoyons un grand ménage pour commencer.",
+          "Dans un logement longtemps inoccupé, regardez les contours des fenêtres, les étagères ouvertes et les pièces d’eau. Une photo de ces endroits nous aide à préparer une remise en état. Vous pouvez commencer par les chambres et la salle de bains dont vous aurez besoin dès votre retour, puis nous indiquer les autres pièces à inclure.",
+          "Si vous venez de refaire les sols ou de poncer les murs, précisez-le dans votre demande. Les poussières de plâtre, les projections de peinture et les résidus de colle demandent un nettoyage après travaux. Pour une fin de bail, indiquez plutôt quels équipements doivent rester dans le logement et quand vous rendez les clés."
+        ]
       },
       {
-        h2: 'Appartement lyonnais : ce qui change selon l’immeuble',
-        paragraphs: [
-          "Une bonne partie des appartements lyonnais se trouve dans des immeubles anciens — Presqu’île, Croix-Rousse, Guillotière, Vieux Lyon — souvent sans ascenseur, avec des parquets d’origine, des moulures et de grandes fenêtres à petits carreaux. Ces logements ne se nettoient pas comme un appartement neuf : le parquet ne supporte pas d’être détrempé, les menuiseries anciennes demandent des produits doux, et le portage du matériel au quatrième ou au cinquième étage fait partie de la préparation.",
-          "Dans les résidences récentes, les contraintes sont différentes : grandes baies vitrées, sols stratifiés ou en grès, cuisines ouvertes où la graisse se dépose bien au-delà de la plaque. Nous demandons donc toujours le type d’immeuble, l’étage et les revêtements au moment du devis — ce sont ces informations, plus que le nombre de mètres carrés, qui font la différence entre une intervention bien préparée et une intervention improvisée.",
-        ],
+        "h2": "Dans un appartement lyonnais, tenir compte de l’immeuble",
+        "paragraphs": [
+          "Pour préparer le nettoyage d’un appartement à Lyon, une photo prise depuis l’entrée du séjour nous renseigne sur la disposition du mobilier et la place disponible autour des fenêtres. Dans le Vieux Lyon, signalez un escalier étroit ou une cour à traverser pour accéder au bâtiment avec le matériel.",
+          "Dans un appartement de la Presqu’île avec parquet ancien, moulures et fenêtres à petits carreaux, nous vérifions les hauteurs accessibles. Nous dépoussiérons les reliefs et les menuiseries avant de nettoyer les vitres retenues au devis. Nous limitons l’apport d’eau sur le bois et tenons compte des indications que vous nous donnez sur son entretien.",
+          "Dans un séjour ouvert sur la cuisine à Confluence, regardez le côté de l’îlot tourné vers les tabourets. Les traces de mains et les éclaboussures y sont faciles à manquer depuis les plaques. Nous intégrons ces faces au dégraissage et vérifions les surfaces proches de la cuisson."
+        ]
       },
       {
-        h2: 'Maison : les points que l’on oublie',
-        paragraphs: [
-          "Une maison n’est pas un grand appartement. Les escaliers et les paliers, souvent négligés, accumulent la poussière sur chaque marche et chaque barreau. Les pièces peu utilisées — chambre d’amis, bureau, mezzanine — se couvrent d’un voile qui ne se voit qu’en lumière rasante. Les entrées, surtout en périphérie lyonnaise avec un jardin, concentrent terre et gravillons.",
-          "Pour une maison, nous établissons le devis niveau par niveau, et nous précisons ce qui est inclus ou non : vitres intérieures et extérieures accessibles depuis le sol, intérieur des placards, électroménager. Ce qui est hors périmètre — façades, toitures, travaux en hauteur, extérieurs — est dit clairement avant l’intervention, pas découvert sur place.",
-        ],
+        "h2": "Ce que nous nettoyons dans chaque pièce",
+        "paragraphs": [
+          "Cuisine. Nous dégraissons les plaques, la crédence, la hotte et les façades convenues. Nous nettoyons le plan de travail, l’évier et le pourtour du robinet. Pour les intérieurs de placards, indiquez les éléments que vous pourrez vider. L’intérieur du four et celui du réfrigérateur se demandent séparément lors du devis.",
+          "Salle de bains et toilettes. Nous traitons les dépôts de calcaire sur la robinetterie et les parois de douche selon les matériaux. Nous nettoyons la vasque, les joints, la baignoire ou le receveur, les miroirs et les WC. Autour du lavabo, retirer les paniers et les produits de toilette nous permet d’atteindre les bords et le fond du plan vasque.",
+          "Salon, chambres et bureau. Nous dépoussiérons les surfaces dégagées, les rebords de fenêtres et les plinthes. Nous passons sur les poignées, les portes et les interrupteurs. Nous aspirons sous les meubles lorsque l’espace le permet, puis nous entretenons les sols selon leur nature. Indiquez-nous les bureaux dont les documents doivent rester exactement en place."
+        ]
       },
       {
-        h2: 'Logement vide ou meublé : deux interventions différentes',
-        paragraphs: [
-          "Un logement vide se nettoie de haut en bas, sans obstacle : intérieurs de placards, plinthes derrière les meubles disparus, traces au sol laissées par l’électroménager. C’est la situation idéale pour un résultat complet, et celle qu’attend un état des lieux.",
-          "Un logement meublé demande plus de précautions et un peu plus de concertation : ce que l’on déplace, ce que l’on ne touche pas, les objets fragiles, les surfaces délicates. Nous vous posons ces questions avant l’intervention, et l’intervenant les retrouve dans sa fiche de mission.",
-        ],
+        "h2": "Comment nettoyer un studio quand tout se trouve dans la même pièce ?",
+        "paragraphs": [
+          "Dans une kitchenette, ouvrez la porte du meuble qui touche la plaque de cuisson. Sur le chant de la porte, un dépôt collant peut retenir les poussières alors que la façade paraît propre. Nous vérifions aussi la tranche du plan de travail, les prises à proximité et le côté du réfrigérateur qui donne sur le séjour.",
+          "Si la table vous sert à la fois de bureau et de coin repas, regroupez vos papiers avant notre venue. Vous pouvez aussi nous laisser une partie du plateau libre et préciser où s’arrêter. Pour un canapé convertible, dites-nous dans quelle position vous comptez le laisser et si vous souhaitez que nous aspirions sous le couchage déplié.",
+          "Dans une salle d’eau étroite, un panier à linge peut masquer le bas de la paroi de douche. Une fois le panier retiré, nous pouvons accéder au profilé, à la jonction avec le sol et au pan de mur voisin. Précisez si une étagère posée au sol est fixée au mur ou simplement appuyée contre lui."
+        ]
       },
       {
-        h2: 'Comment se passe une intervention',
-        paragraphs: [
-          "Vous décrivez votre logement et votre besoin en ligne ou par téléphone. Nous vous répondons sous 24h avec un devis écrit et détaillé, sans engagement. Une fois la date fixée, l’accès au logement est organisé avec vous — présence, remise de clés ou boîte à clés.",
-          "Nos intervenants sont déclarés et assurés, et ils travaillent avec une liste de contrôle par pièce. À la fin de l’intervention, des photos du résultat sont prises et peuvent vous être transmises. Si un point ne vous convient pas, signalez-le sous 48h : nous repassons sans frais.",
-        ],
+        "h2": "Quelles fenêtres peut-on atteindre depuis l’appartement ?",
+        "paragraphs": [
+          "À la Croix-Rousse, une fenêtre haute peut comporter une partie fixe au-dessus des battants. Pour nous montrer sa configuration, prenez une photo de l’ensemble depuis la pièce, en incluant le bas de la fenêtre. Indiquez quels panneaux s’ouvrent vers vous et si un meuble empêche de les ouvrir en grand.",
+          "Sur une baie coulissante, précisez si les vantaux donnent sur un balcon accessible ou sur un garde-corps. Nous distinguons les faces que nous pouvons laver depuis le sol et celles qui restent hors de portée. Si les rails sont encombrés de poussière, pensez à les mentionner dans votre demande de [nettoyage de vitres à Lyon](https://moncleanerpro.fr/nettoyage-vitres-lyon)."
+        ]
       },
+      {
+        "h2": "Préparer notre venue dans un logement vide ou habité",
+        "paragraphs": [
+          "Vous emménagez à Caluire-et-Cuire ? Si vous avez déjà les clés, nous pouvons nettoyer les intérieurs de rangements, les sols et les emplacements des appareils avant la livraison du mobilier. Pensez à vérifier l’eau et l’électricité et indiquez-nous où récupérer les clés.",
+          "Dans un logement habité, commencez par libérer les surfaces que vous voulez nous confier. Laissez les objets à conserver ensemble dans un endroit identifié. Si vous travaillez à domicile, précisez quelle pièce restera occupée pour que nous organisions notre passage autour de cette contrainte.",
+          "Pour les propriétaires et les agences, nous pouvons convenir d’un accès par remise de clés ou boîte à clés. Nous vérifions les tâches prévues pièce par pièce avant de partir. Si vous gérez le bien à distance, nous pouvons vous transmettre des photos des espaces nettoyés."
+        ]
+      },
+      {
+        "h2": "Définir les tâches régulières et les demandes ponctuelles",
+        "paragraphs": [
+          "Dans votre [demande de devis en ligne](https://moncleanerpro.fr/devis-en-ligne), séparez les tâches à reprendre à chaque visite de celles que vous souhaitez prévoir ponctuellement. Vous pouvez par exemple demander l’entretien courant des sanitaires et des sols, avec un nettoyage des vitrages avant une réception.",
+          "Pour un entretien partagé entre colocataires, vous pouvez nous donner une liste commune très simple. Par exemple, nous entretenons la cuisine, le couloir, les toilettes et la salle de bains à chaque visite. Les chambres restent fermées. Si une seconde salle d’eau communique uniquement avec une chambre, précisez comment y accéder.",
+          "Ajoutez le nom qui apparaît sur l’interphone si vous nous accueillez sur place. Dans une résidence avec plusieurs entrées, indiquez la bonne cage d’escalier et l’étage desservi par l’ascenseur. Si vous souhaitez aussi nous confier une autre habitation, consultez aussi le [nettoyage de maison à Lyon](https://moncleanerpro.fr/nettoyage-maison-lyon)."
+        ]
+      }
     ],
     faq: [
-      { q: 'Nettoyez-vous les appartements comme les maisons ?', a: "Oui, à Lyon et dans toute la métropole. Pour une maison, le devis est établi niveau par niveau, avec ce qui est inclus et ce qui ne l’est pas." },
-      { q: 'Pouvez-vous intervenir avant un état des lieux de sortie ?', a: "Oui, c’est l’une de nos demandes les plus fréquentes. Nous calons l’intervention juste avant votre rendez-vous, sur un logement vidé de ses meubles." },
-      { q: 'Faut-il être présent pendant le nettoyage ?', a: "Non. Beaucoup de nos clients nous remettent les clés ou nous indiquent une boîte à clés. Des photos du résultat sont prises en fin d’intervention, et nous pouvons vous les transmettre." },
-      { q: 'Apportez-vous le matériel et les produits ?', a: "Oui, nos intervenants viennent équipés. Si vous souhaitez que nous utilisions certains produits, pour des surfaces particulières par exemple, il suffit de nous le dire au moment du devis." },
-      { q: 'Nettoyez-vous l’intérieur du four et du réfrigérateur ?', a: "Oui, sur demande : nous le précisons dans le devis, car cela fait partie des points qui se négocient mal une fois sur place." },
-      { q: 'Intervenez-vous dans un logement très sale ?', a: "Oui, sans jugement et avec discrétion. Nous vous demandons simplement de décrire l’état réel du logement, pour prévoir les bons produits et le bon effectif." },
-      { q: 'Proposez-vous un entretien régulier ?', a: "Oui, avec un intervenant attitré et la fréquence de votre choix. Voir notre page ménage à domicile à Lyon." },
+      {
+        "q": "Puis-je demander uniquement la cuisine et les salles d’eau ?",
+        "a": "Oui. Précisez les pièces concernées et les équipements à nettoyer dans chacune. Vous pouvez laisser les chambres et le séjour en dehors de la prestation."
+      },
+      {
+        "q": "Dois-je ranger tout l’appartement avant votre venue ?",
+        "a": "Vous pouvez vous concentrer sur les zones à nettoyer. Pour des étagères pleines, nous convenons avec vous des parties accessibles et de celles à dégager."
+      },
+      {
+        "q": "Comment demander de l’aide si le logement est très encrassé ?",
+        "a": "Décrivez ce qui vous gêne le plus et les pièces que vous souhaitez retrouver en priorité. Nous préparons la remise en état avec discrétion, sans jugement."
+      },
+      {
+        "q": "Puis-je garder le même intervenant pour le ménage régulier ?",
+        "a": "Oui, nous prévoyons un intervenant attitré pour l’entretien à domicile. Nous convenons avec vous de la fréquence et des consignes propres à chaque pièce."
+      },
+      {
+        "q": "Faut-il fournir un aspirateur et des produits ?",
+        "a": "Nous apportons notre équipement. Signalez les produits à éviter et ceux que vous souhaitez réserver à certaines surfaces avant notre venue."
+      },
+      {
+        "q": "Pouvez-vous préparer un appartement entre deux locations de vacances ?",
+        "a": "Oui. Pour une location courte durée, indiquez les départs et arrivées ainsi que les besoins en linge et en consommables. Nous vous orientons vers notre prestation de ménage Airbnb."
+      }
     ],
     related: ['nettoyage-maison-lyon', 'nettoyage-demenagement-lyon', 'nettoyage-fin-de-bail-lyon', 'grand-menage-lyon', 'menage-domicile-lyon', 'avis-moncleanerpro'],
     relatedPosts: ['checklist-menage-maison-hebdomadaire'],
@@ -6612,11 +6861,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-maison-lyon',
     keyword: 'nettoyage maison Lyon',
     eyebrow: 'Maisons',
-    h1: 'Nettoyage de maison à Lyon et dans la métropole',
-    title: "Nettoyage de maison à Lyon : entretien, grand ménage, devis 24h",
-    description: "Nettoyage de maison à Lyon et alentours : entretien régulier ou ménage en profondeur, étage par étage, escaliers, salles de bains, vitres. Devis gratuit sous 24h.",
+    h1: "Nettoyage de maison à Lyon et dans la métropole",
+    title: "Nettoyage de maison à Lyon et dans l’Ouest lyonnais",
+    description: "Nettoyage de maison à Lyon et dans les Monts d’Or. Organisez le ménage étage par étage, des escaliers aux salles de bains, avec un devis en ligne.",
     intro:
-      "Une maison ne se nettoie pas comme un appartement agrandi. Il y a les escaliers, plusieurs salles de bains, des pièces qu'on n'occupe qu'une partie de l'année, une entrée qui reçoit tout ce qui vient du jardin, et souvent des surfaces vitrées bien plus grandes. MonCleanerPro nettoie les maisons de Lyon et de la métropole — Écully, Tassin, Caluire, Sainte-Foy, Limonest, l'Ouest lyonnais — en entretien régulier comme en ménage complet ponctuel, avec un devis établi niveau par niveau.",
+      "Quelle entrée utilisez-vous pour rentrer des courses ? Où les enfants déposent-ils leurs chaussures ? Dans quelle salle de bains prenez-vous votre douche le matin ? Pour préparer le nettoyage de votre maison à Lyon, nous commençons par ces habitudes. Elles nous indiquent quelles pièces entretenir à chaque visite et lesquelles reprendre à l’occasion d’un grand ménage. Nous établissons votre devis niveau par niveau. Vous pouvez nous confier toute la maison ou privilégier les pièces de vie, l’escalier et les sanitaires. Pour chaque étage, nous précisons les surfaces à nettoyer, les rangements à ouvrir et les pièces que vous souhaitez garder fermées.",
     highlights: [
       { title: 'Devis niveau par niveau', text: "Rez-de-chaussée, étage, combles aménagés, sous-sol : chaque niveau est décrit dans le devis, avec ce qui est inclus et ce qui ne l'est pas." },
       { title: 'Le même intervenant à chaque passage', text: "Pour un entretien régulier, la même personne revient : elle connaît votre maison, vos habitudes et vos surfaces fragiles." },
@@ -6635,66 +6884,100 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'particuliers',
     sections: [
       {
-        h2: "Ce qui change vraiment quand on passe de l'appartement à la maison",
-        paragraphs: [
-          "Le premier écart, c'est la circulation. Dans une maison, la poussière et la terre voyagent d'un niveau à l'autre par l'escalier, et c'est lui qui se salit le plus vite, bien avant les pièces de vie. Un nettoyage qui commence en bas et finit en haut redépose ce qu'il vient d'enlever : nous travaillons toujours du niveau le plus haut vers le plus bas, et l'escalier en dernier.",
-          "Le second, ce sont les pièces d'eau. Deux ou trois salles de bains, un WC par étage, une buanderie : chacune s'entartre à son rythme, et celle qu'on utilise peu n'est pas celle qui reste propre — l'eau qui stagne dans un siphon peu sollicité est souvent la première source d'odeur. Nous les traitons toutes, pas seulement celle de l'étage principal.",
-        ],
+        "h2": "Dans une maison, suivre les passages entre les pièces",
+        "paragraphs": [
+          "Pour le nettoyage de maisons à Écully ou à Tassin-la-Demi-Lune, nous vous proposons de décrire votre logement en suivant le trajet que vous empruntez au quotidien. Si toute la famille entre par la buanderie, c’est là que la terre et les gravillons s’accumulent, même quand le hall principal reste propre.",
+          "Au rez-de-chaussée, nous repérons les seuils qui donnent sur le jardin, les rails des portes-fenêtres et les plinthes derrière les portes. Nous aspirons les débris avant le lavage pour éviter de les entraîner du carrelage de l’entrée vers le parquet du salon.",
+          "Dans la cuisine, nous suivons le trajet des courses jusqu’au plan de travail. Les poignées de la porte de service, la façade du réfrigérateur et le bord de l’îlot portent parfois autant de traces que les meubles proches des plaques. Nous nettoyons aussi l’évier et la crédence, puis les sols jusque dans les angles accessibles."
+        ]
       },
       {
-        h2: "Entretien régulier ou ménage complet : deux prestations différentes",
-        paragraphs: [
-          "L'entretien régulier — chaque semaine ou tous les quinze jours — maintient la maison dans un état stable : sols, sanitaires, cuisine, poussière, linge si vous le souhaitez. Il suppose une base propre au départ. Si la maison n'a pas été faite à fond depuis longtemps, nous commençons par un ménage complet, puis l'entretien prend le relais : c'est ce qui permet de tenir le même résultat à chaque passage.",
-          "Le ménage complet ponctuel, lui, va chercher ce que l'entretien ne touche pas : intérieur des placards et de l'électroménager, dessus des meubles hauts, radiateurs, portes et encadrements, joints noircis, vitres. C'est la bonne prestation avant une réception, au retour d'une longue absence, au changement de saison ou avant de mettre la maison en vente.",
-        ],
+        "h2": "Des combles au rez-de-chaussée, dans quel ordre travaillons-nous ?",
+        "paragraphs": [
+          "Nous commençons au niveau habité le plus haut. Dans des combles aménagés, la poussière se loge sur les poutres accessibles et au pied des cloisons basses. Si vous utilisez cet espace comme salle de jeux, regroupez les jouets dans leurs bacs pour nous permettre de suivre les plinthes et d’aspirer sous les étagères.",
+          "À l’étage, précisez l’usage des chambres. Une chambre d’amis fermée peut demander un dépoussiérage avant une visite, tandis que la salle d’eau familiale reste prioritaire à chaque passage. Pensez également au bureau en mezzanine et aux rangements sous pente si vous souhaitez les inclure.",
+          "Nous terminons chaque niveau avant de redescendre. Nous gardons l’escalier pour la fin afin de ramasser les poussières qui ont pu tomber des paliers pendant le ménage. Sur un escalier ouvert, pensez à nous indiquer ce qui se trouve en dessous, surtout si vous y avez installé un coin lecture ou un bureau.",
+          "Dans l’escalier, nous dépoussiérons la rampe, les barreaux et le bord des marches. Nous aspirons les angles au pied des contremarches et poursuivons sur le palier. Pour un escalier en bois, dites-nous si les marches ont reçu une finition particulière ou si certaines viennent d’être rénovées."
+        ]
       },
       {
-        h2: "Les surfaces d'une maison qui demandent de l'attention",
-        list: [
-          "Les parquets anciens et les tomettes, qui ne supportent ni l'excès d'eau ni les produits agressifs.",
-          "Les pierres naturelles — marbre, travertin, granit — sensibles aux acides et au vinaigre.",
-          "Les grandes baies vitrées et les vérandas, longues à traiter et souvent oubliées côté rails.",
-          "Les inox de cuisine et les robinetteries noires ou dorées, qui marquent au moindre mauvais produit.",
-          "Les escaliers en bois vernis ou cirés, glissants si l'on se trompe de produit.",
-        ],
-        paragraphs: [
-          "Signalez-nous ces surfaces au moment du devis : l'intervenant vient avec les produits adaptés, ou utilise les vôtres si vous préférez.",
-        ],
+        "h2": "Plusieurs salles de bains, des besoins différents",
+        "paragraphs": [
+          "Pour décrire les pièces d’eau, donnez-leur le nom que vous utilisez chez vous. « Douche des parents », « salle de bains du palier » et « WC de l’entrée » sont des repères utiles, surtout si vous nous laissez les clés. Associez ensuite à chacune les équipements à entretenir et les points qui vous préoccupent.",
+          "Dans la douche familiale, le calcaire peut se concentrer au bas de la paroi et le savon dans les rainures de la porte. Nous nettoyons le receveur, les profils, les joints et la robinetterie. Autour d’une double vasque, nous vous proposons de libérer la zone entre les robinets afin que nous puissions la nettoyer jusqu’au miroir.",
+          "Dans la salle de bains des invités, ouvrez la porte de la douche avant leur arrivée. Le bord de la baignoire, les tablettes et le dessus du réservoir des toilettes peuvent avoir pris la poussière, même si la pièce a peu servi. Vous pouvez nous demander de reprendre cette pièce à l’occasion de leur visite.",
+          "La buanderie comporte parfois un évier et des toilettes séparées. Précisez-le quand vous décrivez le niveau inférieur. Si vous y faites sécher le linge, indiquez où nous pouvons poser l’étendoir pour dégager le sol et atteindre les plinthes derrière la porte."
+        ]
       },
       {
-        h2: "Le crédit d'impôt sur l'entretien de votre maison",
-        paragraphs: [
-          "Le ménage régulier à domicile chez un particulier ouvre droit au crédit d'impôt de 50 % des services à la personne. Avec l'avance immédiate, vous ne payez que la moitié du montant au moment du règlement, sans attendre votre déclaration. Les conditions et les démarches sont détaillées sur notre page consacrée au crédit d'impôt.",
-        ],
+        "h2": "Qu’attendez-vous d’un ménage haut de gamme à Lyon ?",
+        "paragraphs": [
+          "Pour certains foyers, l’attention porte sur les traces visibles en plein soleil sur une grande baie. Pour d’autres, la priorité est de préserver un plan vasque en pierre, une table en bois huilé ou des façades mates sur lesquelles chaque passage de chiffon se voit.",
+          "Montrez-nous les surfaces qui vous préoccupent et indiquez les produits que vous utilisez déjà. Nous venons avec notre matériel et pouvons convenir avec vous de l’emploi d’un produit spécifique. Si vous avez conservé la fiche d’entretien du fabricant, joignez-la à votre demande.",
+          "Pour une bibliothèque garnie, précisez si vous souhaitez seulement dépoussiérer les bords des tablettes ou si vous comptez les libérer pour un nettoyage complet. Pour une console couverte d’objets fragiles, indiquez ceux que nous pouvons déplacer et ceux que vous préférez ranger vous-même. Nous reportons ces consignes sur la fiche de mission.",
+          "Le même soin s’applique aux endroits où deux matériaux se rejoignent. Une robinetterie noire montée sur une vasque en marbre demande que nous tenions compte des deux finitions. Dans une entrée en tomettes prolongée par un parquet ciré, nous adaptons le lavage de part et d’autre du seuil."
+        ]
       },
       {
-        h2: "Comment se déroule le premier passage",
-        paragraphs: [
-          "Vous décrivez votre maison en ligne ou par téléphone : nombre de niveaux, de pièces et de salles de bains, surfaces particulières, fréquence souhaitée. Nous vous envoyons un devis écrit sous 24h. Pour une grande maison ou un ménage complet, nous pouvons passer la voir avant.",
-          "Vous n'avez pas besoin d'être présent : remise de clés, boîte à clés ou code, comme vous le souhaitez. Nos intervenants sont déclarés et assurés, et travaillent avec une liste de contrôle par pièce. MonCleanerPro nettoie des logements à Lyon depuis 2017.",
-        ],
+        "h2": "Baies vitrées et véranda côté jardin",
+        "paragraphs": [
+          "Regardez la baie depuis votre canapé en plein jour. Si des traces restent visibles, repérez le panneau concerné et la face à laver. Pour une ouverture coulissante, indiquez aussi si les rails retiennent du sable ou des feuilles. Nous pouvons prévoir le [nettoyage des vitrages](https://moncleanerpro.fr/nettoyage-vitres-lyon) sur demande, en précisant les faces accessibles.",
+          "Une véranda peut réunir des panneaux fixes, des portes et des fenêtres ouvrantes. Une vue d’ensemble nous permet de distinguer ces éléments et de voir où se trouvent les meubles. Précisez si vous souhaitez également le nettoyage du sol intérieur et des rebords derrière les plantes. Nous convenons des pots que vous pourrez écarter avant notre passage."
+        ]
       },
+      {
+        "h2": "Entretenir la maison au fil des saisons",
+        "paragraphs": [
+          "Pour un [ménage régulier à domicile](https://moncleanerpro.fr/menage-domicile-lyon), nous définissons ensemble les tâches qui reviennent à chaque visite. En hiver, vous pouvez donner la priorité au vestibule, au passage depuis le garage et au bas de l’escalier. Quand vous ouvrez davantage les portes du jardin, les seuils du séjour et les rails des baies peuvent demander plus d’attention.",
+          "Vous rouvrez la maison après une longue absence ? Faites le tour des pièces en commençant par celles où vous comptez dormir et prendre vos repas. Pour un [grand ménage](https://moncleanerpro.fr/grand-menage-lyon), nous pouvons ajouter le dessus des armoires accessibles, les radiateurs, les encadrements de portes et l’intérieur des meubles de cuisine que vous aurez vidés."
+        ]
+      },
+      {
+        "h2": "Préparer une intervention dans l’Ouest lyonnais et les Monts d’Or",
+        "paragraphs": [
+          "À Sainte-Foy-lès-Lyon comme à Limonest, une maison sur un terrain en pente peut avoir deux entrées à des niveaux différents. Si l’adresse donne sur le garage et que la porte principale se trouve dans une autre rue, précisez le chemin à suivre avec le matériel. Indiquez aussi la sonnette à utiliser si plusieurs logements partagent le portail.",
+          "Pour une maison à Champagne-au-Mont-d’Or ou à Saint-Cyr-au-Mont-d’Or, vous pouvez décrire chaque étage en une phrase dans le [devis en ligne](https://moncleanerpro.fr/devis-en-ligne). Par exemple, au niveau du jardin, vous souhaitez le séjour et la cuisine ouverte. À l’étage, vous demandez les chambres et la salle de bains, en laissant le bureau fermé. Ajoutez l’escalier qui relie les deux et les éventuelles annexes."
+        ]
+      }
     ],
     faq: [
-      { q: "Intervenez-vous en dehors de Lyon ?", a: "Oui, dans toute la métropole et l'Ouest lyonnais : Écully, Tassin-la-Demi-Lune, Caluire-et-Cuire, Sainte-Foy-lès-Lyon, Limonest, Champagne-au-Mont-d'Or, et au-delà sur demande." },
-      { q: "Nettoyez-vous les combles, le sous-sol et le garage ?", a: "Les combles aménagés et le sous-sol habitable, oui. Le garage et les dépendances se traitent à part : précisez-le au moment du devis, nous l'indiquons comme une ligne distincte." },
-      { q: "Faites-vous aussi les vitres et les baies vitrées ?", a: "Oui, sur demande, à l'intérieur et à l'extérieur pour les vitrages accessibles sans nacelle. Les grandes baies et les vérandas sont prévues dans le devis." },
-      { q: "Peut-on avoir toujours le même intervenant ?", a: "Oui, pour un entretien régulier. En cas d'absence, un remplaçant prend le relais avec les consignes de votre maison." },
-      { q: "Le ménage de ma maison est-il éligible au crédit d'impôt ?", a: "Le ménage régulier à domicile chez un particulier l'est, à hauteur de 50 %. Avec l'avance immédiate, la réduction s'applique dès le paiement." },
-      { q: "Apportez-vous le matériel et les produits ?", a: "Oui. Si vous avez des produits spécifiques pour certaines surfaces, nous les utilisons volontiers." },
+      {
+        "q": "Pouvez-vous visiter la maison avant de préparer le devis ?",
+        "a": "Oui, nous pouvons convenir d’une visite pour une grande maison ou un ménage complet. Vous pourrez nous montrer les accès, les revêtements délicats et les pièces à traiter en priorité."
+      },
+      {
+        "q": "Comment inclure un sous-sol aménagé ?",
+        "a": "Décrivez son usage et son accès depuis la partie principale. Nous pouvons inscrire une chambre, une salle de jeux ou une buanderie au niveau correspondant. Le garage et les dépendances font l’objet d’une demande distincte."
+      },
+      {
+        "q": "Qui intervient si la personne habituelle est absente ?",
+        "a": "Pour un entretien régulier, nous prévoyons un intervenant attitré. En cas d’absence, la personne qui prend le relais dispose des consignes de votre maison, notamment celles concernant les objets fragiles."
+      },
+      {
+        "q": "Faut-il prévoir toutes les chambres à chaque visite ?",
+        "a": "Vous pouvez réserver certaines chambres à des passages ponctuels. Prévenez-nous si une pièce habituellement fermée va être occupée afin que nous prévoyions son entretien avec vous."
+      },
+      {
+        "q": "Peut-on ajouter le four à un ménage avant une réception ?",
+        "a": "Oui. Précisez les appareils concernés et les autres priorités pour recevoir vos invités, comme les sanitaires du rez-de-chaussée, la salle à manger et les portes vitrées du séjour."
+      },
+      {
+        "q": "Comment suivre le ménage de ma résidence en mon absence ?",
+        "a": "Nous convenons de l’accès par remise de clés, boîte à clés ou code. Vous pouvez consulter les photos du passage en ligne et nous signaler les points à revoir en indiquant l’étage et la pièce."
+      }
     ],
     related: ['nettoyage-appartement-lyon', 'menage-domicile-lyon', 'grand-menage-lyon', 'nettoyage-vitres-lyon', 'credit-impot-menage-domicile', 'avis-moncleanerpro'],
-    updatedAt: '2026-12-29',
+    updatedAt: "2027-01-01",
   },
   {
     slug: 'nettoyage-demenagement-lyon',
     keyword: 'nettoyage déménagement Lyon',
     eyebrow: 'Déménagement',
-    h1: 'Nettoyage avant et après déménagement à Lyon',
-    title: "Nettoyage avant ou après déménagement à Lyon — devis 24h",
-    description: "Nettoyage de déménagement à Lyon : logement que vous quittez ou logement où vous emménagez, vide ou presque. Cuisine, sanitaires, placards, vitres. Devis gratuit sous 24h.",
+    h1: "Nettoyage de déménagement à Lyon, au départ et à l’arrivée",
+    title: "Nettoyage avant et après déménagement à Lyon",
+    description: "Ménage de déménagement à Lyon et dans la métropole. Nous nettoyons le logement après votre départ ou avant l’arrivée de vos meubles. Devis en ligne.",
     intro:
-      "Un déménagement, c'est deux logements à nettoyer au pire moment : celui que vous quittez, pendant que les cartons s'empilent, et celui où vous arrivez, avant d'y ranger quoi que ce soit. MonCleanerPro intervient à Lyon et dans la métropole des deux côtés du déménagement — pour rendre un logement, le vendre, ou emménager dans un lieu propre — sur un logement vide, le moment où le nettoyage est le plus efficace.",
+      "Une fois le camion parti, on découvre la poussière derrière le lit, les miettes sous le réfrigérateur et la marque des mains autour des interrupteurs. Il reste parfois les clés à remettre à l’agence alors que vous êtes déjà installé ailleurs. Nous assurons le nettoyage après déménagement à Lyon et dans la métropole. Nous pouvons aussi préparer votre nouveau logement avant que vous y déposiez le premier carton. Si vous avez besoin des deux passages, donnez-nous les dates auxquelles vous aurez les clés de chaque logement et les horaires prévus pour le transport.",
     highlights: [
       { title: 'Le bon moment : logement vide', text: "Nous intervenons une fois les meubles partis, ou avant leur arrivée : c'est là qu'on atteint tout, derrière comme dessous." },
       { title: 'Calé sur votre calendrier', text: "Remise des clés, signature chez le notaire, arrivée du camion : nous plaçons l'intervention dans la bonne fenêtre." },
@@ -6713,54 +6996,90 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'particuliers',
     sections: [
       {
-        h2: "Avant d'emménager : le seul moment où tout est accessible",
-        paragraphs: [
-          "Un logement neuf pour vous ne l'est pas pour les autres. L'ancien occupant a fait le ménage — ou pas — et il reste presque toujours la même chose : l'intérieur des placards de cuisine, le dessus des meubles hauts, le fond du four, le joint de la douche, les rails de fenêtres. Une fois les cartons déballés, plus personne ne videra un placard pour le nettoyer.",
-          "Nous passons donc entre la remise des clés et l'arrivée des meubles. Cuisine et salles de bains à fond, rangements désinfectés, sols et plinthes, vitres : vous rangez vos affaires dans un logement propre, et vous n'avez plus à y revenir.",
-        ],
+        "h2": "Avant le déménagement, quelles pièces peut-on déjà nettoyer ?",
+        "paragraphs": [
+          "Dans une cuisine encore utilisée, il vaut mieux garder pour la fin l’évier, les plaques et le sol. En revanche, si les cartons de vaisselle sont fermés, nous pouvons déjà nettoyer les placards vides. Gardez ensemble les quelques ustensiles dont vous avez encore besoin pour éviter de remplir à nouveau les étagères propres.",
+          "Dans les chambres, commencez par les rangements. Une penderie vide peut être nettoyée avant le départ du lit. Si vous devez conserver des cartons sur place, regroupez-les dans un endroit convenu et laissez les portes des rangements libres de s’ouvrir complètement.",
+          "Un nettoyage avant déménagement à Lyon peut aussi concerner votre future adresse. Vous avez les clés de votre nouvel appartement à Vaise et vous quittez une location à Villeurbanne ? Distinguez bien les adresses dans votre demande. À l’arrivée, la priorité peut être de pouvoir ranger la vaisselle et le linge dès l’ouverture des cartons. Au départ, les sols et les emplacements des meubles seront accessibles une fois le camion chargé."
+        ]
       },
       {
-        h2: "Après votre départ : rendre ou vendre le logement",
-        paragraphs: [
-          "Vous êtes locataire et vous rendez les clés ? Le nettoyage se cale sur l'état des lieux de sortie, et notre page fin de bail détaille les points que regarde un bailleur. Vous êtes propriétaire et vous vendez ? L'acheteur visite une dernière fois avant la signature : un logement remis propre évite les discussions de dernière minute et donne une bonne image de la vente.",
-          "Dans les deux cas, l'idéal est d'intervenir le jour où le logement est entièrement vidé. Un logement encore à moitié meublé se nettoie moins bien et plus lentement : si un délai de quelques jours permet d'attendre le départ des derniers meubles, nous vous le conseillons au moment du devis.",
-        ],
+        "h2": "À la nouvelle adresse, commencez par ce que vous allez remplir",
+        "paragraphs": [
+          "Imaginez que vous ouvrez le carton marqué « cuisine ». Où allez-vous poser les assiettes ? Nous nettoyons le fond des placards, les étagères et leurs bords, puis les tiroirs à couverts. Nous passons aussi sur les poignées et les façades. Laissez les protections d’étagères neuves de côté pour les installer une fois les surfaces propres et sèches.",
+          "Si la cuisine est équipée, ouvrez le four et le réfrigérateur dès la remise des clés. Vérifiez la porte du four côté intérieur, les supports des grilles et le dessous des bacs à légumes. Nous intégrons ces appareils au ménage du logement vide, avec la hotte, les plaques, la crédence et l’évier. Indiquez si un appareil doit être remplacé avant votre installation.",
+          "Dans les chambres, nous dépoussiérons les tringles et les tablettes des penderies, puis nous aspirons les rainures des portes coulissantes. Si vous faites monter une armoire contre un mur, montrez-nous son futur emplacement. Nous pouvons encore atteindre la plinthe sur toute sa longueur et nettoyer le sol jusque dans les coins.",
+          "Pour la salle de bains, pensez au rangement derrière le miroir et au tiroir sous la vasque où vous déposerez vos affaires de toilette. Nous nettoyons les étagères vides, les sanitaires, les parois de douche et la robinetterie. Gardez le carton de linge de bain accessible pour pouvoir vous installer dès votre arrivée."
+        ]
       },
       {
-        h2: "Ce qui reste presque toujours après un déménagement",
-        list: [
-          "Les traces au sol et sur les murs laissées par les meubles déplacés et les cartons.",
-          "Les trous et les marques des fixations murales — à reboucher avant le nettoyage, pas après.",
-          "La poussière accumulée derrière et sous les meubles, invisible tant qu'ils étaient en place.",
-          "L'intérieur du réfrigérateur et du congélateur, à dégivrer et nettoyer portes ouvertes.",
-          "Le four et la hotte, le poste le plus long à rattraper.",
-          "Les vitres, rendues ternes par les allées et venues du déménagement.",
-        ],
+        "h2": "Après le départ du camion, faites un dernier tour",
+        "paragraphs": [
+          "Ouvrez les tiroirs, regardez au fond du placard de l’entrée et vérifiez le balcon. Récupérez vos effets personnels et mettez de côté ce qui appartient au propriétaire. Dans un meublé, l’inventaire aide à distinguer les équipements à laisser sur place de ceux qui partent avec vous.",
+          "Pensez aussi aux appareils que vous emportez. Si le lave-linge doit encore être retiré, dites-nous quand son emplacement sera libre. Nous pourrons alors nettoyer le sol et la plinthe derrière l’appareil. Le déplacement des meubles lourds et l’enlèvement des encombrants sont à organiser avant notre passage.",
+          "Laissez l’eau et l’électricité disponibles. Vérifiez que le jeu de clés confié à notre équipe permet d’ouvrir la porte de l’immeuble et celle du logement, y compris lorsque la porte du hall est verrouillée. Prévoyez qui récupérera le badge pour le remettre au bailleur."
+        ]
       },
       {
-        h2: "Un nettoyage, pas une remise en état",
-        paragraphs: [
-          "Un nettoyage de déménagement rend un logement propre. Il ne repeint pas un mur, ne remplace pas un joint abîmé et ne répare pas un sol rayé. Si des petits travaux sont prévus — rebouchage, peinture, remplacement d'équipements — faites-les avant notre passage : nous traitons ensuite les poussières qu'ils laissent. Pour un chantier plus important, c'est notre prestation de nettoyage après travaux qui convient.",
-        ],
+        "h2": "Que reste-t-il à nettoyer dans le logement vide ?",
+        "paragraphs": [
+          "Une armoire qui occupait tout un mur laisse parfois une ligne de poussière à hauteur de son plateau supérieur. Nous retirons les poussières accessibles et examinons les marques sur la peinture. Si la couleur du mur a évolué autour du meuble, une différence de teinte peut subsister après le nettoyage.",
+          "Au sol, nous aspirons les débris qui se sont glissés sous les meubles et le long des plinthes. Dans le coin repas, les traces autour des pieds de table sont plus faciles à repérer une fois les chaises parties. Nous adaptons le lavage au revêtement et vous signalons les rayures visibles lorsque la surface est dégagée.",
+          "Nous reprenons les poignées de portes, les interrupteurs et les encadrements sur le trajet des cartons. Pour les fenêtres, nous nettoyons les vitrages prévus, les rebords et les rails. Nous gardons pour la fin le couloir et le seuil par lesquels sont passés les meubles.",
+          "Dans une location, vous avez peut-être une liste de vérifications fournie par l’agence. Notre page consacrée au [nettoyage de fin de bail à Lyon](https://moncleanerpro.fr/nettoyage-fin-de-bail-lyon) détaille la préparation de l’état des lieux de sortie et la restitution des clés."
+        ]
       },
       {
-        h2: "Comment organiser l'intervention",
-        paragraphs: [
-          "Décrivez-nous le logement — surface, nombre de pièces, état, date de remise des clés ou d'emménagement — en ligne ou par téléphone. Le devis écrit arrive sous 24h. Vous n'avez pas besoin d'être présent : une remise de clés, une boîte à clés ou un passage par l'agence suffit.",
-          "En fin d'intervention, des photos du résultat sont prises pièce par pièce. Elles vous servent de trace, notamment si le logement est rendu à un bailleur. Un point ne vous convient pas ? Signalez-le sous 48h, nous repassons sans frais. MonCleanerPro nettoie des logements à Lyon depuis 2017.",
-        ],
+        "h2": "Comment faire si les livraisons et les petits travaux se chevauchent ?",
+        "paragraphs": [
+          "Un lit arrive avant le reste du mobilier ? Demandez si les colis peuvent rester regroupés contre un mur libre, en laissant la porte de la chambre et les placards accessibles. Indiquez-nous où le lit sera monté. Nous pouvons donner la priorité à cet espace et au passage entre la chambre et l’entrée.",
+          "Si vous faites poser des étagères, prévoyez les perçages avant le nettoyage de la pièce. Nous pouvons aspirer les poussières légères laissées par ces petits travaux. Si les murs ont été poncés ou si des projections de peinture couvrent les vitrages, décrivez leur étendue. Nous vérifierons si un [nettoyage après travaux](https://moncleanerpro.fr/nettoyage-apres-travaux-lyon) convient mieux.",
+          "Vous vendez votre logement à Bron et une dernière visite est prévue avec l’acheteur ? Indiquez les meubles et appareils qui font partie de la vente. Si un dressing reste installé, nous pouvons nettoyer ses rangements dès que vous avez retiré vos affaires. Pour les éléments emportés, nous prévoyons les emplacements libérés avant la visite."
+        ]
       },
+      {
+        "h2": "Organiser le ménage de déménagement à Lyon à distance",
+        "paragraphs": [
+          "Vous quittez un appartement sur les pentes de la Croix-Rousse pour une maison à Caluire-et-Cuire et vous devez être à l’arrivée du camion ? Nous pouvons convenir d’une remise de clés en amont. Précisez le bâtiment, l’étage, la présence d’un ascenseur et la personne à joindre si l’accès change.",
+          "À la nouvelle adresse, vous pouvez nous confier un double ou convenir d’un accès avec l’agence. Vérifiez que le trousseau reste disponible si vous devez aussi le prêter à un livreur. Nous pouvons vous envoyer des photos des pièces nettoyées, notamment des rangements avant que vous y déposiez vos affaires."
+        ]
+      },
+      {
+        "h2": "Une demande de devis pour deux adresses",
+        "paragraphs": [
+          "Dans votre [demande de devis en ligne](https://moncleanerpro.fr/devis-en-ligne), consacrez un paragraphe au départ et un autre à l’arrivée. Pour chaque logement, indiquez la commune, la surface, les pièces d’eau, les appareils présents et les conditions d’accès. Si vous joignez des photos, précisez à quel logement elles correspondent.",
+          "Pour le départ, notez le dernier enlèvement prévu, même si la majorité des meubles part plus tôt. Pour l’arrivée, mentionnez la première livraison, y compris celle d’un appareil électroménager commandé séparément. Ces repères nous permettent de vous proposer un ordre de passage qui tient compte des deux adresses."
+        ]
+      }
     ],
     faq: [
-      { q: "Pouvez-vous intervenir le jour même du déménagement ?", a: "C'est possible, mais rarement idéal : le camion, les cartons et les allées et venues salissent ce qui vient d'être fait. Nous préférons intervenir juste après le départ des meubles, ou juste avant leur arrivée." },
-      { q: "Faut-il que le logement soit entièrement vide ?", a: "Ce n'est pas obligatoire, mais c'est nettement plus efficace. Si quelques meubles restent, indiquez-le dans votre demande : nous nettoyons autour et dessus, et nous les déplaçons s'ils sont légers." },
-      { q: "Intervenez-vous pour une vente immobilière ?", a: "Oui, avant les visites, avant la visite finale de l'acheteur ou avant la signature. Nous pouvons aussi passer à la demande de l'agence, avec son accès." },
-      { q: "Quelle différence avec un nettoyage de fin de bail ?", a: "Le fin de bail est un cas particulier du déménagement, centré sur l'état des lieux de sortie et les points contrôlés par le bailleur. Notre page fin de bail les détaille." },
-      { q: "Le nettoyage inclut-il l'intérieur du four et du réfrigérateur ?", a: "Oui : sur un logement vidé, ce sont des postes systématiques. Pensez à débrancher le réfrigérateur la veille pour qu'il soit dégivré." },
-      { q: "Intervenez-vous dans toute la métropole ?", a: "Oui, à Lyon, Villeurbanne, Vénissieux, Caluire, Bron, Écully, Tassin et dans les autres communes de la métropole." },
+      {
+        "q": "Puis-je réserver si la date du camion reste à confirmer ?",
+        "a": "Oui, envoyez-nous les dates envisagées et les informations déjà confirmées, comme le retrait des clés. Nous examinons les créneaux possibles et convenons avec vous du rendez-vous dès que le transport est fixé."
+      },
+      {
+        "q": "Pouvez-vous passer le jour du déménagement ?",
+        "a": "Oui, selon nos disponibilités et les accès. Prévoyez de séparer le chargement du ménage pour que nous puissions travailler dans des pièces libérées et éviter les passages sur les sols fraîchement lavés."
+      },
+      {
+        "q": "Comment préparer le réfrigérateur qui reste sur place ?",
+        "a": "Videz les aliments et laissez les bacs et les clayettes à disposition. Si un compartiment est givré, prévoyez le dégivrage avant notre arrivée en suivant les consignes du fabricant."
+      },
+      {
+        "q": "Doit-on sortir tous les meubles pour faire nettoyer le logement ?",
+        "a": "Les meubles qui restent peuvent conserver leur place. Signalez les éléments légers à décaler et les meubles fixes. Nous vous préciserons les parties accessibles autour et sous le mobilier."
+      },
+      {
+        "q": "Que faire si les déménageurs reviennent chercher un meuble ?",
+        "a": "Prévenez-nous dès que vous le savez. Nous vérifions si nous pouvons décaler le passage ou garder la pièce et le trajet jusqu’à l’entrée pour la fin."
+      },
+      {
+        "q": "Puis-je demander seulement le ménage avant mon emménagement ?",
+        "a": "Bien sûr. Donnez-nous l’adresse du futur logement, la date à laquelle vous en prenez possession et les pièces à préparer en priorité. Vous pouvez organiser vous-même le ménage à l’ancienne adresse."
+      }
     ],
     related: ['nettoyage-fin-de-bail-lyon', 'nettoyage-appartement-lyon', 'nettoyage-maison-lyon', 'nettoyage-apres-travaux-lyon', 'nettoyage-vitres-lyon', 'avis-moncleanerpro'],
-    updatedAt: '2026-12-29',
+    updatedAt: "2027-01-01",
   },
 ];
 
