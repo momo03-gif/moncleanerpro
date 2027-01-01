@@ -12,6 +12,23 @@ import QuickQuote from '@/components/QuickQuote';
 import FloatingContact from '@/components/FloatingContact';
 import PlanDuSite from '@/components/PlanDuSite';
 import { VITRINE_VIEWPORT } from '@/lib/vitrineViewport';
+import type React from 'react';
+
+// Liens internes écrits en Markdown dans les textes ([libellé](/chemin)) → vrais liens.
+const LIEN_MD = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+function texteRiche(t: string) {
+  const out: React.ReactNode[] = [];
+  let last = 0;
+  for (const m of t.matchAll(LIEN_MD)) {
+    if (m.index! > last) out.push(t.slice(last, m.index));
+    out.push(<Link key={m.index} href={m[2]} className="underline underline-offset-2">{m[1]}</Link>);
+    last = m.index! + m[0].length;
+  }
+  if (last < t.length) out.push(t.slice(last));
+  return out;
+}
+const texteSimple = (t: string) => t.replace(LIEN_MD, '$1');
+
 
 // Page publique : zoom autorisé (cf. lib/vitrineViewport.ts).
 export const viewport = VITRINE_VIEWPORT;
@@ -222,7 +239,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
     },
     {
       '@context': 'https://schema.org', '@type': 'FAQPage',
-      mainEntity: p.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      mainEntity: p.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: texteSimple(f.a) } })),
     },
   ];
 
@@ -265,7 +282,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
           <h1 className="mcp-rise mt-4 text-4xl md:text-5xl font-bold leading-[1.08]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
             {p.h1}
           </h1>
-          <p className="mcp-rise mt-6 max-w-2xl text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>{p.intro}</p>
+          <p className="mcp-rise mt-6 max-w-2xl text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>{texteRiche(p.intro)}</p>
           <div className="mcp-rise mt-8 flex flex-wrap gap-3" style={{ animationDelay: '240ms' }}>
             <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit sous 24h</Link>
             <a href={PHONE_HREF} className="mcp-btn inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>{PHONE}</a>
@@ -353,8 +370,8 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
             {p.sections.map(s => (
               <div key={s.h2} data-reveal className="mb-10">
                 <h2>{s.h2}</h2>
-                {s.paragraphs?.map((t, i) => <p key={i}>{t}</p>)}
-                {s.list && <ul>{s.list.map((it, i) => <li key={i}>{it}</li>)}</ul>}
+                {s.paragraphs?.map((t, i) => <p key={i}>{texteRiche(t)}</p>)}
+                {s.list && <ul>{s.list.map((it, i) => <li key={i}>{texteRiche(it)}</li>)}</ul>}
               </div>
             ))}
           </div>
@@ -371,7 +388,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
                 {f.q}
                 <span className="ml-4 shrink-0 transition-transform group-open:rotate-45" style={{ color: GOLD }}>+</span>
               </summary>
-              <p className="mt-3 text-sm leading-relaxed" style={{ color: MUTED }}>{f.a}</p>
+              <p className="mt-3 text-sm leading-relaxed" style={{ color: MUTED }}>{texteRiche(f.a)}</p>
             </details>
           ))}
         </div>

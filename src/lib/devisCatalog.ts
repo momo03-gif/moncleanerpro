@@ -30,10 +30,10 @@ export interface Macro { id: string; title: string; tagline: string; sections: S
 // la même chose et ne se reconnaissent pas dans le même intitulé. Les mélanger
 // obligeait la conciergerie à entrer dans « Résidentiel » pour se trouver.
 export const MACRO_DEF: { id: string; title: string; tagline: string }[] = [
-  { id: 'residentiel', title: 'Résidentiel', tagline: 'Ménage régulier, grand nettoyage, colocation' },
+  { id: 'residentiel', title: 'Résidentiel', tagline: 'Ménage régulier, grand nettoyage, état des lieux, colocation' },
   { id: 'airbnb', title: 'Airbnb & Conciergerie', tagline: 'Ménage entre deux voyageurs, linge, consommables' },
   { id: 'pro', title: 'Locaux professionnels', tagline: 'Bureaux, commerces, santé, éducation et copropriétés' },
-  { id: 'remise', title: 'Remise en état & Chantier', tagline: 'Fin de chantier, sinistres, états des lieux' },
+  { id: 'remise', title: 'Remise en état & Chantier', tagline: 'Fin de chantier, remise en état après sinistre' },
   { id: 'vst', title: 'Vitres · Sols · Textiles', tagline: 'Vitrerie, traitement des sols et textiles d’ameublement' },
   { id: 'ext', title: 'Extérieurs & Spécifiques', tagline: 'Extérieurs, situations particulières et prestations à la carte' },
 ];
