@@ -11,6 +11,7 @@ import CookieSettingsLink from '@/components/CookieSettingsLink';
 import QuickQuote from '@/components/QuickQuote';
 import FloatingContact from '@/components/FloatingContact';
 import PlanDuSite from '@/components/PlanDuSite';
+import BoutonGooglePlay from '@/components/BoutonGooglePlay';
 import { VITRINE_VIEWPORT } from '@/lib/vitrineViewport';
 import type React from 'react';
 
@@ -466,6 +467,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
             <Image src="/logo-mark.png" alt="MonCleanerPro" width={36} height={36} style={{ width: 36, height: 36, borderRadius: 9 }} />
             <span className="font-bold" style={{ color: '#FFFFFF' }}>MonCleaner<span style={{ color: GOLD }}>Pro</span></span>
           </Link>
+          <BoutonGooglePlay />
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
             <Link href="/mentions-legales" className="hover:opacity-80">Mentions légales</Link>
             <Link href="/confidentialite" className="hover:opacity-80">Confidentialité</Link>

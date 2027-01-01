@@ -1,13 +1,14 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import PlanDuSite from '@/components/PlanDuSite';
+import BoutonGooglePlay from '@/components/BoutonGooglePlay';
 import type { Metadata } from 'next';
 import { VITRINE_VIEWPORT } from '@/lib/vitrineViewport';
 import Motion from './Motion';
 import { SERVED_CITIES } from '@/lib/seoPages';
 import TrustBar, { ReviewsInline } from '@/components/TrustBar';
 import QuickQuote from '@/components/QuickQuote';
-import { SINCE, ENTITY_ID, PROFILES, REVIEWS, CHIFFRES, AVIS_CHOISIS, PLAY_STORE_URL } from '@/lib/proof';
+import { SINCE, ENTITY_ID, PROFILES, REVIEWS, CHIFFRES, AVIS_CHOISIS } from '@/lib/proof';
 import CookieSettingsLink from '@/components/CookieSettingsLink';
 import FloatingContact from '@/components/FloatingContact';
 
@@ -405,6 +406,10 @@ export default function VitrinePage() {
                 Conciergeries et Airbnb
               </Link>
             </div>
+            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2">
+              <p className="text-sm" style={{ color: '#B8B2A8' }}>Déjà client ? Suivez vos passages dans l’application.</p>
+              <BoutonGooglePlay />
+            </div>
           </div>
           <div className="grid sm:grid-cols-2 gap-4">
             {plateforme.map((f, i) => (
@@ -646,13 +651,13 @@ export default function VitrinePage() {
               <p className="text-xs">Nettoyage professionnel · Lyon &amp; Rhône-Alpes</p>
             </div>
           </div>
+          <BoutonGooglePlay />
           <div className="flex flex-wrap items-center gap-x-7 gap-y-2 text-sm">
             <a href="#secteurs" className="mcp-link hover:opacity-80">Secteurs</a>
             <Link href="/avis-moncleanerpro" className="mcp-link hover:opacity-80">Avis clients</Link>
             <Link href="/blog" className="mcp-link hover:opacity-80">Blog</Link>
             <Link href="/devis-en-ligne#depuis=accueil" className="mcp-link hover:opacity-80">Devis gratuit</Link>
             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-link hover:opacity-80">Espace client</a>
-            <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="mcp-link hover:opacity-80">Application Android</a>
           </div>
         </div>
         <div className="border-t" style={{ borderColor: 'rgba(255,255,255,0.08)' }}>
