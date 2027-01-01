@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useMemo, useRef } from 'react';
+import { useState, useEffect, useMemo, useRef, useId } from 'react';
 import type { Tarif } from '@/lib/devis';
 import { chargerCatalogueDevis, reconnaitreDescription, useEstimation } from '@/lib/devisEstimationClient';
 import { buildCatalog, classify, displayName, modeFor, type Item, type Mode } from '@/lib/devisCatalog';
@@ -209,12 +209,12 @@ export default function DevisEnLignePage() {
             <div className="dv-ai">
               <div className="dv-ai-ic" dangerouslySetInnerHTML={{ __html: ICON.spark }} />
               <div className="dv-ai-body">
-                <input value={desc} onChange={e => setDesc(e.target.value)} onKeyDown={e => e.key === 'Enter' && runAgent()}
+                <input aria-label="Décrivez votre besoin de nettoyage" value={desc} onChange={e => setDesc(e.target.value)} onKeyDown={e => e.key === 'Enter' && runAgent()}
                   placeholder="Décrivez votre besoin (ex : maison 3 chambres, état des lieux, 6 vitres…)" />
                 <button onClick={runAgent} disabled={!desc.trim()}>Estimer</button>
               </div>
             </div>
-            {aiMsg && <p className="dv-ai-msg">{aiMsg}</p>}
+            {aiMsg && <p role="status" className="dv-ai-msg">{aiMsg}</p>}
 
             {/* Le simulateur gère lui-même ses deux colonnes (réglages à gauche,
                 estimation à droite) : la grille de la page lui laisse toute la
@@ -504,8 +504,8 @@ function Recap({ totals, sel, byName, simQuote, form, setForm, onBack, onHome, s
               <option value="">— Choisir —</option>
               {FREQUENCES.map(x => <option key={x} value={x}>{x}</option>)}
             </select></div>
-          <div className="dv-field dv-full"><label>Description complémentaire</label>
-            <textarea value={form.message} onChange={e => set('message', e.target.value)} placeholder="État général, contraintes d’accès, urgence, fréquence souhaitée…" /></div>
+          <div className="dv-field dv-full"><label htmlFor="dv-message">Description complémentaire</label>
+            <textarea id="dv-message" value={form.message} onChange={e => set('message', e.target.value)} placeholder="État général, contraintes d’accès, urgence, fréquence souhaitée…" /></div>
 
           {/* Champ piège anti-robot : masqué et hors navigation clavier. */}
           <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, overflow: 'hidden' }}>
@@ -524,7 +524,8 @@ function Recap({ totals, sel, byName, simQuote, form, setForm, onBack, onHome, s
 // type + autoComplete : sur téléphone, le clavier adapté et le remplissage
 // automatique évitent de tout taper, c'est là que l'on perd le plus de visiteurs.
 function Field({ label, req, val, on, ph, type = 'text', auto }: { label: string; req?: boolean; val: string; on: (v: string) => void; ph?: string; type?: string; auto?: string }) {
-  return <div className="dv-field"><label>{label}{req && <span className="dv-req"> *</span>}</label><input type={type} autoComplete={auto} value={val} onChange={e => on(e.target.value)} placeholder={ph} /></div>;
+  const id = useId();
+  return <div className="dv-field"><label htmlFor={id}>{label}{req && <span className="dv-req"> *</span>}</label><input id={id} type={type} autoComplete={auto} value={val} onChange={e => on(e.target.value)} placeholder={ph} /></div>;
 }
 
 // ════════════════════════════════════════════════════════════════════════════
@@ -552,6 +553,7 @@ const CSS = `
 .dv-ai-body button:disabled{opacity:.5;cursor:not-allowed;}
 .dv-ai-msg{font-size:12.5px;color:var(--green-d);margin:2px 2px 0;}
 /* Grid */
+.dv-grid > :first-child{min-width:0;}
 .dv-grid{display:grid;grid-template-columns:1fr 330px;gap:24px;align-items:start;padding-top:14px;padding-bottom:60px;}
 .dv-grid-full{grid-template-columns:1fr;padding-bottom:40px;}
 @media(max-width:840px){.dv-grid{grid-template-columns:1fr;padding-bottom:0;}}

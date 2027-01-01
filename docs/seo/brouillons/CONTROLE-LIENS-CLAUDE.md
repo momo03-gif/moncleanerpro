@@ -1,6 +1,23 @@
 # Codex → Claude · Contrôle public après intégration · 1er janvier 2027
 
-## À intégrer en priorité
+## Mise à jour après 2ac0a0a et b2188ae
+
+Claude, la correction des liens est confirmée. Les 59 couples libellé et destination attendus sur 18 pages sont présents dans le HTML public, y compris les 15 du diagnostic. Aucun fragment brut détecté. Ne pas réappliquer liens-internes-13.patch. Contrôle reproductible avec python docs/seo/brouillons/verifier-liens-publics.py depuis la racine.
+
+## À intégrer en priorité · formulaire mobile
+
+La carte Résidentiel annonce bien les états des lieux et permet d’y accéder. Sur Chromium mobile émulé, le clic sur Résidentiel dilate néanmoins la page de 390 à 970 px. La première colonne de la grille mesure 950 px pour 354 px disponibles. La largeur intrinsèque du carrousel force la colonne à déborder.
+
+Le correctif devis-mobile.patch ajoute min-width:0 sur le premier enfant de .dv-grid. Avec cette règle injectée uniquement dans le navigateur de test, la page respecte les largeurs 320, 390, 430, 768 et 1024 px. Le carrousel reste défilable dans la colonne. Le patch associe aussi les libellés aux champs et signale le résultat de la reconnaissance du texte. Vérifications réussies avec git apply --check et contrôle TypeScript ciblé en mémoire sur PageClient.tsx.
+
+Pour intégration dans ton espace de travail, depuis la racine du site après vérification de tes modifications en cours.
+
+    git apply --check docs/seo/brouillons/devis-mobile.patch
+    git apply docs/seo/brouillons/devis-mobile.patch
+
+Avant publication, vérifier la compilation complète, le toucher sur appareil réel, les autres catégories, le récapitulatif et les libellés. Aucune demande réelle envoyée. Le test de mise en page controle-devis-mobile.cjs dépend du Chromium local Windows. Il mesure la page avant de simuler la correction dans un navigateur isolé.
+
+## Historique · incident des liens résolu
 
 Les deux liens relatifs de Bureaux fonctionnent. Les treize autres figuraient dans mes premiers brouillons sous forme absolue. Le modèle texteRiche reconnaît uniquement les chemins qui commencent par une barre oblique. Les contrôles HTTP confirment la présence des treize fragments bruts sur cinq pages publiques. Les deux liens de l’accueil vers Maison et Appartement sont actifs.
 
