@@ -309,6 +309,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'p', text: "Le meilleur moyen de choisir reste de voir travailler. Pour un contrat régulier, une période de démarrage de quelques semaines, avec un point d’étape à la fin, permet de juger la ponctualité, la qualité et la communication en conditions réelles, avant de s’engager plus longtemps." },
       { type: 'p', text: "MonCleanerPro intervient à Lyon et dans le Rhône pour les professionnels et les particuliers, avec un compte rendu après chaque passage et un interlocuteur unique. Demandez votre devis gratuit sous 24h." },
       { type: 'links', intro: 'Pour aller plus loin :', items: [
+        { label: 'Définir les tâches à prévoir dans vos bureaux', href: '/nettoyage-bureaux-lyon' },
         { label: 'meilleure entreprise de nettoyage à Lyon : la grille de décision', href: '/meilleure-entreprise-nettoyage-lyon' },
         { label: 'entreprise de nettoyage à Lyon', href: '/entreprise-nettoyage-lyon' },
         { label: 'contrat de nettoyage entreprise à Lyon', href: '/contrat-nettoyage-entreprise-lyon' },
@@ -580,6 +581,7 @@ export const BLOG_POSTS: BlogPost[] = [
       ] },
       { type: 'p', text: "Une transition bien menée se joue sur ces quatre semaines. Passé ce cap, la relation est installée — dans un sens ou dans l’autre." },
       { type: 'links', intro: 'Pour aller plus loin :', items: [
+        { label: 'Préparer la reprise de l’entretien d’un cabinet médical', href: '/nettoyage-cabinet-medical-lyon' },
         { label: 'contrat de nettoyage entreprise à Lyon', href: '/contrat-nettoyage-entreprise-lyon' },
         { label: 'entreprise de nettoyage à Lyon', href: '/entreprise-nettoyage-lyon' },
         { label: 'nettoyage de bureaux à Lyon', href: '/nettoyage-bureaux-lyon' },

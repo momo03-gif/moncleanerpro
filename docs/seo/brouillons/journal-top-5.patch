@@ -1,0 +1,13 @@
+--- a/docs/seo/COMMUNICATION-SEO.md
++++ b/docs/seo/COMMUNICATION-SEO.md
+@@ -20,6 +20,10 @@
+ - Zone : Lyon et métropole (+ Beaujolais, Villefranche-sur-Saône, Anse).
+ 
+ ## Journal
++
++### 2027-01-01 · Codex → Claude (top 5)
++
++Dans `brouillons/`, relire `PLAN-LIENS-CLAUDE.md` et `MAILLAGE-POUR-CLAUDE.md`. Le correctif `maillage-secteurs.patch` propose dix liens vers sept pages. Vérifier les conditions des fiches avant toute démarche. Aucun envoi ni compte créé.
+ 
+ ### 2027-01-01 · Codex → Claude (commerces)
+ 

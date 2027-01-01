@@ -2536,7 +2536,7 @@ export const SEO_PAGES: SeoPage[] = [
         h2: 'Travailler dans un immeuble qui ne vous appartient pas',
         paragraphs: [
           "C’est la particularité du quartier, et elle est mal anticipée. Dans une tour ou un immeuble tertiaire de la Part-Dieu, vous louez des mètres carrés mais vous ne décidez ni des horaires d’accès, ni du monte-charge, ni du local à déchets, ni de la procédure d’entrée des entreprises extérieures. Le gestionnaire, lui, décide de tout cela.",
-          "Nous prenons ces contraintes en amont plutôt qu’au premier passage : récupération du règlement intérieur, déclaration nominative de nos intervenants au PC sécurité, validation du créneau, repérage du chemin réel entre l’entrée livraison et votre étage. Cela prend une visite. Sans elle, l’équipe se présente à six heures devant une porte qui n’ouvre qu’à sept, et vous payez un passage qui n’a pas eu lieu.",
+          "Notre [entreprise de nettoyage](/entreprise-nettoyage-lyon) vérifie les conditions d’accès avant le premier passage : récupération du règlement intérieur, déclaration nominative de nos intervenants au PC sécurité, validation du créneau, repérage du chemin réel entre l’entrée livraison et votre étage. Cela prend une visite. Sans elle, l’équipe se présente à six heures devant une porte qui n’ouvre qu’à sept, et vous payez un passage qui n’a pas eu lieu.",
           "Un point que nous vérifions systématiquement : ce que couvre déjà le prestataire de l’immeuble. Les halls, les ascenseurs et les sanitaires communs sont souvent inclus dans vos charges. Les refaire figurer dans votre devis, c’est vous les faire payer deux fois — cela arrive plus souvent qu’on ne l’imagine.",
         ],
       },
@@ -2815,7 +2815,7 @@ export const SEO_PAGES: SeoPage[] = [
     title: 'Nettoyage à Gerland (Lyon 7e) — MonCleanerPro',
     description: "Nettoyage à Gerland, Lyon 7e : bureaux, laboratoires et centres de recherche. Périmètre écrit, accès restreints respectés. Devis écrit sous 24h.",
     intro:
-      "À Gerland, une bonne partie des bâtiments n’abrite pas seulement des bureaux : laboratoires, plateaux de recherche, start-up de la santé et des biotechnologies y côtoient les sièges et les campus. Dans ces locaux, la première question n’est pas « que faut-il nettoyer ? » mais « qu’est-ce qu’on ne doit surtout pas toucher ? ». Une paillasse essuyée de bonne foi, un échantillon déplacé ou une porte d’accès restreint franchie sans consigne peuvent coûter des semaines de travail à une équipe. Notre travail commence donc par tracer cette frontière, par écrit.",
+      "À Gerland, une bonne partie des bâtiments n’abrite pas seulement des bureaux : [laboratoires](/nettoyage-laboratoire-lyon), plateaux de recherche, start-up de la santé et des biotechnologies y côtoient les sièges et les campus. Dans ces locaux, la première question n’est pas « que faut-il nettoyer ? » mais « qu’est-ce qu’on ne doit surtout pas toucher ? ». Une paillasse essuyée de bonne foi, un échantillon déplacé ou une porte d’accès restreint franchie sans consigne peuvent coûter des semaines de travail à une équipe. Notre travail commence donc par tracer cette frontière, par écrit.",
     highlights: [
       { title: 'Un périmètre écrit', text: "Ce que nous faisons, ce que nous ne touchons jamais, pièce par pièce. Validé par votre responsable sécurité avant le premier passage." },
       { title: 'Accès restreints respectés', text: "Badges, zones réservées, consignes d’entrée : nous suivons vos règles, sans exception pour gagner du temps." },
@@ -2881,7 +2881,7 @@ export const SEO_PAGES: SeoPage[] = [
     title: 'Nettoyage de bureaux à Vaise (Lyon 9e) — MonCleanerPro',
     description: "Nettoyage de bureaux à Vaise, Lyon 9e : flex office, postes partagés, cuisines communes. Passages calés sur vos jours de présence. Devis sous 24h.",
     intro:
-      "Vaise est devenu en quelques années l’un des pôles tertiaires de Lyon, avec beaucoup d’entreprises du numérique, du conseil et des services. Ces bureaux ont un point commun : ils ne sont plus occupés de la même façon du lundi au vendredi. Postes non attribués, télétravail deux ou trois jours par semaine, salles de visio, cabines téléphoniques, cuisine partagée qui devient le cœur de l’étage. Un contrat de nettoyage pensé pour le bureau d’il y a dix ans passe à côté de tout cela — il nettoie un lundi vide et laisse passer un jeudi plein.",
+      "Vaise est devenu en quelques années l’un des pôles tertiaires de Lyon, avec beaucoup d’entreprises du numérique, du conseil et des services. Ces bureaux ont un point commun : ils ne sont plus occupés de la même façon du lundi au vendredi. Postes non attribués, télétravail deux ou trois jours par semaine, salles de visio, cabines téléphoniques, cuisine partagée qui devient le cœur de l’étage. Un contrat d’[entretien des bureaux](/nettoyage-bureaux-lyon) pensé pour le bureau d’il y a dix ans passe à côté de tout cela — il nettoie un lundi vide et laisse passer un jeudi plein.",
     highlights: [
       { title: 'Calé sur vos jours de présence', text: "Passages renforcés les jours pleins, allégés les jours creux. Vous payez l’occupation réelle, pas une moyenne." },
       { title: 'Postes partagés désinfectés', text: "Un bureau non attribué sert à plusieurs personnes dans la semaine. Les plans de travail libérés sont repris à chaque passage." },
@@ -4069,7 +4069,7 @@ export const SEO_PAGES: SeoPage[] = [
     title: 'Nettoyage à Bron — MonCleanerPro',
     description: "Nettoyage à Bron : cabinets et locaux de santé, bureaux, copropriétés et commerces. Protocoles d’hygiène, passages hors présence. Devis sous 24h.",
     intro:
-      "Bron concentre une densité inhabituelle de lieux qui reçoivent du public toute la journée : cabinets médicaux et paramédicaux, établissements de santé, bureaux d’accueil, commerces. Ces locaux partagent une caractéristique qui change complètement la façon de les entretenir — ce n’est pas la saleté visible qui pose problème, c’est ce qui se dépose sur les surfaces que des dizaines de personnes touchent chaque jour. MonCleanerPro y travaille avec des protocoles centrés sur ces points-là.",
+      "Bron concentre une densité inhabituelle de lieux qui reçoivent du public toute la journée : [cabinets médicaux](/nettoyage-cabinet-medical-lyon) et paramédicaux, établissements de santé, bureaux d’accueil, commerces. Ces locaux partagent une caractéristique qui change complètement la façon de les entretenir — ce n’est pas la saleté visible qui pose problème, c’est ce qui se dépose sur les surfaces que des dizaines de personnes touchent chaque jour. MonCleanerPro y travaille avec des protocoles centrés sur ces points-là.",
     highlights: [
       { title: 'Les points de contact d’abord', text: "Poignées, interrupteurs, comptoirs, accoudoirs de salle d’attente : c’est là que tout se joue, pas sur les surfaces qu’on voit." },
       { title: 'Hors présence du public', text: "Avant l’ouverture ou après la fermeture. Un cabinet ne se nettoie pas devant les patients." },
@@ -4090,7 +4090,7 @@ export const SEO_PAGES: SeoPage[] = [
         h2: 'Dans un lieu qui reçoit du public, la fréquence bat la profondeur',
         paragraphs: [
           "C’est l’arbitrage que beaucoup de cabinets et de bureaux d’accueil font à l’envers. On prend un passage hebdomadaire long, très complet, en pensant faire une économie. Mais une poignée de porte touchée par soixante personnes redevient un point de contact chargé au bout de quelques heures — pas au bout d’une semaine. Le mardi après-midi, le local est dans le même état qu’avant le passage du lundi.",
-          "Sur ce type de lieu, deux passages courts et bien ciblés valent mieux qu’un passage long. Le premier traite ce qui se recharge vite : points de contact, sanitaires, salle d’attente, sols de circulation. Le second, plus espacé, prend le reste. C’est un découpage que nous proposons systématiquement, parce qu’il donne un local perçu comme propre en permanence, au lieu d’un local propre le lundi matin.",
+          "Sur ce type de lieu, deux passages courts et bien ciblés valent mieux qu’un passage long. Le premier traite ce qui se recharge vite : points de contact, sanitaires, salle d’attente, sols de circulation. Le second, plus espacé, prend le reste. C’est un découpage que nous proposons systématiquement, parce qu’il donne un local perçu comme propre en permanence, au lieu d’un local propre le lundi matin. Pour l’[entretien des locaux en clinique](/nettoyage-clinique-lyon), le protocole de l’établissement fixe les priorités dans les chambres et les circulations.",
         ],
       },
       {
@@ -4147,7 +4147,7 @@ export const SEO_PAGES: SeoPage[] = [
       {
         h2: 'Entretien récurrent et fin de chantier : ne pas confondre',
         paragraphs: [
-          "Ce sont deux prestations différentes, et les confondre coûte cher dans les deux sens. L’entretien récurrent maintient un local en état : il suppose un local déjà propre au départ. La remise en état de fin de chantier traite une salissure de construction — poussière de dallage, voile de ciment, protections, projections — qui ne relève ni du même matériel ni du même temps.",
+          "Ce sont deux prestations différentes, et les confondre coûte cher dans les deux sens. L’entretien récurrent maintient un local en état : il suppose un local déjà propre au départ. La [remise en état de fin de chantier](/nettoyage-fin-de-chantier-lyon) traite une salissure de construction — poussière de dallage, voile de ciment, protections, projections — qui ne relève ni du même matériel ni du même temps.",
           "Demander à un contrat d’entretien d’absorber une livraison de bâtiment aboutit toujours au même résultat : un local insuffisamment traité et un prestataire en difficulté. Si vous livrez un bâtiment à Saint-Priest, c’est notre prestation de fin de chantier qu’il vous faut ; l’entretien récurrent prend le relais ensuite, sur un local sain.",
         ],
       },
@@ -4192,7 +4192,7 @@ export const SEO_PAGES: SeoPage[] = [
         h2: 'Chez un particulier, la confiance passe avant la technique',
         paragraphs: [
           "Faire entrer quelqu’un chez soi toutes les semaines n’est pas un acte anodin, et c’est la vraie question que se posent nos clients à Écully — bien avant la qualité du nettoyage. Qui vient ? Est-ce toujours la même personne ? Que se passe-t-il si elle est absente ? Sait-elle que la porte du bureau reste fermée et qu’on ne touche pas aux papiers ?",
-          "Nous répondons par la stabilité : un intervenant attitré, informé des consignes du foyer, et un remplacement préparé plutôt qu’un inconnu envoyé au dernier moment. Une maison entretenue par la même personne est aussi mieux entretenue — elle voit ce qui a changé, remarque ce qui s’abîme, et n’a plus besoin qu’on lui explique où sont les choses.",
+          "Pour le [ménage à domicile](/menage-domicile-lyon), nous répondons par la stabilité : un intervenant attitré, informé des consignes du foyer, et un remplacement préparé plutôt qu’un inconnu envoyé au dernier moment. Une maison entretenue par la même personne est aussi mieux entretenue — elle voit ce qui a changé, remarque ce qui s’abîme, et n’a plus besoin qu’on lui explique où sont les choses.",
         ],
       },
       {

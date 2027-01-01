@@ -375,6 +375,9 @@ export default function VitrinePage() {
             </a>
           ))}
         </div>
+        <p className="mt-6" style={{ color: MUTED }}>
+          Vos travaux se terminent ? Découvrez ce que couvre la <Link href="/nettoyage-fin-de-chantier-lyon" className="underline underline-offset-2" style={{ color: INK }}>remise en état de fin de chantier</Link> avant la remise des clés.
+        </p>
       </section>
 
       {/* ── PLATEFORME : ce que voit le client de chaque ménage ───────────────
