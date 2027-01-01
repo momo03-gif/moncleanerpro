@@ -418,11 +418,11 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'airbnb',
     keyword: 'ménage location courte durée Lyon',
     eyebrow: 'Location saisonnière',
-    h1: 'Ménage de location courte durée à Lyon',
-    title: "Ménage location courte durée et saisonnière à Lyon",
-    description: "Ménage de location saisonnière à Lyon, toutes plateformes : rotations, moyenne durée, remise en état de fin de saison. Rapport photo. Devis sous 24h.",
+    h1: "Nettoyage de locations saisonnières à Lyon entre deux séjours",
+    title: "Nettoyage de location saisonnière à Lyon | Entre deux séjours",
+    description: "Ménage de locations saisonnières à Lyon pour propriétaires et conciergeries. Calendrier synchronisé, linge, réassort et rapport photo après chaque passage.",
     intro:
-      "Airbnb n’est qu’une plateforme parmi d’autres. Beaucoup de propriétaires lyonnais diffusent le même bien sur Booking, Abritel ou en direct, louent parfois au mois à des salariés en mission, et alternent avec des périodes d’occupation personnelle. Le ménage doit suivre cette réalité-là, pas un modèle unique. MonCleanerPro assure l’entretien des locations courte et moyenne durée à Lyon quel que soit le canal de réservation, avec des prestations calibrées sur le type de séjour plutôt que sur le nom du site.",
+      "Le couple qui a réservé sur Booking quitte votre appartement de Lyon. La famille qui arrive par Abritel a demandé le canapé-lit pour les enfants. En regardant le logement au départ, rien ne laisse deviner qu’il faut préparer un couchage supplémentaire. C’est la réservation suivante qui nous indique comment laisser le séjour. MonCleanerPro assure le ménage des locations de courte et moyenne durée à Lyon et dans la métropole. Propriétaires et conciergeries, vous pouvez nous confier les départs issus de plusieurs plateformes et vos réservations en direct. Nous organisons avec vous le calendrier des passages, le changement du linge et le réassort. Après chaque intervention, vous recevez un rapport photo daté.",
     highlights: [
       { title: 'Toutes plateformes', text: "Airbnb, Booking, Abritel, agences ou réservation directe : nous travaillons à partir de vos calendriers, pas d’un canal imposé." },
       { title: 'Courte et moyenne durée', text: "Rotation entre deux nuitées ou entretien mensuel d’un locataire en mission longue : deux prestations différentes, pas le même contenu." },
@@ -441,48 +441,95 @@ export const SEO_PAGES: SeoPage[] = [
     ],
     sections: [
       {
-        h2: 'Courte durée, moyenne durée : deux métiers, pas un',
-        paragraphs: [
-          "Une rotation de deux nuits et un séjour de trois mois n’appellent pas le même travail. En courte durée, l’enjeu est la vitesse et l’exhaustivité : tout est remis à zéro entre chaque voyageur, dans une fenêtre très courte, avec un changement de linge systématique. Rien n’est reporté au passage suivant, parce qu’il n’y a pas de passage suivant avant l’arrivée.",
-          "En moyenne durée — le salarié en mission, l’étudiant, le patient d’un traitement long, l’expatrié en transition — le logement est occupé en continu. La prestation devient un entretien périodique : on maintient le bien en état pendant l’occupation, avec un ménage de fond à l’entrée et à la sortie. Beaucoup de propriétaires lyonnais alternent les deux régimes selon la saison ; nous adaptons la prestation à chaque période plutôt que d’appliquer un forfait unique toute l’année.",
-        ],
+        "h2": "Quel calendrier utiliser quand le logement figure sur plusieurs plateformes ?",
+        "paragraphs": [
+          "Si vous gérez vos annonces depuis un logiciel de réservation, regardez d’abord ce que contient le calendrier du logement. Retrouvez-vous le départ de la famille qui vous a contacté en direct ? La réservation Abritel apparaît-elle aux bonnes dates ? Et le séjour que vous avez réservé pour vos proches, comment l’avez-vous indiqué ?",
+          "Nous pouvons synchroniser le planning des ménages avec le lien iCal de votre logiciel de gestion ou de vos annonces Booking et Airbnb. Les départs enregistrés dans le calendrier synchronisé servent à créer les interventions. Pour une réservation qui ne figure dans aucun des calendriers transmis, communiquez-nous les dates de départ et d’arrivée afin que nous puissions prévoir le passage.",
+          "Une date bloquée mérite parfois une précision. Vous fermez les réservations pour faire intervenir un artisan, vous occupez vous-même le logement ou vous gardez l’appartement libre après un départ ? Dans le premier cas, il faudra peut-être attendre la fin des travaux pour nettoyer. Dans le dernier, vous pouvez souhaiter que le linge utilisé soit retiré dès le départ.",
+          "Si vous diffusez votre annonce uniquement sur Airbnb, notre page sur le [ménage Airbnb à Lyon](/menage-airbnb-lyon) détaille l’organisation des passages à partir de cette plateforme."
+        ]
       },
       {
-        h2: 'Ce que Lyon impose comme contraintes',
-        list: [
-          "Des immeubles anciens en Presqu’île, à la Croix-Rousse ou dans le Vieux Lyon : escaliers, pas d’ascenseur, portage du linge à prendre en compte dans la durée réelle du passage",
-          "Un stationnement difficile en hypercentre, qui pèse sur l’enchaînement des interventions et se planifie",
-          "Une saisonnalité marquée : congrès, salons et événements créent des pics de rotation sur des dates précises",
-          "Une réglementation locale de la location meublée touristique qui pousse les propriétaires vers des durées plus longues — et donc vers un besoin d’entretien différent",
-          "Une forte concentration de logements sur quelques quartiers, ce qui permet d’optimiser les tournées quand un propriétaire en détient plusieurs",
+        "h2": "Une fiche par adresse pour les conciergeries lyonnaises",
+        "paragraphs": [
+          "Dans un immeuble de la Presqu’île, deux appartements gérés par la même conciergerie peuvent avoir un plan identique, mais des propriétaires différents. L’un fournit des draps pour deux lits séparés. L’autre fait réunir les lits et range une grande couette dans le coffre du salon. Une photo du couchage attendu permet de lever le doute.",
+          "Pour préparer le [ménage des logements de votre conciergerie](/menage-conciergerie-lyon), rapprochons le nom utilisé dans le calendrier de l’adresse exacte. Si une annonce s’appelle « Côté cour » sur une plateforme et « Studio Bellecour » sur une autre, précisez qu’il s’agit du même bien. Indiquez aussi à qui transmettre les observations pour cet appartement."
         ],
+        "list": [
+          "Accès. Précisez l’entrée, le bâtiment, l’étage et la façon de récupérer puis de remettre les clés. Dans le Vieux Lyon, indiquez si une seconde porte sépare la cour de l’escalier.",
+          "Linge. Montrez-nous le rangement du linge propre et l’endroit prévu pour le linge utilisé. À la Croix-Rousse, signalez les escaliers sans ascenseur si les sacs doivent rejoindre un local au rez-de-chaussée.",
+          "Réserves. Distinguez le placard où les voyageurs peuvent se servir du stock destiné aux prochains passages. Précisez ce qui doit rester sous clé.",
+          "Présentation. Indiquez la disposition des serviettes, les couchages à préparer et la place des couvertures supplémentaires. Pour un canapé convertible, précisez si vous souhaitez le laisser ouvert ou replié."
+        ]
       },
       {
-        h2: 'Louer sans être sur place',
-        paragraphs: [
-          "Une bonne partie des logements loués à Lyon appartient à des propriétaires qui vivent ailleurs. Ils partagent tous le même angle mort : ils ne voient jamais leur bien. L’usure s’installe progressivement — une poêle rayée, un joint noirci, des serviettes grises, une chaise bancale — et rien de tout cela n’est signalé par les voyageurs, qui se contentent de le refléter dans la note.",
-          "Le rapport photo après chaque passage sert exactement à ça : donner à un propriétaire distant la vision qu’il aurait en entrant chez lui. Sur les biens que nous suivons régulièrement, nous signalons ce qui se dégrade avant que ça n’apparaisse dans un commentaire public — c’est beaucoup moins cher à corriger à ce stade.",
-        ],
+        "h2": "Du départ des voyageurs au contrôle des pièces",
+        "paragraphs": [
+          "Nous retirons les draps et récupérons les serviettes utilisées. Une fois le lit défait, une tache sur une protection ou une latte déplacée se voit mieux. Nous vous signalons ce qui demande votre attention avant que le linge propre ne recouvre le couchage.",
+          "Dans la cuisine, nous nettoyons l’évier, le plan de travail et les surfaces utilisées. Une table encore collante sous les sets ou des miettes dans le tiroir à couverts se remarquent au premier repas. Pour le contrôle de la vaisselle, donnez-nous un repère simple, par exemple le nombre de couverts que vous prévoyez pour une table complète.",
+          "Dans la salle d’eau, nous nettoyons la douche, la vasque, le miroir et les sanitaires. Nous vérifions aussi derrière la porte et sur les patères. C’est là qu’une serviette humide ou un vêtement peut rester accroché alors que la pièce semble vide depuis le couloir.",
+          "Dans le séjour, nous reprenons les surfaces et les sols, y compris autour du canapé une fois celui-ci remis en place. Si la table a été déplacée pour déplier le lit, sa position finale dépend du couchage prévu pour l’arrivée. Nous gardons libre le passage entre l’entrée, les chambres et la salle de bains."
+        ]
       },
       {
-        h2: 'Les deux moments qu’il ne faut pas rater',
-        paragraphs: [
-          "L’ouverture de saison, d’abord. Un logement resté fermé plusieurs semaines n’est pas propre, même s’il l’était en fermant : poussière déposée, odeur de renfermé, siphons asséchés qui remontent, linge qui a pris l’humidité du placard. Une simple rotation ne corrige rien de tout ça. Il faut une remise en route complète avant le premier voyageur.",
-          "La fin de saison, ensuite. C’est le seul créneau où l’on peut traiter ce qu’une rotation ne permet jamais : intérieur des placards et du four, détartrage en profondeur, vitres complètes, matelas et protège-matelas, dessous des meubles. Un logement qui reçoit ce traitement une à deux fois par an ne dérive pas ; un logement qui n’a jamais que des rotations se dégrade lentement, sans qu’aucun passage individuel soit en cause.",
-        ],
+        "h2": "Combien de jeux de linge prévoir ?",
+        "paragraphs": [
+          "Commencez par composer un jeu complet pour chaque couchage. Pour deux lits simples que vous réunissez parfois, vérifiez les dimensions des draps-housses et des housses de couette dans les deux configurations. Ajoutez les taies, les serviettes, le tapis de bain et les torchons que vous mettez à disposition.",
+          "Regardez ensuite où se trouvera chaque jeu au prochain départ. Une parure peut être sur le lit, une autre au lavage et une troisième rangée dans un placard auquel l’équipe n’a pas accès. Comptez ce qui sera effectivement disponible dans le logement quand nous viendrons refaire les lits.",
+          "Si vous gardez le linge de plusieurs appartements dans un local commun, identifiez les lots par adresse et par taille de lit. Convenons ensemble du lieu de récupération du linge sale et de la mise à disposition du propre. Signalez-nous tout changement de literie, surtout si les anciennes parures restent dans le même meuble."
+        ]
       },
+      {
+        "h2": "Papier, savon et vaisselle en réserve",
+        "paragraphs": [
+          "Pour chaque consommable, indiquez ce que les voyageurs doivent trouver à leur arrivée. Le papier de réserve va-t-il dans le meuble sous la vasque ou sur l’étagère des WC ? L’éponge doit-elle rester emballée près de l’évier ? Où rangez-vous les sacs adaptés à la poubelle de cuisine ?",
+          "Nous complétons les fournitures à partir du stock convenu et signalons les manques dans le rapport. Pour la vaisselle, distinguez ce que nous pouvons prendre dans la réserve de ce que vous souhaitez remplacer vous-même. Si toute la série de verres doit rester assortie, dites-nous où sont rangés les verres de rechange."
+        ]
+      },
+      {
+        "h2": "Ce que vous pouvez vérifier sur les photos",
+        "paragraphs": [
+          "Depuis chez vous, vous pouvez voir comment nous avons laissé chaque pièce. Pour un propriétaire qui loue aussi en direct, une vue du séjour permet par exemple de vérifier que le lit supplémentaire demandé lors d’un échange avec les voyageurs est bien prêt.",
+          "Une vue générale ne montre pas toujours pourquoi une chaise a été mise de côté. Une photo du pied abîmé, accompagnée d’une indication sur la pièce concernée, vous aide à décider de la suite. Nous signalons également l’usure du linge, un équipement défectueux ou un article manquant. Vous pouvez ainsi distinguer ce qui relève du prochain approvisionnement de ce qui demande une intervention sur place."
+        ]
+      },
+      {
+        "h2": "Quand le logement reste occupé ou ferme pour la saison",
+        "paragraphs": [
+          "Vous accueillez un salarié en mission à la Part-Dieu entre deux périodes de location touristique ? Nous pouvons prévoir un entretien périodique pendant l’occupation. Convenez avec le locataire des pièces auxquelles nous aurons accès, des affaires à laisser en place et du changement éventuel du linge. Un ménage de fond peut être prévu à l’entrée et à la sortie.",
+          "À la fermeture de saison, profitez des placards dégagés pour faire nettoyer les étagères et les tiroirs. C’est aussi l’occasion de reprendre l’intérieur du four, de détartrer la salle d’eau et de faire nettoyer les [vitres accessibles](/nettoyage-vitres-lyon). Si le logement reste fermé, prévoyez une visite avant la reprise pour aérer, retirer la poussière déposée et vérifier l’état du linge rangé."
+        ]
+      }
     ],
     faq: [
-      { q: 'Travaillez-vous uniquement avec Airbnb ?', a: "Non. Airbnb est le canal le plus répandu, mais nous intervenons indifféremment pour des biens diffusés sur Booking, Abritel, via une agence ou en réservation directe. Ce qui compte pour nous est le calendrier des départs et arrivées, pas la plateforme." },
-      { q: 'Prenez-vous les locations à la semaine ou au mois ?', a: "Oui. Pour un séjour long, la prestation devient un entretien périodique — hebdomadaire ou bimensuel selon votre formule — avec un ménage de fond à l’entrée et à la sortie du locataire." },
-      { q: 'Je ne vis pas à Lyon, comment suivre ce qui est fait ?', a: "Chaque intervention donne lieu à un rapport photo daté. Vous voyez l’état du logement après notre passage et les points signalés — usure, équipement défectueux, consommable manquant — sans avoir à vous déplacer ni à demander." },
-      { q: 'Pouvez-vous préparer le logement avant la reprise de saison ?', a: "Oui, et c’est vivement conseillé après plusieurs semaines de fermeture. Poussière, odeur de renfermé et siphons asséchés ne se traitent pas dans une rotation classique : il faut une remise en route dédiée avant le premier voyageur." },
-      { q: 'Intervenez-vous pour un seul logement ?', a: "Oui, sans volume minimum. Un propriétaire avec un appartement est traité avec la même organisation qu’une conciergerie — la différence est le nombre d’interventions, pas le niveau d’exigence." },
-      { q: 'Que faites-vous des objets oubliés par les voyageurs ?', a: "Ils sont mis de côté dans le logement à un endroit convenu et signalés dans le rapport, avec photo. Vous décidez de la suite : restitution, envoi ou mise au rebut après un délai." },
+      {
+        "q": "Acceptez-vous un seul appartement loué en direct à Lyon ?",
+        "a": "Oui, nous intervenons sans minimum de logements. Pour le devis en ligne, indiquez l’adresse, les pièces, les couchages et la façon dont vous tenez votre calendrier. Précisez aussi qui s’occupe du linge propre et des achats de consommables."
+      },
+      {
+        "q": "Une réservation Abritel déclenche-t-elle automatiquement un ménage ?",
+        "a": "Vérifiez si son départ figure dans le calendrier de gestion que nous avons synchronisé. Si vous tenez vos réservations Abritel à part, indiquez-nous les dates concernées. Pensez à nous prévenir aussi si vous modifiez une réservation tenue hors du calendrier partagé."
+      },
+      {
+        "q": "Les voyageurs prolongent leur séjour, que faut-il modifier ?",
+        "a": "Reportez la nouvelle date de départ dans le calendrier qui alimente le planning. Si vous avez convenu directement avec eux d’un départ décalé ou si l’arrivée suivante change aussi, transmettez-nous les deux informations pour que nous vérifiions le passage prévu."
+      },
+      {
+        "q": "Comment préparer le canapé-lit si le nombre de voyageurs reste le même ?",
+        "a": "Demandez combien de couchages distincts sont nécessaires. Deux collègues peuvent vouloir dormir séparément dans un appartement avec une chambre. Indiquez-nous si le canapé doit être déplié à l’arrivée ou si la parure doit être laissée à disposition."
+      },
+      {
+        "q": "Que faites-vous d’un objet oublié ?",
+        "a": "Nous le mettons de côté dans le logement, à l’endroit convenu avec vous. Nous joignons une photo au rapport et vous indiquons où le retrouver. Vous décidez ensuite avec le voyageur de la façon de le récupérer."
+      },
+      {
+        "q": "Peut-on prévoir un ménage après un séjour du propriétaire ?",
+        "a": "Oui. Si vous avez simplement fermé les dates à la réservation, indiquez-nous quand vous libérez les lieux. Précisez quels effets personnels doivent rester dans le logement et quel linge préparer pour les prochains voyageurs."
+      }
     ],
     related: ['menage-airbnb-lyon', 'menage-conciergerie-lyon', 'prix-menage-airbnb-lyon', 'grand-menage-lyon'],
     relatedPosts: ['checklist-menage-airbnb-entre-voyageurs', 'linge-location-courte-duree'],
-    updatedAt: '2026-08-08',
+    updatedAt: "2027-01-01",
   },
   {
     slug: 'prix-menage-airbnb-lyon',
@@ -1311,11 +1358,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-vitres-lyon',
     keyword: 'nettoyage vitres Lyon',
     eyebrow: 'Vitrerie',
-    h1: 'Nettoyage de vitres à Lyon',
-    title: "Nettoyage de vitres à Lyon — bureaux, vitrines, particuliers",
-    description: "Nettoyage de vitres et vitrines à Lyon : bureaux, commerces, copropriétés et particuliers. Résultat sans traces, accès en sécurité. Devis sous 24h.",
+    h1: "Nettoyage de vitres à Lyon pour particuliers et professionnels",
+    title: "Lavage de vitres à Lyon | Fenêtres, baies et vitrines",
+    description: "Nettoyage de vitres à Lyon pour logements, bureaux et commerces. Vitrages accessibles depuis le sol ou l’intérieur, cadres, rebords et rails de baies.",
     intro:
-      "Des vitres nettes changent tout : une vitrine qui attire, des bureaux lumineux, un logement qui respire. MonCleanerPro réalise le nettoyage de vitres à Lyon pour les commerces, les bureaux et les particuliers — vitrines, baies vitrées et fenêtres, sans traces, en ponctuel ou en passage régulier.",
+      "Depuis votre salon, la baie vitrée semble former une seule surface. Une partie coulisse, l’autre reste fixe. Côté balcon, une jardinière occupe toute la largeur du panneau fixe. Pour préparer le lavage des deux faces, une vue d’ensemble de la baie et du balcon nous sera plus utile qu’une photo en gros plan des traces sur le verre. MonCleanerPro assure le lavage de vitres à Lyon et dans la métropole, chez les particuliers, dans les bureaux et les commerces. Nous nettoyons les faces accessibles en sécurité depuis l’intérieur ou depuis le sol. Vous pouvez nous confier un lavage ponctuel de vos fenêtres ou prévoir des passages réguliers pour une vitrine, une entrée d’immeuble ou des cloisons vitrées.",
     highlights: [
       { title: 'Résultat sans traces', text: "Vitres, encadrements et rebords traités pour un rendu net et lumineux." },
       { title: 'Commerces & particuliers', text: "Vitrines de magasins, façades vitrées de bureaux, fenêtres et baies de logements." },
@@ -1331,50 +1378,95 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: "Pourquoi une vitre garde des traces",
-        paragraphs: [
-          "Une vitre qui sèche avec un voile n’a presque jamais été mal nettoyée : elle a été mal rincée ou mal séchée. Les trois causes sont toujours les mêmes. Un excès de produit d’abord — le détergent qui n’est pas entièrement retiré laisse un film qui se révèle en séchant. L’eau ensuite : l’eau lyonnaise est calcaire, et une vitre séchée à l’air libre garde la trace du minéral. Le soleil enfin, qui fait sécher la surface avant qu’on ait eu le temps de la racler.",
-          "La méthode professionnelle répond aux trois : mouilleur pour décoller, raclette pour retirer l’eau en un seul geste continu, et essuyage des bords à la microfibre. On travaille à l’ombre ou en début de journée quand la façade est exposée. C’est ce qui distingue un vitrage sans traces d’un vitrage simplement lavé — et c’est visible immédiatement, à contre-jour.",
-        ],
+        "h2": "Quelles faces de vos fenêtres pouvons-nous laver ?",
+        "paragraphs": [
+          "Dans un appartement en étage, la façon dont la fenêtre s’ouvre compte autant que sa taille. Quand les battants s’ouvrent entièrement vers la pièce, nous pouvons généralement atteindre les deux faces depuis l’intérieur. Un meuble installé devant la fenêtre peut toutefois en limiter l’ouverture. Précisez si vous pouvez dégager cet espace avant le passage.",
+          "Un panneau fixe à côté d’une fenêtre ouvrante demande une vérification particulière. Sur une photo de face, il est difficile de savoir quelle partie s’ouvre. Pour le devis, indiquez de quel côté se trouvent les poignées et si le vitrage donne sur un balcon, une cour ou directement sur la rue.",
+          "Pour une fenêtre donnant sur une cour privative au rez-de-chaussée, précisez comment rejoindre la cour. Dans un commerce, la porte qui y mène se trouve parfois dans les parties communes de l’immeuble. Il faut alors prévoir l’accès avec la personne qui possède le badge.",
+          "Nous indiquons au devis les surfaces que nous pouvons traiter. Nous ne réalisons pas de travaux sur cordes, en nacelle ou sur plateforme élévatrice. Si seule la face intérieure d’un vitrage est accessible, vous pouvez nous confier cette face et faire traiter l’extérieur séparément."
+        ]
       },
       {
-        h2: "Ce que nous faisons, et où nous nous arrêtons",
-        paragraphs: [
-          "Nous traitons tout ce qui est accessible en sécurité depuis l’intérieur ou depuis le sol : vitrines et devantures, cloisons vitrées, fenêtres et baies, garde-corps, verrières accessibles, encadrements et rebords.",
-          "En revanche, tout ce qui suppose une nacelle, une plateforme élévatrice ou un travail sur corde relève d’une entreprise spécialisée et habilitée. Nous ne le proposons pas, et nous vous le disons au devis plutôt que de le découvrir sur place. Une entreprise qui accepte un vitrage de grande hauteur sans mentionner les moyens d’accès vous engage dans un risque qui n’est pas le vôtre à porter.",
-        ],
+        "h2": "Fenêtres, portes-fenêtres et baies coulissantes du logement",
+        "paragraphs": [
+          "Dans une cuisine, regardez la vitre de côté, à la lumière du jour. Les petites projections près de la plaque de cuisson peuvent former un voile sur le bas du verre. Dans le séjour, les marques se concentrent souvent autour de la poignée et à la hauteur où les enfants poussent la porte pour sortir sur le balcon.",
+          "Pour les fenêtres à petits carreaux, indiquez si les baguettes sont posées sur le verre ou intégrées entre les deux vitres. Dans le premier cas, chaque carreau a ses propres bords à essuyer. Une photo prise depuis la pièce permet de voir le détail des menuiseries et la place disponible pour ouvrir les battants.",
+          "Sur une baie coulissante, les panneaux se recouvrent en partie quand on les ouvre. Nous repérons les zones que nous pouvons atteindre en faisant coulisser chaque panneau. Pensez à nous signaler un vantail bloqué ou une poignée condamnée, même si vous utilisez sans difficulté l’autre côté de la baie.",
+          "Vous avez prévu un [nettoyage de votre appartement à Lyon](/nettoyage-appartement-lyon) avant d’emménager ? Si les pièces sont encore vides, indiquez-nous où seront posés les meubles. Un bureau installé sous une fenêtre ou une bibliothèque placée en retour peut ensuite gêner l’ouverture complète."
+        ]
       },
       {
-        h2: "Quand laver ses vitres, et à quelle fréquence",
-        paragraphs: [
-          "La question revient à chaque devis, et la réponse dépend de l'exposition bien plus que du calendrier. Une façade sur rue passante se salit plusieurs fois plus vite qu'une façade sur cour : elle reçoit les projections de la chaussée, la pollution et la poussière remise en suspension par la circulation. Une vitre plein sud garde les traces beaucoup plus visiblement, parce que le soleil rasant révèle le moindre voile.",
-          "Le printemps concentre les difficultés : pollen, pluies chargées et poussière de reprise de chantier arrivent en même temps. C'est aussi la saison où l'on nous demande le plus souvent une intervention juste avant une période de pluie annoncée — ce qui est un contresens, puisqu'une vitre propre reste propre sous la pluie, et qu'une vitre sale l'est encore plus après.",
-          "En pratique, nous calons des fréquences différentes selon les faces d'un même bâtiment plutôt qu'un rythme uniforme. Une vitrine commerciale demande un passage très fréquent, un vitrage de hall un rythme intermédiaire, et une façade sur cour beaucoup moins. C'est plus juste, et cela coûte moins cher qu'un rythme unique calé sur la face la plus exposée.",
+        "h2": "Cadres, rebords et rails des baies vitrées",
+        "paragraphs": [
+          "Passez le regard le long du bord inférieur de la fenêtre. Une ligne sombre peut subsister au contact du joint alors que le milieu de la vitre est net. Sur le rebord extérieur, les poussières accumulées dans les angles peuvent aussi laisser des coulures après la pluie.",
+          "Une baie peut accrocher même après le retrait des saletés visibles. Si le panneau se met de travers ou si la poignée résiste, signalez-le dès la demande. L’entretien des rails se limite au nettoyage des parties accessibles sans démonter la menuiserie."
         ],
+        "list": [
+          "Cadres. Nous retirons la poussière sur les parties accessibles et nettoyons le pourtour du vitrage. Signalez une peinture qui s’écaille, une finition fragile ou des joints anciens avant le lavage.",
+          "Rebords. Nous reprenons les appuis accessibles, notamment les angles où se déposent les poussières et le pollen. Si vous y gardez des plantes, prévoyez une place pour les pots à l’écart de la fenêtre.",
+          "Rails. Dans les rainures d’une baie coulissante, nous retirons les grains et les poussières accessibles avant le nettoyage humide. Nous déplaçons les vantaux dans les limites de leur ouverture habituelle pour atteindre les extrémités du rail."
+        ]
       },
       {
-        h2: "Ce qui abîme un vitrage définitivement",
-        list: [
-          "Un grattoir mal utilisé sur un verre trempé ou un film de protection solaire : les rayures sont irréversibles",
-          "Un produit acide sur des menuiseries aluminium anodisées ou des joints anciens",
-          "L'eau chargée en calcaire laissée à sécher sur un vitrage exposé au soleil",
-          "Le sable et la poussière de chantier essuyés à sec, qui rayent la surface à la première passe",
-          "Un nettoyage de vitre sans traitement du cadre : la saleté du rebord redescend dès la première pluie",
-        ],
+        "h2": "Comment décrire une véranda pour le devis ?",
+        "paragraphs": [
+          "Depuis le jardin, prenez une vue qui montre les côtés de la véranda et les espaces qui les bordent. Un côté peut donner sur la terrasse, un autre longer une haie et le dernier se trouver contre un mur. La possibilité de circuler autour de la véranda varie ainsi d’un panneau à l’autre.",
+          "Depuis la pièce, indiquez les portes coulissantes, les panneaux fixes et les parties vitrées au-dessus des ouvrants. Une banquette sur toute la longueur ou des étagères garnies de plantes peuvent empêcher d’approcher du verre. Dites-nous ce que vous comptez dégager et ce qui restera en place.",
+          "Pour le nettoyage des vitres de la véranda, nous distinguons les parois verticales de la toiture vitrée. Une demande portant sur les baies latérales ne comprend pas automatiquement le dessus de la véranda. Nous vérifions séparément les surfaces demandées et retenons uniquement celles qui sont accessibles en sécurité depuis le sol ou l’intérieur."
+        ]
       },
+      {
+        "h2": "Vitrines de magasin et portes sur rue",
+        "paragraphs": [
+          "Devant une boutique de la Presqu’île, la partie basse de la vitrine reçoit les projections de la chaussée. À l’entrée, les clients poussent parfois la porte en posant la main à côté de la poignée. Depuis la caisse, ces marques ressortent à contre-jour, même quand le reste de la devanture est propre.",
+          "Sur un axe passant, nous pouvons prévoir deux lavages par semaine pour les surfaces les plus exposées. Observez les endroits où les traces réapparaissent entre les passages. Si seule la porte se marque, nous pouvons reprendre plus fréquemment la porte et son panneau latéral, en espaçant le lavage de la grande vitrine.",
+          "Pour la face intérieure, le changement de décor offre un accès au verre habituellement masqué par les présentoirs. Indiquez-nous quand votre équipe retire les articles et à quel moment elle installe la nouvelle collection. Si vous nous confiez aussi le [nettoyage de votre commerce à Lyon](/nettoyage-commerce-lyon), nous pouvons organiser ensemble la reprise des socles et du sol dégagé."
+        ]
+      },
+      {
+        "h2": "Bureaux, salles de réunion et halls d’immeuble",
+        "paragraphs": [
+          "Dans des bureaux à la Part-Dieu, les vitrages autour d’une salle de réunion peuvent porter des marques des deux côtés. Un côté donne sur le couloir, l’autre se trouve derrière les sièges. Pour laver la cloison entière, nous avons besoin de savoir quand la salle sera libre et si la table laisse accès au verre.",
+          "Les bandes dépolies, les logos adhésifs et les films de protection solaire méritent une attention particulière. Signalez leur présence et, si vous les avez, les consignes d’entretien du fabricant. Une inscription à conserver sur une porte peut ressembler aux restes d’un ancien affichage.",
+          "Pour intégrer la vitrerie au [nettoyage des bureaux](/nettoyage-bureaux-lyon), distinguez les portes de passage, les séparations intérieures et les fenêtres en façade. Dans les halls, précisez aussi quelles portes relèvent de l’[entretien de la copropriété](/nettoyage-copropriete-lyon) et où commencent les locaux privatifs."
+        ]
+      },
+      {
+        "h2": "Pourquoi voit-on encore des traces quand le soleil arrive ?",
+        "paragraphs": [
+          "Une vitre peut paraître nette sous un ciel couvert et laisser voir de larges arcs dès que le soleil passe devant la fenêtre. Un excès de produit laisse parfois un film. Des gouttes d’eau qui sèchent sur le verre peuvent aussi dessiner de petits contours blanchâtres, surtout sur une façade qui chauffe au soleil.",
+          "Nous utilisons un mouilleur pour décoller les salissures, puis une raclette pour retirer l’eau. Nous essuyons les bords à la microfibre pour récupérer les gouttes qui restent près des joints. Lorsque l’exposition le permet, nous travaillons sur le côté à l’ombre et suivons le déplacement du soleil autour du bâtiment."
+        ]
+      }
     ],
     related: ['nettoyage-bureaux-lyon', 'nettoyage-commerce-lyon', 'nettoyage-copropriete-lyon', 'entreprise-nettoyage-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-09-24',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Nettoyez-vous les vitres en hauteur ?', a: "Nous traitons les vitres accessibles en sécurité ; pour les grandes hauteurs nécessitant du matériel spécifique, nous vous orientons vers la solution adaptée." },
-      { q: 'Intervenez-vous pour les commerces ?', a: "Oui, nous nettoyons régulièrement les vitrines et façades vitrées de commerces et de bureaux, en ponctuel ou en contrat régulier." },
-      { q: "Pourquoi mes vitres gardent-elles des traces ?", a: "Presque toujours pour trois raisons : trop de produit non rincé, une eau calcaire séchée à l’air libre, ou une surface exposée au soleil qui sèche avant d’être raclée. La réponse est la méthode — mouilleur, raclette en un geste continu, bords essuyés à la microfibre." },
-      { q: "Nettoyez-vous les vitres en hauteur ?", a: "Uniquement ce qui est accessible en sécurité depuis l’intérieur ou depuis le sol. Tout ce qui nécessite une nacelle ou un travail sur corde relève d’une entreprise habilitée : nous le signalons au devis plutôt que sur place." },
-      { q: "À quelle fréquence faire nettoyer une vitrine ?", a: "Sur un axe passant, au moins deux fois par semaine. Une vitrine accumule en quelques jours les traces de mains, les projections du caniveau et le film gras de la circulation — et tout se voit à contre-jour en fin de journée, quand les passants regardent." },
-      { q: "À quelle fréquence faut-il laver ses vitres ?", a: "Cela dépend de l'exposition plus que du calendrier. Une façade sur rue passante se salit bien plus vite qu'une façade sur cour, et une vitre plein sud montre davantage les traces. Nous calons des fréquences différentes selon les faces d'un même bâtiment : c'est plus juste, et moins coûteux qu'un rythme unique calé sur la face la plus exposée." },
-      { q: "Faut-il attendre la fin des pluies pour faire laver ses vitres ?", a: "Non, c'est un contresens fréquent. Une vitre propre reste propre sous la pluie ; une vitre sale l'est encore plus après, parce que la pluie redépose la saleté accumulée sur le cadre et le rebord. Le traitement du cadre fait d'ailleurs partie de la prestation, sans quoi tout redescend au premier orage." },
-      { q: "Le printemps est-il une période particulière ?", a: "Oui, pollen, pluies chargées et poussière de reprise de chantier arrivent en même temps. C'est la période où les demandes se concentrent, et où il vaut mieux s'y prendre à l'avance." },
+      {
+        "q": "Comment compter les vitres pour un devis en ligne ?",
+        "a": "Décrivez les ouvertures pièce par pièce. Pour le séjour, vous pouvez indiquer une baie avec deux panneaux coulissants et un panneau fixe, accessible depuis le balcon. Ajoutez les dimensions approximatives, les faces à laver et les particularités des cadres. Joignez une vue d’ensemble si vous en disposez."
+      },
+      {
+        "q": "À quelle fréquence faire laver les fenêtres d’un appartement à Lyon ?",
+        "a": "Comparez les fenêtres côté rue et côté cour après un premier lavage. Si un voile revient sur la façade exposée à la circulation alors que les chambres restent nettes, prévoyez un prochain passage côté rue seulement. Au printemps, le dépôt de pollen peut aussi guider votre choix."
+      },
+      {
+        "q": "Faut-il reporter le lavage si de la pluie est annoncée ?",
+        "a": "Pas systématiquement. Regardez surtout si l’eau ruisselle depuis un rebord poussiéreux ou si les voitures projettent de l’eau sur le bas de la vitrine. Dans le premier cas, nettoyer les appuis limite les coulures. Dans le second, il peut être utile de revoir la fréquence sur cette zone."
+      },
+      {
+        "q": "Pouvez-vous laver uniquement la face extérieure de ma vitrine ?",
+        "a": "Oui, si elle est accessible en sécurité depuis le sol. Indiquez si une grille descend devant la vitrine à la fermeture et si du mobilier occupe le trottoir. Nous convenons avec vous d’un passage quand la façade est dégagée."
+      },
+      {
+        "q": "Que faire si une trace semble se trouver entre les deux vitres ?",
+        "a": "Regardez si la marque reste visible au même endroit après le lavage des faces accessibles. Une trace située entre les parois d’un double vitrage reste hors de portée du mouilleur et de la raclette. Précisez le panneau concerné lors de votre demande."
+      },
+      {
+        "q": "Le lavage courant convient-il après des travaux ?",
+        "a": "Signalez les projections de peinture, les restes d’adhésif ou la poussière de ponçage. Une photo rapprochée complète utilement la vue de la fenêtre. Si les résidus concernent aussi les menuiseries et les sols, décrivez l’ensemble dans votre demande de [nettoyage de fin de chantier](/nettoyage-fin-de-chantier-lyon)."
+      }
     ],
   },
   {
@@ -1862,11 +1954,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'menage-domicile-lyon',
     keyword: 'ménage à domicile Lyon',
     eyebrow: 'Ménage régulier',
-    h1: 'Ménage à domicile à Lyon',
-    title: "Ménage à domicile à Lyon — MonCleanerPro",
-    description: "Ménage à domicile régulier à Lyon : entretien hebdomadaire ou bimensuel, intervenant attitré, consignes respectées. Devis gratuit sous 24h.",
+    h1: "Ménage régulier à domicile à Lyon",
+    title: "Ménage à domicile à Lyon | Aide ménagère régulière",
+    description: "Ménage à domicile à Lyon avec un intervenant attitré. Choisissez les pièces, les tâches et la fréquence. Remplacement en cas d’absence. Devis en ligne.",
     intro:
-      "Le ménage régulier, ce n’est pas le même métier qu’un grand ménage ponctuel. Ce qui compte ici, c’est la constance : le même intervenant qui connaît votre logement, la même qualité chaque semaine, et surtout quelqu’un qui vient vraiment — y compris pendant les congés. MonCleanerPro assure l’entretien régulier des logements de particuliers à Lyon et dans la métropole, avec un intervenant attitré et une continuité de service qui ne repose jamais sur une seule personne.",
+      "Vous travaillez dans la chambre d’amis et vous aimeriez qu’on y passe l’aspirateur sans toucher aux dossiers posés sur le lit. Dans la salle de bains, c’est le bas de la paroi de douche qui vous donne du mal. Dites-nous ce que vous aimeriez trouver fait en rentrant chez vous. C’est un bon point de départ pour organiser le premier ménage. Chez MonCleanerPro, nous confions l’entretien de votre domicile à Lyon et dans la métropole à un intervenant attitré. Vous choisissez avec nous les tâches qui reviennent à chaque visite et celles que vous préférez garder pour vous. En cas de maladie ou de congés, nous organisons le remplacement avec vos consignes.",
     highlights: [
       { title: 'Un intervenant attitré', text: "La même personne d’une fois sur l’autre : elle connaît votre logement, vos priorités et vos habitudes." },
       { title: 'La continuité assurée', text: "Absence ou congés : nous organisons le remplacement. Votre entretien ne s’arrête pas parce qu’une personne est indisponible." },
@@ -1884,37 +1976,86 @@ export const SEO_PAGES: SeoPage[] = [
     ],
     sections: [
       {
-        h2: "Faire appel à une entreprise plutôt qu’à un arrangement informel",
-        paragraphs: [
-          "Beaucoup de foyers lyonnais fonctionnent avec un arrangement de gré à gré, souvent trouvé par bouche-à-oreille. Cela marche parfaitement — jusqu’au jour où quelque chose se passe mal. Un accident domestique pendant l’intervention, un objet de valeur cassé, un dégât des eaux causé par une machine mal refermée : sans cadre, la question de la responsabilité se pose à un moment où personne n’a envie de l’aborder.",
-          "Passer par une entreprise déplace ces risques : les intervenants sont déclarés, l’activité est couverte par une responsabilité civile professionnelle, et la casse éventuelle relève de l’assurance et non d’une conversation gênante. Il y a aussi un aspect plus prosaïque mais qui compte davantage au quotidien : quand votre intervenant est malade ou part en congés, quelqu’un le remplace. Dans un arrangement informel, votre maison n’est simplement pas faite.",
+        "h2": "Quel travail confier à votre aide ménagère à Lyon ?",
+        "paragraphs": [
+          "Pour faire le tour de vos besoins, partez de ce que vous avez encore à faire chez vous après une semaine ordinaire. Si vous entretenez déjà la cuisine après chaque repas, qu’aimeriez-vous nous confier en plus du lavage du sol ? Les façades des appareils à hauteur des mains, le plan de travail sous les petits équipements ou le pourtour de l’évier ?",
+          "Pour une [aide ménagère à domicile à Lyon](/aide-menagere-domicile-lyon), vous pouvez aussi limiter la demande aux pièces que vous partagez en famille ou entre colocataires. Précisez alors si le passage comprend le couloir qui dessert les chambres et la salle d’eau qui donne dans l’une d’elles."
         ],
+        "list": [
+          "Entrée et séjour. Nous aspirons les sols et les tapis, dépoussiérons les surfaces dégagées et lavons les sols selon leur revêtement. Indiquez-nous les meubles sur lesquels vous acceptez que nous déplacions les objets pour passer dessous.",
+          "Cuisine. Nous nettoyons le plan de travail, l’évier et l’extérieur des équipements. Si vous souhaitez aussi faire nettoyer l’intérieur du four ou du réfrigérateur, précisez-le dans votre demande pour que nous en convenions séparément.",
+          "Salle de bains et WC. Nous nettoyons et désinfectons les sanitaires. Montrez-nous les endroits où le calcaire revient, par exemple au pied des robinets ou sur la paroi de douche. Pensez aussi aux toilettes séparées et à leur lave-mains.",
+          "Chambres. Nous aérons selon vos consignes, dépoussiérons les surfaces et entretenons les sols. Si vous souhaitez que nous changions les draps, indiquez les lits concernés et l’endroit où vous rangez les parures propres."
+        ]
       },
       {
-        h2: "Bien préparer le premier passage",
-        paragraphs: [
-          "La première intervention est toujours plus longue que les suivantes, et c’est normal : l’intervenant découvre les lieux, cherche les rangements, et traite un état de départ qui n’a pas encore été remis à niveau. Ce qui compte, c’est qu’elle serve à caler les choses pour la suite.",
-        ],
-        list: [
-          "Faire le tour du logement ensemble, si vous êtes présent, pour indiquer les priorités réelles",
-          "Dire ce qu’on ne touche pas : une pièce, un bureau, des papiers, une collection, un animal craintif",
-          "Convenir de l’accès pour les fois suivantes — clés, code, boîte à clés — pour ne plus avoir à être là",
-          "Montrer où se trouvent les produits et le matériel, et signaler un sol ou un support fragile",
-          "Convenir de la fréquence après ce premier passage, quand la durée réelle est connue",
-        ],
+        "h2": "Une première visite pour faire connaissance",
+        "paragraphs": [
+          "Si vous pouvez être là, montrez-nous comment vous entretenez les surfaces auxquelles vous tenez. Sur un parquet ancien, quel produit utilisez-vous habituellement ? Y a-t-il un plateau en bois brut sur lequel vous préférez passer vous-même un chiffon ? Un exemple sur place aide à reconnaître le meuble concerné, surtout quand plusieurs se ressemblent.",
+          "Faisons aussi le tour des rangements utiles au ménage. Où branchez-vous l’aspirateur pour accéder à la mezzanine ? Où se trouvent les chiffons réservés à la cuisine ? Si vous rangez le matériel dans un placard privé, montrez-nous la partie à laquelle nous pouvons accéder en votre absence.",
+          "Vous venez de reprendre possession d’un logement et les placards vides ont besoin d’un nettoyage complet ? Profitez-en pour nous le signaler avant de ranger vos affaires. Nous pouvons prévoir un [grand ménage à Lyon](/grand-menage-lyon) au départ, puis retenir pour les passages réguliers les seules tâches qui reviennent au fil des semaines."
+        ]
       },
+      {
+        "h2": "Retrouver la même personne chez soi",
+        "paragraphs": [
+          "Votre intervenant attitré apprend à connaître votre logement. Il sait que le petit tapis de l’entrée se soulève pour aspirer les grains de sable, que les draps du canapé convertible sont rangés à part et que vous laissez le courrier sur la table pour le trier vous-même.",
+          "Certaines habitudes méritent de figurer dans les consignes dès le départ. Si vous avez un chat qui se cache à l’arrivée d’une personne inconnue, indiquez quelle porte doit rester fermée et quelles fenêtres peuvent être ouvertes pour aérer. Pour le bureau, dites-nous si nous pouvons entrer pour aspirer le sol ou si vous souhaitez garder la pièce fermée.",
+          "Quand votre intervenant prend des congés ou tombe malade, nous organisons son remplacement. La personne qui prend le relais doit pouvoir retrouver les mêmes repères. Une consigne comme « laisser les papiers sur la table du séjour et nettoyer uniquement la partie libre » reste utile même si les dossiers ont changé de place depuis la première visite."
+        ]
+      },
+      {
+        "h2": "Clés, code et accès à l’immeuble",
+        "paragraphs": [
+          "Vous cherchez une femme de ménage à Lyon 4 et vous partez travailler avant son arrivée sur le plateau de la Croix-Rousse ? Nous pouvons convenir d’une remise de clés. Si vous utilisez une boîte à clés, vérifiez ce qu’il faut pour l’atteindre. Une clé déposée dans la cour sert peu si le portail qui donne sur la rue reste fermé.",
+          "Dans le 1er arrondissement, sur les pentes, ou dans le 5e, dans le Vieux Lyon, une même adresse peut desservir plusieurs entrées. Précisez le bâtiment, la cour à traverser et l’escalier à prendre. Si le nom affiché à l’interphone diffère du vôtre, pensez à nous le dire.",
+          "Pour le départ, convenons ensemble de la fermeture des fenêtres, de la porte à verrouiller et de l’endroit où laisser les clés. Si votre immeuble change de code ou si vous remplacez une serrure, prévenez-nous avant le prochain passage. Pensez aussi au badge nécessaire pour ressortir par une autre porte."
+        ]
+      },
+      {
+        "h2": "Chaque semaine ou deux fois par mois ?",
+        "paragraphs": [
+          "Pour choisir, regardez quelles pièces ont besoin d’un nouvel entretien entre deux visites. Si vous reprenez vous-même la douche, les WC et le sol de la cuisine alors que les chambres restent propres, un passage hebdomadaire centré sur ces pièces peut mieux vous convenir. Nous pouvons inclure les chambres en alternance selon vos besoins.",
+          "Vous partagez votre temps entre votre appartement de la Part-Dieu, dans le 3e, et un autre logement ? Deux passages par mois peuvent suffire si les périodes de présence sont espacées. Indiquez-nous les moments où vous êtes habituellement à Lyon et si vous souhaitez retrouver les lits faits à votre retour.",
+          "Après les premiers passages, dites-nous ce qui vous reste à faire. Si vous préférez désormais changer les draps vous-même et nous confier le repassage, nous revoyons avec vous le contenu de la prestation. Vous pouvez aussi demander un passage supplémentaire quand vous recevez de la famille."
+        ]
+      },
+      {
+        "h2": "Comment se calcule le tarif d’une femme de ménage à Lyon ?",
+        "paragraphs": [
+          "Pour établir le devis, nous partons de la surface à entretenir, de la disposition des pièces et de la fréquence souhaitée. Deux appartements de même superficie peuvent demander un travail différent. Dans l’un, une grande pièce de vie réunit le salon et la cuisine. Dans l’autre, chaque chambre dispose de sa salle d’eau et les occupants souhaitent que nous changions les draps.",
+          "Précisez ce que vous attendez pour le linge. Changer une housse de couette, faire les lits des enfants et repasser les chemises sont des demandes distinctes. Pour le [repassage à domicile](/repassage-domicile-lyon), indiquez le type de vêtements et ce que vous préférez retrouver plié ou sur cintre.",
+          "Si vous comparez le [prix du ménage à domicile à Lyon](/prix-menage-domicile-lyon), vérifiez quelles tâches reviennent à chaque visite. Un devis peut prévoir le lavage des sols de tout le logement et limiter le dépoussiérage au séjour. Regardez aussi si la remise en état initiale figure à part et qui fournit les produits.",
+          "Pour demander votre devis en ligne, indiquez votre arrondissement, les pièces concernées et vos priorités. « Lyon 6e, près des Brotteaux, cuisine et deux salles d’eau chaque semaine, chambres en alternance, sans repassage » nous renseigne déjà sur l’organisation que vous recherchez. Ajoutez la surface et les consignes d’accès utiles, en gardant les codes pour la mise en place des passages."
+        ]
+      }
     ],
-    updatedAt: '2026-08-09',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Quelle différence avec le grand ménage ?', a: "Le grand ménage est une remise à neuf ponctuelle et en profondeur, souvent avant ou après un événement. Le ménage à domicile est un entretien régulier qui maintient le logement en état dans la durée. Beaucoup de clients commencent par un grand ménage, puis passent au régulier." },
-      { q: 'Aurai-je toujours la même personne ?', a: "Oui, c’est le principe : un intervenant attitré qui connaît votre logement. En cas d’absence ou de congés, nous organisons un remplacement pour que la prestation soit assurée." },
-      { q: 'Dois-je être présent pendant l’intervention ?', a: "Non. La plupart de nos clients réguliers nous confient un accès. Vous pouvez évidemment être présent si vous le préférez." },
-      { q: 'Fournissez-vous les produits et le matériel ?', a: "Cela se décide avec vous. Certains clients préfèrent que nous utilisions leurs produits, notamment pour des surfaces spécifiques ou par choix personnel. Nous cadrons ce point avant la première intervention." },
-      { q: 'Puis-je modifier la fréquence en cours de route ?', a: "Oui. La fréquence s’ajuste selon vos besoins, et une prestation ponctuelle supplémentaire reste toujours possible en plus du passage régulier." },
-      { q: "Pourquoi passer par une entreprise ?", a: "Pour le cadre : intervenants déclarés, activité couverte par une responsabilité civile professionnelle, et surtout continuité — en cas de maladie ou de congés, un remplacement est organisé. Dans un arrangement informel, votre logement n’est simplement pas fait." },
-      { q: "Le premier passage est-il plus long ?", a: "Oui, presque toujours. L’intervenant découvre les lieux et traite un état de départ qui n’a pas encore été remis à niveau. C’est aussi le moment où l’on cale les priorités, l’accès et la fréquence pour la suite." },
-      { q: "Dois-je être présent ?", a: "Pour le premier passage, c’est utile : cela permet d’indiquer vos priorités et ce qu’on ne touche pas. Ensuite, la plupart de nos clients nous confient un accès et ne sont pas là — un compte rendu vous informe de ce qui a été fait." },
-      { q: 'Le ménage régulier ouvre-t-il droit au crédit d’impôt ?', a: "Oui. L’entretien du domicile relève des services à la personne : 50 % du montant sont pris en charge, et l’avance immédiate, gérée par Interservices, les déduit directement de votre règlement — vous n’avancez pas cette moitié. C’est sur une prestation récurrente que l’avantage pèse le plus, puisqu’il s’applique à chaque passage de l’année." },
+      {
+        "q": "Puis-je rencontrer ma femme de ménage à Lyon avant de lui confier les clés ?",
+        "a": "Vous pouvez être présent lors du premier passage et ouvrir vous-même à votre intervenant. Profitez de ce tour du logement pour lui montrer les pièces à entretenir. Nous convenons avec vous de l’accès pour les visites suivantes. Vous pouvez continuer à nous accueillir si vous préférez."
+      },
+      {
+        "q": "Comment savoir ce qui a été fait en mon absence ?",
+        "a": "Un compte rendu vous informe du travail effectué. Si vous remarquez qu’un endroit auquel vous tenez a été laissé de côté, précisez la pièce et la surface concernées. Nous pourrons reprendre avec vous les consignes données pour cette pièce."
+      },
+      {
+        "q": "Qui fournit les produits et l’aspirateur ?",
+        "a": "Nous en convenons avec vous avant la première intervention. Si vous souhaitez utiliser vos propres produits, indiquez où ils sont rangés et à quelles surfaces vous les réservez. Pensez à préciser aussi quel matériel vous avez sur place, notamment si vous avez des sols différents à chaque étage."
+      },
+      {
+        "q": "Que se passe-t-il si mon intervenant habituel est absent ?",
+        "a": "Nous organisons un remplacement et transmettons vos consignes. Si vous ouvrez habituellement en personne et devez vous absenter vous aussi, contactez-nous pour convenir de l’accès. Nos intervenants sont formés et déclarés. Notre activité est couverte par une assurance responsabilité civile professionnelle."
+      },
+      {
+        "q": "Puis-je ajouter le lavage des fenêtres au ménage régulier ?",
+        "a": "Précisez votre demande séparément, en indiquant les fenêtres concernées et les faces accessibles. Pour une baie coulissante, pensez aux rails. Vous pouvez demander un [lavage des vitres à Lyon](/nettoyage-vitres-lyon) ponctuel même si nous entretenons le reste du logement chaque semaine."
+      },
+      {
+        "q": "Le ménage régulier ouvre-t-il droit au crédit d’impôt ?",
+        "a": "Oui. L’entretien du domicile relève des services à la personne : 50 % du montant sont pris en charge, et l’avance immédiate, gérée par Interservices, les déduit directement de votre règlement — vous n’avancez pas cette moitié. C’est sur une prestation récurrente que l’avantage pèse le plus, puisqu’il s’applique à chaque passage de l’année."
+      }
     ],
     related: ['credit-impot-menage-domicile', 'aide-menagere-domicile-lyon', 'grand-menage-lyon', 'nettoyage-vitres-lyon', 'nettoyage-croix-rousse', 'nettoyage-lyon-6-tete-dor'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
