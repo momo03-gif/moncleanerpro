@@ -1,4 +1,4 @@
-**Titre SEO** — Entreprise de nettoyage à Lyon pour les professionnels | MonCleanerPro
+**Titre SEO** — Entreprise de nettoyage à Lyon pour les professionnels
 
 **Méta-description** — MonCleanerPro entretient vos locaux professionnels à Lyon et dans le Rhône. Équipes salariées, visite sur place, cahier des charges et suivi dans l’application.
 

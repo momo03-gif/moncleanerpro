@@ -566,7 +566,7 @@ export const SEO_PAGES: SeoPage[] = [
     keyword: 'nettoyage EHPAD Lyon',
     eyebrow: 'EHPAD & résidences',
     h1: "Entreprise de nettoyage pour EHPAD et maisons de retraite à Lyon",
-    title: "Société de nettoyage à Lyon | EHPAD et maisons de retraite",
+    title: "Société de nettoyage d’EHPAD à Lyon et maisons de retraite",
     description: "Nettoyage en EHPAD et maison de retraite à Lyon selon votre protocole d’hygiène. Chambres, sanitaires, salle à manger, bureaux et suivi des passages.",
     intro:
       "Une résidente reçoit sa famille dans sa chambre au moment prévu pour le ménage. Le salon voisin vient de se libérer. Nous pouvons commencer par le salon et convenir avec le personnel du moment où revenir à la porte de la chambre. Pour que ce changement soit simple, notre équipe doit savoir à qui s’adresser dans l’unité et comment signaler le passage à reprendre. À Lyon et dans la métropole, l’équipe MonCleanerPro assure l’entretien des locaux des EHPAD, maisons de retraite et résidences pour personnes âgées. Nous préparons le programme de nettoyage avec la direction et les responsables de secteur, à partir du protocole d’hygiène de l’établissement et du déroulement d’une journée dans chaque unité.",
@@ -1929,11 +1929,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'entreprise-nettoyage-lyon',
     keyword: 'entreprise de nettoyage Lyon',
     eyebrow: 'Entreprise de nettoyage',
-    h1: 'Entreprise de nettoyage à Lyon',
-    title: "Entreprise de nettoyage à Lyon — MonCleanerPro",
-    description: "Entreprise de nettoyage à Lyon : hôtels, bureaux, copropriétés, commerces, courte durée, fin de chantier. Équipes formées, suivi écrit. Devis sous 24h.",
+    h1: "Entreprise de nettoyage à Lyon pour les professionnels",
+    title: "Entreprise de nettoyage à Lyon pour les professionnels",
+    description: "MonCleanerPro entretient vos locaux professionnels à Lyon et dans le Rhône. Équipes salariées, visite sur place, cahier des charges et suivi dans l’application.",
     intro:
-      "Chercher une entreprise de nettoyage, c'est rarement chercher un balai : c'est chercher quelqu'un qui passera quand il l'a dit, qui fera ce qui était prévu, et qui vous préviendra quand quelque chose cloche. MonCleanerPro intervient à Lyon et dans la métropole pour des hôtels, des EHPAD, des bureaux, des copropriétés, des commerces, des conciergeries et des particuliers. Cette page ne cherche pas à vous vendre une prestation précise — elle vous explique comment nous travaillons, et surtout comment juger un prestataire avant de signer.",
+      "MonCleanerPro est une entreprise de nettoyage qui intervient à Lyon et dans la métropole. Nos équipes salariées et formées assurent l’entretien régulier des locaux professionnels, des immeubles et des établissements qui accueillent du public. Nous intervenons également pour les remises en état après travaux. Qui ouvre la grille de la galerie avant l’arrivée des commerçants ? Quelles chambres l’hôtel peut-il nous confier ? Où s’arrête l’entretien de la copropriété et où commence celui du cabinet installé au rez-de-chaussée ? Nous préparons la visite avec la personne qui connaît les lieux et peut nous montrer comment se déroule une journée sur place.",
     highlights: [
       { title: 'Un interlocuteur, pas un standard', text: "Vous parlez à la personne qui connaît votre site et votre planning, pas à un service client qui découvre votre dossier à chaque appel." },
       { title: 'Des équipes salariées et formées', text: "Les mêmes intervenants reviennent chez vous. Un site tenu par des visages qui changent chaque semaine n'est jamais tenu longtemps." },
@@ -1950,43 +1950,118 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: 'Comment juger une entreprise de nettoyage avant de signer',
-        paragraphs: [
-          "Les devis de nettoyage se ressemblent tous. La différence entre deux prestataires n'apparaît qu'au troisième mois, quand la nouveauté est passée. Voici les questions qui font vraiment le tri, et que nous vous encourageons à poser à tous ceux que vous consultez, nous compris.",
-        ],
-        list: [
-          "Qui viendra exactement, et est-ce que ce sera toujours la même personne ? Un site tenu par un roulement permanent perd sa mémoire : personne ne sait plus où est le local, quelle porte coince, quel bureau ne doit pas être touché.",
-          "Que se passe-t-il si l'intervenant habituel est absent ? L'absence de réponse à cette question est la première cause de passage manqué.",
-          "Le périmètre est-il écrit poste par poste, avec les fréquences ? « Nettoyage complet des locaux » ne veut rien dire et se termine toujours en désaccord.",
-          "Comment saurez-vous que le passage a eu lieu, et ce qui a été fait ? Sans trace, vous payez une présence que vous ne pouvez pas vérifier.",
-          "Qui vous prévient quand quelque chose est cassé, manquant ou anormal — et sous quel délai ?",
-          "Le contrat vous engage-t-il sur une durée ? Un prestataire sûr de lui n'a pas besoin de vous retenir par la porte.",
-        ],
+        "h2": "Quels locaux pouvons-nous entretenir à Lyon ?"
       },
       {
-        h2: 'Les secteurs que nous couvrons, et ceux que nous ne couvrons pas',
-        paragraphs: [
-          "Nous intervenons sur l'entretien régulier et les remises en état : hôtellerie et hébergement, EHPAD et résidences, bureaux et locaux professionnels, copropriétés et parties communes, commerces et restaurants, cabinets médicaux et paramédicaux, crèches et établissements scolaires, salles de sport et clubs de fitness, entrepôts et locaux industriels, locations courte durée, fin de chantier et après-travaux, ménage à domicile.",
-          "Nous ne faisons pas de désamiantage, pas de nettoyage après sinistre lourd (incendie, décès, insalubrité extrême) et pas de travaux en hauteur sur cordes. Ce sont des métiers réglementés à part entière, avec leurs habilitations propres. Quand une demande relève de l'un d'eux, nous vous le disons tout de suite plutôt que de nous découvrir dépassés sur place.",
-        ],
+        "h2": "Bureaux, commerces et restaurants",
+        "paragraphs": [
+          "Pour le [nettoyage de bureaux](/nettoyage-bureaux-lyon), nous repérons avec vous les espaces partagés et ceux qui dépendent de chaque occupant. Dans un immeuble où plusieurs sociétés se partagent un étage, nous vérifions qui nous donne accès aux salles communes et à qui signaler un problème dans la cuisine.",
+          "Dans un [commerce](/nettoyage-commerce-lyon), la livraison peut emprunter la même entrée que les clients. Nous organisons l’entretien de la surface de vente, des cabines et de la vitrine en tenant compte de la mise en rayon et de l’ouverture des portes.",
+          "Pour un [restaurant](/nettoyage-restaurant-lyon), nous distinguons la salle, les sanitaires de la clientèle et les surfaces de cuisine que vous souhaitez nous confier. Nous reprenons votre plan de nettoyage avec le responsable pour répartir les tâches entre votre personnel et notre équipe."
+        ]
       },
       {
-        h2: 'Ce que change un suivi écrit, concrètement',
-        paragraphs: [
-          "La plupart des litiges dans ce métier ne portent pas sur la qualité mais sur la preuve. Le prestataire affirme être passé, le client affirme que non — et personne n'a d'élément. C'est une discussion sans issue, qui use la relation bien plus vite qu'un sol mal fait.",
-          "Chaque intervention est horodatée dans notre application, avec les prestations réalisées et, quand c'est utile, des photos avant/après. Vous n'avez rien à installer ni à surveiller : vous consultez quand vous voulez, et vous recevez un compte rendu quand une anomalie a été constatée. L'objectif n'est pas de vous fournir un tableau de bord de plus, c'est de supprimer la seule conversation dont personne ne sort gagnant.",
-        ],
+        "h2": "Copropriétés et hôtels",
+        "paragraphs": [
+          "Dans une [copropriété](/nettoyage-copropriete-lyon), nous faisons le tour des entrées avec le syndic ou le conseil syndical. Un hall principal peut desservir plusieurs cages d’escalier. Nous relevons les paliers, les ascenseurs et les accès aux locaux à poubelles pour que chaque bâtiment soit identifiable dans le cahier des charges.",
+          "Pour le [nettoyage d’un hôtel](/nettoyage-hotel-lyon), nous convenons avec la réception ou la gouvernante des chambres à préparer et des espaces communs à entretenir. Nous précisons aussi comment l’équipe apprend qu’une chambre vient de se libérer ou qu’elle doit rester disponible pour son occupant."
+        ]
       },
+      {
+        "h2": "EHPAD, cliniques et laboratoires",
+        "paragraphs": [
+          "En [EHPAD](/nettoyage-ehpad-lyon), nous organisons l’entretien des chambres, des circulations et des espaces communs avec les responsables de la résidence. Les repas, les activités et la présence des résidents guident l’ordre de passage dans les différentes parties du bâtiment.",
+          "Dans une [clinique](/nettoyage-clinique-lyon), nous identifions avec votre référent les chambres, les bureaux, les locaux d’accueil et les couloirs confiés à notre équipe. Nous suivons les consignes de l’établissement pour l’accès aux pièces et l’entretien des sols.",
+          "Dans un [laboratoire](/nettoyage-laboratoire-lyon), nous délimitons sur place les espaces d’attente, les bureaux et les circulations concernés. Votre responsable nous montre les limites d’accès à respecter et les zones qui restent sous la responsabilité de votre personnel."
+        ]
+      },
+      {
+        "h2": "Écoles et salles de sport",
+        "paragraphs": [
+          "Dans une [école ou une crèche](/nettoyage-ecole-creche-lyon), certaines salles accueillent encore des enfants après la sortie des classes. Nous reprenons avec la direction les espaces occupés par l’accueil périscolaire et les accès aux sanitaires pour organiser la tournée.",
+          "Pour une [salle de sport](/nettoyage-salle-de-sport-lyon), nous regardons comment les adhérents circulent entre l’entrée, les vestiaires, les douches et les salles de cours. Le planning des cours collectifs nous aide à choisir les passages dans les espaces les plus fréquentés."
+        ]
+      },
+      {
+        "h2": "Entrepôts et locaux à livrer après travaux",
+        "paragraphs": [
+          "Dans un [entrepôt](/nettoyage-entrepot-lyon), nous repérons avec le responsable du site les sols et les circulations accessibles, les vestiaires et les bureaux. Nous vérifions quels itinéraires l’équipe peut emprunter pendant les opérations de livraison.",
+          "Pour un [nettoyage de fin de chantier](/nettoyage-fin-de-chantier-lyon), nous partons des locaux à remettre au client. Si une aile reste en travaux, nous vérifions avec le conducteur de travaux quelles pièces sont libérées et par où les intervenants doivent encore passer avec leur matériel."
+        ]
+      },
+      {
+        "h2": "Comment préparons-nous la visite de vos locaux ?",
+        "paragraphs": [
+          "Montrez-nous d’abord l’endroit qui vous pose problème. Si le hall se salit après chaque livraison, nous suivons le trajet des cartons jusqu’à la réserve. Nous pouvons alors voir si le passage prévu couvre aussi le sas et le couloir de service, et si le sol sera lavé après la dernière livraison.",
+          "Nous parcourons ensuite les autres espaces avec vous. Nous vérifions les revêtements, les points d’eau et les locaux où l’équipe pourra prendre son matériel. Nous essayons de suivre le trajet qu’elle empruntera réellement. Une entrée ouverte aux visiteurs pendant la visite peut être fermée au moment du ménage.",
+          "Si plusieurs personnes se partagent la gestion du bâtiment, indiquez-nous qui valide les prestations, qui remet les accès et qui reçoit les signalements. Le gestionnaire de l’immeuble et le responsable de votre établissement peuvent avoir chacun une partie de la réponse."
+        ]
+      },
+      {
+        "h2": "Du cahier des charges au planning de l’équipe",
+        "paragraphs": [
+          "Nous reprenons les noms que vous utilisez sur place. « Escalier côté cour, du hall au dernier palier » permet à votre responsable et à notre équipe de vérifier ensemble la même zone. Pour chaque espace, nous détaillons les tâches, leur fréquence et les consignes particulières.",
+          "Certains gestes se ressemblent sur le papier. Dans un hall, enlever les traces de mains sur la porte vitrée et laver l’ensemble des vitrages peuvent relever de fréquences différentes. Nous les distinguons dans le devis écrit pour que vous puissiez retrouver ce qui a été convenu lors de la visite.",
+          "Pour l’entretien régulier, la même équipe revient sur votre site. Le planning nominatif vous permet de savoir qui intervient et quand. Votre interlocuteur connaît les locaux et le planning. Si vous changez le jour des livraisons, vous pouvez voir avec lui quels passages déplacer et quelles consignes transmettre à l’équipe."
+        ]
+      },
+      {
+        "h2": "Comment contrôlons-nous le travail sur place ?",
+        "paragraphs": [
+          "Lors du contrôle, nous reprenons les points convenus avec vous. Dans un immeuble, par exemple, le sol du hall peut être propre alors que des traces subsistent sur la face intérieure de la porte. La fiche prévue pour cette entrée permet de vérifier si la reprise des traces figurait au passage concerné.",
+          "Vous retrouvez dans l’application MonCleanerPro l’heure de passage, les prestations réalisées et les anomalies constatées. Quand une photo aide à vérifier le résultat, nous pouvons joindre des vues avant et après l’intervention. Nous identifions avec vous les endroits où les prises de vue sont exclues.",
+          "Si une pièce est restée inaccessible, l’information utile pour votre responsable est de savoir quelle porte était fermée et quelle tâche reste à faire. Votre interlocuteur reprend le signalement avec vous pour régler la question de l’accès et organiser la suite."
+        ]
+      },
+      {
+        "h2": "Où intervenons-nous dans le Rhône ?",
+        "paragraphs": [
+          "Nous intervenons dans les arrondissements de Lyon, ainsi qu’à Villeurbanne et à Caluire-et-Cuire. À l’est et au sud de Lyon, nous couvrons notamment Bron, Vénissieux et Saint-Priest. Nous nous déplaçons aussi à Oullins et à Saint-Genis-Laval.",
+          "Dans l’Ouest lyonnais, nous intervenons à Écully, à Limonest et dans le secteur de Techlid. Nous couvrons également le Beaujolais, notamment Anse et Villefranche-sur-Saône.",
+          "Si vos bureaux sont à Lyon et votre entrepôt à Saint-Priest, indiquez les deux adresses dans votre demande. Précisez pour chacune le contact sur place, l’entrée à utiliser et les jours d’activité. Nous pourrons étudier les contraintes de chaque site avec son responsable."
+        ]
+      },
+      {
+        "h2": "Comment choisir une société de nettoyage à Lyon ?",
+        "paragraphs": [
+          "Lors de la visite, choisissez un cas que vous avez déjà rencontré dans vos locaux et demandez comment il serait traité. Une salle réservée au dernier moment ou un badge qui ne fonctionne plus permettent d’aborder des questions précises avant de signer.",
+          "Pour départager des offres, revenez aux contraintes de votre établissement. Un hôtel aura besoin de savoir comment transmettre un changement de chambre, un syndic de retrouver une intervention par entrée. Demandez que les dispositions importantes pour vous figurent dans la proposition écrite."
+        ],
+        "list": [
+          "Consignes. Demandez où figure la liste des pièces à entretenir et comment une modification parvient aux personnes qui interviennent sur place.",
+          "Remplacement. En cas d’absence, qui prend le relais ? Vérifiez comment les accès et les consignes particulières sont transmis à la personne qui remplace l’intervenant habituel.",
+          "Suivi. Demandez à quoi ressemble un compte rendu et qui peut le consulter dans votre établissement. Vérifiez comment retrouver une tâche signalée puis reprise.",
+          "Assurance. Demandez l’attestation de responsabilité civile professionnelle et vérifiez les activités couvertes au regard de votre demande."
+        ]
+      }
     ],
     related: ['meilleure-entreprise-nettoyage-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-hotel-lyon', 'nettoyage-copropriete-lyon', 'nettoyage-entrepot-lyon', 'nettoyage-industriel-lyon', 'nettoyage-de-nuit-lyon', 'nettoyage-lyon-part-dieu', 'nettoyage-ecole-creche-lyon', 'nettoyage-clinique-lyon', 'nettoyage-laboratoire-lyon'],
-    updatedAt: '2026-08-31',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Sur quel secteur intervenez-vous ?', a: "Lyon et l'ensemble de la métropole, ainsi que le Beaujolais jusqu'à Villefranche-sur-Saône et Anse. Pour les chantiers importants, nous nous déplaçons sur toute la France." },
-      { q: 'Faut-il signer un engagement de durée ?', a: "Non. Nos contrats d'entretien régulier sont sans durée d'engagement : vous restez parce que le travail est fait, pas parce qu'un préavis vous en empêche." },
-      { q: 'Fournissez-vous les produits et le matériel ?', a: "Oui, produits et matériel sont fournis et inclus dans le devis, sauf si vous préférez que nous utilisions les vôtres pour des raisons de protocole interne." },
-      { q: 'Êtes-vous assurés ?', a: "Oui, nous sommes couverts en responsabilité civile professionnelle. L'attestation vous est transmise avec le devis, sans avoir à la demander." },
-      { q: 'Sous quel délai peut-on démarrer ?', a: "Un devis écrit sous 24h après notre échange. Pour une prestation ponctuelle, l'intervention peut souvent être programmée dans la semaine ; pour un contrat régulier, comptez le temps de constituer l'équipe qui vous sera attribuée." },
-      { q: 'Que se passe-t-il si le travail ne convient pas ?', a: "Vous nous le signalez et nous repassons. Nous préférons refaire un passage que perdre un client sur un désaccord qui se règle en une heure." },
+      {
+        "q": "À qui adresser notre cahier des charges actuel ?",
+        "a": "Mentionnez-le dans votre demande de devis en ligne. Lors de notre échange, nous pouvons le reprendre avec vous et repérer les consignes à mettre à jour depuis un déménagement ou un changement d’organisation."
+      },
+      {
+        "q": "Peut-on vous confier une partie seulement des locaux ?",
+        "a": "Oui. Montrez-nous où s’arrête le travail de votre équipe. Pour les espaces partagés, précisez qui prend en charge les portes, les couloirs et les sanitaires utilisés par plusieurs services."
+      },
+      {
+        "q": "Fournissez-vous les produits et le matériel ?",
+        "a": "Oui, nous les incluons dans le devis. Si votre établissement prévoit l’utilisation de ses propres produits, présentez-nous les consignes correspondantes pendant la visite."
+      },
+      {
+        "q": "Comment préparer un changement d’entreprise de nettoyage ?",
+        "a": "Indiquez le dernier passage prévu au planning actuel et les modalités de restitution des clés. Vérifiez avec le gestionnaire quels badges seront disponibles pour notre équipe et qui pourra les lui remettre."
+      },
+      {
+        "q": "Que faire si une prestation a été oubliée ?",
+        "a": "Signalez à votre interlocuteur la pièce concernée et la tâche oubliée. Nous vérifions le compte rendu avec l’équipe et nous repassons pour reprendre le point signalé."
+      },
+      {
+        "q": "Comment obtenir l’attestation d’assurance de MonCleanerPro ?",
+        "a": "Nous transmettons notre attestation de responsabilité civile professionnelle avec le devis. Si votre service achats centralise les documents pour plusieurs établissements, indiquez-nous le destinataire à retenir."
+      }
     ],
   },
   // ── Requête superlative (« meilleure / top / laquelle choisir »). Intention de
@@ -3121,11 +3196,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'prix-nettoyage-bureaux-lyon',
     keyword: 'prix nettoyage bureaux Lyon',
     eyebrow: 'Prix & devis',
-    h1: 'Prix du nettoyage de bureaux à Lyon',
-    title: "Prix du nettoyage de bureaux à Lyon — MonCleanerPro",
-    description: "Ce qui fait varier le prix d'un contrat de nettoyage de bureaux à Lyon : surface, fréquence, plage horaire, sanitaires, revêtements. Devis écrit sous 24h.",
+    h1: "Prix du nettoyage de bureaux à Lyon : que vaut un tarif au m² ?",
+    title: "Prix du nettoyage de bureaux à Lyon | Comprendre le devis",
+    description: "Pourquoi le prix au m² suffit-il rarement pour comparer deux devis de nettoyage de bureaux à Lyon ? Estimation en ligne et devis ferme après visite.",
     intro:
-      "Un tarif de nettoyage de bureaux ne se lit pas au mètre carré. Deux plateaux de surface identique peuvent différer du simple au double selon le nombre de sanitaires, la densité d'occupation et la plage horaire d'intervention. Plutôt qu'une grille qui ne correspondrait à personne, voici précisément ce qui compose un devis d'entretien de locaux professionnels, et les leviers sur lesquels vous pouvez agir pour le faire baisser sans dégrader le résultat.",
+      "Votre entreprise prend à bail le plateau voisin. La surface de vos bureaux augmente, mais vos équipes continuent à utiliser la même cuisine et les mêmes sanitaires. Que devient votre devis si vous installez dans cette extension une salle de formation avec un coin café et des cloisons vitrées ? Le prix du nettoyage de bureaux au m² masque précisément ces différences. La surface nous aide à évaluer les sols à entretenir. Elle ne dit rien du nombre de lavabos, des traces à reprendre sur les vitrages ni de la fréquentation de la salle de formation. Chez MonCleanerPro, nous examinons avec vous ce qui change dans chaque pièce avant de vous proposer un devis ferme pour vos bureaux à Lyon.",
     highlights: [
       { title: 'Un prix par passage, stable', text: "Une fois le périmètre écrit, le montant ne bouge pas d'un mois à l'autre. Aucune régularisation surprise en fin de trimestre." },
       { title: 'Devis écrit sous 24h', text: "Après une visite ou un échange détaillé, un devis poste par poste, sans engagement de durée." },
@@ -3142,48 +3217,109 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: 'Les six facteurs qui composent le prix',
-        paragraphs: [
-          "Un devis d'entretien repose sur une estimation du temps de travail réel par passage, multipliée par la fréquence. Voici ce qui fait varier ce temps.",
-        ],
-        list: [
-          "La surface, mais surtout sa configuration : un plateau ouvert de 300 m² se traite bien plus vite que 300 m² découpés en quinze bureaux fermés avec autant de corbeilles et de poignées.",
-          "Le nombre de sanitaires — le facteur le plus sous-estimé. C'est le poste le plus long, le plus sensible, et il ne dépend pas de la surface des locaux mais du nombre de points d'eau.",
-          "La fréquence : cinq passages par semaine coûtent plus cher au mois qu'un seul, mais nettement moins par passage — un local entretenu quotidiennement ne demande jamais le temps d'un rattrapage.",
-          "La plage horaire : tôt le matin ou en soirée, hors présence des équipes, c'est le tarif normal et le meilleur résultat. Une intervention de nuit profonde ou de week-end se majore.",
-          "Les revêtements : moquette, sol souple, béton ciré, parquet n'appellent ni les mêmes produits ni les mêmes machines, ni la même périodicité de traitement en profondeur.",
-          "La densité d'occupation : trente personnes sur un plateau salissent davantage que dix, à surface égale. C'est le nombre d'utilisateurs qui dicte la fréquence, pas les mètres carrés.",
-        ],
+        "h2": "Quelle surface retenir pour le devis ?",
+        "paragraphs": [
+          "Partez du plan de vos locaux et entourez les espaces dont vous nous confiez l’entretien. Dans un immeuble de bureaux, le hall, le palier et les sanitaires de l’étage peuvent déjà relever du contrat de l’immeuble. Vérifiez ce point avec le gestionnaire, surtout si votre bail mentionne une quote-part de parties communes.",
+          "À l’intérieur de vos bureaux, signalez les pièces qui restent fermées et celles où votre équipe assure elle-même l’entretien. Si vous ne connaissez que la surface totale, indiquez-la comme telle. Nous pourrons reprendre le plan ensemble lors de la visite.",
+          "Pour comparer deux propositions, regardez quelle surface chacune retient. Si l’une inclut le hall et que l’autre s’arrête à la porte de votre plateau, les prestations diffèrent dès l’entrée. Vérifiez aussi qui s’occupe du tapis et de la porte vitrée qui séparent ces deux espaces."
+        ]
       },
       {
-        h2: 'Pourquoi nous n\'affichons pas de grille au mètre carré',
-        paragraphs: [
-          "Un prix au mètre carré affiché en ligne aurait un mérite : vous donner l'impression de comparer. Il a un défaut rédhibitoire : il ne correspond à aucun local réel. Appliqué à des bureaux cloisonnés avec quatre sanitaires, il est sous-évalué — et le prestataire qui l'a annoncé devra rogner quelque part, généralement sur le temps passé. Appliqué à un plateau ouvert avec un point d'eau, il est trop cher.",
-          "Nous préférons regarder vos locaux, écrire ce qui sera fait et à quelle fréquence, puis annoncer un montant qui tient. C'est un peu plus long au départ, et ça évite la renégociation du troisième mois, qui est le vrai coût caché d'un devis trop rapide.",
-        ],
+        "h2": "Open space ou petits bureaux cloisonnés ?",
+        "paragraphs": [
+          "Sur un plateau ouvert, de larges allées permettent de suivre un parcours continu. Avec des postes rapprochés, des caissons sous les tables et des fauteuils dans les passages, la même surface demande davantage de manœuvres. Une photo de l’aménagement ou un plan avec le mobilier nous aide à comprendre ce qui reste accessible.",
+          "Dans des bureaux individuels, chaque pièce ajoute des angles, une porte et des poignées. Les corbeilles peuvent être réparties sous les postes ou regroupées près des imprimantes. Pour évaluer la collecte, nous regardons aussi où vont les sacs une fois sortis des bureaux.",
+          "Un exemple utile pour votre demande de devis concerne les salles de réunion. Si les cloisons sont vitrées, une salle aménagée au centre du plateau ajoute des surfaces à nettoyer de part et d’autre. Sur le plan, la superficie de l’étage reste pourtant identique."
+        ]
       },
       {
-        h2: 'Trois leviers pour faire baisser un devis sans perdre en qualité',
-        paragraphs: [
-          "Il existe de vraies marges d'optimisation sur un contrat d'entretien, et elles ne consistent jamais à réduire le temps de passage.",
-        ],
-        list: [
-          "Distinguer socle et périodique. Tout ne mérite pas d'être traité chaque jour : les vitrages intérieurs, les points hauts et la moquette en profondeur relèvent d'une fréquence espacée. Un contrat qui ne fait pas cette distinction facture du quotidien pour des postes qui n'en relèvent pas.",
-          "Regrouper les sites. Si vous avez plusieurs implantations dans l'agglomération, les traiter dans une même tournée supprime des trajets — et ça se voit sur le devis.",
-          "Choisir la bonne plage horaire. Un nettoyage en journée, en présence des équipes, contourne les postes occupés et saute les bureaux fermés : vous payez un passage complet pour un résultat partiel. Tôt le matin ou en soirée, le coût est identique et le résultat sans commune mesure.",
-        ],
+        "h2": "Sanitaires, points d’eau et cuisine",
+        "paragraphs": [
+          "Comptez les équipements en faisant le tour des locaux. La mention « sanitaires à chaque étage » laisse plusieurs questions ouvertes. Combien de cabines y a-t-il derrière chaque porte ? Les lavabos sont-ils individuels ou disposés le long d’un plan commun ? Y a-t-il des douches dans les vestiaires ?",
+          "Pensez aux points d’eau situés ailleurs, comme l’évier près de la salle de formation ou le lave-mains à côté de l’accueil. Précisez aussi si les visiteurs utilisent les mêmes sanitaires que vos salariés. Cette information nous aide à proposer une fréquence adaptée aux jours de forte affluence.",
+          "Dans la cuisine, détaillez ce que votre équipe prend déjà en charge après le déjeuner. Si chacun lave sa vaisselle, il reste à répartir l’entretien de l’évier, des tables, du plan de travail et du sol. Pour le réfrigérateur, faites préciser si le devis couvre les traces sur la porte ou également le nettoyage intérieur une fois les étagères vidées."
+        ]
       },
+      {
+        "h2": "Que comprend l’entretien des sols et des vitrages ?",
+        "paragraphs": [
+          "Un devis qui mentionne « entretien des sols » gagne à distinguer les revêtements pièce par pièce. Indiquez où se trouvent la moquette, le parquet, le carrelage et les sols souples. Si vous avez les consignes d’entretien du fabricant, elles nous permettent de vérifier les produits et les méthodes à retenir.",
+          "Sur une moquette, séparez l’aspiration courante du nettoyage en profondeur. Si des taches sont déjà présentes à votre arrivée dans les locaux, montrez-les pendant la visite. Vous pourrez ainsi distinguer une éventuelle remise en état initiale de l’entretien que vous souhaitez reconduire.",
+          "Pour les vitrages, relevez les portes, les séparations entre bureaux et les fenêtres donnant sur la rue. Précisez les faces accessibles et la fréquence du lavage complet. La reprise des traces de doigts autour d’une poignée peut être prévue à chaque passage, même si le reste de la vitre se lave moins souvent."
+        ]
+      },
+      {
+        "h2": "Quel niveau de propreté attendez-vous à l’accueil ?",
+        "paragraphs": [
+          "Imaginez le trajet d’un client depuis l’ascenseur jusqu’à la salle de rendez-vous. Il pousse la porte vitrée, s’assoit près d’une table basse et traverse le couloir. Si vous souhaitez vérifier ces surfaces avant chaque journée de réception, indiquez les jours concernés et les points à contrôler.",
+          "Vos bureaux administratifs peuvent suivre un autre rythme. Pour préparer la liste des tâches, consultez notre page sur le [nettoyage de bureaux à Lyon](/nettoyage-bureaux-lyon). Vous pourrez y repérer les opérations à inclure dans la tournée habituelle et celles à programmer séparément."
+        ]
+      },
+      {
+        "h2": "Fréquence, horaires et accès à l’immeuble",
+        "paragraphs": [
+          "Le nombre de passages sur le site peut prêter à confusion. Une équipe peut venir chaque jour pour les sanitaires et la cuisine, avec une rotation entre les étages pour les bureaux. Demandez quelle fréquence s’applique à chaque pièce et à chaque tâche.",
+          "Pour choisir les jours, regardez le calendrier de présence de vos salariés. Si toutes les équipes déjeunent sur place le même jour, quel passage couvre ce déjeuner ? Vérifiez également que la salle utilisée pour la réunion générale sera libre au moment prévu pour son entretien.",
+          "Les horaires possibles dépendent aussi de l’immeuble. À Lyon, si vous occupez un étage dans un bâtiment partagé, demandez au gestionnaire quels accès fonctionnent avant l’ouverture ou après la fermeture. Le local à déchets peut avoir son propre accès et l’ascenseur de service peut nécessiter une autorisation distincte.",
+          "Nous vérifions où prendre l’eau, ranger le matériel et déposer les sacs de tri. Lorsque ces points se trouvent dans un autre bâtiment, les déplacements font partie de l’organisation à prévoir dans le devis."
+        ]
+      },
+      {
+        "h2": "Qui fournit le savon et le papier ?",
+        "paragraphs": [
+          "Chez MonCleanerPro, nous incluons les produits et le matériel de nettoyage dans le devis. Pour les consommables sanitaires, vous pouvez conserver vos achats ou nous confier la fourniture. Nous précisons ce choix sur une ligne distincte.",
+          "Le mot « réassort » désigne parfois le seul remplissage des distributeurs à partir de votre réserve. Si vous souhaitez aussi déléguer les commandes, indiquez les références de papier, de savon et d’essuie-mains compatibles avec vos distributeurs. Convenez avec nous de la personne à prévenir lorsque le stock baisse."
+        ]
+      },
+      {
+        "h2": "Comment comparer deux devis de nettoyage de bureaux ?",
+        "paragraphs": [
+          "Transmettez le même cahier des charges aux entreprises consultées. Prenez ensuite une pièce que vous connaissez bien et essayez de reconstituer ce qui s’y passera à partir de chaque offre. Pour la cuisine, par exemple, pouvez-vous dire qui nettoie la table après le déjeuner collectif et qui remplit le distributeur de savon ?",
+          "Si une ligne manque, demandez une précision écrite avant de conclure qu’elle est comprise. Pour une prestation exceptionnelle hors du périmètre convenu, nous vous soumettons une proposition à valider avant l’intervention."
+        ],
+        "list": [
+          "Prestations incluses. Relevez les pièces, les surfaces et les fournitures couvertes. Faites préciser les exclusions et les opérations proposées en option.",
+          "Fréquences. Vérifiez les jours de passage et le calendrier des travaux périodiques. Repérez si le lavage complet des vitres figure dans la proposition ou reste à commander.",
+          "Absences. Demandez qui organise le remplacement, comment la personne reçoit les consignes et les accès, et qui vous informe d’un changement.",
+          "Contrôle. Cherchez le nom ou la fonction de votre contact, les points vérifiés sur place et la marche à suivre pour signaler un oubli et vérifier sa reprise."
+        ]
+      },
+      {
+        "h2": "De l’estimation en ligne au devis ferme après visite",
+        "paragraphs": [
+          "Pour obtenir une première estimation, utilisez notre [devis en ligne](/devis-en-ligne). Préparez l’adresse de vos bureaux, la surface connue, la disposition des pièces et le rythme souhaité. Gardez à portée de main votre relevé des sanitaires et vos contraintes d’accès pour notre échange.",
+          "Lors de la visite, nous vérifions avec vous les surfaces réellement confiées, les revêtements, les équipements et les accès. Nous reprenons les points encore ouverts, comme la fourniture des consommables. Nous vous adressons ensuite un devis ferme qui détaille les prestations et leurs fréquences."
+        ]
+      }
     ],
     related: ['nettoyage-bureaux-lyon', 'entreprise-nettoyage-lyon', 'nettoyage-vitres-lyon', 'nettoyage-copropriete-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-08-31',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Pouvez-vous donner un ordre de prix par téléphone ?', a: "Nous pouvons cadrer un ordre de grandeur à partir de la surface, du nombre de sanitaires et de la fréquence souhaitée. Le devis ferme, lui, suit une visite : c'est ce qui permet de l'annoncer sans réserve." },
-      { q: 'La visite des locaux est-elle payante ?', a: "Non, la visite et le devis sont gratuits et sans engagement." },
-      { q: 'Le prix change-t-il selon la période de l\'année ?', a: "Non. Le montant par passage est fixé au contrat et ne varie pas selon la saison ou la charge de nos plannings." },
-      { q: 'Les produits et consommables sont-ils inclus ?', a: "Les produits et le matériel de nettoyage sont inclus. Les consommables sanitaires — savon, papier — peuvent être inclus ou restés à votre charge : c'est une ligne distincte du devis, pour que vous puissiez arbitrer." },
-      { q: 'Facturez-vous un supplément pour un passage exceptionnel ?', a: "Une intervention hors périmètre est chiffrée et validée par vous avant d'être réalisée. Rien n'apparaît sur une facture sans avoir été accepté au préalable." },
-      { q: 'Y a-t-il un engagement de durée ?', a: "Non. Le contrat court sans durée minimale et se résilie avec un préavis court, précisé au devis." },
+      {
+        "q": "Peut-on demander une estimation avant de signer le bail ?",
+        "a": "Oui. Utilisez les informations du plan et signalez les aménagements encore à décider. Nous vérifierons sur place ce que changent les cloisons, le mobilier et les points d’eau avant d’établir le devis ferme."
+      },
+      {
+        "q": "Faut-il déduire la surface occupée par les bureaux et les armoires ?",
+        "a": "Vous pouvez nous transmettre le plan tel quel. Signalez les rangements fixes et les zones inaccessibles. Sous une table, une partie du sol reste souvent accessible à l’aspiration."
+      },
+      {
+        "q": "Le télétravail change-t-il le devis ?",
+        "a": "Cela dépend des espaces qui restent utilisés. Si les postes sont moins occupés mais que les réunions se concentrent sur place, nous pouvons revoir séparément la fréquence des bureaux et celle des espaces partagés."
+      },
+      {
+        "q": "Comment comparer un devis par passage et un forfait ?",
+        "a": "Demandez le calendrier couvert par chaque offre. Comptez les passages prévus sur les mêmes dates et vérifiez le traitement des fermetures de vos locaux, des jours fériés et des opérations périodiques."
+      },
+      {
+        "q": "Comment présenter une demande pour plusieurs agences à Lyon ?",
+        "a": "Préparez une fiche par adresse avec les accès, les pièces et les fréquences. Identifiez les prestations communes à toutes les agences puis les particularités locales, comme une salle de formation ouverte au public."
+      },
+      {
+        "q": "Que faire si nous reprenons un étage supplémentaire ?",
+        "a": "Envoyez-nous le plan de l’étage et précisez les équipements que vous partagerez avec les locaux actuels. Nous examinerons avec vous les nouvelles tâches et les changements à apporter au devis avant d’étendre la prestation."
+      }
     ],
   },
   {
