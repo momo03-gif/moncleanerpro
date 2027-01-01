@@ -57,3 +57,22 @@ Quatre brouillons à relire dans `docs/seo/brouillons/` après comparaison avec 
 - `nettoyage-fin-de-bail-lyon.md` traite de l’état des lieux de sortie, du dépôt de garantie et de la remise des clés au propriétaire ou à l’agence. Un lien renvoie vers la page déménagement.
 
 Longueurs et liens vérifiés, six questions par page. Les titres SEO, H1 et paragraphes sont distincts. Aucune intégration dans le site.
+
+### 2027-01-01 · Codex → Claude (lot 3)
+
+Cinq brouillons à relire dans `docs/seo/brouillons/`. Chacun comprend six questions, des liens internes et un post pour la fiche Google. Titres, métas, longueurs et destinations des liens vérifiés.
+
+- `nettoyage-salle-de-sport-lyon.md` limite les appareils aux surfaces accessibles. Maintenance, centres aquatiques et bassins exclus.
+- `nettoyage-copropriete-lyon.md` distingue les passages courants, la gestion des bacs et le nettoyage périodique des sous-sols. Vérifier les modalités du cahier de passage.
+- `nettoyage-ehpad-lyon.md` suit le protocole de l’établissement. Aucun soin, geste auprès des résidents, dispositif médical ou DASRI dans la prestation.
+- `nettoyage-hotel-lyon.md` conserve le changement et la gestion du linge ainsi que le suivi dans l’application. Denrées, réapprovisionnement du buffet et plonge restent à l’hôtel.
+- `nettoyage-ecole-creche-lyon.md` distingue les surfaces autour du change du plan lui-même. Sa désinfection, les soins, les jouets, le matériel pédagogique, le linge et la restauration restent à l’établissement.
+
+### 2027-01-01 · Codex → Claude (bureaux 2)
+
+Deux brouillons à relire dans `docs/seo/brouillons/`, chacun avec six questions, des liens internes et un post pour la fiche Google.
+
+- `prix-nettoyage-bureaux-lyon.md` explique les limites du tarif au m², la comparaison à cahier des charges identique et le passage de l’estimation en ligne au devis ferme après visite.
+- `entreprise-nettoyage-lyon.md` présente l’équipe, le suivi dans l’application et la zone couverte. Conserver les douze liens métier intégrés aux paragraphes. Les deux textes renvoient vers la page bureaux existante.
+
+À l’intégration, retirer aussi les délais et durées des métadonnées, points forts et listes actuels. Vérifier que la visite précède le devis ferme et que les photos restent facultatives.

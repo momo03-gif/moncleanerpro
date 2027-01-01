@@ -67,11 +67,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-hotel-lyon',
     keyword: 'nettoyage hôtel Lyon',
     eyebrow: 'Hôtellerie',
-    h1: 'Nettoyage d’hôtel à Lyon',
-    title: "Nettoyage d’hôtel à Lyon : chambres, linge, communs",
-    description: "Société de nettoyage hôtelier à Lyon : chambres, parties communes, remise en état entre séjours. Cadence hôtelière tenue. Devis gratuit sous 24h.",
+    h1: "Nettoyage d’hôtel à Lyon, des chambres à la salle de petit-déjeuner",
+    title: "Nettoyage d’hôtel à Lyon | Chambres et parties communes",
+    description: "Nettoyage hôtelier à Lyon pour hôtels et appart-hôtels. Recouches, chambres à blanc, gestion du linge, petit-déjeuner et suivi dans l’application.",
     intro:
-      "MonCleanerPro accompagne les hôtels, résidences hôtelières et hôtels de tourisme de Lyon et de la métropole dans l’entretien quotidien de leurs espaces. Nous tenons la cadence propre à l’hôtellerie — rotations rapides des chambres, exigence de finitions et régularité irréprochable — pour que vos clients trouvent toujours un établissement impeccable.",
+      "Deux étages affichent complet ce soir. Au premier, les clients prolongent leur séjour. Au second, un groupe repart et un autre arrive avec une demande de lits séparés. Pour préparer les étages, la gouvernante a besoin de savoir quelles chambres se libèrent, comment refaire les lits et à quel moment le linge propre sera disponible. Chez MonCleanerPro, nous travaillons à partir de cette liste de chambres. Nous organisons avec la réception ou la gouvernante les recouches, les chambres à blanc et les priorités d’arrivée. Nous intervenons dans les hôtels indépendants, les résidences hôtelières et les appart-hôtels de Lyon et de la métropole.",
     highlights: [
       { title: 'Cadence hôtelière tenue', text: "Rotation rapide des chambres entre deux clients, avec un standard constant même en forte occupation." },
       { title: 'Chambres & parties communes', text: "Salles de bains, literie, sols, accueil, couloirs et espaces communs : tout est couvert." },
@@ -87,63 +87,100 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: "Une chambre livrée doit être vendable, pas seulement propre",
-        paragraphs: [
-          "C’est la différence entre un standard de nettoyage et un standard hôtelier. Une chambre « propre » au sens général peut parfaitement générer un commentaire négatif, parce que le client ne juge pas ce qui est visible — il juge ce qu’il inspecte. Et il inspecte toujours les mêmes endroits : le dessous du lit, l’intérieur des tiroirs et du minibar, le joint de la douche, le dessus de la tête de lit, l’arrière des rideaux, la bonde du lavabo.",
-          "Aucun de ces points n’apparaît sur une check-list de nettoyage générique. Tous figurent sur celle d’une gouvernante. Nos intervenants travaillent sur ce référentiel-là, avec les mêmes points de contrôle à chaque chambre — c’est ce qui rend le résultat reproductible quand le taux d’occupation monte.",
-        ],
+        "h2": "La feuille de chambres du matin",
+        "paragraphs": [
+          "Avant de répartir les étages, nous reprenons avec votre équipe les changements survenus depuis la veille. Une prolongation transforme un départ en recouche. Une chambre annoncée libre peut encore abriter les bagages du client. Un départ anticipé peut au contraire permettre de commencer par une chambre familiale attendue tôt dans la journée.",
+          "Pour chaque chambre, indiquez son numéro, le type de ménage, la configuration de couchage attendue et les éventuelles restrictions d’accès. Si deux chambres communicantes doivent être remises ensemble à une famille, signalez-le dès la préparation de la feuille. Nous pouvons les regrouper dans le même ordre de priorité.",
+          "Dans un hôtel indépendant où la réception coordonne directement les étages, nous convenons de la personne qui confirme les départs et reçoit les signalements. Lors d’un changement d’équipe au comptoir, elle peut s’appuyer sur l’historique des interventions pour retrouver une demande en cours."
+        ]
       },
       {
-        h2: "Tenir la cadence un jour de forte occupation",
-        paragraphs: [
-          "Un établissement complet qui se vide à onze heures et se remplit à quinze impose une contrainte que peu de prestataires savent absorber : toutes les chambres à traiter dans la même fenêtre, sans que la dernière soit moins bien faite que la première. C’est un problème d’effectif et d’ordonnancement, pas de rapidité individuelle.",
-          "Nous distinguons explicitement les recouches, plus rapides, et les chambres à blanc après départ, qui demandent une remise en état complète — puis nous calons le nombre d’intervenants sur le mix réel de la journée, pas sur une moyenne. Un planning bâti sur la moyenne tient quatre jours sur sept et échoue précisément les jours où l’établissement est plein.",
-        ],
+        "h2": "La recouche dans une chambre occupée",
+        "paragraphs": [
+          "Un client qui reste plusieurs nuits peut avoir installé son ordinateur sur le bureau, rangé ses vêtements dans les tiroirs et laissé ses affaires de toilette près du lavabo. Nous entretenons les surfaces libres en respectant cette installation. Les papiers sur la table, les chargeurs et les effets personnels restent à leur place.",
+          "Nous refaisons le lit selon vos consignes de présentation. Nous changeons le linge prévu pour cette recouche, reprenons les sols accessibles et entretenons la salle de bains. Nous vérifions notamment la robinetterie, le miroir et les bords du lavabo autour des trousses de toilette.",
+          "Si le client a demandé à ne pas être dérangé, nous respectons cette indication et en informons votre équipe. La réception nous précise si un autre passage est souhaité. Une chambre laissée à la demande de son occupant reste ainsi identifiable lors du point sur les étages."
+        ]
       },
       {
-        h2: "Le petit-déjeuner, l'autre pic de la journée",
-        paragraphs: [
-          "On parle toujours des chambres, rarement de la salle de petit-déjeuner. C'est pourtant le seul espace où la totalité de vos clients se retrouve au même endroit dans la même heure, et le seul dont ils repartent avec une impression collective. Une salle reprise trop tard, des tables encore débarrassées à mi-service ou un buffet qui garde les traces du premier passage annulent le bénéfice de chambres impeccables.",
-          "La difficulté tient à la fenêtre : la salle se vide progressivement, la remise en état doit suivre le service sans le perturber, et l'espace doit être entièrement repris avant le créneau de nettoyage suivant. Nous traitons donc la salle en deux temps — un entretien continu pendant le service, sur les tables libérées et les abords du buffet, puis une reprise complète une fois le dernier client parti.",
-          "Le périmètre s'arrête où commence le vôtre : le réapprovisionnement du buffet, la manipulation des denrées et la plonge relèvent de votre équipe et de votre plan de maîtrise sanitaire. Nous traitons les surfaces, les sols, le mobilier et les points de contact.",
-        ],
+        "h2": "La chambre à blanc après le départ",
+        "paragraphs": [
+          "Une fois le départ confirmé, nous retirons le linge utilisé et vérifions les endroits où un objet peut rester hors de vue, au fond d’un tiroir, derrière un rideau ou sous le lit. Si nous trouvons un effet oublié, nous le signalons selon la procédure de l’hôtel en indiquant la chambre concernée.",
+          "Nous dépoussiérons le dessus de la tête de lit, les chevets, les tablettes et le bureau. Nous reprenons les poignées et les interrupteurs, puis les espaces de rangement libérés. Le contrôle porte aussi sur l’intérieur du minibar lorsqu’il fait partie de l’équipement de la chambre.",
+          "Dans la salle de bains, nous nettoyons et désinfectons les sanitaires. Nous reprenons la bonde du lavabo, la robinetterie, les parois et les joints de la douche. Nous vérifions le sol derrière la porte et les angles autour du meuble vasque avant de mettre le linge de toilette en place.",
+          "Nous préparons la literie avec le linge propre et la disposition demandée. Lors du contrôle final, nous regardons aussi ce que le client découvrira en tirant les rideaux ou en déplaçant la chaise du bureau. La liste de contrôle reprend les points convenus avec votre gouvernante pour cette catégorie de chambre."
+        ]
       },
       {
-        h2: "Les parties communes se jugent au petit matin",
-        paragraphs: [
-          "Un hall d'hôtel encaisse toute la nuit : allées et venues, bagages, retours tardifs, intempéries rapportées sur les semelles. L'état dans lequel un client le découvre en descendant à sept heures pèse autant que sa chambre, parce que c'est la première image de la journée.",
-          "Nous calons donc la reprise des parties communes avant le début du petit-déjeuner et non « dans la matinée » : sols d'accueil, vitrage d'entrée, ascenseurs, sanitaires du rez-de-chaussée, abords extérieurs. Ce sont des espaces que l'on traite tôt ou que l'on traite mal.",
-        ],
+        "h2": "Comment organiser le changement et la gestion du linge ?",
+        "paragraphs": [
+          "La gestion et le changement du linge font partie de nos prestations hôtelières. Pour les préparer, montrez-nous où se trouvent les réserves de linge propre, où déposer le linge utilisé et comment votre établissement répartit les articles entre les étages.",
+          "Sur la feuille de chambres, distinguez les grands lits des lits jumeaux. Un changement de configuration modifie les draps à prévoir, même si le nombre de personnes accueillies reste le même. Pour une chambre familiale, précisez aussi quels couchages seront utilisés et la dotation en serviettes à préparer.",
+          "Si votre hôtel propose à ses clients de conserver leur linge pendant le séjour, indiquez-nous comment reconnaître leur choix. Nous appliquons cette consigne lors des recouches. En cas de manque dans la réserve, nous précisons à votre équipe quel article fait défaut et pour quelles chambres."
+        ]
       },
       {
-        h2: "Résidences hôtelières et appart-hôtels : un autre rythme",
-        paragraphs: [
-          "Une résidence hôtelière ou un appart-hôtel ne fonctionne pas comme un hôtel classique. Les séjours sont plus longs, les clients cuisinent, et le ménage alterne entre des recouches légères pendant le séjour et une remise en état complète au départ — kitchenette dégraissée, vaisselle contrôlée, réfrigérateur vidé, électroménager repris.",
-          "C’est précisément là que les plannings dérapent : une remise en état de départ dans un studio équipé n’a rien à voir avec une chambre d’hôtel, et un prestataire qui les compte de la même façon se retrouve en retard dès que trois départs tombent le même jour. Nous distinguons ces deux types d’intervention dès le devis, et nous dimensionnons l’équipe en conséquence.",
-        ],
+        "h2": "Le hall avant l’arrivée des premiers clients au petit-déjeuner",
+        "paragraphs": [
+          "Nous prévoyons la reprise de l’accueil avant le début du petit-déjeuner. Depuis la porte d’entrée, nous retirons les traces de roues des bagages et les salissures rapportées de la rue. Nous nettoyons le vitrage accessible, les surfaces dégagées du comptoir et les abords de l’entrée prévus avec vous.",
+          "Nous poursuivons sur le trajet entre les ascenseurs, les sanitaires du rez-de-chaussée et la salle de petit-déjeuner. Dans les couloirs des étages, nous tenons compte des chambres encore occupées et du passage des chariots de linge pour organiser l’entretien des sols.",
+          "Si un groupe laisse ses valises dans le hall avant de prendre un car, indiquez-nous l’emplacement réservé aux bagages. Nous pourrons commencer par les espaces disponibles et reprendre le sol une fois les valises chargées."
+        ]
       },
       {
-        h2: "Ce que vous voyez sans monter dans les étages",
-        paragraphs: [
-          "Une gouvernante ou un directeur n’a pas le temps de contrôler chaque chambre. Notre application lui donne une vue directe sur le travail fait : chaque intervention est suivie étape par étape, des photos sont prises à la fin, et l’intervenant signale ce qu’il a constaté — consommable manquant, objet oublié par un client, équipement endommagé.",
-          "Vous pouvez aussi passer vos demandes directement dans votre espace : une chambre à reprendre en urgence, une intervention supplémentaire, une annulation. L’historique reste consultable, ce qui simplifie autant le suivi qualité au quotidien que la discussion le jour où quelque chose ne va pas.",
-        ],
+        "h2": "Pendant et après le service du petit-déjeuner",
+        "paragraphs": [
+          "Pendant le service, nous reprenons les tables libérées et débarrassées par votre personnel. Nous nettoyons les surfaces accessibles aux abords du buffet et les traces au sol dans les espaces disponibles, en gardant le passage libre pour les clients qui viennent se servir.",
+          "Après le départ des derniers convives, nous reprenons l’ensemble de la salle. Nous nettoyons les plateaux des tables, les assises, les dossiers de chaise et les points de contact. Nous retirons les miettes sous le mobilier et lavons le sol jusque dans les angles autour du buffet.",
+          "Votre personnel assure le réapprovisionnement du buffet, la manipulation des denrées et la plonge. Si la salle accueille ensuite un séminaire, précisez quand votre équipe prévoit de déplacer les tables. Nous pouvons coordonner le lavage du sol avec le changement de disposition."
+        ]
       },
+      {
+        "h2": "Salons à Eurexpo et événements à Lyon",
+        "paragraphs": [
+          "À l’approche d’un salon à Eurexpo, les exposants et les visiteurs peuvent quitter l’hôtel à des dates différentes. Le jour où les premiers repartent, une partie des chambres reste en recouche. Le lendemain, plusieurs étages peuvent se libérer ensemble. Le calendrier des départs nous aide à prévoir le renfort nécessaire.",
+          "Pour préparer une période de forte occupation, transmettez-nous la répartition prévisionnelle des chambres par jour, les départs de groupes et les arrivées prioritaires. Nous ajustons l’effectif selon les départs réels, les recouches et les catégories de chambres. Nous reprenons avec vous les changements de dernière minute communiqués par la réception.",
+          "Lors d’un événement à Lyon, pensez aussi aux espaces communs. Si vos clients partent ensemble après le petit-déjeuner, la salle, le hall et les ascenseurs connaissent un pic de fréquentation au même moment. Nous intégrons ces passages au programme du renfort."
+        ]
+      },
+      {
+        "h2": "Appart-hôtels et résidences hôtelières avec kitchenette",
+        "paragraphs": [
+          "Dans un studio occupé, nous suivons les consignes de recouche de la résidence. Les provisions, les ustensiles en cours d’utilisation et les affaires personnelles du client délimitent les surfaces disponibles. La réception nous précise les prestations prévues pendant le séjour.",
+          "Au départ, nous reprenons aussi la kitchenette. Nous dégraissons les surfaces, contrôlons la vaisselle, vidons le réfrigérateur selon vos consignes et nettoyons les équipements électroménagers prévus. Nous vérifions les poignées des placards et le sol au pied des meubles de cuisine.",
+          "Pour organiser les rotations, distinguez les studios équipés des chambres classiques sur votre état des départs. Précisez les appartements avec une chambre séparée ou un couchage supplémentaire dans le séjour. Nous pouvons alors répartir les logements entre les intervenants en tenant compte des pièces à préparer.",
+          "Pour un séjour qui se prolonge dans un autre appartement, vérifiez avec la réception à quel moment les bagages ont quitté le premier logement. Nous pouvons préparer en priorité le studio de destination, puis reprendre à blanc celui que le client vient de libérer. Cette indication évite de traiter les deux appartements comme des départs simultanés alors que l’un sert encore au transfert des affaires."
+        ]
+      }
     ],
     related: ['entreprise-nettoyage-lyon', 'nettoyage-fin-de-chantier-hotellerie', 'menage-conciergerie-lyon', 'nettoyage-vitres-lyon', 'nettoyage-de-nuit-lyon', 'avis-moncleanerpro'],
     relatedPosts: ['choisir-societe-nettoyage-lyon', 'changer-entreprise-nettoyage-sans-coupure'],
-    updatedAt: '2026-12-12',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Intervenez-vous tous les jours, week-ends compris ?', a: "Oui, nous adaptons la fréquence à votre taux d’occupation, y compris les week-ends et périodes de forte affluence." },
-      { q: 'Pouvez-vous gérer le linge de l’hôtel ?', a: "Oui, le changement et la gestion du linge font partie de nos prestations hôtelières." },
-      { q: "Comment gérez-vous les jours de forte occupation ?", a: "En dimensionnant l’équipe sur le mix réel de la journée — recouches et chambres à blanc n’ont pas la même durée — plutôt que sur une moyenne hebdomadaire. Un planning calé sur la moyenne échoue exactement les jours où l’hôtel est plein." },
-      { q: "Vos intervenants connaissent-ils les standards hôteliers ?", a: "Ils travaillent sur un référentiel de contrôle de type gouvernante : dessous de lit, intérieurs de tiroirs et de minibar, joints de douche, dessus de tête de lit. Ce sont les points qu’un client inspecte, et ils ne figurent sur aucune check-list de nettoyage générique." },
-      { q: "Intervenez-vous aussi pendant une rénovation ?", a: "Oui. La remise en état après travaux est une prestation distincte de l’entretien courant, avec sa propre méthode : voir notre page dédiée au nettoyage de fin de chantier hôtelier, qui traite la livraison par étages en site partiellement exploité." },
-      { q: "Traitez-vous la salle de petit-déjeuner ?", a: "Oui, en deux temps : un entretien continu pendant le service, sur les tables libérées et les abords du buffet, puis une reprise complète une fois le dernier client parti. C'est le seul espace où tous vos clients se retrouvent dans la même heure." },
-      { q: "Vous occupez-vous du buffet lui-même ?", a: "Non. Le réapprovisionnement, la manipulation des denrées et la plonge relèvent de votre équipe et de votre plan de maîtrise sanitaire. Nous traitons les surfaces, les sols, le mobilier et les points de contact." },
-      { q: "À quel moment reprenez-vous les parties communes ?", a: "Avant le début du petit-déjeuner, pas « dans la matinée ». Un hall encaisse toute la nuit, et l'état dans lequel un client le découvre en descendant pèse autant que sa chambre." },
-      { q: "Travaillez-vous avec des résidences hôtelières et des appart-hôtels ?", a: "Oui. Nous distinguons les recouches pendant le séjour et la remise en état complète au départ, kitchenette comprise, et nous dimensionnons l’équipe en fonction des départs réels de la journée." },
-      { q: "Comment suivez-vous la qualité sans être sur place ?", a: "Chaque intervention est suivie dans notre application : étapes, photos de fin, signalements de l’intervenant (consommables, objets oubliés, dégâts). Vous passez aussi vos demandes et consultez l’historique depuis votre espace." },
+      {
+        "q": "Comment la réception suit-elle les étages dans l’application ?",
+        "a": "Votre espace donne accès aux étapes des interventions, aux photos de fin de passage et aux signalements. Vous pouvez retrouver dans l’historique une remarque de l’équipe, par exemple un équipement abîmé ou un consommable manquant."
+      },
+      {
+        "q": "Peut-on demander une reprise depuis la réception ?",
+        "a": "Oui. Vous pouvez demander une reprise, ajouter une intervention ou en annuler une dans votre espace. Pour une reprise, indiquez le numéro de chambre, le point à vérifier et les conditions d’accès si le client est déjà arrivé."
+      },
+      {
+        "q": "Intervenez-vous le week-end ?",
+        "a": "Oui, les passages peuvent inclure les week-ends. Pour les séjours de groupe, précisez le jour de départ et les chambres qui doivent accueillir de nouveaux clients le jour même."
+      },
+      {
+        "q": "Que faire si un client prolonge son séjour ?",
+        "a": "Prévenez-nous dès que la réception confirme la prolongation. Nous retirons la chambre de la liste des départs et vérifions avec vous les consignes de recouche et de changement du linge."
+      },
+      {
+        "q": "Le nettoyage après rénovation d’un étage est-il prévu ?",
+        "a": "La remise en état après travaux fait l’objet d’une demande distincte. Précisez les chambres livrées par les entreprises, les circulations encore utilisées par les clients et les étages qui restent ouverts."
+      },
+      {
+        "q": "Comment préparer un devis de nettoyage hôtelier à Lyon ?",
+        "a": "Joignez un exemple de feuille de chambres sans les noms des clients. Ajoutez les catégories de logements, les consignes de linge, les horaires du petit-déjeuner et les dates où vous prévoyez un renfort."
+      }
     ],
   },
   // ── PAGE PILIER du cluster « Airbnb / courte durée » ──────────────────────
@@ -528,11 +565,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-ehpad-lyon',
     keyword: 'nettoyage EHPAD Lyon',
     eyebrow: 'EHPAD & résidences',
-    h1: 'Nettoyage d’EHPAD et de résidences à Lyon',
-    title: "Société de nettoyage EHPAD et maison de retraite — Lyon",
-    description: "Entreprise de nettoyage pour EHPAD et maisons de retraite à Lyon : protocoles d’hygiène, régularité, discrétion auprès des résidents. Devis sous 24h.",
+    h1: "Entreprise de nettoyage pour EHPAD et maisons de retraite à Lyon",
+    title: "Société de nettoyage à Lyon | EHPAD et maisons de retraite",
+    description: "Nettoyage en EHPAD et maison de retraite à Lyon selon votre protocole d’hygiène. Chambres, sanitaires, salle à manger, bureaux et suivi des passages.",
     intro:
-      "Les établissements accueillant des personnes âgées ou du public sensible demandent une rigueur particulière. MonCleanerPro intervient dans les EHPAD et résidences de Lyon avec des protocoles d’hygiène stricts, une grande régularité et la discrétion indispensable dans ces lieux de vie.",
+      "Une résidente reçoit sa famille dans sa chambre au moment prévu pour le ménage. Le salon voisin vient de se libérer. Nous pouvons commencer par le salon et convenir avec le personnel du moment où revenir à la porte de la chambre. Pour que ce changement soit simple, notre équipe doit savoir à qui s’adresser dans l’unité et comment signaler le passage à reprendre. À Lyon et dans la métropole, l’équipe MonCleanerPro assure l’entretien des locaux des EHPAD, maisons de retraite et résidences pour personnes âgées. Nous préparons le programme de nettoyage avec la direction et les responsables de secteur, à partir du protocole d’hygiène de l’établissement et du déroulement d’une journée dans chaque unité.",
     highlights: [
       { title: 'Protocoles d’hygiène stricts', text: "Des procédures adaptées aux environnements sensibles, appliquées avec méthode." },
       { title: 'Régularité & discrétion', text: "Des passages réguliers, réalisés dans le respect des résidents et du personnel." },
@@ -548,47 +585,98 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: "Un lieu de vie avant d’être un établissement",
-        paragraphs: [
-          "C’est ce qu’on oublie en parlant de protocoles : une chambre d’EHPAD est le domicile de quelqu’un. Les objets qui s’y trouvent ont une valeur affective, leur emplacement a souvent été choisi, et un résident désorienté peut être profondément perturbé par un cadre déplacé de vingt centimètres. Un intervenant qui range « mieux » fait du tort, même en toute bonne foi.",
-          "Nos consignes sont donc explicites sur ce point : on nettoie autour des affaires personnelles sans les réorganiser, on remet chaque chose exactement où elle était, on frappe et on attend avant d’entrer, et on adapte le moment du passage au rythme du résident plutôt que l’inverse. La qualité perçue par les familles tient autant à cela qu’à la propreté elle-même.",
-        ],
+        "h2": "Préparer les passages avec les équipes de l’établissement",
+        "paragraphs": [
+          "Pour commencer, nous vous proposons de suivre ensemble le parcours du matin. Quelles chambres sont accessibles après les soins ? Où les résidents prennent-ils leur petit-déjeuner ? À quel moment les chariots quittent-ils le couloir ? Les réponses peuvent varier d’un étage à l’autre, même si les chambres ont la même disposition.",
+          "Nous relevons aussi les espaces qui changent d’usage au fil de la journée. Un salon peut accueillir la lecture du matin, servir de lieu de rencontre pour les familles puis recevoir une activité collective. Nous cherchons avec vous le créneau qui permet de reprendre les tables et le sol sans interrompre ces rendez-vous.",
+          "Pour chaque secteur, nous précisons les locaux confiés à notre équipe, les accès autorisés et les consignes à suivre si une pièce reste occupée. Nous désignons avec vous un interlocuteur auquel transmettre les difficultés rencontrées. Les équipes de l’établissement savent ainsi quelles informations nous communiquer au début du passage."
+        ]
       },
       {
-        h2: "Ce qui relève de nous, ce qui relève du soin",
-        paragraphs: [
-          "La frontière doit être posée avant tout devis, parce qu’elle engage des responsabilités différentes. Nous assurons l’entretien et la désinfection des locaux : chambres, sanitaires, circulations, espaces de vie, surfaces et mobilier. Cela inclut le respect des temps de contact des produits — un désinfectant essuyé immédiatement n’a rien désinfecté, et c’est l’erreur la plus courante.",
-          "En revanche, l’élimination des déchets d’activités de soins à risques infectieux relève d’une filière agréée, et la désinfection des dispositifs médicaux relève de vos protocoles internes et de votre responsabilité professionnelle. Une entreprise de nettoyage qui accepte tout sur ces sujets devrait vous alerter plutôt que vous rassurer.",
-        ],
+        "h2": "Entrer dans une chambre et respecter les habitudes du résident",
+        "paragraphs": [
+          "Nous frappons, attendons une réponse et nous présentons avant d’entrer. Nous indiquons ce que nous venons nettoyer. Si le résident préfère que nous revenions ou si les conditions d’entrée ne sont pas réunies, nous nous rapprochons du personnel de l’unité pour organiser la suite.",
+          "Sur une table de chevet, les lunettes, un livre ouvert ou une photo ont chacun leur place. Nous dépoussiérons les parties libres du meuble en conservant cette disposition. Lorsqu’un objet gêne l’accès à une surface, nous demandons avant de le déplacer et le remettons à sa place. Nous laissons les tiroirs et les placards personnels fermés.",
+          "Nous entretenons les sols accessibles autour du mobilier, près de la fenêtre et sur le trajet entre la porte et la salle d’eau. Si une partie de la chambre est occupée par du matériel de soin, nous demandons au personnel de nous indiquer la zone disponible. Nous ne déplaçons ni le résident ni son équipement pour accéder au sol.",
+          "Une visite familiale peut aussi concerner plusieurs personnes dans une chambre partagée. Nous tenons compte de l’intimité de chacun. Une porte ouverte sur le couloir ne suffit pas à nous indiquer que nous pouvons commencer le ménage."
+        ]
       },
       {
-        h2: "Un établissement qui ne ferme jamais",
-        paragraphs: [
-          "C'est la contrainte qui distingue un EHPAD de tous les autres locaux professionnels : il n'y a pas de créneau vide. Les résidents sont chez eux vingt-quatre heures sur vingt-quatre, les soins occupent les matinées, les repas structurent la journée, les visites remplissent les après-midi. Un prestataire qui attend le moment où « il n'y aura personne » ne commencera jamais.",
-          "Nous découpons donc l'intervention par zones et par moments plutôt que par tâches. Les chambres se traitent après les soins du matin, une fois que le résident est levé et que l'équipe soignante a terminé. La salle à manger se reprend entre deux services, dans une fenêtre courte et connue. Les circulations, elles, se traitent en continu, par tronçons, pour qu'un couloir ne soit jamais entièrement impraticable.",
-          "Cela suppose de connaître le rythme de l'établissement et de s'y tenir. Un planning construit sur le papier, sans avoir vu une matinée réelle, se heurte au premier imprévu et finit par s'imposer aux équipes soignantes — ce qui est exactement l'inverse de ce qu'on attend d'un prestataire.",
-        ],
+        "h2": "Sanitaires et surfaces de contact selon votre protocole d’hygiène",
+        "paragraphs": [
+          "Dans les salles d’eau attenantes aux chambres, nous entretenons les lavabos, la robinetterie, les sanitaires, les surfaces de douche et les sols accessibles. Nous repérons avec votre référent les points de contact à inclure dans le nettoyage et la désinfection, notamment les poignées, les interrupteurs et les barres d’appui fixes.",
+          "Nous suivons les consignes écrites de l’établissement pour les produits, leur utilisation, le temps de contact et les étapes de nettoyage prévues dans chaque pièce. Si une unité applique des consignes particulières, nous les reprenons avec son responsable avant d’y intervenir. Le personnel nous indique également les restrictions d’accès en vigueur.",
+          "Pour les sanitaires proches de l’accueil ou de la salle à manger, nous tenons compte de la fréquentation des visiteurs et des mouvements autour des repas. Vous pouvez prévoir une fréquence différente pour ces sanitaires communs et pour les salles d’eau des chambres."
+        ]
       },
       {
-        h2: "Entrer dans une chambre, c'est entrer chez quelqu'un",
-        paragraphs: [
-          "Une chambre d'EHPAD n'est pas une chambre d'hôtel : c'est le domicile du résident, souvent le dernier. Il y a ses meubles, ses photos, ses objets. On y frappe, on attend, on se présente, et on ne déplace pas ce qui est posé sans demander — même pour mieux nettoyer.",
-          "C'est une exigence de comportement autant que de méthode, et elle ne s'improvise pas : nos intervenants affectés à ces établissements sont stables, connus des équipes et des résidents. Une personne différente chaque semaine, dans un lieu où les repères comptent beaucoup, dégrade la prestation bien au-delà de la propreté.",
-        ],
+        "h2": "Où s’arrête notre intervention en maison de retraite ?",
+        "paragraphs": [
+          "Nous prenons en charge les locaux, les sols, le mobilier courant et les surfaces prévues au contrat. Les soins et tout geste d’aide auprès des résidents restent exclusivement du ressort du personnel de l’établissement. Nous n’intervenons ni pour une toilette, ni pour un transfert, ni pour une aide au repas ou au déplacement.",
+          "Si une personne nous demande de l’aider à se lever ou à rejoindre la salle à manger, nous relayons sa demande auprès du personnel de l’unité. C’est notamment pour cette raison que nous identifions dès le départ le contact à joindre dans chaque secteur.",
+          "Nous ne prenons en charge ni les dispositifs médicaux ni les déchets d’activités de soins à risques infectieux (DASRI). Si du matériel de soin empêche l’entretien d’une tablette ou d’un lavabo, nous laissons le matériel en place et signalons la surface qui reste à reprendre."
+        ]
       },
+      {
+        "h2": "Garder les circulations accessibles à l’heure des repas",
+        "paragraphs": [
+          "Avant le déjeuner, plusieurs chemins convergent vers les ascenseurs. Nous repérons les portions de couloir que les résidents et le personnel vont emprunter pour gagner la salle à manger. Nous pouvons alors commencer dans une autre aile et revenir sur ces portions après le passage du groupe.",
+          "Nous lavons les circulations par tronçons afin de maintenir un chemin praticable. Aux changements de direction, nous tenons compte de la place nécessaire au passage des fauteuils et des chariots. Nous convenons également avec vous des emplacements où poser notre matériel sans encombrer une porte ni l’accès à une main courante.",
+          "Les poignées des portes communes, les mains courantes et les boutons d’ascenseur figurent parmi les points à repérer lors de la visite. Nous définissons avec votre équipe lesquels reprendre sur chaque parcours et à quelle fréquence selon les usages du secteur."
+        ]
+      },
+      {
+        "h2": "Salle à manger, salons et espaces d’activité",
+        "paragraphs": [
+          "Quand le personnel a terminé le service et libéré les tables, nous reprenons les surfaces prévues au protocole, les assises et les sols. Nous retirons les miettes entre les pieds de chaise et sous les débords des tables. Si plusieurs services se suivent, la salle peut être entretenue par secteur selon l’ordre de départ des convives.",
+          "La disposition des places compte aussi. Si certaines chaises ont une position précise ou si un emplacement doit rester libre pour un fauteuil, montrez-nous l’organisation attendue. Nous la conservons lorsque nous remettons le mobilier en place après le lavage.",
+          "Dans les salons, nous vérifions avec l’équipe d’animation quelles tables peuvent être dégagées. Un jeu en cours ou un ouvrage commencé pendant un atelier peut rester installé pour la séance suivante. Nous nettoyons les surfaces disponibles et convenons d’un autre passage pour le plateau occupé."
+        ]
+      },
+      {
+        "h2": "Accueil et bureaux administratifs",
+        "paragraphs": [
+          "À l’accueil, nous entretenons le sol de l’entrée, le mobilier d’attente et les surfaces dégagées du comptoir. Les visites des familles et les rendez-vous avec la direction permettent de choisir le moment où les sièges et leurs abords seront accessibles.",
+          "Dans les bureaux, nous intervenons sur les plans de travail libres, les poignées et les sols. Nous laissons les dossiers et les documents en place. Si un entretien confidentiel se prolonge, nous poursuivons le parcours dans les autres locaux autorisés et revenons après confirmation de la disponibilité du bureau."
+        ]
+      },
+      {
+        "h2": "Suivre les passages et transmettre les consignes",
+        "paragraphs": [
+          "Nous distinguons les pièces entretenues de celles qui restent à reprendre. Pour un report, l’information utile tient au lieu, à la tâche en attente et au prochain créneau à confirmer. Les circonstances personnelles ou médicales du résident n’ont pas à figurer dans le suivi du ménage.",
+          "Nos intervenants sont formés, encadrés et affectés régulièrement aux mêmes secteurs. En cas d’absence, nous organisons le remplacement en interne. Les consignes écrites précisent les accès, l’ordre de passage et les particularités de l’unité pour que le remplaçant sache, par exemple, à qui demander si le salon est libre.",
+          "Lors du point avec le responsable de secteur, nous pouvons examiner les reports qui reviennent au même endroit. Si la bibliothèque accueille désormais les familles le matin, il peut suffire de permuter son passage avec celui du bureau d’animation. Nous vérifions alors que les deux locaux sont bien accessibles aux nouveaux horaires et que ce changement convient au personnel concerné. Une fois la modification retenue, nous la reportons dans les consignes de l’unité pour les passages suivants, y compris en cas de remplacement."
+        ]
+      }
     ],
     related: ['entreprise-nettoyage-lyon', 'nettoyage-cabinet-medical-lyon', 'nettoyage-copropriete-lyon', 'nettoyage-vitres-lyon', 'nettoyage-clinique-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-09-24',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Respectez-vous des protocoles d’hygiène spécifiques ?', a: "Oui, nous appliquons des protocoles stricts adaptés aux établissements accueillant du public sensible." },
-      { q: 'Vos équipes sont-elles formées à ces environnements ?', a: "Nos intervenants sont formés et encadrés, avec un souci constant de discrétion et de régularité." },
-      { q: "Vos intervenants sont-ils sensibilisés au public accueilli ?", a: "Oui, et cela va au-delà de l’hygiène. On ne réorganise pas les affaires d’un résident, on remet chaque objet où il était, on frappe et on attend avant d’entrer. Un cadre déplacé de vingt centimètres peut désorienter durablement une personne âgée." },
-      { q: "Prenez-vous en charge les DASRI ?", a: "Non. Les déchets d’activités de soins à risques infectieux relèvent d’une filière agréée avec sa traçabilité propre. Notre périmètre couvre les locaux, les surfaces, le mobilier et les sanitaires." },
-      { q: "Comment assurez-vous la continuité en cas d’absence ?", a: "Le remplacement est organisé en interne, avec les consignes écrites de l’établissement et du secteur concerné. Sur un lieu de vie, un intervenant qui découvre les lieux sans consigne est un risque, pas seulement une baisse de qualité." },
-      { q: "Comment intervenez-vous alors que l'établissement ne ferme jamais ?", a: "En découpant par zones et par moments, pas par tâches : les chambres après les soins du matin, la salle à manger entre deux services, les circulations en continu et par tronçons pour qu'un couloir ne soit jamais entièrement impraticable. Nous calons ce découpage sur le rythme réel de l'établissement, après l'avoir observé." },
-      { q: "Vos intervenants sont-ils les mêmes d'une semaine à l'autre ?", a: "Oui, et c'est essentiel ici. Une chambre est le domicile du résident : on y frappe, on se présente, on ne déplace pas ses objets sans demander. Dans un lieu où les repères comptent, une personne différente chaque semaine dégrade la prestation bien au-delà de la propreté." },
-      { q: "Vous adaptez-vous aux imprévus du quotidien ?", a: "Oui, c'est la règle plutôt que l'exception dans un établissement de ce type. Notre organisation prévoit qu'une zone puisse être reportée sans que le reste du passage s'effondre, et sans que le planning ne s'impose aux équipes soignantes." },
+      {
+        "q": "Peut-on confier seulement les parties communes à votre société de nettoyage ?",
+        "a": "Oui, indiquez les circulations, salons, sanitaires et bureaux concernés. Nous précisons avec vous où s’arrête notre parcours, en particulier si votre personnel assure déjà l’entretien des chambres et des salles d’eau attenantes."
+      },
+      {
+        "q": "Comment faire si les soins du matin se prolongent ?",
+        "a": "Le personnel de l’unité nous indique les autres locaux accessibles. Nous poursuivons dans ces espaces et convenons avec lui du retour en chambre. Le report reste identifié dans le suivi des interventions."
+      },
+      {
+        "q": "Une chambre peut-elle être entretenue en présence du résident ?",
+        "a": "Nous suivons les consignes de l’établissement et respectons le souhait du résident. Si le ménage suppose que la personne change de place, nous nous adressons au personnel et attendons que la zone soit disponible."
+      },
+      {
+        "q": "Qui prévenir si le protocole d’une unité change ?",
+        "a": "Transmettez les nouvelles consignes au responsable de notre équipe en précisant les locaux concernés et la date d’application. Nous les reprenons avec les intervenants affectés au secteur et les intégrons aux informations destinées aux remplaçants."
+      },
+      {
+        "q": "Intervenez-vous dans les résidences pour personnes âgées à Lyon ?",
+        "a": "Oui. Nous préparons le programme avec la direction en distinguant les espaces partagés et les espaces privés auxquels nous sommes autorisés à accéder. Les habitudes de visite et les activités de la résidence guident le choix des passages."
+      },
+      {
+        "q": "Quels éléments fournir pour un devis de nettoyage en EHPAD ?",
+        "a": "Indiquez la commune, le nombre d’unités et de chambres concernées, les espaces communs et les prestations conservées en interne. Joignez les consignes d’entretien utiles et les horaires collectifs, sans transmettre de dossier individuel de résident."
+      }
     ],
   },
   // ── PAGE PILIER du cluster « fin de chantier » ────────────────────────────
@@ -1104,11 +1192,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-copropriete-lyon',
     keyword: 'nettoyage copropriété Lyon',
     eyebrow: 'Copropriétés & syndics',
-    h1: 'Nettoyage de copropriété à Lyon',
-    title: "Nettoyage de copropriété à Lyon : parties communes, halls",
-    description: "Nettoyage de copropriété à Lyon : halls, cages d’escalier, ascenseurs et locaux poubelles. Passages réguliers, suivi vérifiable. Devis gratuit sous 24h.",
+    h1: "Nettoyage de copropriété à Lyon et entretien des parties communes",
+    title: "Nettoyage de copropriété à Lyon et dans le Rhône",
+    description: "Entretien des parties communes à Lyon et Caluire pour syndics et conseils syndicaux. Halls, escaliers, vitrages, sortie des bacs et suivi des passages.",
     intro:
-      "L’entretien des parties communes est le premier signe visible d’une copropriété bien gérée. MonCleanerPro accompagne les syndics, gestionnaires et conseils syndicaux de Lyon dans le nettoyage régulier des immeubles : halls, cages d’escalier, ascenseurs et locaux techniques, avec des passages fiables et un suivi transparent que vous pouvez présenter aux copropriétaires.",
+      "Par où rentrez-vous chez vous avec les courses ? Si vous prenez l’ascenseur depuis le parking, vous traversez un sas, poussez une porte et attendez devant la cabine. Ces quelques mètres de parties communes passent facilement inaperçus lors d’une visite qui commence dans le hall et se termine au dernier étage. Pour préparer l’entretien d’une copropriété, nous faisons le tour des accès avec vous. Nous repérons les endroits où les habitants se croisent, les escaliers qu’ils empruntent et le chemin que suivent les bacs jusqu’au point de collecte. Nous pouvons alors proposer au syndic et au conseil syndical une fréquence pour chaque partie de l’immeuble.",
     highlights: [
       { title: 'Parties communes complètes', text: "Halls, escaliers, paliers, ascenseurs, local vélos et local poubelles : rien n’est laissé de côté." },
       { title: 'Passages réguliers fiables', text: "Une fréquence tenue dans la durée, sans oublis, avec un interlocuteur pour le syndic." },
@@ -1124,51 +1212,101 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: "Trouver la bonne fréquence, ni plus ni moins",
-        paragraphs: [
-          "C’est la question qui revient à chaque assemblée générale, et elle est presque toujours mal posée. La fréquence ne dépend pas du nombre de lots mais du passage réel : un immeuble de quinze logements avec un accès direct sur rue et des commerces en pied d’immeuble se salit beaucoup plus vite qu’une résidence de quarante lots fermée sur cour.",
-          "S’y ajoute une saisonnalité que peu de contrats prennent en compte : l’automne apporte les feuilles dans les halls et les sas, l’hiver le sel et l’eau boueuse dans les cages d’escalier, le printemps le pollen sur les vitrages. Un contrat intelligent module ces passages plutôt que d’appliquer la même fréquence douze mois sur douze — c’est plus efficace et souvent moins cher sur l’année.",
-        ],
+        "h2": "Que mettre au cahier des charges du syndic ?",
+        "paragraphs": [
+          "Le plan de la résidence permet de compter les entrées et les étages. Pour décrire le ménage attendu, ajoutez quelques indications sur la vie de chaque bâtiment. Un cabinet professionnel reçoit-il des visiteurs sur un palier ? Les livreurs peuvent-ils entrer jusqu’aux boîtes aux lettres ? Les résidents traversent-ils la cour pour accéder au local à vélos ?",
+          "Si vous gérez bénévolement la copropriété, vous pouvez partir des questions posées lors de la dernière assemblée générale. Pour chaque remarque, notez le bâtiment, l’étage et la surface concernée. Une demande concernant « les vitres » devient beaucoup plus précise quand on sait qu’elle porte sur les fenêtres des demi-paliers côté cour.",
+          "Chez MonCleanerPro, nous distinguons dans le devis l’entretien courant, les opérations périodiques et les services liés à la collecte. Le conseil syndical peut ainsi envisager un passage supplémentaire dans le hall tout en conservant le rythme prévu pour les étages."
+        ]
       },
       {
-        h2: "Pourquoi le moins-disant coûte plus cher",
-        paragraphs: [
-          "En copropriété, le prestataire est choisi en assemblée générale, souvent sur la base de trois devis comparés ligne à ligne. Le moins cher l’emporte fréquemment — et c’est le mécanisme qui explique la rotation permanente des entreprises de nettoyage dans les immeubles.",
-          "La raison est arithmétique. Un devis nettement plus bas ne correspond pas à une meilleure organisation, mais à moins de temps sur place. Les premières semaines, cela ne se voit pas. Puis les postes secondaires sautent, la fréquence réelle s’écarte de la fréquence contractuelle, et dix-huit mois plus tard le conseil syndical relance une consultation. Le coût complet, en temps de gestion et en dégradation du bâti, dépasse largement l’économie initiale.",
-          "Le bon réflexe n’est pas de prendre le devis le plus cher, mais de comparer les temps de passage annoncés et le détail du périmètre. Deux devis sans ces éléments ne sont tout simplement pas comparables.",
-        ],
+        "h2": "Hall, sas et boîtes aux lettres",
+        "paragraphs": [
+          "À l’entrée sur rue, nous retirons les débris rapportés sur les semelles, y compris le long des seuils et sous les tapis amovibles. Nous lavons le sol en tenant compte de sa finition. Si le sas comporte deux portes, nous reprenons aussi les angles que les battants masquent lorsqu’ils sont ouverts.",
+          "Autour des boîtes aux lettres, nous dépoussiérons le dessus du bloc et nettoyons les façades accessibles. Nous retirons les traces de mains sur les poignées et les portes communes. Les noms, les étiquettes et le courrier restent en place. Pour les prospectus, précisez si une corbeille commune est à vider.",
+          "Les jours de pluie, regardez où s’arrêtent les traces de pas. Si elles vont jusqu’à l’ascenseur, le passage à prévoir concerne tout le trajet. En automne, les feuilles peuvent aussi s’accumuler devant la porte extérieure. Nous précisons ensemble les abords à inclure, du seuil jusqu’à la limite convenue avec le syndic."
+        ]
       },
       {
-        h2: "Les sous-sols, parkings et locaux vélos, absents de presque tous les contrats",
-        paragraphs: [
-          "Regardez un contrat d'entretien de copropriété : il décrit le hall, les escaliers, les paliers, parfois les abords. Le sous-sol y figure rarement, alors que c'est par là que la plupart des résidents entrent et sortent chaque jour. Le résultat est connu — un hall impeccable et un parking que personne n'a traité depuis des années.",
-          "Ces espaces salissent différemment. Un parking accumule de la poussière de freinage, grise et grasse, qui se colle au sol et aux plinthes, des traces d'huile, du sable rapporté par les pneus, et des toiles d'araignée dans les angles. Un local vélos ajoute la terre des pneus et l'humidité. Un local poubelles concentre, lui, tous les écoulements.",
-          "Ils demandent donc un traitement mécanisé et périodique plutôt qu'un balayage hebdomadaire : quelques passages en profondeur par an, avec le matériel adapté, valent mieux qu'un coup de balai régulier qui déplace la poussière sans jamais l'enlever. Nous les chiffrons séparément pour que le conseil syndical voie ce qu'il achète, et puisse l'arbitrer en connaissance de cause.",
-        ],
+        "h2": "Vitrages des portes et fenêtres d’escalier",
+        "paragraphs": [
+          "Sur une porte vitrée, les traces reviennent à hauteur de main autour de la barre de poussée. Nous pouvons les reprendre lors du ménage du hall et prévoir séparément le lavage complet des faces accessibles, des encadrements et des rebords.",
+          "Pour les fenêtres des étages, indiquez comment elles s’ouvrent et depuis quel palier on y accède. Un vitrage fixe au-dessus d’une volée de marches présente des conditions d’accès différentes de celles d’une fenêtre qui s’ouvre vers l’intérieur sur un palier dégagé. Nous vérifions sur place les faces que nous pouvons inclure au devis."
+        ]
       },
       {
-        h2: "Ce qui revient le plus souvent en assemblée générale",
-        list: [
-          "Le local poubelles et les abords des points de collecte, jamais assez suivis",
-          "Les vitrages de hall, comptés dans un forfait au mètre carré de sol et donc sous-dimensionnés",
-          "Les sous-sols et parkings, absents du contrat mais utilisés tous les jours",
-          "Les traces sur les portes palières et les boîtes aux lettres, qui se voient plus que le sol",
-          "Les abords extérieurs après un épisode de vent ou de pluie",
-        ],
+        "h2": "Tomettes, traboules et escaliers des immeubles anciens de Lyon",
+        "paragraphs": [
+          "Dans une cage d’escalier sans ascenseur, les habitants empruntent les mêmes marches pour sortir et rentrer. Nous organisons le lavage par portions en tenant compte des allées et venues. Nous nettoyons les marches jusque dans les angles, les contremarches, les paliers et les mains courantes. Nous dépoussiérons aussi les rebords accessibles le long de la rampe.",
+          "Au cours de la visite, montrez-nous les différences de sol entre le vestibule et les étages. Un escalier en pierre peut déboucher sur un palier en tomettes anciennes. Si vous connaissez la finition appliquée lors d’une rénovation, transmettez-nous les indications d’entretien. Nous en tenons compte pour le choix du produit et le lavage.",
+          "Dans le Vieux Lyon ou sur les pentes de la Croix-Rousse, une traboule peut relier plusieurs cours et entrées. Nous parcourons avec le syndic la partie confiée à la copropriété. Où s’arrête le passage couvert ? Qui entretient le second porche ? Les réponses permettent de décrire les limites de la prestation, en particulier lorsque plusieurs immeubles partagent un accès."
+        ]
       },
+      {
+        "h2": "Cabines d’ascenseur et paliers du sous-sol",
+        "paragraphs": [
+          "Dans la cabine, nous nettoyons le sol, les miroirs, les parois et la main courante. Nous reprenons les traces autour des boutons et sur les portes accessibles. À chaque niveau prévu, nous vérifions aussi le seuil côté palier, où les roues de poussettes et les chariots déposent des gravillons.",
+          "Un ascenseur peut desservir plusieurs niveaux de parking alors que l’escalier principal s’arrête au rez-de-chaussée. Nous inscrivons les paliers du sous-sol sur le parcours de ménage avec leur accès réel. Les interventions techniques sur l’ascenseur restent du ressort de son mainteneur."
+        ]
+      },
+      {
+        "h2": "Sortie des bacs et entretien du local poubelles",
+        "paragraphs": [
+          "Pour organiser la collecte, nous avons besoin du calendrier de l’immeuble et de l’emplacement où présenter les conteneurs. Nous vérifions le trajet à vide et les conditions de passage avec un bac plein, notamment la pente, les seuils, les portes à déverrouiller et le passage éventuel par le hall.",
+          "Si un gardien assure déjà une partie de ces tâches, indiquez au syndic les jours et les opérations à nous confier. Le cahier des charges peut par exemple réserver la sortie des bacs au gardien et nous attribuer le lavage des conteneurs et du local."
+        ],
+        "list": [
+          "Sortie et rentrée des bacs. Nous précisons les conteneurs concernés, les jours de présentation et l’endroit où ranger chaque bac après la collecte.",
+          "Entretien du local. Nous prévoyons le nettoyage du sol jusque derrière les bacs, la reprise des écoulements au sol et la désinfection du local selon la fréquence convenue.",
+          "Lavage des conteneurs. Nous convenons séparément de sa fréquence et repérons avec vous le point d’eau disponible et l’emplacement adapté au lavage."
+        ]
+      },
+      {
+        "h2": "Caves, local à vélos et parking",
+        "paragraphs": [
+          "Pour les caves, nous distinguons les couloirs communs, les marches et les portes d’accès des caves privatives. Nous repérons les angles où s’accumulent les toiles d’araignée et les poussières. Un couloir encombré de cartons doit être dégagé pour que nous puissions en reprendre le sol sur toute sa largeur.",
+          "Dans le local à vélos, la terre se dépose sous les roues et au pied des supports. Si vous souhaitez un lavage complet, le conseil syndical peut convenir avec les habitants d’une date pour libérer les emplacements. À défaut, nous précisons les allées qui restent accessibles.",
+          "Au parking, nous examinons les dépôts laissés par les pneus, la poussière de freinage et les traces d’huile. Nous proposons séparément un nettoyage mécanisé périodique selon le sol et les accès. Le devis distingue les voies de circulation des places à libérer. Une trace ancienne peut rester visible après le lavage."
+        ]
+      },
+      {
+        "h2": "Un cahier de passage pour suivre l’entretien",
+        "paragraphs": [
+          "Le cahier de passage permet de retrouver la date, les parties communes entretenues et les observations de l’équipe. Une mention comme « local vélos fermé, accès par la cour » indique au syndic quelle clé vérifier. Le conseil syndical peut ensuite suivre la reprise de la zone concernée avec son interlocuteur.",
+          "Pour faciliter les échanges, utilisez les mêmes noms de bâtiments sur le devis et dans le cahier. Si les résidents parlent de l’entrée jardin et que le plan mentionne le bâtiment B, faites figurer les deux indications au départ.",
+          "À chaque changement de saison, les remarques consignées peuvent aussi guider une adaptation du programme. Si les feuilles reviennent sous le porche après chaque coup de vent, vous pouvez cibler cette entrée pour l’automne. Au printemps, les dépôts de pollen sur les vitres côté jardin peuvent justifier de décaler le lavage complet.",
+          "Si la copropriété change de syndic, pensez à transmettre les repères qui ne figurent pas sur le plan. Une porte donnant sur la cour peut aussi ouvrir sur le local des conteneurs du bâtiment voisin. Un badge destiné au hall peut ne pas donner accès aux caves. En rapprochant le cahier des accès confiés à notre équipe, le nouveau gestionnaire peut vérifier les secteurs desservis sans attendre la prochaine collecte. Il peut aussi indiquer aux membres du conseil syndical à qui adresser une observation sur le ménage."
+        ]
+      }
     ],
     related: ['entreprise-nettoyage-lyon', 'nettoyage-vitres-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-fin-de-chantier-lyon', 'nettoyage-eglise-lieu-de-culte-lyon', 'nettoyage-lyon-confluence'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-09-24',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Travaillez-vous avec les syndics et gestionnaires ?', a: "Oui, nous intervenons pour des syndics professionnels comme pour des copropriétés en gestion bénévole, avec un contrat régulier." },
-      { q: 'Gérez-vous la sortie des poubelles ?', a: "Oui, la sortie et la rentrée des conteneurs ainsi que l’entretien du local poubelles peuvent être inclus dans la prestation." },
-      { q: "Quelle fréquence choisir pour notre immeuble ?", a: "Elle dépend du passage réel, pas du nombre de lots. Un immeuble ouvert sur rue avec des commerces se salit bien plus vite qu’une résidence fermée sur cour de taille double. Nous proposons une fréquence après avoir vu l’immeuble." },
-      { q: "Comment comparer deux devis de nettoyage ?", a: "Sur le temps de passage annoncé et le détail du périmètre, pas sur le montant seul. Un devis nettement moins cher correspond presque toujours à moins de temps sur place : cela ne se voit pas les premières semaines, puis les postes secondaires sautent." },
-      { q: "La sortie des bacs est-elle comprise ?", a: "Elle se cadre explicitement au contrat, avec le lavage périodique des bacs et la désinfection du local. C’est le poste qui génère le plus de réclamations en copropriété, et celui que les contrats couvrent le plus mal." },
-      { q: "Le parking et le sous-sol sont-ils compris ?", a: "Rarement dans un contrat standard, et c'est une anomalie : c'est par là que la plupart des résidents entrent chaque jour. Nous les chiffrons séparément, avec un traitement mécanisé et périodique — quelques passages en profondeur par an valent mieux qu'un balayage hebdomadaire qui déplace la poussière sans l'enlever." },
-      { q: "Pourquoi un parking se nettoie-t-il différemment ?", a: "Parce que sa salissure n'est pas la même : poussière de freinage, grise et grasse, qui se colle au sol et aux plinthes, traces d'huile, sable rapporté par les pneus, toiles d'araignée dans les angles. Un local vélos y ajoute la terre et l'humidité." },
-      { q: "Comment présenter cela au conseil syndical ?", a: "En séparant les postes dans le devis plutôt qu'en annonçant un forfait global. Un conseil syndical qui voit ce qu'il achète peut arbitrer — augmenter la fréquence du local poubelles, espacer les sous-sols — au lieu de subir un prix unique qu'il ne peut que refuser ou accepter." },
+      {
+        "q": "Assurez-vous l’entretien des parties communes à Caluire ?",
+        "a": "Oui, nous intervenons à Caluire-et-Cuire et dans la métropole de Lyon. Pour une résidence avec plusieurs allées, précisez l’adresse de chaque entrée et les équipements communs, notamment le parking ou le point de collecte partagé."
+      },
+      {
+        "q": "Intervenez-vous ailleurs dans le Rhône ?",
+        "a": "Nous couvrons aussi le Beaujolais, notamment Villefranche-sur-Saône et Anse. Joignez à votre demande la commune et les contraintes de collecte pour que nous puissions étudier l’organisation des passages."
+      },
+      {
+        "q": "Comment choisir la fréquence pour une petite copropriété ?",
+        "a": "Commencez par observer le hall et les paliers entre deux passages. Si seul le rez-de-chaussée se salit avec les visites et les livraisons, nous pouvons renforcer son entretien sans modifier celui de toute la cage d’escalier."
+      },
+      {
+        "q": "Un syndic bénévole peut-il vous confier le suivi des bacs ?",
+        "a": "Oui. Indiquez qui nous transmettra les changements de calendrier et comment accéder au local depuis la rue. La sortie, la rentrée et le lavage des bacs figurent distinctement dans la demande."
+      },
+      {
+        "q": "Les portes des appartements sont-elles comprises ?",
+        "a": "Précisez si vous souhaitez inclure la face extérieure des portes palières. Nous vérifions avec le syndic les surfaces concernées et leur finition avant de les inscrire au programme de ménage des étages."
+      },
+      {
+        "q": "Que présenter en assemblée générale pour décider des passages ?",
+        "a": "Présentez le détail par bâtiment, avec la fréquence du ménage courant et les opérations prévues séparément. Joignez les observations du cahier de passage si vous souhaitez expliquer pourquoi une entrée ou un local demande davantage d’attention."
+      }
     ],
   },
   {
@@ -2469,11 +2607,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-salle-de-sport-lyon',
     keyword: 'nettoyage salle de sport Lyon',
     eyebrow: 'Sport & bien-être',
-    h1: 'Nettoyage de salle de sport à Lyon',
-    title: "Nettoyage de salle de sport à Lyon — MonCleanerPro",
-    description: "Nettoyage de salles de sport et clubs de fitness à Lyon : vestiaires, douches, machines, tapis et sols sportifs. Passages hors affluence. Devis sous 24h.",
+    h1: "Nettoyage de salles de sport et de clubs de fitness à Lyon",
+    title: "Nettoyage de salle de sport à Lyon | Fitness et vestiaires",
+    description: "Nettoyage de salles de sport à Lyon avant ouverture, aux heures creuses ou la nuit. Plateau cardio, tapis, vestiaires, douches et miroirs. Devis en ligne.",
     intro:
-      "Dans une salle de sport, la propreté n’est pas un confort : c’est le premier motif d’avis négatif et la première raison d’un abonnement non renouvelé. Un adhérent pardonne une machine en panne, beaucoup moins une douche entartrée ou un banc qui colle. MonCleanerPro entretient des salles de fitness, des studios de cours collectifs et des clubs de sport à Lyon et dans la métropole, avec des passages calés sur les heures creuses réelles et un traitement séparé des zones humides.",
+      "Le dernier cours collectif vient de finir. Le studio est libre, les douches se remplissent et des adhérents s’entraînent encore sur le plateau de musculation. Dans quel ordre prévoir le ménage ? Nous pouvons commencer par les tapis et le sol du studio, poursuivre à l’accueil et revenir aux vestiaires quand les derniers participants en sont sortis. Chez MonCleanerPro, nous organisons le nettoyage des clubs de sport de Lyon et de la métropole à partir de votre planning de cours et des habitudes de vos adhérents. Les horaires affichés sur la porte nous donnent une première indication. Pour choisir un créneau, nous regardons aussi ce qui se passe de chaque côté de cette porte.",
     highlights: [
       { title: 'Passages hors affluence', text: "Tôt le matin, en milieu d’après-midi ou après fermeture : le nettoyage ne se fait pas au milieu des adhérents." },
       { title: 'Zones humides traitées à part', text: "Douches, vestiaires et sauna suivent leur propre protocole et leur propre matériel, jamais celui du plateau." },
@@ -2491,39 +2629,98 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: 'Les douches sont le vrai sujet, pas le plateau',
-        paragraphs: [
-          "Le plateau de musculation se nettoie vite et se voit tout de suite. Les zones humides, elles, se dégradent lentement et de façon irréversible si le protocole n’est pas le bon. Un passage quotidien à l’eau claire ne fait que déplacer le problème : le calcaire s’accroche, les joints noircissent, et au bout de quelques mois le seul remède est une remise en état lourde que personne n’avait prévue.",
-          "Nous traitons les douches avec un produit détartrant adapté au revêtement, un temps de contact respecté et une reprise des joints et des siphons à fréquence définie au contrat — pas quand cela se voit. C’est moins spectaculaire qu’un plateau brillant, et c’est ce qui détermine l’état de votre salle dans trois ans.",
-          "Le matériel utilisé dans ces zones ne sort jamais de ces zones. Une frange qui passe des douches au plateau transporte exactement ce qu’on cherchait à éliminer.",
-        ],
+        "h2": "Avant l’ouverture, aux heures creuses ou la nuit ?",
+        "paragraphs": [
+          "Avant l’ouverture, indiquez-nous les espaces auxquels les premiers arrivants accèdent directement. Si les adhérents viennent déjà en tenue pour une séance de cardio, nous prévoyons de libérer le plateau en premier. Pensez aussi aux coachs qui entrent plus tôt pour installer le matériel du premier cours.",
+          "Aux heures creuses, une partie du club peut rester très fréquentée. Les cours du midi attirent parfois du monde dans les vestiaires alors que les bancs de musculation sont libres. Nous repérons avec vous les rangées disponibles et convenons de la façon de laisser un accès aux postes encore utilisés.",
+          "La nuit, les conditions d’accès varient selon les clubs. Une fermeture au public permet de reprendre les sols sur toute la largeur des allées. Dans une salle en accès libre par badge, nous vérifions avec vous les périodes de moindre fréquentation et les zones qui doivent rester accessibles."
+        ]
       },
       {
-        h2: 'Désinfecter du matériel de sport sans l’abîmer',
-        paragraphs: [
-          "Les surfaces de contact d’une salle sont nombreuses et hétérogènes : mousses d’assise, similicuir, poignées caoutchoutées, écrans tactiles, réglages chromés, haltères. Un désinfectant universel appliqué partout et essuyé dans la foulée a deux défauts : il n’a pas désinfecté, faute de temps de pose, et il dégrade les revêtements souples qui finissent par craqueler.",
-          "Nous distinguons ce qui demande un désinfectant avec temps de contact — poignées, assises, tapis de sol, barres — de ce qui demande un simple entretien adapté au matériau. Les écrans et l’électronique de console sont traités à part. Et nous signalons ce que nous voyons passer : une assise fendue ou une poignée décollée retient les salissures et devient impossible à désinfecter correctement, quelle que soit la méthode.",
-        ],
+        "h2": "Poignées, assises et bancs du plateau de musculation",
+        "paragraphs": [
+          "Sur un banc inclinable, le dossier et l’assise portent les traces de la séance. La main passe aussi sous l’assise pour modifier l’inclinaison. Nous incluons les poignées de réglage accessibles dans les surfaces de contact, avec les appuis des avant-bras, les barres et les prises des haltères.",
+          "Nous retirons les salissures avant de désinfecter les points de contact. Une poignée gainée, un montant chromé et le revêtement souple d’un dossier demandent chacun un entretien adapté. Nous tenons compte des indications du fabricant et respectons le temps de contact du produit utilisé.",
+          "Si une couture s’ouvre sur un banc ou si le revêtement d’une poignée se décolle, nous le signalons au responsable du club. Indiquez-nous à qui transmettre ces observations si la personne qui suit le matériel travaille sur plusieurs sites."
+        ]
       },
       {
-        h2: 'Tenir une salle ouverte en continu',
-        paragraphs: [
-          "Beaucoup de clubs lyonnais fonctionnent aujourd’hui en accès badge sans personnel permanent, parfois du matin au soir sans interruption. Cela change la nature du travail : il n’y a personne pour ouvrir, personne pour signaler, personne pour constater. Le prestataire doit être autonome et laisser une trace.",
-          "Chaque passage est horodaté dans notre application, avec les zones traitées et les anomalies relevées — un distributeur vide, une fuite, un casier forcé, un dégât sur une machine. Vous recevez le compte rendu sans avoir à le demander. Sur un site sans personnel, c’est la seule façon de savoir ce qui s’est passé entre deux de vos visites.",
-          "Nous adaptons aussi le créneau à la fréquentation réelle plutôt qu’à une heure théorique. Une salle de quartier et une salle de centre-ville n’ont pas leur creux au même moment, et intervenir au mauvais moment gêne tout le monde pour un résultat moins bon.",
-        ],
+        "h2": "Jusqu’où va le nettoyage des appareils de cardio ?",
+        "paragraphs": [
+          "Sur les vélos, les elliptiques et les tapis de course, nous intervenons en surface. Nous nettoyons les poignées, les appuis et les commandes extérieures accessibles. Nous traitons à part les écrans des consoles, selon les consignes propres à ces équipements.",
+          "Notre intervention s’arrête aux surfaces extérieures. Nous ne démontons aucun capot et nous n’assurons ni réglage, ni graissage, ni maintenance des machines. Pour le sol sous les appareils, nous reprenons les parties accessibles depuis les allées. Si votre équipe réorganise le plateau, prévenez-nous avant de réinstaller les postes pour que nous puissions nettoyer les emplacements dégagés."
+        ]
       },
+      {
+        "h2": "Dalles en caoutchouc, sols techniques et espaces de CrossFit",
+        "paragraphs": [
+          "Entre les supports de poids, les débris s’accumulent au pied des montants et dans les raccords des dalles. Nous aspirons ces endroits avant le lavage. Sur un sol en caoutchouc à relief, nous vérifions aussi les zones où les chaussures pivotent et celles où les adhérents reposent les charges.",
+          "Dans une salle de CrossFit, précisez où les groupes utilisent de la magnésie. La poussière se retrouve autour des barres, sur les bords des plateformes et le long des murs. Nous pouvons prévoir la reprise de ces surfaces après le rangement des accessoires, quand les couloirs de travail sont libres.",
+          "Un même club peut réunir un revêtement amortissant coulé, des dalles en PVC et un parquet sportif. Nous adaptons le produit et la quantité d’eau à chaque sol. Si vous venez de refaire une partie du plateau, les consignes d’entretien du nouveau revêtement nous aideront à distinguer les différentes zones dès le devis."
+        ]
+      },
+      {
+        "h2": "Tapis de yoga et studios de cours collectifs",
+        "paragraphs": [
+          "Qui déroule les tapis avant le cours et qui les range ensuite ? La réponse détermine à quel moment nous pouvons entretenir les deux faces accessibles des tapis mis à disposition par le club. Convenons ensemble de l’endroit où les laisser à plat pour qu’ils puissent sécher avant le rangement.",
+          "Dans un studio de yoga, nous reprenons le sol jusqu’au pied des miroirs et le long du mur où les participants installent leurs tapis. Dans une salle qui accueille aussi des cours avec des steps, nous vérifions les traces laissées par les appuis une fois le matériel rangé.",
+          "Pour les miroirs, nous retirons les projections et les marques de doigts sur les parties accessibles. Les traces vers le bas apparaissent surtout pendant les exercices au sol. Nous les incluons dans le contrôle du studio avant le cours suivant."
+        ]
+      },
+      {
+        "h2": "Clubs de boxe et d’arts martiaux",
+        "paragraphs": [
+          "Dans un dojo, le passage entre le vestiaire et le tatami mérite une attention particulière. Où les pratiquants quittent-ils leurs chaussures ? Y a-t-il un banc à l’entrée ou un couloir commun avec les visiteurs ? Nous distinguons le parcours en chaussures de la partie où les élèves circulent pieds nus.",
+          "Nous entretenons la surface des tatamis selon leur revêtement, en prêtant attention aux jonctions et aux bords. Dans un club de boxe, indiquez-nous les espaces que vous libérez après l’entraînement, en particulier autour des sacs et devant les miroirs. Les gants et les protections individuelles restent à la charge des pratiquants ou du club."
+        ]
+      },
+      {
+        "h2": "Des casiers aux douches",
+        "paragraphs": [
+          "Dans les vestiaires, nous nettoyons les bancs, leurs pieds, les façades des casiers et les poignées. Pour une reprise intérieure, votre équipe nous indique les casiers vides qu’elle peut laisser ouverts. Les effets personnels restent en place. Nous retirons les cheveux sous les bancs et autour des lavabos avant de laver les sols.",
+          "Dans les douches, nous distinguons l’entretien courant des parois et du sol du détartrage des robinetteries. Nous fixons avec vous la fréquence de reprise des joints et des siphons accessibles. Un dépôt au bas d’une paroi ou un écoulement inhabituel peut ainsi faire l’objet d’un signalement précis.",
+          "Nous réservons du matériel aux zones humides. Il reste séparé de celui du plateau et des studios. Si le club possède un sauna, nous précisons avec vous les consignes propres à cet espace. Les centres aquatiques et l’entretien des bassins sont exclus de cette prestation."
+        ]
+      },
+      {
+        "h2": "Sanitaires et accueil du club",
+        "paragraphs": [
+          "Nous nettoyons les sanitaires, les lave-mains, les robinets, les poignées et les verrous des cabines. Pour les distributeurs de savon et de papier, vous pouvez garder la gestion des stocks ou nous confier la fourniture et le réapprovisionnement. Les sacs des corbeilles peuvent également figurer au devis.",
+          "À l’accueil, nous suivons le trajet depuis le tapis d’entrée jusqu’au comptoir. Nous retirons les traces sur les portes vitrées et les cloisons intérieures accessibles, puis nous nettoyons les surfaces dégagées du comptoir. Si l’accueil donne directement sur le plateau, nous convenons du moment où le passage entre les deux espaces est le plus calme.",
+          "Pour les jours de portes ouvertes, indiquez-nous où vous installerez la table des inscriptions et par quelle porte entreront les visiteurs. Nous pourrons reprendre les sols et les vitrages avant l’installation, puis accéder aux emplacements habituellement masqués une fois le mobilier remis en place.",
+          "Un autre point à vérifier concerne les distributeurs installés en libre accès. Certains servent aux adhérents qui essuient leur poste après usage, d’autres se trouvent près des lavabos. Lors de la visite, montrez-nous lesquels votre équipe contrôle déjà. Pour ceux qui nous sont confiés, précisez où se trouvent les recharges et comment accéder à la réserve en dehors des horaires d’accueil. Si le stock est commun à plusieurs vestiaires, nous pouvons ainsi signaler au responsable l’article qui manque et l’emplacement du distributeur concerné.",
+          "Si les vestiaires se ressemblent, indiquez leur nom sur le plan du club. Une mention comme « distributeur près des douches du vestiaire côté cour » facilite le suivi par votre équipe."
+        ]
+      }
     ],
     related: ['entreprise-nettoyage-lyon', 'nettoyage-commerce-lyon', 'nettoyage-vitres-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-studio-yoga-pilates-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-09-13',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Intervenez-vous avant l’ouverture ou après la fermeture ?', a: "Les deux, selon votre fréquentation réelle. Sur les salles en accès continu, nous calons le passage sur le creux observé et non sur une heure théorique." },
-      { q: 'Utilisez-vous des produits adaptés au matériel de sport ?', a: "Oui. Les surfaces de contact reçoivent un désinfectant avec temps de pose respecté, les revêtements souples un entretien adapté qui ne les craquelle pas, et l’électronique de console est traitée à part." },
-      { q: 'Prenez-vous en charge les douches et le sauna ?', a: "Oui, avec un protocole et un matériel dédiés aux zones humides, qui ne circulent jamais vers le plateau. Le détartrage, les joints et les siphons sont repris à fréquence définie, pas quand cela devient visible." },
-      { q: 'Pouvez-vous intervenir dans une salle sans personnel sur place ?', a: "Oui. Accès par badge ou code, et compte rendu horodaté de chaque passage avec les anomalies constatées. Sur un site sans personnel, la trace écrite est le seul moyen de savoir ce qui a été fait." },
-      { q: 'Gérez-vous les sols sportifs et les tapis de cours collectifs ?', a: "Oui, en fonction du revêtement. Un parquet sportif, un sol amortissant coulé et une dalle PVC ne supportent pas la même quantité d’eau : c’est le point qui abîme le plus souvent ces sols." },
-      { q: 'Fournissez-vous les consommables des vestiaires ?', a: "Si vous le souhaitez. Papier, savon et sacs peuvent être fournis et réapprovisionnés à chaque passage, ou rester à votre charge. C’est précisé au devis." },
+      {
+        "q": "Comment suivez-vous le ménage quand le club fonctionne sans personnel ?",
+        "a": "Nous accédons au club avec le badge ou le code convenu. Chaque passage donne lieu à un compte rendu horodaté dans notre application. Vous y retrouvez les espaces traités et les anomalies constatées, par exemple une fuite dans une douche ou un casier forcé."
+      },
+      {
+        "q": "Les adhérents essuient déjà les appareils. Que reste-t-il à faire ?",
+        "a": "Nous reprenons les points moins visibles comme le dessous des poignées, les leviers et les appuis latéraux. Nous assurons aussi la désinfection prévue pour les surfaces de contact et le nettoyage des sols autour des postes."
+      },
+      {
+        "q": "Peut-on renforcer seulement le passage dans les vestiaires ?",
+        "a": "Oui. Si les douches connaissent un pic après les cours du soir, nous pouvons revoir leur fréquence indépendamment de celle des miroirs ou de l’accueil. Indiquez-nous les jours où plusieurs groupes se succèdent."
+      },
+      {
+        "q": "Que faire si les tapis sont déjà roulés à votre arrivée ?",
+        "a": "Signalez-nous le rangement réservé aux tapis du club et l’espace disponible pour les déployer. Nous définirons avec les coachs une organisation qui permette de reconnaître les tapis à nettoyer et de les séparer des tapis personnels."
+      },
+      {
+        "q": "Faut-il fermer toute la salle pour laver le sol ?",
+        "a": "Nous pouvons travailler par espaces si les adhérents disposent d’un autre chemin pour rejoindre les vestiaires et la sortie. Pour une allée unique très empruntée, nous privilégions un passage avant l’ouverture ou après la fermeture."
+      },
+      {
+        "q": "Quelles informations joindre à la demande de devis ?",
+        "a": "Précisez l’adresse du club, ses horaires d’accès libre et ses horaires d’accueil. Ajoutez le planning des cours, les types de sols, le nombre de vestiaires et de douches, ainsi que les prestations que vos équipes assurent déjà."
+      }
     ],
   },
   // ── Écoles et crèches : décision souvent portée par une direction ou une
@@ -2532,11 +2729,11 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'nettoyage-ecole-creche-lyon',
     keyword: 'nettoyage école crèche Lyon',
     eyebrow: 'Petite enfance & enseignement',
-    h1: 'Nettoyage d’école et de crèche à Lyon',
-    title: "Nettoyage d’école et de crèche à Lyon — MonCleanerPro",
-    description: "Entretien d’écoles, crèches et micro-crèches à Lyon : produits adaptés au jeune public, passages hors présence des enfants, remise en état des vacances.",
+    h1: "Nettoyage d’écoles privées, de crèches et de micro-crèches à Lyon",
+    title: "Entreprise de nettoyage de crèches et d’écoles à Lyon",
+    description: "Nettoyage d’écoles privées, crèches et micro-crèches à Lyon. Produits adaptés aux enfants, passages après la sortie et remise en état pendant les vacances.",
     intro:
-      "Une crèche et une école ne se nettoient pas comme des bureaux avec des meubles plus bas. Le public y met les mains partout, porte les objets à la bouche, dort sur place et n’a pas les défenses d’un adulte. MonCleanerPro intervient dans des crèches, micro-crèches, écoles et structures périscolaires de Lyon et de la métropole, avec des produits choisis pour cet usage, des passages calés hors présence des enfants et une remise en état complète pendant les vacances scolaires.",
+      "La classe est sortie, mais la garderie occupe encore la salle de motricité. Des parents passent par le hall pour récupérer leurs enfants et les animateurs préparent le matériel du lendemain. Pour fixer l’heure du ménage, nous partons du départ des derniers enfants et de la fermeture effective de chaque espace. L’équipe MonCleanerPro intervient à Lyon et dans la métropole auprès des directions d’écoles privées, de crèches, de micro-crèches et de structures associatives. Nous organisons aussi l’entretien des centres de loisirs et des locaux de formation. Avec votre équipe, nous distinguons les pièces à reprendre après chaque journée d’accueil et les travaux de nettoyage à programmer pendant les fermetures.",
     highlights: [
       { title: 'Produits adaptés au jeune public', text: "Choix des produits et rinçage des surfaces à hauteur d’enfant : ce qui est touché et porté à la bouche ne garde pas de résidu." },
       { title: 'Hors présence des enfants', text: "Interventions avant l’ouverture ou après la fermeture. Un local en cours de nettoyage n’est pas un local où l’on accueille." },
@@ -2554,44 +2751,99 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'entreprises',
     sections: [
       {
-        h2: 'Ce qui change quand le sol est un plan de travail',
-        paragraphs: [
-          "Dans une crèche, le sol n’est pas une surface de circulation : c’est l’endroit où les enfants passent la journée. Cela déplace complètement les priorités. Un sol brillant mais glissant est un défaut, pas une réussite. Un produit parfumé qui laisse un film n’est pas un plus, c’est un résidu au contact direct de la peau et des mains qui iront à la bouche.",
-          "Nous travaillons donc avec des dosages précis, un rinçage effectif des zones basses, et le minimum de parfum. Les surfaces touchées en permanence — barrières, rampes à hauteur d’enfant, poignées, bords de table, interrupteurs — reçoivent un traitement désinfectant avec un temps de contact respecté, puis un rinçage quand le produit l’exige. Un désinfectant essuyé aussitôt n’a rien désinfecté : c’est vrai partout, cela compte davantage ici.",
-        ],
+        "h2": "Après la sortie des classes et la fin de la garderie",
+        "paragraphs": [
+          "Pour préparer le planning, indiquez qui utilise les locaux après la classe. L’étude se tient-elle dans une salle dédiée ? Les enfants de la garderie repassent-ils par leur vestiaire ? Quelle porte les familles empruntent-elles pour sortir ? Ces indications nous permettent de prévoir le nettoyage des sols après les dernières allées et venues.",
+          "Nous intervenons avant l’ouverture ou après la fermeture, hors présence des enfants. Si vous demandez expressément un passage pendant que la structure accueille encore un groupe, nous le limitons à une zone isolée et inaccessible aux enfants. Nous vérifions avec la direction que le trajet pour y accéder est lui aussi disponible.",
+          "Dans une micro-crèche, la même pièce peut accueillir les familles le matin et servir aux jeux le reste de la journée. Nous prévoyons alors le passage après le départ des familles et le rangement de la pièce par les professionnels de la petite enfance."
+        ]
       },
       {
-        h2: 'La frontière avec vos protocoles internes',
-        paragraphs: [
-          "Elle doit être posée avant le devis, parce qu’elle engage des responsabilités différentes. Nous assurons l’entretien des locaux, du mobilier, des sanitaires, des sols et des surfaces de contact, ainsi que la remise en état périodique.",
-          "En revanche, l’entretien des jouets et du matériel pédagogique, la gestion du linge des enfants, la désinfection du plan de change et la partie restauration relèvent de vos protocoles internes et du personnel de l’établissement, qui en porte la responsabilité réglementaire. Un prestataire qui accepte tout sur ces sujets sans discuter devrait vous alerter plutôt que vous rassurer. Nous pouvons en revanche fournir le matériel et les produits nécessaires à vos équipes, et caler nos passages pour ne pas entrer en conflit avec vos propres procédures.",
-        ],
+        "h2": "En crèche, regarder la pièce à hauteur d’enfant",
+        "paragraphs": [
+          "À l’entrée, les adultes posent la main sur la poignée. Les enfants prennent appui plus bas, sur le montant, le bord de la porte ou la barrière. Nous repérons avec votre équipe les surfaces basses à reprendre dans chaque pièce, depuis le banc du vestiaire jusqu’au rebord des meubles de la salle d’éveil.",
+          "Nous retirons les poussières sous les tables basses, au pied des rangements et le long des plinthes. Une fois les jeux ramassés par votre personnel, nous pouvons nettoyer le sol aux endroits où les enfants s’assoient, se déplacent à quatre pattes ou s’installent pour une activité.",
+          "Sur le mobilier, nous reprenons les plateaux, les chants des tables et les dossiers des petites chaises. Pour les étagères ouvertes, précisez celles que votre équipe peut vider. Nous entretenons les tablettes dégagées en laissant à vos professionnels le soin de ranger les jeux selon les habitudes du groupe."
+        ]
       },
       {
-        h2: 'Les vacances scolaires ne sont pas une pause',
-        paragraphs: [
-          "Sur une année, ce sont les seules fenêtres où l’on peut faire ce qui est impossible le reste du temps : décaper et remettre en état les sols, sortir le mobilier, traiter les hauteurs et les luminaires, nettoyer les vitres des deux côtés, reprendre les dortoirs en entier, désencombrer les réserves.",
-          "Nous le planifions au contrat, en début d’année, avec les dates arrêtées avec vous. C’est ce qui évite les deux écueils habituels : une remise en état jamais faite faute de créneau, ou une intervention exceptionnelle demandée en urgence la dernière semaine d’août, au moment précis où personne n’est disponible.",
-        ],
+        "h2": "Quels produits utilisons-nous dans les locaux de petite enfance ?",
+        "paragraphs": [
+          "Nous choisissons des produits adaptés aux espaces fréquentés par les enfants, peu ou pas parfumés. Nous respectons les dosages prévus et rinçons les zones basses en portant une attention particulière aux surfaces que les petits touchent puis approchent de leur bouche.",
+          "Pour les points de contact à désinfecter, nous respectons le temps de contact du produit et les consignes de rinçage. Nous passons avec la direction en revue les surfaces concernées, notamment les rampes basses, les barrières, les interrupteurs accessibles et les poignées des portes communes.",
+          "Si votre structure a déjà établi des consignes par pièce, transmettez-les lors de la préparation du devis. Nous pourrons distinguer les produits et le matériel nécessaires à notre intervention de ceux que vous souhaitez mettre à la disposition de votre personnel pour ses propres tâches."
+        ]
       },
       {
-        h2: 'Des intervenants connus de l’équipe',
-        paragraphs: [
-          "Dans une structure qui accueille de jeunes enfants, la rotation permanente d’intervenants inconnus pose un problème qui dépasse la qualité du nettoyage. Nos intervenants sont salariés, déclarés, formés et affectés durablement au site ; ils sont présentés à la direction et à l’équipe en début de contrat.",
-          "Les consignes propres à l’établissement — zones interdites, rangement du matériel dangereux en hauteur, portes et barrières à refermer systématiquement, alarme — sont écrites et transmises à tout remplaçant avant sa première intervention. Sur ce type de site, un intervenant qui découvre les lieux sans consigne n’est pas seulement moins efficace : c’est un risque.",
-        ],
+        "h2": "Sanitaires des maternelles et espaces de change",
+        "paragraphs": [
+          "Dans les sanitaires adaptés aux enfants, nous nettoyons les petites cuvettes, les abattants, les commandes de chasse et les séparations entre les toilettes. Autour des lave-mains, les projections atteignent le mur, le dessous du rebord et le sol entre les vasques. Nous reprenons ces endroits ainsi que les robinets et les poignées.",
+          "Dans l’espace de change d’une crèche, nous entretenons le sol, le lavabo et les surfaces environnantes dégagées convenues avec la direction. Nous précisons dès la visite quelles tablettes sont disponibles et où commence le plan réservé au change.",
+          "Le change des enfants, les soins et la désinfection du plan de change relèvent de votre personnel et de vos protocoles internes. Nous n’intervenons pas auprès des enfants. Votre équipe conserve aussi la gestion du linge, l’entretien des jouets et du matériel pédagogique ainsi que les tâches liées à la restauration."
+        ]
       },
+      {
+        "h2": "Dortoirs et mobilier de couchage",
+        "paragraphs": [
+          "Une fois les enfants partis, nous entretenons les sols entre les lits et sous les couchages accessibles. Nous dépoussiérons les cadres de lit, les barreaux et les surfaces dégagées du mobilier de couchage. Votre personnel retire le linge à changer et garde la gestion des doudous et des effets personnels.",
+          "Si les lits restent en place toute la semaine, indiquez-nous comment accéder aux bords de la pièce. À l’occasion d’une fermeture, nous pouvons prévoir avec vous une reprise complète du dortoir, y compris les zones habituellement masquées par le mobilier.",
+          "Dans certaines écoles maternelles, la salle de repos retrouve un autre usage après la sieste. Précisez où les couchettes sont rangées et à quel moment le sol est entièrement libre. Nous pouvons ainsi programmer le lavage de la salle et celui des emplacements de rangement quand ils sont accessibles."
+        ]
+      },
+      {
+        "h2": "Salles de classe, ateliers et salles de motricité",
+        "paragraphs": [
+          "Dans une école privée, le programme d’entretien peut varier selon le niveau et les activités de la classe. Après un atelier de peinture, les élèves peuvent avoir laissé leurs feuilles à sécher sur une grande table. Nous convenons avec l’enseignant des plateaux à nettoyer et de l’espace à conserver en l’état.",
+          "Nous reprenons les tables libres, les dossiers des chaises et les points de contact. Au sol, nous retirons les débris de taille-crayon et les morceaux de papier sous les bureaux avant le lavage. Nous portons attention aux angles autour des pieds de meubles et aux endroits où les cartables sont habituellement posés.",
+          "Dans la salle de motricité, votre équipe range les modules et accessoires pédagogiques. Nous adaptons le lavage du sol au revêtement et reprenons les bords de la salle une fois dégagés. Si le rangement occupe toujours le même pan de mur, nous pouvons programmer cette partie lors de la remise en état des vacances."
+        ]
+      },
+      {
+        "h2": "Centres de loisirs et organismes de formation",
+        "paragraphs": [
+          "Quand un centre de loisirs prend le relais de l’école le mercredi ou pendant les vacances, les groupes peuvent entrer par un autre portail et utiliser seulement une aile du bâtiment. Nous préparons avec la direction un parcours qui inclut les salles ouvertes, les sanitaires utilisés et les vestiaires donnant sur la cour.",
+          "Dans un organisme de formation, le calendrier des sessions permet de réserver les créneaux de ménage. Nous entretenons les plans de travail dégagés, les sièges, les sols et les sanitaires. Si une salle est divisée pour accueillir plusieurs groupes, indiquez-nous quand les cloisons mobiles seront repliées pour reprendre le sol sur toute sa largeur.",
+          "Les bureaux administratifs peuvent rester ouverts en dehors des cours. Nous fixons leur passage avec les personnes qui y travaillent et nettoyons les surfaces libres en laissant les dossiers en place."
+        ]
+      },
+      {
+        "h2": "Préparer la remise en état des vacances scolaires",
+        "paragraphs": [
+          "Dès le début de l’année, nous inscrivons au contrat les dates de fermeture et les zones disponibles. Avant chaque période de vacances, vérifiez avec nous les changements liés aux stages, aux réunions pédagogiques ou à la préparation de la rentrée.",
+          "Dans les pièces libérées, nous organisons le déplacement du mobilier pour accéder aux sols. Selon le revêtement, nous prévoyons un nettoyage approfondi ou un décapage suivi d’une protection adaptée. Nous reprenons également les dessus d’armoires, les luminaires accessibles, le mobilier et les deux faces accessibles des vitrages.",
+          "Pour la rentrée, signalez les dates de retour des enseignants. Il est plus simple de nettoyer les étagères vides avant la distribution des fournitures et de laver les vitres avant que les classes y installent de nouveaux affichages.",
+          "Dans une école qui partage son matériel entre plusieurs classes, précisez aussi où les meubles seront regroupés. Si les tables doivent passer par le couloir pour rejoindre leur salle, nous gardons le lavage de cette circulation pour la fin du déménagement du mobilier. Les enseignants peuvent alors retrouver leur classe dans la disposition convenue."
+        ]
+      }
     ],
     related: ['entreprise-nettoyage-lyon', 'nettoyage-cabinet-medical-lyon', 'nettoyage-ehpad-lyon', 'contrat-nettoyage-entreprise-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
-    updatedAt: '2026-09-13',
+    updatedAt: "2027-01-01",
     faq: [
-      { q: 'Intervenez-vous pendant la présence des enfants ?', a: "Non, sauf demande expresse pour une zone isolée. Les passages sont calés avant l’ouverture ou après la fermeture : un local en cours de nettoyage n’est pas un local d’accueil." },
-      { q: 'Quels produits utilisez-vous dans une crèche ?', a: "Des produits adaptés au contact avec un jeune public, dosés précisément, peu ou pas parfumés, avec rinçage effectif des zones basses et des surfaces portées à la bouche." },
-      { q: 'Prenez-vous en charge le nettoyage des jouets ?', a: "Non. L’entretien des jouets et du matériel pédagogique relève de vos protocoles internes et du personnel de l’établissement. Nous pouvons en revanche fournir le matériel et les produits à vos équipes." },
-      { q: 'Que faites-vous pendant les vacances scolaires ?', a: "La remise en état complète : sols décapés et protégés, mobilier, hauteurs, luminaires, vitrerie, dortoirs. Les dates sont arrêtées avec vous en début d’année et inscrites au contrat." },
-      { q: 'Vos intervenants sont-ils toujours les mêmes ?', a: "Oui, ils sont affectés durablement au site et présentés à l’équipe. Tout remplaçant reçoit par écrit les consignes propres à l’établissement avant sa première intervention." },
-      { q: 'Travaillez-vous avec des structures privées comme associatives ?', a: "Nous intervenons pour des crèches et micro-crèches privées, des écoles privées et des structures associatives ou périscolaires. Pour un marché public, voir notre page dédiée au nettoyage de chantier en marché public." },
+      {
+        "q": "Qui vient faire le ménage dans notre crèche ?",
+        "a": "Nous présentons à la direction et à l’équipe les intervenants salariés, déclarés et formés que nous affectons au site. Ils reviennent régulièrement et connaissent les accès autorisés, les rangements et les consignes de fermeture."
+      },
+      {
+        "q": "Comment transmettez-vous les consignes à un remplaçant ?",
+        "a": "Nous lui communiquons par écrit les règles de la structure avant son premier passage. Elles précisent notamment les zones interdites, les portes et barrières à refermer, le rangement du matériel hors de portée des enfants et les consignes d’alarme."
+      },
+      {
+        "q": "Peut-on vous confier les jouets après la fermeture ?",
+        "a": "L’entretien des jouets reste à la charge de votre personnel, y compris après la fermeture. Nous pouvons fournir à votre équipe le matériel et les produits nécessaires et nettoyer les étagères quand elle les a dégagées."
+      },
+      {
+        "q": "Une association de parents peut-elle préparer le devis pour une école privée ?",
+        "a": "Oui. Rassemblez avec la direction les horaires de classe et de garderie, les locaux utilisés par les associations et les périodes de fermeture. Précisez qui coordonnera les accès et les échanges avec notre équipe."
+      },
+      {
+        "q": "Comment programmer les vacances si le centre de loisirs reste ouvert ?",
+        "a": "Indiquez les pièces attribuées au centre et les circulations partagées. Nous réservons la remise en état aux espaces libérés et convenons d’une autre date pour les salles encore utilisées par les enfants."
+      },
+      {
+        "q": "Quels renseignements envoyer pour une micro-crèche à Lyon ?",
+        "a": "Décrivez les espaces de vie, le dortoir, les sanitaires et les abords du change. Ajoutez les horaires d’accueil, les fermetures prévues et les tâches que vos professionnels assurent déjà. Ces éléments nous permettent de préparer le devis en ligne."
+      }
     ],
   },
   // ── Entrepôts et locaux industriels : grandes surfaces, co-activité, matériel
