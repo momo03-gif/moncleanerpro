@@ -420,13 +420,13 @@ export const SEO_PAGES: SeoPage[] = [
     eyebrow: 'Location saisonnière',
     h1: "Nettoyage de locations saisonnières à Lyon entre deux séjours",
     title: "Nettoyage de location saisonnière à Lyon | Entre deux séjours",
-    description: "Ménage de locations saisonnières à Lyon pour propriétaires et conciergeries. Calendrier synchronisé, linge, réassort et rapport daté avec photos sur demande.",
+    description: "Ménage de locations saisonnières à Lyon pour propriétaires et conciergeries. Calendrier synchronisé, linge, réassort et rapport avec photos à chaque passage.",
     intro:
-      "Le couple qui a réservé sur Booking quitte votre appartement de Lyon. La famille qui arrive par Abritel a demandé le canapé-lit pour les enfants. En regardant le logement au départ, rien ne laisse deviner qu’il faut préparer un couchage supplémentaire. C’est la réservation suivante qui nous indique comment laisser le séjour. MonCleanerPro assure le ménage des locations de courte et moyenne durée à Lyon et dans la métropole. Propriétaires et conciergeries, vous pouvez nous confier les départs issus de plusieurs plateformes et vos réservations en direct. Nous organisons avec vous le calendrier des passages, le changement du linge et le réassort. Après chaque intervention, vous recevez un rapport daté. Nous pouvons y joindre des photos si vous le souhaitez.",
+      "Le couple qui a réservé sur Booking quitte votre appartement de Lyon. La famille qui arrive par Abritel a demandé le canapé-lit pour les enfants. En regardant le logement au départ, rien ne laisse deviner qu’il faut préparer un couchage supplémentaire. C’est la réservation suivante qui nous indique comment laisser le séjour. MonCleanerPro assure le ménage des locations de courte et moyenne durée à Lyon et dans la métropole. Propriétaires et conciergeries, vous pouvez nous confier les départs issus de plusieurs plateformes et vos réservations en direct. Nous organisons avec vous le calendrier des passages, le changement du linge et le réassort. Après chaque intervention, vous retrouvez dans l’application un rapport daté avec les photos de fin de passage.",
     highlights: [
       { title: 'Toutes plateformes', text: "Airbnb, Booking, Abritel, agences ou réservation directe : nous travaillons à partir de vos calendriers, pas d’un canal imposé." },
       { title: 'Courte et moyenne durée', text: "Rotation entre deux nuitées ou entretien mensuel d’un locataire en mission longue : deux prestations différentes, pas le même contenu." },
-      { title: 'Suivi à distance', text: "Vous pouvez consulter le rapport daté et, si vous le souhaitez, les photos du passage." },
+      { title: 'Suivi à distance', text: "Vous pouvez consulter le rapport daté et les photos de chaque passage dans votre espace." },
       { title: 'Ouverture et fermeture de saison', text: "Remise en route après une période creuse, remise en état renforcée en fin de saison : les deux moments où un logement se dégrade sans qu’on le voie." },
     ],
     includes: [
@@ -437,7 +437,7 @@ export const SEO_PAGES: SeoPage[] = [
       'Nettoyage des vitres et surfaces vitrées accessibles',
       'Remise en état renforcée d’ouverture ou de fin de saison',
       'Contrôle de l’état du mobilier et des équipements',
-      'Rapport daté après chaque intervention, avec photos sur demande',
+      'Rapport daté après chaque intervention, avec photos consultables en ligne',
     ],
     sections: [
       {
@@ -803,7 +803,7 @@ export const SEO_PAGES: SeoPage[] = [
         "paragraphs": [
           "Pour un programme neuf à Gerland ou à Villeurbanne, transmettez-nous l’ordre de livraison des logements avec les références des lots. Deux appartements du même étage peuvent être à des stades différents. Nous identifions ceux qui sont accessibles et ceux où des retouches restent prévues.",
           "Pour des bureaux à la Part-Dieu ou un commerce à Bron, indiquez quand les postes de travail, les présentoirs ou les marchandises arriveront. Nous pouvons ainsi nettoyer les sols encore dégagés. Précisez aussi quelles surfaces vitrées seront habillées d’adhésifs et à quel moment le poseur intervient.",
-          "Avant de refermer chaque local, nous contrôlons les finitions pièce par pièce. Nous regardons les vitres en lumière rasante, vérifions les rails et les dessus de portes et reprenons les traces restantes qui relèvent du nettoyage. Nous pouvons transmettre des photos au propriétaire ou à l’agence qui prépare la visite."
+          "Avant de refermer chaque local, nous contrôlons les finitions pièce par pièce. Nous regardons les vitres en lumière rasante, vérifions les rails et les dessus de portes et reprenons les traces restantes qui relèvent du nettoyage. Après chaque intervention, vous pouvez consulter les photos dans votre espace et les montrer au propriétaire ou à l’agence qui prépare la visite."
         ]
       },
       {
@@ -1076,7 +1076,7 @@ export const SEO_PAGES: SeoPage[] = [
     title: "Grand ménage à Lyon : nettoyage en profondeur, devis 24h",
     description: "Grand ménage et nettoyage en profondeur à Lyon : remise en état complète, pièce par pièce, pour particuliers et logements loués. Devis gratuit sous 24h.",
     intro:
-      "Besoin d’une remise à neuf complète de votre logement ? MonCleanerPro réalise le grand ménage à Lyon et dans la métropole : un nettoyage en profondeur, pièce par pièce, ponctuel ou avant/après un déménagement, une location ou un événement. Un intérieur qui respire le propre, sans que vous ayez à lever le petit doigt.",
+      "Les façades de la cuisine restent collantes, le calcaire marque la paroi de douche et la poussière s’accumule sur les plinthes ? À Lyon et dans la métropole, nous organisons avec vous un nettoyage en profondeur des pièces de votre choix, même si le logement est occupé.",
     highlights: [
       { title: 'Nettoyage en profondeur', text: "On ne fait pas qu’effleurer : recoins, sanitaires, cuisine et surfaces sont traités à fond." },
       { title: 'Grand ménage ponctuel', text: "Nous reprenons les pièces qui demandent un nettoyage en profondeur, par exemple avant une mise en vente." },
@@ -1109,7 +1109,7 @@ export const SEO_PAGES: SeoPage[] = [
       {
         h2: "Les situations qui appellent un grand ménage",
         paragraphs: [
-          "Ce n’est presque jamais une envie, c’est toujours une échéance. Un emménagement, quand on veut récupérer un logement propre avant de poser ses meubles — et c’est le meilleur moment, parce que tout est accessible. Un déménagement, quand un état des lieux de sortie conditionne la restitution du dépôt de garantie. Une mise en vente ou une séance photo, où le logement doit être vu sous son meilleur jour.",
+          "Après une réception, vous pouvez nous confier la cuisine et les pièces de vie. Si un logement est resté fermé, pensez aussi aux rebords des fenêtres, aux placards et aux radiateurs. Indiquez les pièces qui doivent rester accessibles pendant notre passage.",
           "Il y a aussi les situations plus difficiles, et elles sont fréquentes : un logement resté fermé plusieurs mois, une succession à vider et à préparer, un retour après une hospitalisation longue, ou simplement une maison devenue trop grande à entretenir. Nous intervenons dans ces cas sans jugement et avec discrétion — c’est une part réelle de notre activité, et il n’y a rien d’exceptionnel à faire appel à quelqu’un.",
         ],
       },
@@ -1133,7 +1133,7 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
     ],
-    updatedAt: '2026-09-24',
+    updatedAt: '2027-01-01',
     related: ['nettoyage-demenagement-lyon', 'menage-domicile-lyon', 'credit-impot-menage-domicile', 'nettoyage-vitres-lyon'],
     faq: [
       { q: 'Le grand ménage est-il ponctuel ou régulier ?', a: "Les deux : nous réalisons des grands ménages ponctuels comme des prestations récurrentes selon vos besoins." },
@@ -1232,7 +1232,7 @@ export const SEO_PAGES: SeoPage[] = [
       {
         "h2": "Le contrôle et le suivi dans l’application",
         "paragraphs": [
-          "Vous retrouvez dans notre application les tâches réalisées, les anomalies signalées et les photos de fin de passage pour les zones où vous les autorisez. Une photo de la salle remise en place peut être utile avant une formation. Nous évitons de photographier les écrans, les documents et les personnes.",
+          "Vous retrouvez dans notre application les tâches réalisées, les anomalies signalées et les photos prises à la fin de chaque passage dans les zones autorisées. Une photo de la salle remise en place peut être utile avant une formation. Nous évitons de photographier les écrans, les documents et les personnes.",
           "Lors des contrôles sur place, nous reprenons avec vous les points convenus à la visite. Si vous retrouvez régulièrement des miettes sous la table après une réunion tardive, votre interlocuteur vérifie quand la salle a été nettoyée et ajuste la tournée avec l’équipe."
         ]
       },
@@ -1272,7 +1272,7 @@ export const SEO_PAGES: SeoPage[] = [
       },
       {
         "q": "Peut-on exclure certaines pièces des photos de suivi ?",
-        "a": "Oui. Nous identifions ces pièces avec vous dès la visite. Pour un bureau de direction ou une salle réservée aux entretiens confidentiels, vous pouvez conserver un suivi écrit sans photo."
+        "a": "Oui. Nous identifions ces pièces avec vous dès la visite. Pour un bureau de direction ou une salle réservée aux entretiens confidentiels, nous consignons les tâches par écrit. Vous retrouvez les photos des autres zones dans l’application après chaque passage."
       },
       {
         "q": "Comment signaler un oubli sans attendre le prochain contrôle ?",
@@ -2270,7 +2270,7 @@ export const SEO_PAGES: SeoPage[] = [
     highlights: [
       { title: 'Un interlocuteur pour votre site', text: "Vous pouvez revoir le planning avec la personne qui connaît vos locaux et les consignes d’accès." },
       { title: 'Des équipes salariées et formées', text: "Nous organisons les passages et les remplacements selon les consignes de votre site." },
-      { title: 'Compte rendu dans l’application', text: "Vous retrouvez les tâches réalisées et les anomalies signalées. Nous pouvons joindre des photos avec votre accord." },
+      { title: 'Compte rendu dans l’application', text: "Vous retrouvez les tâches réalisées et les anomalies signalées. Chaque compte rendu inclut les photos de fin de passage." },
       { title: 'Devis écrit sous 24h', text: "Un devis détaillé, prestation par prestation, sans engagement et sans frais de dossier." },
     ],
     includes: [
@@ -2342,7 +2342,7 @@ export const SEO_PAGES: SeoPage[] = [
         "h2": "Comment contrôlons-nous le travail sur place ?",
         "paragraphs": [
           "Lors du contrôle, nous reprenons les points convenus avec vous. Dans un immeuble, par exemple, le sol du hall peut être propre alors que des traces subsistent sur la face intérieure de la porte. La fiche prévue pour cette entrée permet de vérifier si la reprise des traces figurait au passage concerné.",
-          "Vous retrouvez dans l’application MonCleanerPro l’heure de passage, les prestations réalisées et les anomalies constatées. Quand une photo aide à vérifier le résultat, nous pouvons joindre des vues avant et après l’intervention. Nous identifions avec vous les endroits où les prises de vue sont exclues.",
+          "Vous retrouvez dans l’application MonCleanerPro l’heure de passage, les prestations réalisées et les anomalies constatées. Nos intervenants doivent prendre des photos à la fin de chaque passage. Vous les consultez dans le compte rendu. Nous identifions avec vous les endroits où les prises de vue sont exclues.",
           "Si une pièce est restée inaccessible, l’information utile pour votre responsable est de savoir quelle porte était fermée et quelle tâche reste à faire. Votre interlocuteur reprend le signalement avec vous pour régler la question de l’accès et organiser la suite."
         ]
       },
@@ -3562,7 +3562,7 @@ export const SEO_PAGES: SeoPage[] = [
         "h2": "Qui ouvre le logement et qui restitue les clés ?",
         "paragraphs": [
           "Vous avez déjà quitté Lyon et l’agence conserve un double ? Vérifiez avec elle que nous pouvons le retirer et convenez du lieu où le rapporter. Si vous nous confiez votre propre trousseau, précisez qui doit le récupérer pour la visite. Prévoyez aussi le badge du hall et la clé du portillon si l’entrée se fait par une cour.",
-          "Si une agence gère la sortie, indiquez qui détient les clés et à qui les rendre. Nous pouvons vous envoyer des photos après le ménage. Signalez les détails que vous souhaitez voir, par exemple l’intérieur du four ou l’emplacement libéré par un meuble de cuisine.",
+          "Si une agence gère la sortie, indiquez qui détient les clés et à qui les rendre. Après chaque ménage, vous retrouvez les photos dans votre espace. Signalez les détails que vous souhaitez voir, par exemple l’intérieur du four ou l’emplacement libéré par un meuble de cuisine.",
           "Pour un propriétaire qui prépare une remise en location à Bron, l’ordre des interventions compte aussi. Si des reprises de peinture ou des perçages sont prévus entre les occupants, nous organisons les finitions après ces travaux pour éviter que les poussières se déposent sur les sols propres."
         ]
       },
@@ -4890,7 +4890,7 @@ export const SEO_PAGES: SeoPage[] = [
   // ── Déclinaisons communales du cluster « fin de chantier » ────────────────
   {
     slug: 'nettoyage-fin-de-chantier-villeurbanne',
-    updatedAt: '2026-09-24',
+    updatedAt: '2027-01-01',
     cluster: 'fin-de-chantier',
     keyword: 'nettoyage fin de chantier Villeurbanne',
     eyebrow: 'Fin de chantier · Villeurbanne',
@@ -4932,20 +4932,22 @@ export const SEO_PAGES: SeoPage[] = [
         ],
       },
       {
-        h2: "Caler la livraison sur l’état des lieux d’entrée",
+        h2: "Avant de remettre les clés, que reste-t-il à vérifier ?",
         paragraphs: [
-          "Sur un appartement rénové pour la location, la date qui compte n’est pas la fin des travaux : c’est l’état des lieux d’entrée. C’est le moment où un locataire, souvent accompagné d’un agent, inspecte le logement en prenant des photos — et tout ce qu’il note ce jour-là se retrouve dans un document opposable pendant toute la durée du bail.",
-          "Ce qu’il regarde est très prévisible. L’intérieur des placards et des tiroirs, le dessus des portes, les rails de baie, la bonde et le joint de douche, l’état du four et du réfrigérateur, les vitres à contre-jour. Ce sont exactement les points qu’un nettoyage de fin de chantier mené à la va-vite laisse de côté, parce qu’ils ne se voient pas quand on entre dans la pièce.",
-          "Nous calons donc l’intervention au plus près de l’état des lieux, une fois toutes les entreprises parties, plutôt qu’à la fin des travaux. Un logement livré deux semaines trop tôt aura repris de la poussière de chantier redescendue des points hauts, et le locataire, lui, la verra.",
+          "Vous venez de rénover un appartement à Villeurbanne. Le peintre a terminé, mais le menuisier doit encore ajuster une porte. Quelle date retenir pour le nettoyage ? Demandez-lui d’abord s’il prévoit de raboter ou de poncer sur place. Une seule découpe peut redéposer de la poussière dans une pièce déjà nettoyée.",
+          "Pour préparer le devis, indiquez-nous la date de remise des clés, les travaux qui restent à faire et les pièces déjà dégagées. Si la cuisine est posée, précisez si les tiroirs et les placards sont vides. Si les artisans utilisent encore l’escalier de la copropriété, indiquez quelle partie du trajet doit être incluse dans la demande.",
+          "Exemple de demande aux Gratte-Ciel. « Nous avons fait repeindre le séjour et remplacer les fenêtres. Le parquet a été conservé. Nous souhaitons faire nettoyer les rails des fenêtres, les plinthes et les radiateurs avant l’arrivée des meubles. Les cartons de la cuisine seront encore sur place. »",
+          "Avec ces précisions, nous pouvons distinguer les surfaces accessibles des zones qui devront être dégagées. Pour faciliter le contrôle à la remise des clés, vous pouvez reprendre la même liste pièce par pièce.",
+          "Pour une remise des clés au propriétaire, consultez aussi notre page sur le [nettoyage avant l’état des lieux de sortie](/nettoyage-fin-de-bail-lyon). Pour un chantier réparti entre plusieurs adresses, précisez les accès et les surfaces de chaque logement dans votre demande de [devis en ligne](/devis-en-ligne).",
         ],
       },
     ],
     faq: [
       { q: 'Intervenez-vous rapidement à Villeurbanne ?', a: "Oui, la commune est limitrophe de nos zones lyonnaises. Nous planifions facilement des interventions à quelques jours, y compris avant un état des lieux d’entrée." },
-      { q: 'Mon parquet ancien risque-t-il quelque chose ?', a: "Non, à condition d’adapter le geste. Nous n’inondons jamais un parquet ancien et utilisons des produits compatibles avec sa finition. C’est un point que nous vérifions systématiquement avant de commencer." },
+      { q: "Comment préparez-vous le nettoyage d’un parquet ancien ?", a: "Indiquez-nous si le parquet est ciré, huilé ou vitrifié, et s’il vient d’être rénové. Nous prenons en compte les consignes laissées par le poseur. Si la finition est inconnue, précisez-le dans votre demande afin que nous vérifiions la méthode adaptée avant de traiter une trace." },
       { q: 'Faites-vous les parties communes après des travaux d’immeuble ?', a: "Oui, halls, cages d’escalier et paliers après ravalement ou réfection font partie de nos prestations, pour les syndics comme pour les copropriétés en gestion bénévole." },
-      { q: 'Pouvez-vous intervenir avant une mise en location ?', a: "C’est le cas le plus fréquent à Villeurbanne. Indiquez-nous la date de l’état des lieux et nous calons l’intervention juste avant." },
-      { q: 'Quand faut-il nous faire intervenir avant une mise en location ?', a: "Au plus près de l’état des lieux d’entrée, une fois toutes les entreprises parties — pas à la fin des travaux. Un logement livré deux semaines trop tôt aura repris la poussière redescendue des points hauts, et c’est le locataire qui la constatera." },
+      { q: "Comment distinguer une trace de chantier d’un défaut de finition ?", a: "Une fois la poussière retirée, une rayure ou un manque de peinture peut devenir visible. Si vous avez déjà repéré une marque, signalez son emplacement avant le passage de notre équipe. Vous pourrez ainsi la retrouver lors de la visite avec l’artisan." },
+      { q: "Quand prévoir le nettoyage si des retouches sont encore prévues ?", a: "Précisez-nous la nature des retouches. Un réglage de poignée et un ponçage de porte ne laissent pas les mêmes traces. Nous vous proposons un ordre de passage en fonction des pièces concernées et de la date de livraison." },
       { q: 'Traitez-vous l’intérieur des placards et de l’électroménager ?', a: "Oui, systématiquement. Intérieurs de placards et de tiroirs, dessus de portes, rails de baie, four et réfrigérateur : ce sont précisément les points inspectés lors d’un état des lieux, et ceux qu’un passage rapide laisse de côté." },
     ],
     related: ['nettoyage-fin-de-chantier-lyon', 'nettoyage-apres-travaux-lyon', 'prix-nettoyage-fin-de-chantier-lyon'],
@@ -7342,7 +7344,7 @@ export const SEO_PAGES: SeoPage[] = [
       { title: 'Le local vous appartient', text: "Aucune gêne, aucun contournement de poste : l’équipe travaille sur un local libéré, donc elle le fait complètement." },
       { title: 'Accès et alarme', text: "Procédure convenue, plage horaire arrêtée, ouverture et remise en service selon votre protocole." },
       { title: 'Travail isolé encadré', text: "Un intervenant seul la nuit relève d’une organisation précise : point de départ, point de fin, remontée en cas d’anomalie." },
-      { title: 'Rapport écrit', text: "Personne n’est là pour voir. Le compte rendu remplace le contact, avec photos quand c’est utile." },
+      { title: 'Rapport écrit', text: "Après chaque passage de nuit, vous pouvez consulter le compte rendu et les photos dans l’application." },
       { title: 'Tôt le matin aussi', text: "Quand le besoin le permet, un passage avant l’ouverture coûte moins cher et rend le même service. Nous le disons." },
       { title: 'Grosses surfaces', text: "Autolaveuse, décapage et remise en état des sols se font de nuit, parce qu’ils sont impossibles en journée." },
     ],
@@ -7383,7 +7385,7 @@ export const SEO_PAGES: SeoPage[] = [
     ],
     related: ['nettoyage-bureaux-lyon', 'entreprise-nettoyage-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-agence-bancaire-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon', 'changer-entreprise-nettoyage-sans-coupure'],
-    updatedAt: '2026-09-24',
+    updatedAt: '2027-01-01',
     faq: [
       { q: 'Ai-je vraiment besoin d’une prestation de nuit ?', a: "Pas toujours, et nous le disons avant de chiffrer. La nuit se justifie quand le local ne peut pas être libéré autrement, ou pour une opération lourde comme un décapage de sols. Si vos locaux sont vides dès dix-neuf heures, un passage en soirée rend le même service pour moins cher." },
       { q: 'Vos intervenants travaillent-ils seuls ?', a: "Selon la taille du site. Quand c’est le cas, il s’agit d’un travail isolé, encadré par une procédure réellement appliquée : départ signalé, fin confirmée, remontée immédiate en cas d’anomalie. Nous affectons des personnes qui ont choisi ce créneau et qui connaissent le site." },
@@ -7631,7 +7633,7 @@ export const SEO_PAGES: SeoPage[] = [
         "paragraphs": [
           "Vous emménagez à Caluire-et-Cuire ? Si vous avez déjà les clés, nous pouvons nettoyer les intérieurs de rangements, les sols et les emplacements des appareils avant la livraison du mobilier. Pensez à vérifier l’eau et l’électricité et indiquez-nous où récupérer les clés.",
           "Dans un logement habité, commencez par libérer les surfaces que vous voulez nous confier. Laissez les objets à conserver ensemble dans un endroit identifié. Si vous travaillez à domicile, précisez quelle pièce restera occupée pour que nous organisions notre passage autour de cette contrainte.",
-          "Pour les propriétaires et les agences, nous pouvons convenir d’un accès par remise de clés ou boîte à clés. Nous vérifions les tâches prévues pièce par pièce avant de partir. Si vous gérez le bien à distance, nous pouvons vous transmettre des photos des espaces nettoyés."
+          "Pour les propriétaires et les agences, nous pouvons convenir d’un accès par remise de clés ou boîte à clés. Nous vérifions les tâches prévues pièce par pièce avant de partir. Même à distance, vous pouvez consulter les photos des espaces nettoyés après chaque passage dans l’application."
         ]
       },
       {
@@ -7684,7 +7686,7 @@ export const SEO_PAGES: SeoPage[] = [
     highlights: [
       { title: 'Devis niveau par niveau', text: "Rez-de-chaussée, étage, combles aménagés, sous-sol : chaque niveau est décrit dans le devis, avec ce qui est inclus et ce qui ne l'est pas." },
       { title: 'Votre intervenant habituel', text: "Pour l’entretien régulier, nous prévoyons la même personne et organisons son remplacement en cas d’absence." },
-      { title: 'Suivi en ligne', text: "Si vous souhaitez des photos du passage, vous pouvez les consulter en ligne et nous indiquer les points à revoir." },
+      { title: 'Suivi en ligne', text: "Vous pouvez consulter en ligne les photos de chaque passage et nous indiquer les points à revoir." },
       { title: 'Points à revoir', text: "Indiquez-nous l’étage, la pièce et la surface à reprendre." },
     ],
     includes: [
@@ -7856,7 +7858,7 @@ export const SEO_PAGES: SeoPage[] = [
         "h2": "Organiser le ménage de déménagement à Lyon à distance",
         "paragraphs": [
           "Vous quittez un appartement sur les pentes de la Croix-Rousse pour une maison à Caluire-et-Cuire et vous devez être à l’arrivée du camion ? Nous pouvons convenir d’une remise de clés en amont. Précisez le bâtiment, l’étage, la présence d’un ascenseur et la personne à joindre si l’accès change.",
-          "À la nouvelle adresse, vous pouvez nous confier un double ou convenir d’un accès avec l’agence. Vérifiez que le trousseau reste disponible si vous devez aussi le prêter à un livreur. Nous pouvons vous envoyer des photos des pièces nettoyées, notamment des rangements avant que vous y déposiez vos affaires."
+          "À la nouvelle adresse, vous pouvez nous confier un double ou convenir d’un accès avec l’agence. Vérifiez que le trousseau reste disponible si vous devez aussi le prêter à un livreur. Après chaque passage, vous pouvez consulter les photos des pièces nettoyées dans votre espace avant d’y déposer vos affaires."
         ]
       },
       {

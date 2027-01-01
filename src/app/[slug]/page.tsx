@@ -227,7 +227,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
         // garde le grain fin de la ville visée par la page.
         ...(national
           ? { areaServed: { '@type': 'Country', name: 'France' } }
-          : geo ? { areaServed: { '@type': 'City', name: geo.city } } : {}),
+          : geo ? { areaServed: { '@type': 'City', name: geo.withinCity ?? geo.city } } : {}),
       },
     },
     {
@@ -246,7 +246,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
   return (
     <main style={{ backgroundColor: CREAM, color: INK }}>
       <style dangerouslySetInnerHTML={{ __html: STYLES }} />
-      {jsonLd.map((j, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(j) }} />)}
+      {jsonLd.map((j, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(j).replace(/</g, '\\u003c') }} />)}
       <Motion />
 
       {/* Nav */}

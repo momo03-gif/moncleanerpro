@@ -251,9 +251,9 @@ export default function VitrinePage() {
     <main style={{ backgroundColor: CREAM, color: INK }}>
       <style dangerouslySetInnerHTML={{ __html: STYLES }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBusiness) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdOrg) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdWebsite) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq).replace(/</g, '\\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdOrg).replace(/</g, '\\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdWebsite).replace(/</g, '\\u003c') }} />
       <Motion />
 
       {/* ── NAV ───────────────────────────────────────────────────────────── */}
@@ -287,16 +287,16 @@ export default function VitrinePage() {
             <div className="mcp-rise inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium mb-7" style={{ animationDelay: '0ms', backgroundColor: 'rgba(201,168,76,0.12)', color: GOLD, border: '1px solid rgba(201,168,76,0.25)' }}>
               <span style={{ color: GOLD }}><Icon path={IconPin} size={14} /></span> Lyon &amp; Rhône-Alpes
             </div>
-            <h1 className="mcp-rise text-4xl md:text-6xl font-bold leading-[1.05]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
+            <h1 className="text-4xl md:text-6xl font-bold leading-[1.05]" style={{ letterSpacing: '-0.02em' }}>
               Votre société de nettoyage à Lyon<br />
               <span style={{ color: GOLD }}>qui tient ses promesses.</span>
             </h1>
-            <p className="mcp-rise mt-6 text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>
+            <p className="mt-6 text-lg leading-relaxed" style={{ color: '#B8B2A8' }}>
               Entretien régulier de bureaux, d’écoles, de salles de sport et de copropriétés,
               ménage des locations courte durée. Les mêmes intervenants à chaque passage,
-              et chaque intervention consignée avec photos.
+              et des photos de chaque intervention à consulter dans votre espace.
             </p>
-            <div className="mcp-rise mt-9 flex flex-wrap gap-3" style={{ animationDelay: '240ms' }}>
+            <div className="mt-9 flex flex-wrap gap-3">
               <Btn href="/devis-en-ligne" variant="gold">Demander un devis gratuit</Btn>
               <a href={PHONE_HREF} className="mcp-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: 'transparent', color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>
                 <Icon path={IconPhone} size={18} /> {PHONE}
@@ -324,13 +324,13 @@ export default function VitrinePage() {
           <figure className="mcp-rise hidden lg:block" style={{ animationDelay: '200ms' }}>
             <div className="grid grid-cols-2 gap-3">
               <div className="relative overflow-hidden rounded-2xl col-span-2" style={{ aspectRatio: '16 / 10' }}>
-                <Image src="/photos/airbnb/salon-lumineux.jpg" alt="Salon remis en ordre après le passage de notre intervenante" fill priority sizes="480px" style={{ objectFit: 'cover' }} />
+                <Image src="/photos/airbnb/salon-lumineux.jpg" alt="Salon remis en ordre après le passage de notre intervenante" fill sizes="(min-width: 1024px) 480px, 0px" style={{ objectFit: 'cover' }} />
               </div>
               <div className="relative overflow-hidden rounded-2xl" style={{ aspectRatio: '1 / 1' }}>
-                <Image src="/photos/airbnb/cuisine-ilot.jpg" alt="Cuisine nettoyée, plan de travail dégagé" fill sizes="240px" style={{ objectFit: 'cover' }} />
+                <Image src="/photos/airbnb/cuisine-ilot.jpg" alt="Cuisine nettoyée, plan de travail dégagé" fill sizes="(min-width: 1024px) 240px, 0px" style={{ objectFit: 'cover' }} />
               </div>
               <div className="relative overflow-hidden rounded-2xl" style={{ aspectRatio: '1 / 1' }}>
-                <Image src="/photos/airbnb/chambre-serviettes.jpg" alt="Chambre préparée avec linge propre" fill sizes="240px" style={{ objectFit: 'cover' }} />
+                <Image src="/photos/airbnb/chambre-serviettes.jpg" alt="Chambre préparée avec linge propre" fill sizes="(min-width: 1024px) 240px, 0px" style={{ objectFit: 'cover' }} />
               </div>
             </div>
             <figcaption className="mt-3 text-xs" style={{ color: '#8A857C' }}>Photos prises par nos intervenants à la fin de leur passage.</figcaption>

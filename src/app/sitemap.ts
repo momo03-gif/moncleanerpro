@@ -12,14 +12,16 @@ import { BLOG_POSTS } from '@/lib/blogPosts';
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = 'https://moncleanerpro.fr';
   const seoUpdated = new Date(SEO_CONTENT_UPDATED);
+  // Révision de l’accueil et du formulaire, sans redater toutes les pages de service.
+  const vitrineUpdated = new Date('2027-01-01');
   const lastPost = BLOG_POSTS.reduce(
     (acc, p) => (new Date(p.updatedAt ?? p.date) > acc ? new Date(p.updatedAt ?? p.date) : acc),
     new Date(0),
   );
 
   return [
-    { url: `${base}/`, lastModified: seoUpdated, changeFrequency: 'weekly', priority: 1 },
-    { url: `${base}/devis-en-ligne`, lastModified: seoUpdated, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${base}/`, lastModified: vitrineUpdated, changeFrequency: 'weekly', priority: 1 },
+    { url: `${base}/devis-en-ligne`, lastModified: vitrineUpdated, changeFrequency: 'monthly', priority: 0.9 },
     ...SEO_PAGES.map(p => ({
       url: `${base}/${p.slug}`,
       lastModified: new Date(p.updatedAt ?? SEO_CONTENT_UPDATED),
