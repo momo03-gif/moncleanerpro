@@ -73,12 +73,12 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "Deux étages affichent complet ce soir. Au premier, les clients prolongent leur séjour. Au second, un groupe repart et un autre arrive avec une demande de lits séparés. Pour préparer les étages, la gouvernante a besoin de savoir quelles chambres se libèrent, comment refaire les lits et à quel moment le linge propre sera disponible. Chez MonCleanerPro, nous travaillons à partir de cette liste de chambres. Nous organisons avec la réception ou la gouvernante les recouches, les chambres à blanc et les priorités d’arrivée. Nous intervenons dans les hôtels indépendants, les résidences hôtelières et les appart-hôtels de Lyon et de la métropole.",
     highlights: [
-      { title: 'Cadence hôtelière tenue', text: "Rotation rapide des chambres entre deux clients, avec un standard constant même en forte occupation." },
-      { title: 'Chambres & parties communes', text: "Salles de bains, literie, sols, accueil, couloirs et espaces communs : tout est couvert." },
+      { title: 'Chambres à blanc et recouches', text: "Nous organisons les passages avec la réception ou la gouvernante selon les départs et les arrivées." },
+      { title: 'Chambres et espaces communs', text: "Nous entretenons les chambres, l’accueil et les espaces communs convenus avec votre équipe." },
       { title: 'Contrôle qualité', text: "Check-list systématique et suivi digital de chaque intervention, avec rapport à l’appui." },
     ],
     includes: [
-      'Remise en état des chambres entre séjours',
+      'Recouche en cours de séjour ou remise à blanc au départ',
       'Nettoyage et désinfection des salles de bains',
       'Entretien des parties communes et de l’accueil',
       'Gestion et changement du linge',
@@ -426,18 +426,18 @@ export const SEO_PAGES: SeoPage[] = [
     highlights: [
       { title: 'Toutes plateformes', text: "Airbnb, Booking, Abritel, agences ou réservation directe : nous travaillons à partir de vos calendriers, pas d’un canal imposé." },
       { title: 'Courte et moyenne durée', text: "Rotation entre deux nuitées ou entretien mensuel d’un locataire en mission longue : deux prestations différentes, pas le même contenu." },
-      { title: 'Propriétaires non résidents', text: "Vous ne vivez pas à Lyon ? Le rapport photo après chaque passage remplace le contrôle sur place." },
+      { title: 'Suivi à distance', text: "Vous pouvez consulter le rapport daté et, si vous le souhaitez, les photos du passage." },
       { title: 'Ouverture et fermeture de saison', text: "Remise en route après une période creuse, remise en état renforcée en fin de saison : les deux moments où un logement se dégrade sans qu’on le voie." },
     ],
     includes: [
       'Rotation complète entre deux séjours',
       'Entretien périodique des séjours longs (moyenne durée)',
       'Changement et récupération du linge',
-      'Réassort des consommables et de la vaisselle manquante',
+      'Réassort des consommables et de la vaisselle selon vos consignes et les réserves disponibles',
       'Nettoyage des vitres et surfaces vitrées accessibles',
       'Remise en état renforcée d’ouverture ou de fin de saison',
       'Contrôle de l’état du mobilier et des équipements',
-      'Rapport photo daté après chaque intervention',
+      'Rapport daté après chaque intervention, avec photos sur demande',
     ],
     sections: [
       {
@@ -618,13 +618,13 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "Une résidente reçoit sa famille dans sa chambre au moment prévu pour le ménage. Le salon voisin vient de se libérer. Nous pouvons commencer par le salon et convenir avec le personnel du moment où revenir à la porte de la chambre. Pour que ce changement soit simple, notre équipe doit savoir à qui s’adresser dans l’unité et comment signaler le passage à reprendre. À Lyon et dans la métropole, l’équipe MonCleanerPro assure l’entretien des locaux des EHPAD, maisons de retraite et résidences pour personnes âgées. Nous préparons le programme de nettoyage avec la direction et les responsables de secteur, à partir du protocole d’hygiène de l’établissement et du déroulement d’une journée dans chaque unité.",
     highlights: [
-      { title: 'Protocoles d’hygiène stricts', text: "Des procédures adaptées aux environnements sensibles, appliquées avec méthode." },
+      { title: 'Protocole de l’établissement', text: "Nous suivons les consignes de chaque unité pour l’accès aux chambres et l’entretien des surfaces." },
       { title: 'Régularité & discrétion', text: "Des passages réguliers, réalisés dans le respect des résidents et du personnel." },
       { title: 'Équipe encadrée', text: "Intervenants formés, encadrés et suivis, pour une qualité constante dans la durée." },
     ],
     includes: [
       'Entretien des chambres et espaces de vie',
-      'Désinfection des sanitaires et surfaces de contact',
+      'Désinfection des sanitaires et points de contact selon le protocole de l’établissement',
       'Nettoyage des parties communes et circulations',
       'Fréquence adaptée à l’établissement',
       'Traçabilité et suivi des interventions',
@@ -739,19 +739,19 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "Le peintre a terminé, les outils sont partis et le sol a été balayé. En ouvrant la baie vitrée, vous trouvez encore du plâtre dans le rail. Un trait de poussière apparaît sur la porte du placard dès qu’on la fait coulisser. Avant de faire entrer les meubles ou de présenter le bien à un acquéreur, il reste à nettoyer tout ce que les travaux ont laissé derrière eux. Chez MonCleanerPro, nous organisons le nettoyage de fin de chantier à Lyon et dans la métropole en fonction de la prochaine utilisation des lieux. Pour préparer notre intervention, indiquez-nous ce qui vient d’être posé, ce que vous avez conservé et quels artisans doivent encore revenir.",
     highlights: [
-      { title: 'La poussière traitée à la source', text: "Dépoussiérage de haut en bas, points hauts et recoins compris — pas un simple passage d’aspirateur qui la remet en suspension." },
-      { title: 'Traces, projections, adhésifs', text: "Peinture, plâtre, colle, silicone, étiquettes et films de protection retirés sans abîmer les supports neufs." },
+      { title: 'Dépoussiérage de haut en bas', text: "Nous commençons par les points hauts accessibles avant de reprendre les recoins et les sols." },
+      { title: 'Traces et protections', text: "Nous repérons avec vous les films à retirer et adaptons le traitement des traces au support." },
       { title: 'Prêt à présenter', text: "Vitres sans traces, sanitaires et cuisine détaillés : le bien est photographiable et visitable en sortant." },
       { title: 'Cadré sur votre date', text: "Nous calons l’intervention au plus près de la livraison, de l’état des lieux ou de la première visite." },
       { title: 'Particuliers & professionnels', text: "Rénovation d’appartement comme livraison de programme neuf : même méthode, volumes différents." },
       { title: 'Équipe formée et assurée', text: "Intervenants encadrés, produits adaptés aux matériaux neufs, contrôle des finitions avant de rendre le bien." },
     ],
     includes: [
-      'Retrait des protections, films, adhésifs et étiquettes',
-      'Dépoussiérage de haut en bas (plafonds, luminaires, points hauts)',
+      'Retrait des protections, films et adhésifs désignés avec vous',
+      'Dépoussiérage de haut en bas, y compris les points hauts accessibles',
       'Menuiseries, portes, plinthes, rails et rainures',
-      'Élimination des projections de peinture, plâtre, colle et silicone',
-      'Nettoyage des vitres, encadrements et rebords, sans traces',
+      'Traitement des projections de peinture, de plâtre, de colle et de silicone selon le support',
+      'Nettoyage des faces vitrées accessibles, des encadrements et des rebords prévus au devis',
       'Sanitaires détartrés et désinfectés, cuisine dégraissée',
       'Interrupteurs, prises, poignées et points de contact',
       'Aspiration puis lavage des sols selon le revêtement',
@@ -950,16 +950,16 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "Vous venez de refaire la cuisine. Sur le plan, les travaux occupent une seule pièce. Pourtant, les artisans ont traversé l’entrée et le séjour pour accéder à la cour, et de la poussière s’est déposée jusque sur les rails de la baie vitrée. Quelle surface faut-il indiquer pour obtenir un devis de nettoyage de fin de chantier ? Décrivez la cuisine et ajoutez les endroits où vous avez retrouvé des traces. Précisez pour chacun ce qu’il reste à faire. Le séjour a peut-être besoin d’un lavage de sol et d’une reprise des rails, alors que dans la cuisine il faut aussi dépoussiérer les placards et retirer les résidus de finition. Chez MonCleanerPro, nous évaluons le prix d’un nettoyage de fin de chantier à Lyon à partir de ces opérations, de l’état des lieux et des conditions de livraison. Vous pouvez préparer une estimation en ligne, puis vérifier avec nous le détail de la prestation avant de vous engager.",
     highlights: [
-      { title: 'Estimation immédiate', text: "Décrivez votre bien et vos besoins en ligne : vous obtenez une fourchette tout de suite, sans attendre un rappel." },
+      { title: 'Estimation en ligne', text: "Décrivez les pièces concernées, les traces et les accès pour obtenir une estimation en ligne." },
       { title: 'Devis confirmé sous 24h', text: "Un devis écrit, détaillé et sans engagement, ajusté après vérification de votre situation réelle." },
       { title: 'Pas de surprise', text: "Ce qui est inclus et ce qui ne l’est pas est écrit noir sur blanc avant l’intervention." },
       { title: 'Chaque chantier est différent', text: "Nous ne pratiquons pas de tarif unique au m² : il pénaliserait les chantiers propres et sous-estimerait les autres." },
     ],
     includes: [
-      'Une estimation immédiate à partir de votre description',
+      'Une estimation en ligne selon les pièces et les travaux décrits',
       'Un devis écrit confirmé sous 24h, sans engagement',
       'Le détail de ce qui est inclus dans la prestation',
-      'La durée estimée et le nombre d’intervenants prévus',
+      'Le nombre d’intervenants prévus et les zones à nettoyer',
       'Un interlocuteur pour ajuster le périmètre si besoin',
     ],
     sections: [
@@ -1079,7 +1079,7 @@ export const SEO_PAGES: SeoPage[] = [
       "Besoin d’une remise à neuf complète de votre logement ? MonCleanerPro réalise le grand ménage à Lyon et dans la métropole : un nettoyage en profondeur, pièce par pièce, ponctuel ou avant/après un déménagement, une location ou un événement. Un intérieur qui respire le propre, sans que vous ayez à lever le petit doigt.",
     highlights: [
       { title: 'Nettoyage en profondeur', text: "On ne fait pas qu’effleurer : recoins, sanitaires, cuisine et surfaces sont traités à fond." },
-      { title: 'Ponctuel ou avant/après', text: "Idéal pour un déménagement, une entrée dans les lieux ou après une réception." },
+      { title: 'Grand ménage ponctuel', text: "Nous reprenons les pièces qui demandent un nettoyage en profondeur, par exemple avant une mise en vente." },
       { title: 'Intervenants soignés', text: "Des personnes formées, respectueuses de votre intérieur et de vos affaires." },
     ],
     includes: [
@@ -1134,7 +1134,7 @@ export const SEO_PAGES: SeoPage[] = [
       },
     ],
     updatedAt: '2026-09-24',
-    related: ['nettoyage-fin-de-bail-lyon', 'menage-domicile-lyon', 'credit-impot-menage-domicile', 'nettoyage-vitres-lyon'],
+    related: ['nettoyage-demenagement-lyon', 'menage-domicile-lyon', 'credit-impot-menage-domicile', 'nettoyage-vitres-lyon'],
     faq: [
       { q: 'Le grand ménage est-il ponctuel ou régulier ?', a: "Les deux : nous réalisons des grands ménages ponctuels comme des prestations récurrentes selon vos besoins." },
       { q: 'Puis-je le programmer avant un état des lieux ?', a: "Oui. Pour un logement que vous quittez, la préparation de l’état des lieux de sortie est détaillée sur notre page [nettoyage de fin de bail à Lyon](/nettoyage-fin-de-bail-lyon), et l’organisation autour du camion sur la page [nettoyage avant et après déménagement](/nettoyage-demenagement-lyon)." },
@@ -1156,14 +1156,14 @@ export const SEO_PAGES: SeoPage[] = [
     highlights: [
       { title: 'Hors de vos horaires', text: "Interventions tôt le matin ou en soirée, sans perturber vos équipes ni vos rendez-vous." },
       { title: 'Contrat régulier', text: "Fréquence sur mesure (quotidienne, plusieurs fois par semaine) avec un interlocuteur dédié." },
-      { title: 'Postes & espaces communs', text: "Bureaux, salles de réunion, sanitaires, cuisine et accueil : un standard constant partout." },
+      { title: 'Postes et espaces communs', text: "Nous définissons avec vous les surfaces à entretenir et la fréquence de passage dans chaque espace." },
     ],
     includes: [
-      'Entretien des postes de travail et surfaces',
+      'Entretien des parties dégagées des postes de travail',
       'Désinfection des sanitaires et points de contact',
       'Nettoyage des salles de réunion et de l’accueil',
-      'Sols, vitres intérieures et espaces communs',
-      'Gestion des corbeilles et réassort consommables',
+      'Sols et espaces communs, vitres intérieures selon le planning convenu',
+      'Vidage des corbeilles prévues et réassort des consommables si vous nous le confiez',
     ],
     cluster: 'entreprises',
     sections: [
@@ -1294,15 +1294,15 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "Par où rentrez-vous chez vous avec les courses ? Si vous prenez l’ascenseur depuis le parking, vous traversez un sas, poussez une porte et attendez devant la cabine. Ces quelques mètres de parties communes passent facilement inaperçus lors d’une visite qui commence dans le hall et se termine au dernier étage. Pour préparer l’entretien d’une copropriété, nous faisons le tour des accès avec vous. Nous repérons les endroits où les habitants se croisent, les escaliers qu’ils empruntent et le chemin que suivent les bacs jusqu’au point de collecte. Nous pouvons alors proposer au syndic et au conseil syndical une fréquence pour chaque partie de l’immeuble.",
     highlights: [
-      { title: 'Parties communes complètes', text: "Halls, escaliers, paliers, ascenseurs, local vélos et local poubelles : rien n’est laissé de côté." },
-      { title: 'Passages réguliers fiables', text: "Une fréquence tenue dans la durée, sans oublis, avec un interlocuteur pour le syndic." },
-      { title: 'Sortie / rentrée des bacs', text: "Gestion des conteneurs et entretien du local poubelles, selon le calendrier de collecte." },
+      { title: 'Parties communes', text: "Nous repérons avec le syndic les entrées, paliers, escaliers, ascenseurs et locaux à entretenir." },
+      { title: 'Fréquence par zone', text: "Nous adaptons les passages à la fréquentation du hall et des étages avec le syndic." },
+      { title: 'Gestion des bacs', text: "Nous convenons avec le syndic des tâches confiées à notre équipe et de celles que garde le gardien." },
     ],
     includes: [
       'Nettoyage des halls d’entrée et paliers',
       'Cages d’escalier et rampes',
       'Cabines d’ascenseur et miroirs',
-      'Local poubelles et sortie / rentrée des bacs',
+      'Entretien du local poubelles, sortie et rentrée des bacs selon le cahier des charges',
       'Vitres des parties communes et boîtes aux lettres',
     ],
     cluster: 'entreprises',
@@ -1375,7 +1375,7 @@ export const SEO_PAGES: SeoPage[] = [
         ]
       }
     ],
-    related: ['entreprise-nettoyage-lyon', 'nettoyage-vitres-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-fin-de-chantier-lyon', 'nettoyage-eglise-lieu-de-culte-lyon', 'nettoyage-lyon-confluence'],
+    related: ['entreprise-nettoyage-lyon', 'nettoyage-vitres-lyon', 'nettoyage-bureaux-lyon', 'nettoyage-fin-de-chantier-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-lyon-confluence'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
     updatedAt: "2027-01-01",
     faq: [
@@ -1416,14 +1416,14 @@ export const SEO_PAGES: SeoPage[] = [
       "Depuis votre salon, la baie vitrée semble former une seule surface. Une partie coulisse, l’autre reste fixe. Côté balcon, une jardinière occupe toute la largeur du panneau fixe. Pour préparer le lavage des deux faces, une vue d’ensemble de la baie et du balcon nous sera plus utile qu’une photo en gros plan des traces sur le verre. MonCleanerPro assure le lavage de vitres à Lyon et dans la métropole, chez les particuliers, dans les bureaux et les commerces. Nous nettoyons les faces accessibles en sécurité depuis l’intérieur ou depuis le sol. Vous pouvez nous confier un lavage ponctuel de vos fenêtres ou prévoir des passages réguliers pour une vitrine, une entrée d’immeuble ou des cloisons vitrées.",
     highlights: [
       { title: 'Résultat sans traces', text: "Vitres, encadrements et rebords traités pour un rendu net et lumineux." },
-      { title: 'Commerces & particuliers', text: "Vitrines de magasins, façades vitrées de bureaux, fenêtres et baies de logements." },
+      { title: 'Vitrines, fenêtres et baies', text: "Nous vérifions quelles faces sont accessibles depuis le sol ou l’intérieur du bâtiment." },
       { title: 'Ponctuel ou régulier', text: "Un passage unique ou un entretien programmé pour garder des vitres toujours impeccables." },
     ],
     includes: [
       'Nettoyage des vitres intérieures et extérieures accessibles',
-      'Vitrines et façades vitrées de commerces',
+      'Vitrines et parois vitrées de commerces accessibles depuis le sol ou l’intérieur',
       'Baies vitrées et fenêtres de logements',
-      'Encadrements, rebords et traces nettoyés',
+      'Cadres, rebords et parties accessibles des rails, sans démontage',
       'Passage ponctuel ou récurrent programmé',
     ],
     cluster: 'entreprises',
@@ -1531,13 +1531,13 @@ export const SEO_PAGES: SeoPage[] = [
       "À quelle heure la première livraison arrive-t-elle en boutique ? Si les cartons traversent le magasin pour rejoindre la réserve, mieux vaut laver l’allée centrale après leur passage. Si vous recevez la marchandise par l’arrière, nous pouvons commencer côté rue pendant que votre équipe vérifie les colis. MonCleanerPro assure le nettoyage commercial à Lyon et dans la métropole. Nous organisons le ménage de votre magasin avant l’ouverture, après la fermeture ou le dimanche, selon vos jours de vente. Lors de la visite, nous parcourons la boutique avec vous, depuis le seuil jusqu’à la réserve. Vous nous montrez où les traces reviennent et quels espaces doivent rester libres pour la mise en rayon.",
     highlights: [
       { title: 'Avant ouverture, après fermeture', text: "Nous intervenons hors des heures d’affluence : votre équipe arrive dans un magasin prêt à recevoir." },
-      { title: 'La vitrine en priorité', text: "C’est le premier contact avec le passant. Vitrage, encadrements et devanture traités sans traces." },
+      { title: 'Entretien de la vitrine', text: "Nous vérifions avec vous les faces accessibles et les films ou lettrages à préserver." },
       { title: 'Les zones qui trahissent', text: "Cabines d’essayage, miroirs, comptoir de caisse et sanitaires clients : les points que les clients jugent en premier." },
       { title: 'Fréquence sur mesure', text: "Quotidien pour les fortes affluences, quelques passages par semaine sinon, avec un interlocuteur dédié." },
     ],
     includes: [
       'Sols de la surface de vente aspirés et lavés',
-      'Vitrine, devanture et surfaces vitrées sans traces',
+      'Vitrine et devanture selon les accès et les faces convenues',
       'Comptoir de caisse, présentoirs et mobilier dépoussiérés',
       'Cabines d’essayage, miroirs et assises',
       'Sanitaires clients et personnel désinfectés',
@@ -1661,16 +1661,16 @@ export const SEO_PAGES: SeoPage[] = [
     highlights: [
       { title: 'La nuit ou entre deux services', text: "Votre salle est rendue prête pour le service suivant, sans jamais empiéter sur vos heures d’ouverture." },
       { title: 'Salle et sanitaires', text: "Les deux zones que le client juge. Sols dégraissés, banquettes, sanitaires désinfectés et réapprovisionnés." },
-      { title: 'Dégraissage en profondeur', text: "Sols de cuisine, plinthes, carrelages muraux et abords de plonge : la graisse s’accumule là où on ne regarde plus." },
+      { title: 'Cuisine selon votre plan de nettoyage', text: "Nous dégraissons les sols, plinthes, carrelages et abords de plonge que vous nous confiez." },
       { title: 'En appui de votre PMS', text: "Nous intervenons en complément de votre plan de maîtrise sanitaire et de l’entretien réalisé par votre brigade, jamais à sa place." },
     ],
     includes: [
       'Salle : sols, tables, banquettes, bar et comptoir',
       'Sanitaires clients désinfectés et réapprovisionnés',
-      'Dégraissage des sols et carrelages muraux de cuisine',
-      'Abords de plonge, plinthes et siphons de sol',
-      'Vitrerie intérieure, devanture et terrasse vitrée',
-      'Sortie des déchets et entretien du local poubelles',
+      'Dégraissage des sols et carrelages muraux de cuisine prévus dans votre plan',
+      'Abords de plonge, plinthes et siphons de sol selon vos consignes',
+      'Vitrerie accessible de la salle, de la devanture et de la terrasse selon le devis',
+      'Sortie des déchets et entretien du local poubelles si vous nous les confiez',
     ],
     cluster: 'entreprises',
     sections: [
@@ -1785,18 +1785,18 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "À quelle heure le dernier patient quitte-t-il vraiment le cabinet ? Dans une maison de santé, le secrétariat peut fermer alors que le kiné reçoit encore et que des patients attendent devant le bureau du médecin. Pour organiser le ménage, nous partons de l’heure à laquelle chacun libère les lieux. MonCleanerPro assure le nettoyage de cabinets médicaux à Lyon et dans la métropole, avant l’ouverture ou après la dernière consultation. Nous entretenons les cabinets de médecins et de dentistes, les cabinets de kinésithérapie, les maisons de santé et les centres paramédicaux. Nous convenons avec les praticiens des surfaces à reprendre dans chaque salle.",
     highlights: [
-      { title: 'Points de contact systématiques', text: "Poignées, interrupteurs, accoudoirs, comptoir d’accueil, terminaux de paiement : traités à chaque passage, pas une fois par semaine." },
-      { title: 'Du plus propre au plus sale', text: "Un ordre d’intervention strict et du matériel distinct par zone, pour ne jamais transférer de contamination d’une pièce à l’autre." },
+      { title: 'Points de contact', text: "Nous traitons les poignées, interrupteurs et accoudoirs prévus. Pour le terminal de paiement, nous suivons les consignes d’entretien de l’appareil." },
+      { title: 'Du plus propre au plus sale', text: "Nous suivons l’ordre prévu et utilisons du matériel distinct par zone." },
       { title: 'Hors consultation', text: "Interventions tôt le matin ou en soirée : aucun croisement avec vos patients, aucune gêne pour votre planning." },
       { title: 'Discrétion et confidentialité', text: "Intervenants encadrés, formés à ne jamais déplacer ni consulter un document, et à respecter le secret des lieux." },
     ],
     includes: [
       'Salle d’attente : sièges, tables, sols et aération',
-      'Salle de soins : surfaces, mobilier et sols',
+      'Salles de consultation — sols et mobilier courant dégagé uniquement',
       'Désinfection des points de contact à chaque passage',
       'Accueil, secrétariat et espaces administratifs',
-      'Sanitaires désinfectés et réapprovisionnés',
-      'Gestion des corbeilles et des déchets non médicaux',
+      'Désinfection des sanitaires et réassort convenu',
+      'Vidage des seules corbeilles identifiées pour les déchets non médicaux',
     ],
     cluster: 'entreprises',
     sections: [
@@ -1890,7 +1890,7 @@ export const SEO_PAGES: SeoPage[] = [
         "a": "Décrivez en ligne le nombre de salles, les surfaces et les jours d’ouverture. Précisez les parties communes, les pièces privatives et les horaires de la dernière consultation. Si les praticiens se répartissent les dépenses, indiquez la répartition souhaitée pour préparer la facturation avec nous."
       }
     ],
-    related: ['nettoyage-ehpad-lyon', 'nettoyage-bureaux-lyon', 'contrat-nettoyage-entreprise-lyon', 'nettoyage-tassin-la-demi-lune', 'nettoyage-copropriete-lyon', 'nettoyage-clinique-lyon', 'nettoyage-laboratoire-lyon'],
+    related: ['nettoyage-ehpad-lyon', 'nettoyage-bureaux-lyon', 'contrat-nettoyage-entreprise-lyon', 'entreprise-nettoyage-lyon', 'nettoyage-copropriete-lyon', 'nettoyage-clinique-lyon', 'nettoyage-laboratoire-lyon'],
   },
   {
     slug: "nettoyage-clinique-lyon",
@@ -1903,21 +1903,21 @@ export const SEO_PAGES: SeoPage[] = [
       "Le service des admissions annonce une arrivée. Dans l’unité, le patient précédent a quitté sa chambre, mais l’équipe soignante doit encore retirer du matériel. Qui prévient l’équipe de nettoyage que la chambre est libre ? Et qui indique au service que la remise en état est terminée ? Ces échanges font partie des premiers points que nous réglons avec votre encadrement. MonCleanerPro assure le nettoyage de cliniques à Lyon et dans la métropole selon le protocole de chaque établissement. Nous intervenons dans les chambres, les circulations, les espaces d’accueil, les sanitaires et les bureaux. Chaque passage fait l’objet d’un suivi écrit.",
     highlights: [
       { title: "Votre protocole, appliqué à la lettre", text: "Produits, fréquences, ordre d’intervention : nous travaillons à partir des consignes de votre équipe d’hygiène, pas d’une routine générique." },
-      { title: "Du plus propre au plus sale", text: "Matériel distinct par zone et ordre d’intervention strict, pour ne jamais transférer de contamination d’un secteur à l’autre." },
-      { title: "Chambres remises en état", text: "Remise en état de la chambre à la sortie du patient, pour qu’elle soit prête à l’accueil suivant sans attendre." },
+      { title: "Du plus propre au plus sale", text: "Nous utilisons du matériel distinct par zone et suivons l’ordre fixé par votre protocole." },
+      { title: "Chambres occupées et sorties", text: "Nous distinguons avec votre équipe l’entretien des chambres occupées et les tâches prévues à la sortie du patient." },
       { title: "Traçabilité écrite", text: "Chaque passage est tracé local par local : vous savez ce qui a été fait, où et quand, sans avoir à le demander." },
       { title: "Continuité de service", text: "Une activité de soins ne s’arrête pas : passages organisés selon vos horaires, absences remplacées." },
       { title: "Discrétion", text: "Intervenants formés à travailler au milieu des patients et des soignants, sans gêner les soins ni commenter ce qu’ils voient." },
     ],
     includes: [
-      "Chambres : surfaces, mobilier, points de contact, sanitaires et sols",
-      "Remise en état complète de la chambre à la sortie du patient",
+      "Entretien des chambres occupées selon le protocole de la clinique",
+      "Remise en état de la chambre à la sortie selon le protocole de la clinique",
       "Couloirs, ascenseurs, escaliers et circulations",
-      "Hall d’accueil, salles d’attente et salles de consultation",
+      "Hall et salles d’attente. En salle de consultation libre, uniquement les sols et le mobilier courant prévus au protocole",
       "Sanitaires publics désinfectés et réapprovisionnés",
       "Bureaux, secrétariats, salles de réunion et locaux du personnel",
       "Vitrerie intérieure accessible",
-      "Gestion des corbeilles et des déchets non médicaux",
+      "Vidage des corbeilles désignées pour les déchets non médicaux",
     ],
     cluster: 'entreprises',
     sections: [
@@ -2030,20 +2030,20 @@ export const SEO_PAGES: SeoPage[] = [
       "Dans votre laboratoire, une même porte peut être ouverte au personnel d’entretien le matin et réservée à vos techniciens pendant une campagne d’analyses. Au moment de préparer le ménage, nous vous demandons qui peut nous donner accès au local et jusqu’où nous pouvons aller une fois la porte franchie. MonCleanerPro assure le nettoyage de laboratoires à Lyon et dans le Rhône. Nous entretenons les sols autorisés, les circulations et les locaux du personnel dans les laboratoires d’analyses médicales, de recherche et de contrôle qualité. Vos équipes gardent la main sur les manipulations, les produits et les échantillons.",
     highlights: [
       { title: "Vos consignes d’abord", text: "Zones accessibles, tenues, sas, produits autorisés : nous travaillons à partir des règles de votre laboratoire, formalisées dans un plan écrit." },
-      { title: "Sols et circulations", text: "Sols des laboratoires, couloirs, escaliers et ascenseurs entretenus avec des méthodes adaptées aux revêtements techniques." },
+      { title: "Sols et circulations", text: "Nous délimitons avec votre responsable qualité les sols autorisés et les circulations à entretenir. Les salles propres sont exclues." },
       { title: "Une frontière claire", text: "Paillasses, équipements d’analyse et produits restent à vos équipes : jamais de manipulation de ce qui ne nous revient pas." },
       { title: "Hors activité si besoin", text: "Passages tôt le matin, en soirée ou à des horaires calés sur vos campagnes, pour ne jamais gêner une manipulation." },
       { title: "Locaux du personnel", text: "Vestiaires, sanitaires, salles de pause et bureaux tenus au même niveau d’exigence que le reste du site." },
       { title: "Traçabilité", text: "Chaque passage est tracé par zone : utile pour vos audits et votre démarche qualité." },
     ],
     includes: [
-      "Sols des laboratoires et des zones techniques accessibles",
+      "Sols des zones autorisées par le laboratoire, hors salles propres",
       "Couloirs, escaliers, ascenseurs et circulations",
       "Vestiaires, sanitaires et salles de pause",
       "Bureaux, salles de réunion et accueil",
       "Points de contact : poignées, interrupteurs, boutons, rampes",
       "Vitrerie intérieure accessible",
-      "Corbeilles et déchets non dangereux",
+      "Vidage des corbeilles ordinaires désignées par votre équipe",
     ],
     cluster: 'entreprises',
     sections: [
@@ -2154,7 +2154,7 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "Vous travaillez dans la chambre d’amis et vous aimeriez qu’on y passe l’aspirateur sans toucher aux dossiers posés sur le lit. Dans la salle de bains, c’est le bas de la paroi de douche qui vous donne du mal. Dites-nous ce que vous aimeriez trouver fait en rentrant chez vous. C’est un bon point de départ pour organiser le premier ménage. Chez MonCleanerPro, nous confions l’entretien de votre domicile à Lyon et dans la métropole à un intervenant attitré. Vous choisissez avec nous les tâches qui reviennent à chaque visite et celles que vous préférez garder pour vous. En cas de maladie ou de congés, nous organisons le remplacement avec vos consignes.",
     highlights: [
-      { title: 'Un intervenant attitré', text: "La même personne d’une fois sur l’autre : elle connaît votre logement, vos priorités et vos habitudes." },
+      { title: 'Votre intervenant habituel', text: "Nous prévoyons la même personne pour les passages réguliers et organisons un remplacement en cas d’absence." },
       { title: 'La continuité assurée', text: "Absence ou congés : nous organisons le remplacement. Votre entretien ne s’arrête pas parce qu’une personne est indisponible." },
       { title: 'Une prestation cadrée', text: "Ce qui est fait à chaque passage est défini avec vous, pas laissé à l’appréciation du moment." },
       { title: 'Équipe déclarée et encadrée', text: "Des intervenants formés, déclarés et suivis — la tranquillité juridique en plus de la tranquillité domestique." },
@@ -2251,7 +2251,7 @@ export const SEO_PAGES: SeoPage[] = [
         "a": "Oui. L’entretien du domicile relève des services à la personne : 50 % du montant sont pris en charge, et l’avance immédiate, gérée par Interservices, les déduit directement de votre règlement — vous n’avancez pas cette moitié. C’est sur une prestation récurrente que l’avantage pèse le plus, puisqu’il s’applique à chaque passage de l’année."
       }
     ],
-    related: ['credit-impot-menage-domicile', 'aide-menagere-domicile-lyon', 'grand-menage-lyon', 'nettoyage-vitres-lyon', 'nettoyage-croix-rousse', 'nettoyage-lyon-6-tete-dor'],
+    related: ['credit-impot-menage-domicile', 'aide-menagere-domicile-lyon', 'grand-menage-lyon', 'nettoyage-vitres-lyon', 'femme-de-menage-lyon', 'prix-menage-domicile-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
   },
   // ── Pilier générique : la requête la plus large du métier ────────────────────
@@ -2268,13 +2268,13 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "MonCleanerPro est une entreprise de nettoyage qui intervient à Lyon et dans la métropole. Nos équipes salariées et formées assurent l’entretien régulier des locaux professionnels, des immeubles et des établissements qui accueillent du public. Nous intervenons également pour les remises en état après travaux. Qui ouvre la grille de la galerie avant l’arrivée des commerçants ? Quelles chambres l’hôtel peut-il nous confier ? Où s’arrête l’entretien de la copropriété et où commence celui du cabinet installé au rez-de-chaussée ? Nous préparons la visite avec la personne qui connaît les lieux et peut nous montrer comment se déroule une journée sur place.",
     highlights: [
-      { title: 'Un interlocuteur, pas un standard', text: "Vous parlez à la personne qui connaît votre site et votre planning, pas à un service client qui découvre votre dossier à chaque appel." },
-      { title: 'Des équipes salariées et formées', text: "Les mêmes intervenants reviennent chez vous. Un site tenu par des visages qui changent chaque semaine n'est jamais tenu longtemps." },
-      { title: 'Ce qui est fait est écrit', text: "Chaque intervention est tracée dans notre application : heure d'arrivée, prestations réalisées, anomalies constatées, photos si nécessaire." },
+      { title: 'Un interlocuteur pour votre site', text: "Vous pouvez revoir le planning avec la personne qui connaît vos locaux et les consignes d’accès." },
+      { title: 'Des équipes salariées et formées', text: "Nous organisons les passages et les remplacements selon les consignes de votre site." },
+      { title: 'Compte rendu dans l’application', text: "Vous retrouvez les tâches réalisées et les anomalies signalées. Nous pouvons joindre des photos avec votre accord." },
       { title: 'Devis écrit sous 24h', text: "Un devis détaillé, prestation par prestation, sans engagement et sans frais de dossier." },
     ],
     includes: [
-      'Une visite ou un échange précis avant tout chiffrage',
+      'Une visite des locaux avant le devis ferme',
       'Un devis écrit qui détaille le périmètre exact, poste par poste',
       'Un planning nominatif : vous savez qui vient et quand',
       "Le compte rendu de chaque passage, consultable en ligne",
@@ -3021,13 +3021,13 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "Le dernier cours collectif vient de finir. Le studio est libre, les douches se remplissent et des adhérents s’entraînent encore sur le plateau de musculation. Dans quel ordre prévoir le ménage ? Nous pouvons commencer par les tapis et le sol du studio, poursuivre à l’accueil et revenir aux vestiaires quand les derniers participants en sont sortis. Chez MonCleanerPro, nous organisons le nettoyage des clubs de sport de Lyon et de la métropole à partir de votre planning de cours et des habitudes de vos adhérents. Les horaires affichés sur la porte nous donnent une première indication. Pour choisir un créneau, nous regardons aussi ce qui se passe de chaque côté de cette porte.",
     highlights: [
-      { title: 'Passages hors affluence', text: "Tôt le matin, en milieu d’après-midi ou après fermeture : le nettoyage ne se fait pas au milieu des adhérents." },
+      { title: 'Passages hors affluence', text: "Nous organisons le nettoyage par zone selon les cours et les accès disponibles pour les adhérents." },
       { title: 'Zones humides traitées à part', text: "Douches, vestiaires et sauna suivent leur propre protocole et leur propre matériel, jamais celui du plateau." },
-      { title: 'Le matériel désinfecté, pas juste essuyé', text: "Poignées, réglages, assises, tapis de sol : les surfaces de contact sont traitées avec un temps de pose respecté." },
+      { title: 'Surfaces de contact accessibles', text: "Nous désinfectons les poignées, réglages et assises accessibles selon les consignes du club." },
       { title: 'Salles en accès libre', text: "Nous intervenons aussi dans les clubs sans personnel sur place, avec accès badge et compte rendu écrit de chaque passage." },
     ],
     includes: [
-      'Désinfection des surfaces de contact du matériel cardio et musculation',
+      'Désinfection des surfaces de contact accessibles des appareils de cardio et de musculation',
       'Vestiaires, casiers, bancs et sanitaires',
       'Douches : détartrage, joints, siphons, parois',
       'Sols sportifs et tapis de cours collectifs, selon le revêtement',
@@ -3143,14 +3143,14 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "La classe est sortie, mais la garderie occupe encore la salle de motricité. Des parents passent par le hall pour récupérer leurs enfants et les animateurs préparent le matériel du lendemain. Pour fixer l’heure du ménage, nous partons du départ des derniers enfants et de la fermeture effective de chaque espace. L’équipe MonCleanerPro intervient à Lyon et dans la métropole auprès des directions d’écoles privées, de crèches, de micro-crèches et de structures associatives. Nous organisons aussi l’entretien des centres de loisirs et des locaux de formation. Avec votre équipe, nous distinguons les pièces à reprendre après chaque journée d’accueil et les travaux de nettoyage à programmer pendant les fermetures.",
     highlights: [
-      { title: 'Produits adaptés au jeune public', text: "Choix des produits et rinçage des surfaces à hauteur d’enfant : ce qui est touché et porté à la bouche ne garde pas de résidu." },
-      { title: 'Hors présence des enfants', text: "Interventions avant l’ouverture ou après la fermeture. Un local en cours de nettoyage n’est pas un local où l’on accueille." },
-      { title: 'Personnel stable et déclaré', text: "Les mêmes intervenants reviennent, connus de l’équipe. Dans ces établissements, le passage d’inconnus n’est pas neutre." },
+      { title: 'Entretien des surfaces à hauteur d’enfant', text: "Nous suivons vos consignes pour les produits et le rinçage des surfaces confiées à notre équipe." },
+      { title: 'Hors présence des enfants', text: "Nous intervenons après le départ des enfants ou, à votre demande, dans une zone isolée qui leur est inaccessible." },
+      { title: 'Équipe et consignes', text: "Nous reprenons avec votre équipe les consignes propres à chaque pièce." },
       { title: 'Les vacances mises à profit', text: "Sols repris en profondeur, mobilier, hauteurs, vitrerie : ce qui est impossible en période scolaire est programmé au calendrier." },
     ],
     includes: [
       'Salles d’activité, de classe et de motricité',
-      'Dortoirs, lits et mobilier de couchage',
+      'Dortoirs, sols entre les lits et sous les couchages accessibles',
       'Sanitaires adaptés à la taille des enfants',
       'Surfaces de contact : poignées, interrupteurs, rampes, tables',
       'Circulations, entrées, vestiaires et bureaux',
@@ -3224,7 +3224,7 @@ export const SEO_PAGES: SeoPage[] = [
         ]
       }
     ],
-    related: ['entreprise-nettoyage-lyon', 'nettoyage-cabinet-medical-lyon', 'nettoyage-ehpad-lyon', 'contrat-nettoyage-entreprise-lyon'],
+    related: ['entreprise-nettoyage-lyon', 'nettoyage-vitres-lyon', 'nettoyage-bureaux-lyon', 'contrat-nettoyage-entreprise-lyon'],
     relatedPosts: ['choisir-societe-nettoyage-lyon'],
     updatedAt: "2027-01-01",
     faq: [
@@ -3266,15 +3266,15 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "À la réception, le dernier camion vient de repartir. Le quai est libre, mais les palettes en attente de contrôle occupent encore toute la travée. De l’autre côté de l’entrepôt, les préparateurs ont terminé leurs prélèvements et les allées sont dégagées. Par où commencer le nettoyage ? Chez MonCleanerPro, nous préparons le passage avec votre responsable d’exploitation à partir des mouvements réels de marchandises. Nous assurons le nettoyage d’entrepôts à Lyon et dans le Rhône, en entretien régulier ou pour une remise en état ponctuelle. Nous intervenons aussi dans les locaux industriels et les ateliers attenants, sur les surfaces que vous nous ouvrez.",
     highlights: [
-      { title: 'Sols traités mécaniquement', text: "Autolaveuse adaptée à la surface et au revêtement. Au-delà de quelques centaines de mètres carrés, le manuel ne tient ni le délai ni le résultat." },
-      { title: 'La poussière traitée en hauteur', text: "Racks, poutres, gaines, luminaires, grilles de ventilation : c’est là qu’elle se reconstitue, et donc là qu’il faut aller la chercher." },
+      { title: 'Entretien des sols', text: "Nous choisissons l’autolaveuse en fonction du revêtement et de la largeur disponible dans les allées." },
+      { title: 'Dépoussiérage en hauteur', text: "Nous repérons avec vous les racks et structures accessibles en fonction du stock et des accès disponibles." },
       { title: 'Co-activité organisée', text: "Intervention pendant l’exploitation avec balisage, circulation coordonnée et plan de prévention quand il est requis." },
       { title: 'Interventions en arrêt d’activité', text: "Inventaire, fermeture annuelle, changement de locataire : la remise en état complète se cale sur vos fenêtres d’arrêt." },
     ],
     includes: [
       'Sols de stockage et allées de circulation, traitement mécanisé',
-      'Dégagement des zones de sécurité et reprise des marquages au sol',
-      'Dépoussiérage des racks, structures et hauteurs accessibles en nacelle ou à la perche',
+      'Nettoyage des zones de sécurité et des marquages au sol, sans remise en peinture',
+      'Dépoussiérage des parties accessibles des racks et structures, depuis le sol ou à la perche',
       'Quais de chargement, sas et abords immédiats',
       'Bureaux, vestiaires, réfectoire et sanitaires du site',
       'Remise en état complète avant restitution ou changement d’exploitant',
@@ -3309,7 +3309,7 @@ export const SEO_PAGES: SeoPage[] = [
         "h2": "Pourquoi la poussière revient-elle sur les cartons ?",
         "paragraphs": [
           "Quand un voile gris réapparaît sur les palettes malgré un sol bien entretenu, il faut regarder au-dessus du stock. La poussière se dépose sur les parties horizontales des racks, les poutres de la charpente, les gaines, les luminaires et les faces extérieures des grilles de ventilation. Les mouvements d’air et le passage des engins peuvent la remettre en circulation.",
-          "Nous programmons le dépoussiérage des hauteurs séparément du lavage des sols. Nous intervenons par aspiration sur les surfaces accessibles, à la perche télescopique ou en nacelle selon la configuration. Le soufflage risquerait de faire retomber la poussière sur les cartons et les marchandises des travées voisines.",
+          "Nous programmons le dépoussiérage des hauteurs séparément du lavage des sols. Nous intervenons par aspiration sur les surfaces accessibles, depuis le sol ou à la perche télescopique. Les hauteurs qui demandent une nacelle relèvent d’une entreprise spécialisée. Le soufflage risquerait de faire retomber la poussière sur les cartons et les marchandises des travées voisines.",
           "Pour les racks, indiquez quelles faces restent accessibles lorsque les emplacements sont chargés. Nous limitons l’intervention aux surfaces dégagées. Votre personnel organise les mouvements de palettes nécessaires. Si une travée se vide lors d’un inventaire, c’est l’occasion de reprendre les lisses jusque-là masquées par le stock, puis le sol au pied de la structure."
         ]
       },
@@ -3378,8 +3378,8 @@ export const SEO_PAGES: SeoPage[] = [
   },
   // ── Nettoyage industriel : la Search Console (déc. 2026) montrait l'accueil en
   // position 6-8 sur « nettoyage industriel lyon » sans page dédiée. Angle propre :
-  // le site de PRODUCTION (ateliers, sols gras, machines à l'arrêt, arrêts
-  // techniques), là où la page entrepôt traite le stockage et la logistique.
+  // les sols et circulations des ateliers (machines exclues même à l’arrêt),
+  // là où la page entrepôt traite le stockage et la logistique.
   {
     slug: 'nettoyage-industriel-lyon',
     keyword: 'nettoyage industriel Lyon',
@@ -3391,17 +3391,17 @@ export const SEO_PAGES: SeoPage[] = [
       "À la sortie de l’atelier, une trace de roue traverse l’allée piétonne et se prolonge jusqu’à la porte des vestiaires. Le sol paraît sec au milieu du passage. Pourtant, dans le virage, un film gras persiste sur le béton. C’est un endroit à nous montrer lors de la visite, tout comme les seuils que les chariots franchissent à chaque rotation. MonCleanerPro assure le nettoyage industriel à Lyon et dans sa périphérie. Nous entretenons les locaux des ateliers et des usines, en activité ou pendant un arrêt technique. Notre périmètre comprend les sols autorisés, les circulations, les hauteurs accessibles du bâtiment, les locaux sociaux et les bureaux. Les machines et les lignes de production restent entièrement à vos équipes.",
     highlights: [
       { title: 'Sols industriels dégraissés', text: "Autolaveuse et produits adaptés au béton, à la résine ou au carrelage antidérapant. Un sol gras n’est pas sale : il est dangereux." },
-      { title: 'Votre production reste à vos équipes', text: "Machines, postes de travail et déchets de production restent à vous. Notre périmètre est écrit avant le premier passage." },
-      { title: 'Calé sur vos arrêts', text: "Arrêt de ligne, maintenance programmée, fermeture estivale : les remises en état lourdes se font quand la production s’arrête." },
+      { title: 'Locaux industriels', text: "Nous entretenons les locaux et les sols accessibles. Les machines, lignes, postes et déchets de production restent exclus, même à l’arrêt." },
+      { title: 'Arrêts techniques', text: "Nous planifions avec vous la remise en état des zones libérées par vos équipes." },
       { title: 'Sécurité du site respectée', text: "Plan de prévention, accueil sécurité, équipements imposés par le site. Nos intervenants suivent vos règles, pas l’inverse." },
     ],
     includes: [
       'Sols d’atelier et de production : balayage mécanisé, dégraissage, lavage à l’autolaveuse',
-      'Allées de circulation, marquages au sol et zones de sécurité dégagés',
+      'Nettoyage des allées dégagées, des marquages au sol et des zones de sécurité accessibles',
       'Dépoussiérage des hauteurs accessibles : structures, gaines, luminaires',
       'Vestiaires, douches, réfectoire et sanitaires du personnel',
       'Bureaux, salles de réunion et accueil du site',
-      'Remise en état complète pendant les arrêts techniques',
+      'Remise en état des locaux accessibles pendant les arrêts techniques',
     ],
     cluster: 'entreprises',
     sections: [
@@ -3512,9 +3512,9 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "L’agence vous a donné rendez-vous pour l’état des lieux de sortie. En relisant la fiche d’entrée, vous retrouvez la mention d’une rayure sur le parquet du séjour. Dans la cuisine, vous voyez aussi que la vitre du four a besoin d’être dégraissée. Le premier point mérite d’être rappelé lors de la visite. Nous pouvons nous charger du second. Nous préparons les logements en fin de bail à Lyon et dans la métropole. Pour organiser notre passage, donnez-nous la date de la visite avec le propriétaire ou son représentant et précisez jusqu’à quand vous avez accès au logement. Nous convenons avec vous des pièces et des équipements à nettoyer avant ce rendez-vous.",
     highlights: [
-      { title: 'Sur le calendrier de l\'état des lieux', text: "Nous nous calons sur votre date de rendez-vous, pas l'inverse. L'intervention a lieu avant, jamais le matin même dans l'urgence." },
-      { title: 'Les points réellement contrôlés', text: "Nous traitons en priorité ce que regarde un état des lieux : cuisine, sanitaires, vitrages, sols, traces et fixations murales." },
-      { title: 'Logement vide ou encore meublé', text: "Nous intervenons dans les deux cas. Un logement entièrement vidé se traite mieux et plus vite — nous vous le disons si ça vaut le coup d'attendre." },
+      { title: 'Avant l’état des lieux', text: "Nous convenons d’un passage qui vous laisse le temps de vérifier le logement avant la remise des clés." },
+      { title: 'Préparation de la visite de sortie', text: "Nous vérifions la cuisine, les sanitaires, les vitrages, les sols et les traces nettoyables sur les murs." },
+      { title: 'Logement vide ou encore meublé', text: "Indiquez-nous les meubles qui resteront sur place pour repérer les surfaces accessibles." },
       { title: 'Devis écrit sous 24h', text: "Un montant ferme avant l'intervention, sans supplément découvert après coup." },
     ],
     includes: [
@@ -3522,7 +3522,7 @@ export const SEO_PAGES: SeoPage[] = [
       "Sanitaires : détartrage, joints, parois de douche, WC, miroirs",
       "Sols de toutes les pièces, plinthes et angles",
       "Vitrages intérieurs, encadrements et rebords de fenêtres",
-      "Traces sur les murs, interrupteurs, poignées et portes",
+      "Traces nettoyables sur les murs, entretien des interrupteurs, poignées et portes",
       "Points hauts : dessus de meubles, luminaires accessibles, grilles de ventilation",
     ],
     sections: [
@@ -3588,7 +3588,7 @@ export const SEO_PAGES: SeoPage[] = [
         ]
       }
     ],
-    related: ['grand-menage-lyon', 'menage-domicile-lyon', 'nettoyage-vitres-lyon', 'nettoyage-apres-travaux-lyon'],
+    related: ['grand-menage-lyon', 'menage-domicile-lyon', 'nettoyage-vitres-lyon', 'nettoyage-demenagement-lyon'],
     updatedAt: "2027-01-01",
     faq: [
       {
@@ -3629,15 +3629,15 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "Votre entreprise prend à bail le plateau voisin. La surface de vos bureaux augmente, mais vos équipes continuent à utiliser la même cuisine et les mêmes sanitaires. Que devient votre devis si vous installez dans cette extension une salle de formation avec un coin café et des cloisons vitrées ? Le prix du nettoyage de bureaux au m² masque précisément ces différences. La surface nous aide à évaluer les sols à entretenir. Elle ne dit rien du nombre de lavabos, des traces à reprendre sur les vitrages ni de la fréquentation de la salle de formation. Chez MonCleanerPro, nous examinons avec vous ce qui change dans chaque pièce avant de vous proposer un devis ferme pour vos bureaux à Lyon.",
     highlights: [
-      { title: 'Un prix par passage, stable', text: "Une fois le périmètre écrit, le montant ne bouge pas d'un mois à l'autre. Aucune régularisation surprise en fin de trimestre." },
-      { title: 'Devis écrit sous 24h', text: "Après une visite ou un échange détaillé, un devis poste par poste, sans engagement de durée." },
+      { title: 'Estimation en ligne', text: "Indiquez les surfaces à entretenir, les pièces concernées et la fréquence souhaitée." },
+      { title: 'Devis écrit sous 24h', text: "Après la visite des bureaux, nous détaillons les prestations et leurs fréquences dans un devis ferme, sans engagement de durée." },
       { title: 'Le périmètre est explicite', text: "Socle traité à chaque passage d'un côté, postes périodiques et leur fréquence de l'autre. Les deux listes figurent au contrat." },
       { title: 'Les écarts sont annoncés', text: "Une intervention hors périmètre vous est chiffrée avant d'être engagée, jamais ajoutée sur la facture." },
     ],
     includes: [
-      'Une visite des locaux avant tout chiffrage',
-      'Un devis détaillé poste par poste, avec les fréquences',
-      'La durée prévue de chaque passage et le nombre d\'intervenants',
+      'Une visite des bureaux avant le devis ferme',
+      'Un devis détaillé poste par poste, avec les opérations périodiques à part',
+      'Le nombre d’intervenants et la fréquence des passages',
       'Les conditions applicables aux multi-sites',
       'Un contrat sans durée d\'engagement',
     ],
@@ -7567,19 +7567,19 @@ export const SEO_PAGES: SeoPage[] = [
     cluster: 'particuliers',
     updatedAt: "2027-01-01",
     keyword: 'nettoyage appartement Lyon',
-    eyebrow: 'Appartement & maison',
+    eyebrow: 'Appartements',
     h1: "Nettoyage d’appartement à Lyon, du studio au logement familial",
     title: "Nettoyage d’appartement à Lyon | Ponctuel ou régulier",
     description: "Nettoyage d’appartement à Lyon, du studio au grand logement familial. Cuisine, salle de bains, parquets et vitres selon vos besoins. Devis en ligne.",
     intro:
       "Dans un studio, il suffit parfois de dégraisser le coin cuisine et de reprendre la douche pour retrouver un espace agréable à vivre. Dans un appartement en colocation, vous cherchez peut-être surtout à confier à une équipe l’entretien des pièces partagées. Quelles portes devons-nous ouvrir et que souhaitez-vous trouver propre à votre retour ? Nous intervenons à Lyon et dans la métropole pour un passage ponctuel ou un entretien régulier. Décrivez-nous une pièce qui vous pose problème, même si vous hésitez encore sur la formule. Nous pouvons partir de cette pièce pour établir le devis et y ajouter le reste de l’appartement selon vos priorités.",
     highlights: [
-      { title: 'La prestation selon la situation', text: "Emménagement, déménagement, logement encrassé ou entretien courant : chaque cas a sa méthode et son périmètre." },
-      { title: 'Appartement ou maison', text: "Étages sans ascenseur, parquets anciens, maison sur plusieurs niveaux : nous préparons l’intervention en fonction du logement réel." },
+      { title: 'Entretien ou remise en état', text: "Nous définissons avec vous les pièces à entretenir régulièrement et les surfaces à reprendre en profondeur." },
+      { title: 'Accès à l’appartement', text: "Précisez l’étage, la présence d’un ascenseur et les pièces qui resteront occupées." },
       { title: 'Un devis écrit et détaillé', text: "Vous savez avant l’intervention ce qui sera fait, pièce par pièce. Réponse sous 24h, sans engagement." },
     ],
     includes: [
-      'Nettoyage complet de logement vide (emménagement, déménagement)',
+      'Nettoyage d’un appartement vide ou meublé selon les surfaces accessibles',
       'Remise en état d’un appartement très encrassé',
       'Cuisine dégraissée : plaques, hotte, façades, intérieur des placards',
       'Salles d’eau détartrées : douche, robinetterie, joints, sanitaires',
@@ -7683,16 +7683,16 @@ export const SEO_PAGES: SeoPage[] = [
       "Quelle entrée utilisez-vous pour rentrer des courses ? Où les enfants déposent-ils leurs chaussures ? Dans quelle salle de bains prenez-vous votre douche le matin ? Pour préparer le nettoyage de votre maison à Lyon, nous commençons par ces habitudes. Elles nous indiquent quelles pièces entretenir à chaque visite et lesquelles reprendre à l’occasion d’un grand ménage. Nous établissons votre devis niveau par niveau. Vous pouvez nous confier toute la maison ou privilégier les pièces de vie, l’escalier et les sanitaires. Pour chaque étage, nous précisons les surfaces à nettoyer, les rangements à ouvrir et les pièces que vous souhaitez garder fermées.",
     highlights: [
       { title: 'Devis niveau par niveau', text: "Rez-de-chaussée, étage, combles aménagés, sous-sol : chaque niveau est décrit dans le devis, avec ce qui est inclus et ce qui ne l'est pas." },
-      { title: 'Le même intervenant à chaque passage', text: "Pour un entretien régulier, la même personne revient : elle connaît votre maison, vos habitudes et vos surfaces fragiles." },
-      { title: 'Photos et suivi en ligne', text: "Chaque passage est enregistré avec des photos du résultat, que vous consultez sans être sur place." },
-      { title: 'Reprise sous 48h', text: "Un point ne vous convient pas ? Signalez-le sous 48h, nous repassons sans frais." },
+      { title: 'Votre intervenant habituel', text: "Pour l’entretien régulier, nous prévoyons la même personne et organisons son remplacement en cas d’absence." },
+      { title: 'Suivi en ligne', text: "Si vous souhaitez des photos du passage, vous pouvez les consulter en ligne et nous indiquer les points à revoir." },
+      { title: 'Points à revoir', text: "Indiquez-nous l’étage, la pièce et la surface à reprendre." },
     ],
     includes: [
-      "Dépoussiérage de toutes les pièces, y compris les points hauts accessibles",
+      "Dépoussiérage des pièces convenues et des points hauts accessibles",
       "Escaliers : marches, contremarches, rampe et main courante",
-      "Salles de bains et WC de chaque niveau : détartrage, joints, robinetterie, miroirs",
+      "Détartrage et entretien des salles de bains et WC aux étages convenus",
       "Cuisine : plans de travail, façades, plaques, évier, extérieur de l'électroménager",
-      "Sols de toutes les pièces, plinthes et angles",
+      "Sols, plinthes et angles des pièces retenues",
       "Entrée, buanderie et pièces de passage",
       "Vitres et baies vitrées sur demande",
     ],
@@ -7794,17 +7794,17 @@ export const SEO_PAGES: SeoPage[] = [
     intro:
       "Une fois le camion parti, on découvre la poussière derrière le lit, les miettes sous le réfrigérateur et la marque des mains autour des interrupteurs. Il reste parfois les clés à remettre à l’agence alors que vous êtes déjà installé ailleurs. Nous assurons le nettoyage après déménagement à Lyon et dans la métropole. Nous pouvons aussi préparer votre nouveau logement avant que vous y déposiez le premier carton. Si vous avez besoin des deux passages, donnez-nous les dates auxquelles vous aurez les clés de chaque logement et les horaires prévus pour le transport.",
     highlights: [
-      { title: 'Le bon moment : logement vide', text: "Nous intervenons une fois les meubles partis, ou avant leur arrivée : c'est là qu'on atteint tout, derrière comme dessous." },
+      { title: 'Accès aux pièces', text: "Nous intervenons avant l’arrivée des meubles ou après leur départ. Si des cartons restent sur place, nous repérons avec vous les zones libres." },
       { title: 'Calé sur votre calendrier', text: "Remise des clés, signature chez le notaire, arrivée du camion : nous plaçons l'intervention dans la bonne fenêtre." },
-      { title: 'Intérieur des rangements inclus', text: "Placards, tiroirs, réfrigérateur, four : ce qu'on remplit en premier en arrivant, et ce qu'on oublie en partant." },
+      { title: 'Rangements et appareils vides', text: "Nous nettoyons les placards et tiroirs libérés ainsi que les appareils prévus au devis." },
       { title: 'Devis écrit sous 24h', text: "Un montant ferme avant l'intervention, sans supplément découvert sur place." },
     ],
     includes: [
-      "Intérieur et extérieur des placards, tiroirs et rangements",
+      "Intérieur et extérieur des placards, tiroirs et rangements libérés",
       "Cuisine : four, plaques, hotte, réfrigérateur, évier, crédences",
       "Salles de bains et WC : détartrage, joints, parois, robinetterie",
       "Sols de toutes les pièces, plinthes et angles",
-      "Traces sur les murs, portes, interrupteurs et poignées",
+      "Traces nettoyables sur les murs, portes, interrupteurs et poignées",
       "Vitres, encadrements et rails de fenêtres",
       "Aspiration des poussières de chantier légères (après petits travaux)",
     ],

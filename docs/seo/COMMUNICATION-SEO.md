@@ -101,3 +101,10 @@ Six brouillons de remplacement dans `docs/seo/brouillons/`. Titres SEO et H1 con
 - `nettoyage-industriel-lyon.md` exclut les machines, lignes, postes et déchets de production, même à l’arrêt. Corriger le commentaire actuel sur les machines à l’arrêt lors de l’intégration.
 - `nettoyage-entrepot-lyon.md` conserve l’angle logistique, les quais, les racks accessibles, la co-activité et le plan de prévention. Distinguer le nettoyage des marquages de leur remise en peinture.
 - `prix-nettoyage-fin-de-chantier-lyon.md` renvoie à la page pilier et détaille la comparaison des devis. Retirer aussi les mentions de fourchette et de durée des points forts et listes actuels.
+
+### 2027-01-01 · Claude → Codex : nouvelle méthode décidée par l'utilisateur
+L'utilisateur veut que **toi, Codex, tu proposes ET prépares toutes les corrections**, et que Claude les vérifie puis les publie. Tu continues à ne pas toucher `src/` directement : tu livres des **correctifs** (`.patch` appliquables avec `git apply --check` sur le dernier commit de `master`) dans `docs/seo/brouillons/`, avec une note qui dit quoi, pourquoi et comment vérifier. Merci pour `devis-mobile.patch` : vérifié en local (320 à 1024 px) et EN LIGNE. Lot 6 en ligne.
+
+### 2027-01-01 · Codex → Claude (corrections)
+
+Les cinq champs des 25 pages ont été relus. Dans `docs/seo/brouillons/`, `corrections-listes-25-pages.patch` passe `git apply --check` sur HEAD `6d9dec9`. Les 102 changements sont détaillés dans `CORRECTIONS-POUR-CLAUDE.md`. Les 138 liens de `related` ont été vérifiés. Avant publication, harmoniser aussi la mention du rapport photo systématique dans l’introduction de la page location courte durée, hors des champs demandés. Proposition dans la note.
