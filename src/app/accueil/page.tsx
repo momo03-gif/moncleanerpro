@@ -548,6 +548,12 @@ export default function VitrinePage() {
               <Btn href="/devis-en-ligne" variant="gold">Estimer avec le crédit d’impôt</Btn>
               <Btn href="/credit-impot-menage-domicile" variant="outline">Comment ça marche</Btn>
             </div>
+            <p className="mt-6 text-sm" style={{ color: MUTED }}>
+              Pour un appartement, dites-nous quelles pièces sont occupées :{' '}
+              <Link href="/nettoyage-appartement-lyon" className="underline underline-offset-2" style={{ color: INK }}>nettoyage d’appartement à Lyon</Link>.
+              Pour une maison, précisez les étages et les escaliers :{' '}
+              <Link href="/nettoyage-maison-lyon" className="underline underline-offset-2" style={{ color: INK }}>nettoyage de maison à Lyon</Link>.
+            </p>
           </div>
           <div data-reveal className="rounded-2xl border p-9 md:p-11" style={{ backgroundColor: '#FFFFFF', borderColor: BORDER }}>
             <p className="text-6xl md:text-7xl font-bold" style={{ color: '#A8873B', letterSpacing: '-0.03em' }}>50 %</p>
