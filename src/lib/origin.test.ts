@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { resolveOrigin, originLabel } from './origin';
+import { resolveOrigin, originLabel, quoteOrigin } from './origin';
 
 const HOST = 'moncleanerpro.fr';
 
@@ -45,6 +45,25 @@ describe('resolveOrigin', () => {
 
   it('une valeur démesurée est tronquée', () => {
     expect(resolveOrigin(null, HOST, 'x'.repeat(400)).length).toBe(120);
+  });
+});
+
+describe('quoteOrigin', () => {
+  const slugs = ['nettoyage-bureaux-lyon'];
+  const page = slugs[0];
+  it('retrouve la page même quand le navigateur ne donne aucun référent', () => {
+    expect(quoteOrigin('direct', page, slugs)).toBe('/' + page);
+    expect(quoteOrigin('direct', 'accueil', slugs)).toBe('/');
+  });
+  it('conserve le domaine externe et le code de campagne', () => {
+    expect(quoteOrigin('google.fr', page, slugs)).toBe('google.fr → /' + page);
+    expect(quoteOrigin('fiche-google', page, slugs)).toBe('fiche-google → /' + page);
+  });
+  it('conserve les demandes historiques, sans ajouter de donnée libre', () => {
+    for (const value of [undefined, null, 'admin', '/secret', page + '?email=test', {}, 1])
+      expect(quoteOrigin('direct', value, slugs)).toBe('direct');
+    expect(quoteOrigin('/ancienne-page', page, slugs)).toBe('/' + page);
+    expect(quoteOrigin('x'.repeat(120), page, slugs)).toHaveLength(120);
   });
 });
 

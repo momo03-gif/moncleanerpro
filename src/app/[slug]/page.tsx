@@ -16,12 +16,16 @@ import type React from 'react';
 
 // Liens internes écrits en Markdown dans les textes ([libellé](/chemin)) → vrais liens.
 const LIEN_MD = /\[([^\]]+)\]\((?:https?:\/\/(?:www\.)?moncleanerpro\.fr)?(\/[^)\s]*)\)/g;
-function texteRiche(t: string) {
+function lienDevis(slug: string) {
+  return `/devis-en-ligne#depuis=${slug}`;
+}
+
+function texteRiche(t: string, slug: string) {
   const out: React.ReactNode[] = [];
   let last = 0;
   for (const m of t.matchAll(LIEN_MD)) {
     if (m.index! > last) out.push(t.slice(last, m.index));
-    out.push(<Link key={m.index} href={m[2]} className="underline underline-offset-2">{m[1]}</Link>);
+    out.push(<Link key={m.index} href={m[2] === '/devis-en-ligne' ? lienDevis(slug) : m[2]} className="underline underline-offset-2">{m[1]}</Link>);
     last = m.index! + m[0].length;
   }
   if (last < t.length) out.push(t.slice(last));
@@ -264,7 +268,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
           </nav>
           <div className="flex items-center gap-2">
             <a href={PHONE_HREF} className="hidden sm:inline-flex items-center px-3 py-2 text-sm font-semibold" style={{ color: INK }}>{PHONE}</a>
-            <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit</Link>
+            <Link href={lienDevis(p.slug)} className="mcp-btn mcp-btn-gold inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit</Link>
           </div>
         </div>
       </header>
@@ -282,9 +286,9 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
           <h1 className="mcp-rise mt-4 text-4xl md:text-5xl font-bold leading-[1.08]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
             {p.h1}
           </h1>
-          <p className="mcp-rise mt-6 max-w-2xl text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>{texteRiche(p.intro)}</p>
+          <p className="mcp-rise mt-6 max-w-2xl text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>{texteRiche(p.intro, p.slug)}</p>
           <div className="mcp-rise mt-8 flex flex-wrap gap-3" style={{ animationDelay: '240ms' }}>
-            <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit sous 24h</Link>
+            <Link href={lienDevis(p.slug)} className="mcp-btn mcp-btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit sous 24h</Link>
             <a href={PHONE_HREF} className="mcp-btn inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>{PHONE}</a>
           </div>
           {/* Preuve sociale au niveau du bouton : c'est là qu'elle lève l'hésitation. */}
@@ -370,8 +374,8 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
             {p.sections.map(s => (
               <div key={s.h2} data-reveal className="mb-10">
                 <h2>{s.h2}</h2>
-                {s.paragraphs?.map((t, i) => <p key={i}>{texteRiche(t)}</p>)}
-                {s.list && <ul>{s.list.map((it, i) => <li key={i}>{texteRiche(it)}</li>)}</ul>}
+                {s.paragraphs?.map((t, i) => <p key={i}>{texteRiche(t, p.slug)}</p>)}
+                {s.list && <ul>{s.list.map((it, i) => <li key={i}>{texteRiche(it, p.slug)}</li>)}</ul>}
               </div>
             ))}
           </div>
@@ -388,7 +392,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
                 {f.q}
                 <span className="ml-4 shrink-0 transition-transform group-open:rotate-45" style={{ color: GOLD }}>+</span>
               </summary>
-              <p className="mt-3 text-sm leading-relaxed" style={{ color: MUTED }}>{texteRiche(f.a)}</p>
+              <p className="mt-3 text-sm leading-relaxed" style={{ color: MUTED }}>{texteRiche(f.a, p.slug)}</p>
             </details>
           ))}
         </div>
@@ -448,7 +452,7 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
           <h2 className="text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>Parlons de votre besoin</h2>
           <p className="mt-4 max-w-xl mx-auto" style={{ color: '#B8B2A8' }}>Un devis écrit sous 24h, gratuit et sans engagement. Pour des locaux professionnels, nous passons voir les lieux avant de chiffrer.</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Demander un devis gratuit</Link>
+            <Link href={lienDevis(p.slug)} className="mcp-btn mcp-btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Demander un devis gratuit</Link>
             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-btn inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>Espace client</a>
           </div>
         </div>

@@ -165,7 +165,7 @@ export default function QuickQuote({ service, slug }: { service: string; slug: s
 
       <p className="mt-3 text-xs text-center leading-relaxed" style={{ color: MUTED }}>
         Vous préférez une estimation chiffrée immédiate ?{' '}
-        <Link href="/devis-en-ligne" className="mcp-link" style={{ color: INK, textDecorationLine: 'underline', textDecorationColor: BORDER, textUnderlineOffset: 3 }}>
+        <Link href={`/devis-en-ligne#depuis=${slug}`} className="mcp-link" style={{ color: INK, textDecorationLine: 'underline', textDecorationColor: BORDER, textUnderlineOffset: 3 }}>
           Utilisez l’estimation en ligne
         </Link>.
       </p>

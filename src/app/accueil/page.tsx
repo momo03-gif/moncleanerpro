@@ -275,7 +275,7 @@ export default function VitrinePage() {
             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer"
               className="mcp-btn hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-semibold border"
               style={{ borderColor: BORDER, color: INK }}>Espace client</a>
-            <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit</Link>
+            <Link href="/devis-en-ligne#depuis=accueil" className="mcp-btn mcp-btn-gold inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit</Link>
           </div>
         </div>
       </header>
@@ -297,7 +297,7 @@ export default function VitrinePage() {
               et des photos de chaque intervention à consulter dans votre espace.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Btn href="/devis-en-ligne" variant="gold">Demander un devis gratuit</Btn>
+              <Btn href="/devis-en-ligne#depuis=accueil" variant="gold">Demander un devis gratuit</Btn>
               <a href={PHONE_HREF} className="mcp-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: 'transparent', color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>
                 <Icon path={IconPhone} size={18} /> {PHONE}
               </a>
@@ -545,7 +545,7 @@ export default function VitrinePage() {
               ))}
             </ul>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Btn href="/devis-en-ligne" variant="gold">Estimer avec le crédit d’impôt</Btn>
+              <Btn href="/devis-en-ligne#depuis=accueil" variant="gold">Estimer avec le crédit d’impôt</Btn>
               <Btn href="/credit-impot-menage-domicile" variant="outline">Comment ça marche</Btn>
             </div>
             <p className="mt-6 text-sm" style={{ color: MUTED }}>
@@ -622,7 +622,7 @@ export default function VitrinePage() {
             Recevez un devis gratuit et transparent sous 24h, sans engagement.
           </p>
           <div data-reveal className="mt-9 flex flex-wrap justify-center gap-3">
-            <Btn href="/devis-en-ligne" variant="gold">Demander un devis gratuit</Btn>
+            <Btn href="/devis-en-ligne#depuis=accueil" variant="gold">Demander un devis gratuit</Btn>
             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: 'transparent', color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>
               <Icon path={IconUsers} size={18} /> Accéder à mon espace
             </a>
@@ -650,7 +650,7 @@ export default function VitrinePage() {
             <a href="#secteurs" className="mcp-link hover:opacity-80">Secteurs</a>
             <Link href="/avis-moncleanerpro" className="mcp-link hover:opacity-80">Avis clients</Link>
             <Link href="/blog" className="mcp-link hover:opacity-80">Blog</Link>
-            <Link href="/devis-en-ligne" className="mcp-link hover:opacity-80">Devis gratuit</Link>
+            <Link href="/devis-en-ligne#depuis=accueil" className="mcp-link hover:opacity-80">Devis gratuit</Link>
             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-link hover:opacity-80">Espace client</a>
             <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="mcp-link hover:opacity-80">Application Android</a>
           </div>

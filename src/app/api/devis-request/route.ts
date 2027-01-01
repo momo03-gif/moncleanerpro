@@ -1,3 +1,5 @@
+import { SEO_SLUGS } from '@/lib/seoPages';
+import { quoteOrigin } from '@/lib/origin';
 import { NextResponse } from 'next/server';
 import { getSupabaseAdmin } from '@/lib/supabaseAdmin';
 import { evaluerSpam } from '@/lib/spamScore';
@@ -56,7 +58,7 @@ export async function POST(req: Request) {
   const partnerLabel = String(body?.partnerLabel ?? '').trim();
   // D'où vient la demande (page SEO, domaine externe, campagne). Calculée côté
   // client, où seul le référent est connu. Voir src/lib/origin.ts.
-  const origine = String(body?.origin ?? '').trim().slice(0, 120);
+  const origine = quoteOrigin(String(body?.origin ?? ''), body?.quotePage, SEO_SLUGS);
   if (!clientName || !clientEmail) return NextResponse.json({ error: 'Nom et email requis.' }, { status: 200 });
 
   // ── Filtre anti-robot ──────────────────────────────────────────────────────
@@ -102,7 +104,8 @@ export async function POST(req: Request) {
   // pas : on réessaie sans elle. Perdre l'origine est regrettable ; perdre la
   // demande du client ne l'est pas — c'est exactement le bug du 28 août.
   if (error && /origine/.test(error.message)) {
-    const { origine: _drop, ...withoutOrigine } = row;
+    const withoutOrigine: Partial<typeof row> = { ...row };
+    delete withoutOrigine.origine;
     ({ error } = await admin.from('devis').insert(withoutOrigine));
   }
   if (error) { console.error('devis-request insert:', error.message); return NextResponse.json({ error: "Enregistrement impossible, réessayez." }, { status: 200 }); }

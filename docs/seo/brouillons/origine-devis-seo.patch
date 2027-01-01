@@ -1,0 +1,259 @@
+--- a/src/app/[slug]/page.tsx
++++ b/src/app/[slug]/page.tsx
+@@ -16,12 +16,16 @@
+ 
+ // Liens internes écrits en Markdown dans les textes ([libellé](/chemin)) → vrais liens.
+ const LIEN_MD = /\[([^\]]+)\]\((?:https?:\/\/(?:www\.)?moncleanerpro\.fr)?(\/[^)\s]*)\)/g;
+-function texteRiche(t: string) {
++function lienDevis(slug: string) {
++  return `/devis-en-ligne#depuis=${slug}`;
++}
++
++function texteRiche(t: string, slug: string) {
+   const out: React.ReactNode[] = [];
+   let last = 0;
+   for (const m of t.matchAll(LIEN_MD)) {
+     if (m.index! > last) out.push(t.slice(last, m.index));
+-    out.push(<Link key={m.index} href={m[2]} className="underline underline-offset-2">{m[1]}</Link>);
++    out.push(<Link key={m.index} href={m[2] === '/devis-en-ligne' ? lienDevis(slug) : m[2]} className="underline underline-offset-2">{m[1]}</Link>);
+     last = m.index! + m[0].length;
+   }
+   if (last < t.length) out.push(t.slice(last));
+@@ -264,7 +268,7 @@
+           </nav>
+           <div className="flex items-center gap-2">
+             <a href={PHONE_HREF} className="hidden sm:inline-flex items-center px-3 py-2 text-sm font-semibold" style={{ color: INK }}>{PHONE}</a>
+-            <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit</Link>
++            <Link href={lienDevis(p.slug)} className="mcp-btn mcp-btn-gold inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit</Link>
+           </div>
+         </div>
+       </header>
+@@ -282,9 +286,9 @@
+           <h1 className="mcp-rise mt-4 text-4xl md:text-5xl font-bold leading-[1.08]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
+             {p.h1}
+           </h1>
+-          <p className="mcp-rise mt-6 max-w-2xl text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>{texteRiche(p.intro)}</p>
++          <p className="mcp-rise mt-6 max-w-2xl text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>{texteRiche(p.intro, p.slug)}</p>
+           <div className="mcp-rise mt-8 flex flex-wrap gap-3" style={{ animationDelay: '240ms' }}>
+-            <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit sous 24h</Link>
++            <Link href={lienDevis(p.slug)} className="mcp-btn mcp-btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit sous 24h</Link>
+             <a href={PHONE_HREF} className="mcp-btn inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>{PHONE}</a>
+           </div>
+           {/* Preuve sociale au niveau du bouton : c'est là qu'elle lève l'hésitation. */}
+@@ -370,8 +374,8 @@
+             {p.sections.map(s => (
+               <div key={s.h2} data-reveal className="mb-10">
+                 <h2>{s.h2}</h2>
+-                {s.paragraphs?.map((t, i) => <p key={i}>{texteRiche(t)}</p>)}
+-                {s.list && <ul>{s.list.map((it, i) => <li key={i}>{texteRiche(it)}</li>)}</ul>}
++                {s.paragraphs?.map((t, i) => <p key={i}>{texteRiche(t, p.slug)}</p>)}
++                {s.list && <ul>{s.list.map((it, i) => <li key={i}>{texteRiche(it, p.slug)}</li>)}</ul>}
+               </div>
+             ))}
+           </div>
+@@ -388,7 +392,7 @@
+                 {f.q}
+                 <span className="ml-4 shrink-0 transition-transform group-open:rotate-45" style={{ color: GOLD }}>+</span>
+               </summary>
+-              <p className="mt-3 text-sm leading-relaxed" style={{ color: MUTED }}>{texteRiche(f.a)}</p>
++              <p className="mt-3 text-sm leading-relaxed" style={{ color: MUTED }}>{texteRiche(f.a, p.slug)}</p>
+             </details>
+           ))}
+         </div>
+@@ -448,7 +452,7 @@
+           <h2 className="text-3xl md:text-4xl font-bold" style={{ letterSpacing: '-0.02em' }}>Parlons de votre besoin</h2>
+           <p className="mt-4 max-w-xl mx-auto" style={{ color: '#B8B2A8' }}>Un devis écrit sous 24h, gratuit et sans engagement. Pour des locaux professionnels, nous passons voir les lieux avant de chiffrer.</p>
+           <div className="mt-8 flex flex-wrap justify-center gap-3">
+-            <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Demander un devis gratuit</Link>
++            <Link href={lienDevis(p.slug)} className="mcp-btn mcp-btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Demander un devis gratuit</Link>
+             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-btn inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>Espace client</a>
+           </div>
+         </div>
+--- a/src/app/accueil/page.tsx
++++ b/src/app/accueil/page.tsx
+@@ -275,7 +275,7 @@
+             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer"
+               className="mcp-btn hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-semibold border"
+               style={{ borderColor: BORDER, color: INK }}>Espace client</a>
+-            <Link href="/devis-en-ligne" className="mcp-btn mcp-btn-gold inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit</Link>
++            <Link href="/devis-en-ligne#depuis=accueil" className="mcp-btn mcp-btn-gold inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>Devis gratuit</Link>
+           </div>
+         </div>
+       </header>
+@@ -297,7 +297,7 @@
+               et des photos de chaque intervention à consulter dans votre espace.
+             </p>
+             <div className="mt-9 flex flex-wrap gap-3">
+-              <Btn href="/devis-en-ligne" variant="gold">Demander un devis gratuit</Btn>
++              <Btn href="/devis-en-ligne#depuis=accueil" variant="gold">Demander un devis gratuit</Btn>
+               <a href={PHONE_HREF} className="mcp-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: 'transparent', color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>
+                 <Icon path={IconPhone} size={18} /> {PHONE}
+               </a>
+@@ -545,7 +545,7 @@
+               ))}
+             </ul>
+             <div className="mt-9 flex flex-wrap gap-3">
+-              <Btn href="/devis-en-ligne" variant="gold">Estimer avec le crédit d’impôt</Btn>
++              <Btn href="/devis-en-ligne#depuis=accueil" variant="gold">Estimer avec le crédit d’impôt</Btn>
+               <Btn href="/credit-impot-menage-domicile" variant="outline">Comment ça marche</Btn>
+             </div>
+             <p className="mt-6 text-sm" style={{ color: MUTED }}>
+@@ -622,7 +622,7 @@
+             Recevez un devis gratuit et transparent sous 24h, sans engagement.
+           </p>
+           <div data-reveal className="mt-9 flex flex-wrap justify-center gap-3">
+-            <Btn href="/devis-en-ligne" variant="gold">Demander un devis gratuit</Btn>
++            <Btn href="/devis-en-ligne#depuis=accueil" variant="gold">Demander un devis gratuit</Btn>
+             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold" style={{ backgroundColor: 'transparent', color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.22)' }}>
+               <Icon path={IconUsers} size={18} /> Accéder à mon espace
+             </a>
+@@ -650,7 +650,7 @@
+             <a href="#secteurs" className="mcp-link hover:opacity-80">Secteurs</a>
+             <Link href="/avis-moncleanerpro" className="mcp-link hover:opacity-80">Avis clients</Link>
+             <Link href="/blog" className="mcp-link hover:opacity-80">Blog</Link>
+-            <Link href="/devis-en-ligne" className="mcp-link hover:opacity-80">Devis gratuit</Link>
++            <Link href="/devis-en-ligne#depuis=accueil" className="mcp-link hover:opacity-80">Devis gratuit</Link>
+             <a href={`${APP_URL}/login`} target="_blank" rel="noopener noreferrer" className="mcp-link hover:opacity-80">Espace client</a>
+             <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="mcp-link hover:opacity-80">Application Android</a>
+           </div>
+--- a/src/app/devis-en-ligne/PageClient.tsx
++++ b/src/app/devis-en-ligne/PageClient.tsx
+@@ -42,6 +42,7 @@
+   spark: S('<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/>'),
+ };
+ 
++type QuoteForm = { nom: string; tel: string; email: string; adresse: string; frequence: string; message: string; website: string };
+ type Sel = Record<string, { qty: number }>;
+ 
+ export default function DevisEnLignePage() {
+@@ -158,6 +159,8 @@
+           ].filter(Boolean).join(' — '),
+           ...(simQuote ? { simulation: simQuote.state } : { selection: sel }),
+           origin: origin.current,
++          // Ne transmettre que le nom public de la page, jamais l'URL complète.
++          quotePage: /^#depuis=([a-z0-9-]{1,90})$/.exec(window.location.hash)?.[1],
+         }),
+       });
+       const data = await res.json().catch(() => ({}));
+@@ -401,7 +404,7 @@
+ const fourchette = (p?: { min: number; max: number }) => (p ? `${money(p.min)} – ${money(p.max)}` : '…');
+ 
+ // ── Vue récap + formulaire ──
+-function Recap({ totals, sel, byName, simQuote, form, setForm, onBack, onHome, submit, busy, err }: { totals: { min: number; max: number; quote: string[]; incomplete: string[]; count: number; parNom?: Record<string, { min: number; max: number }> }; sel: Sel; byName: Map<string, Tarif>; simQuote: SimulatorSubmission | null; form: { nom: string; tel: string; email: string; adresse: string; frequence: string; message: string; website: string }; setForm: (f: any) => void; onBack: () => void; onHome: () => void; submit: () => void; busy: boolean; err: string }) {
++function Recap({ totals, sel, byName, simQuote, form, setForm, onBack, onHome, submit, busy, err }: { totals: { min: number; max: number; quote: string[]; incomplete: string[]; count: number; parNom?: Record<string, { min: number; max: number }> }; sel: Sel; byName: Map<string, Tarif>; simQuote: SimulatorSubmission | null; form: QuoteForm; setForm: React.Dispatch<React.SetStateAction<QuoteForm>>; onBack: () => void; onHome: () => void; submit: () => void; busy: boolean; err: string }) {
+   // ── Crédit d'impôt services à la personne ──
+   // Le particulier ne règle que la moitié (avance immédiate URSSAF). On ne
+   // l'annonce QUE si toute la sélection s'y prête : un Airbnb ou un local pro
+@@ -410,7 +413,7 @@
+     () => isEligibleSelection(Object.keys(sel).map(nom => { const t = byName.get(nom); return t ? classify(t).macro : ''; })),
+     [sel, byName],
+   );
+-  const set = (k: string, v: string) => setForm((f: any) => ({ ...f, [k]: v }));
++  const set = (k: keyof QuoteForm, v: string) => setForm((f) => ({ ...f, [k]: v }));
+   return (
+     <>
+       <button className="dv-crumb" onClick={onBack}><span dangerouslySetInnerHTML={{ __html: ICON.left }} /> Modifier ma sélection</button>
+--- a/src/lib/origin.ts
++++ b/src/lib/origin.ts
+@@ -44,6 +44,17 @@
+   return clean(url.hostname.replace(/^www\./, ''));
+ }
+ 
++// Le référent peut rester celui de la première visite après une navigation Next.
++// Garder le canal connu et ajouter la dernière page publique qui a mené au devis.
++export function quoteOrigin(origin: string, page: unknown, slugs: readonly string[]): string {
++  const source = clean(origin);
++  if (typeof page !== 'string' || (page !== 'accueil' && !slugs.includes(page))) return source;
++  const path = page === 'accueil' ? '/' : '/' + page;
++  if (!source || source === 'direct' || source.startsWith('/')) return path;
++  const combined = source + ' → ' + path;
++  return combined.length <= MAX ? combined : source;
++}
++
+ /** Libellé lisible pour l'écran d'administration. */
+ export function originLabel(origine: string | null | undefined): string {
+   const v = (origine ?? '').trim();
+--- a/src/app/api/devis-request/route.ts
++++ b/src/app/api/devis-request/route.ts
+@@ -1,3 +1,5 @@
++import { SEO_SLUGS } from '@/lib/seoPages';
++import { quoteOrigin } from '@/lib/origin';
+ import { NextResponse } from 'next/server';
+ import { getSupabaseAdmin } from '@/lib/supabaseAdmin';
+ import { evaluerSpam } from '@/lib/spamScore';
+@@ -56,7 +58,7 @@
+   const partnerLabel = String(body?.partnerLabel ?? '').trim();
+   // D'où vient la demande (page SEO, domaine externe, campagne). Calculée côté
+   // client, où seul le référent est connu. Voir src/lib/origin.ts.
+-  const origine = String(body?.origin ?? '').trim().slice(0, 120);
++  const origine = quoteOrigin(String(body?.origin ?? ''), body?.quotePage, SEO_SLUGS);
+   if (!clientName || !clientEmail) return NextResponse.json({ error: 'Nom et email requis.' }, { status: 200 });
+ 
+   // ── Filtre anti-robot ──────────────────────────────────────────────────────
+@@ -102,7 +104,8 @@
+   // pas : on réessaie sans elle. Perdre l'origine est regrettable ; perdre la
+   // demande du client ne l'est pas — c'est exactement le bug du 28 août.
+   if (error && /origine/.test(error.message)) {
+-    const { origine: _drop, ...withoutOrigine } = row;
++    const withoutOrigine: Partial<typeof row> = { ...row };
++    delete withoutOrigine.origine;
+     ({ error } = await admin.from('devis').insert(withoutOrigine));
+   }
+   if (error) { console.error('devis-request insert:', error.message); return NextResponse.json({ error: "Enregistrement impossible, réessayez." }, { status: 200 }); }
+--- a/src/lib/origin.test.ts
++++ b/src/lib/origin.test.ts
+@@ -1,5 +1,5 @@
+ import { describe, it, expect } from 'vitest';
+-import { resolveOrigin, originLabel } from './origin';
++import { resolveOrigin, originLabel, quoteOrigin } from './origin';
+ 
+ const HOST = 'moncleanerpro.fr';
+ 
+@@ -48,6 +48,25 @@
+   });
+ });
+ 
++describe('quoteOrigin', () => {
++  const slugs = ['nettoyage-bureaux-lyon'];
++  const page = slugs[0];
++  it('retrouve la page même quand le navigateur ne donne aucun référent', () => {
++    expect(quoteOrigin('direct', page, slugs)).toBe('/' + page);
++    expect(quoteOrigin('direct', 'accueil', slugs)).toBe('/');
++  });
++  it('conserve le domaine externe et le code de campagne', () => {
++    expect(quoteOrigin('google.fr', page, slugs)).toBe('google.fr → /' + page);
++    expect(quoteOrigin('fiche-google', page, slugs)).toBe('fiche-google → /' + page);
++  });
++  it('conserve les demandes historiques, sans ajouter de donnée libre', () => {
++    for (const value of [undefined, null, 'admin', '/secret', page + '?email=test', {}, 1])
++      expect(quoteOrigin('direct', value, slugs)).toBe('direct');
++    expect(quoteOrigin('/ancienne-page', page, slugs)).toBe('/' + page);
++    expect(quoteOrigin('x'.repeat(120), page, slugs)).toHaveLength(120);
++  });
++});
++
+ describe('originLabel', () => {
+   it('rend les valeurs lisibles pour l’admin', () => {
+     expect(originLabel('/femme-de-menage-lyon')).toBe('Page /femme-de-menage-lyon');
+--- a/docs/seo/brouillons/verifier-liens-publics.py
++++ b/docs/seo/brouillons/verifier-liens-publics.py
+@@ -55,7 +55,7 @@
+         page.close()
+     except Exception as exc:
+         return slug, 0, [str(exc)]
+-    errors = [label for label, url in expected if (clean(label), urljoin(ROOT,url)) not in page.anchors]
++    errors = [label for label, url in expected if (clean(label), urljoin(ROOT,url + ('#depuis=' + slug if url == '/devis-en-ligne' else ''))) not in page.anchors]
+     if "](" in "".join(page.text):
+         errors.append("syntaxe Markdown visible")
+     return slug, len(expected), errors
+--- a/src/components/QuickQuote.tsx
++++ b/src/components/QuickQuote.tsx
+@@ -165,7 +165,7 @@
+ 
+       <p className="mt-3 text-xs text-center leading-relaxed" style={{ color: MUTED }}>
+         Vous préférez une estimation chiffrée immédiate ?{' '}
+-        <Link href="/devis-en-ligne" className="mcp-link" style={{ color: INK, textDecorationLine: 'underline', textDecorationColor: BORDER, textUnderlineOffset: 3 }}>
++        <Link href={`/devis-en-ligne#depuis=${slug}`} className="mcp-link" style={{ color: INK, textDecorationLine: 'underline', textDecorationColor: BORDER, textUnderlineOffset: 3 }}>
+           Utilisez l’estimation en ligne
+         </Link>.
+       </p>

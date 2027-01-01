@@ -55,7 +55,7 @@ def verify(item):
         page.close()
     except Exception as exc:
         return slug, 0, [str(exc)]
-    errors = [label for label, url in expected if (clean(label), urljoin(ROOT,url)) not in page.anchors]
+    errors = [label for label, url in expected if (clean(label), urljoin(ROOT,url + ('#depuis=' + slug if url == '/devis-en-ligne' else ''))) not in page.anchors]
     if "](" in "".join(page.text):
         errors.append("syntaxe Markdown visible")
     return slug, len(expected), errors

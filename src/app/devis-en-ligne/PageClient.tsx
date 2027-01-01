@@ -42,6 +42,7 @@ const ICON: Record<string, string> = {
   spark: S('<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/>'),
 };
 
+type QuoteForm = { nom: string; tel: string; email: string; adresse: string; frequence: string; message: string; website: string };
 type Sel = Record<string, { qty: number }>;
 
 export default function DevisEnLignePage() {
@@ -158,6 +159,8 @@ export default function DevisEnLignePage() {
           ].filter(Boolean).join(' — '),
           ...(simQuote ? { simulation: simQuote.state } : { selection: sel }),
           origin: origin.current,
+          // Ne transmettre que le nom public de la page, jamais l'URL complète.
+          quotePage: /^#depuis=([a-z0-9-]{1,90})$/.exec(window.location.hash)?.[1],
         }),
       });
       const data = await res.json().catch(() => ({}));
@@ -401,7 +404,7 @@ function TicketLines({ sel, byName, onRemove, showPrice = false, prix = {} }: { 
 const fourchette = (p?: { min: number; max: number }) => (p ? `${money(p.min)} – ${money(p.max)}` : '…');
 
 // ── Vue récap + formulaire ──
-function Recap({ totals, sel, byName, simQuote, form, setForm, onBack, onHome, submit, busy, err }: { totals: { min: number; max: number; quote: string[]; incomplete: string[]; count: number; parNom?: Record<string, { min: number; max: number }> }; sel: Sel; byName: Map<string, Tarif>; simQuote: SimulatorSubmission | null; form: { nom: string; tel: string; email: string; adresse: string; frequence: string; message: string; website: string }; setForm: (f: any) => void; onBack: () => void; onHome: () => void; submit: () => void; busy: boolean; err: string }) {
+function Recap({ totals, sel, byName, simQuote, form, setForm, onBack, onHome, submit, busy, err }: { totals: { min: number; max: number; quote: string[]; incomplete: string[]; count: number; parNom?: Record<string, { min: number; max: number }> }; sel: Sel; byName: Map<string, Tarif>; simQuote: SimulatorSubmission | null; form: QuoteForm; setForm: React.Dispatch<React.SetStateAction<QuoteForm>>; onBack: () => void; onHome: () => void; submit: () => void; busy: boolean; err: string }) {
   // ── Crédit d'impôt services à la personne ──
   // Le particulier ne règle que la moitié (avance immédiate URSSAF). On ne
   // l'annonce QUE si toute la sélection s'y prête : un Airbnb ou un local pro
@@ -410,7 +413,7 @@ function Recap({ totals, sel, byName, simQuote, form, setForm, onBack, onHome, s
     () => isEligibleSelection(Object.keys(sel).map(nom => { const t = byName.get(nom); return t ? classify(t).macro : ''; })),
     [sel, byName],
   );
-  const set = (k: string, v: string) => setForm((f: any) => ({ ...f, [k]: v }));
+  const set = (k: keyof QuoteForm, v: string) => setForm((f) => ({ ...f, [k]: v }));
   return (
     <>
       <button className="dv-crumb" onClick={onBack}><span dangerouslySetInnerHTML={{ __html: ICON.left }} /> Modifier ma sélection</button>

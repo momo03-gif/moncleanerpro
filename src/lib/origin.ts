@@ -44,6 +44,17 @@ export function resolveOrigin(referrer: string | null | undefined, siteHost: str
   return clean(url.hostname.replace(/^www\./, ''));
 }
 
+// Le référent peut rester celui de la première visite après une navigation Next.
+// Garder le canal connu et ajouter la dernière page publique qui a mené au devis.
+export function quoteOrigin(origin: string, page: unknown, slugs: readonly string[]): string {
+  const source = clean(origin);
+  if (typeof page !== 'string' || (page !== 'accueil' && !slugs.includes(page))) return source;
+  const path = page === 'accueil' ? '/' : '/' + page;
+  if (!source || source === 'direct' || source.startsWith('/')) return path;
+  const combined = source + ' → ' + path;
+  return combined.length <= MAX ? combined : source;
+}
+
 /** Libellé lisible pour l'écran d'administration. */
 export function originLabel(origine: string | null | undefined): string {
   const v = (origine ?? '').trim();
