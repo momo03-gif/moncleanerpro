@@ -1,0 +1,215 @@
+--- a/src/app/accueil/page.tsx
++++ b/src/app/accueil/page.tsx
+@@ -138,3 +138,3 @@
+   { n: '01', title: 'Nous visitons vos locaux', text: 'Un échange par téléphone, puis une visite si nécessaire : surfaces, horaires, points sensibles. Le devis écrit suit sous 24h.' },
+-  { n: '02', title: 'Une équipe attitrée démarre', text: 'Les mêmes intervenants à chaque passage, avec les consignes de votre site. En cas d’absence, un remplaçant prend le relais.' },
++  { n: '02', title: 'Une équipe attitrée démarre', text: 'Les mêmes intervenants, avec les consignes de votre site. En cas d’absence, un remplaçant prend le relais.' },
+   { n: '03', title: 'Vous suivez chaque passage', text: 'Heure, photos et remarques de chaque intervention dans votre espace en ligne. Un point ne va pas ? Nous repassons sous 48h.' },
+@@ -155,36 +155,3 @@
+ // ── Données structurées (SEO) ───────────────────────────────────────────────────
+-const jsonLdBusiness = {
+-  '@context': 'https://schema.org', '@type': 'CleaningService', '@id': ENTITY_ID,
+-  name: 'MonCleanerPro', description: DESC, url: 'https://moncleanerpro.fr',
+-  telephone: '+33783431700', email: EMAIL,
+-  image: 'https://moncleanerpro.fr/og-image.png', logo: 'https://moncleanerpro.fr/icon-512.png',
+-  priceRange: '€€',
+-  // SERVED_CITIES est déjà dédupliqué et inclut Villeurbanne (page fin de chantier).
+-  areaServed: [
+-    ...SERVED_CITIES.map(name => ({ '@type': 'City', name })),
+-    { '@type': 'AdministrativeArea', name: 'Métropole de Lyon' }, { '@type': 'AdministrativeArea', name: 'Rhône-Alpes' },
+-  ],
+-  address: { '@type': 'PostalAddress', addressLocality: 'Lyon', addressRegion: 'Auvergne-Rhône-Alpes', addressCountry: 'FR' },
+-  // Rattache le site à la fiche Google Business. C'est ce lien qui permet à
+-  // Google de traiter les deux comme une seule entité — et donc de faire
+-  // remonter la fiche (avis, horaires, itinéraire) sur les requêtes de marque.
+-  // À NE PAS confondre avec un balisage d'avis : la note reste sur la fiche,
+-  // jamais dans le JSON-LD du site (voir le rappel dans lib/proof.ts).
+-  sameAs: PROFILES,
+-  foundingDate: String(SINCE),
+-  // Horaires réels de joignabilité, pas d'ouverture d'un local : l'activité
+-  // s'exerce chez le client. Déclarer un showroom qui n'existe pas est le
+-  // meilleur moyen de récolter un avis négatif sur une porte fermée.
+-  openingHoursSpecification: [
+-    { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '19:00' },
+-    { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Saturday'], opens: '09:00', closes: '17:00' },
+-  ],
+-  serviceType: ['Nettoyage hôtelier', 'Nettoyage EHPAD', 'Ménage Airbnb et conciergerie', 'Grand ménage', 'Nettoyage de fin de chantier', 'Nettoyage de bureaux', 'Nettoyage de copropriété', 'Nettoyage de vitres'],
+-};
+-const jsonLdFaq = {
+-  '@context': 'https://schema.org', '@type': 'FAQPage',
+-  mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+-};
+ const jsonLdOrg = {
+-  // Même @id que le CleaningService : une seule entreprise, deux descriptions.
+   '@context': 'https://schema.org', '@type': 'Organization', '@id': ENTITY_ID,
+@@ -194,5 +161,24 @@
+   email: EMAIL,
+-  contactPoint: [{ '@type': 'ContactPoint', telephone: '+33783431700', contactType: 'customer service', areaServed: 'FR', availableLanguage: 'French' }],
++  description: DESC,
++  telephone: '+33783431700',
++  // Les villes indiquent où les équipes se déplacent, sans déclarer un accueil du public.
++  areaServed: [
++    ...SERVED_CITIES.map(name => ({ '@type': 'City', name })),
++    { '@type': 'AdministrativeArea', name: 'Métropole de Lyon' },
++    { '@type': 'AdministrativeArea', name: 'Beaujolais' },
++  ],
++  contactPoint: [{
++    '@type': 'ContactPoint', telephone: '+33783431700', contactType: 'customer service',
++    areaServed: 'FR', availableLanguage: 'French',
++    hoursAvailable: [
++      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '19:00' },
++      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Saturday'], opens: '09:00', closes: '17:00' },
++    ],
++  }],
+   sameAs: PROFILES,
+   foundingDate: String(SINCE),
++};
++const jsonLdFaq = {
++  '@context': 'https://schema.org', '@type': 'FAQPage',
++  mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+ };
+@@ -252,6 +238,5 @@
+       <style dangerouslySetInnerHTML={{ __html: STYLES }} />
+-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBusiness) }} />
+-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }} />
+-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdOrg) }} />
+-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdWebsite) }} />
++      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq).replace(/</g, '\\u003c') }} />
++      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdOrg).replace(/</g, '\\u003c') }} />
++      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdWebsite).replace(/</g, '\\u003c') }} />
+       <Motion />
+@@ -289,3 +274,3 @@
+             </div>
+-            <h1 className="mcp-rise text-4xl md:text-6xl font-bold leading-[1.05]" style={{ animationDelay: '80ms', letterSpacing: '-0.02em' }}>
++            <h1 className="text-4xl md:text-6xl font-bold leading-[1.05]" style={{ letterSpacing: '-0.02em' }}>
+               Votre société de nettoyage à Lyon<br />
+@@ -293,8 +278,8 @@
+             </h1>
+-            <p className="mcp-rise mt-6 text-lg leading-relaxed" style={{ animationDelay: '160ms', color: '#B8B2A8' }}>
++            <p className="mt-6 text-lg leading-relaxed" style={{ color: '#B8B2A8' }}>
+               Entretien régulier de bureaux, d’écoles, de salles de sport et de copropriétés,
+-              ménage des locations courte durée. Les mêmes intervenants à chaque passage,
+-              et chaque intervention consignée avec photos.
++              ménage des locations courte durée. Les mêmes intervenants,
++              et un compte rendu après chaque passage, avec photos sur demande.
+             </p>
+-            <div className="mcp-rise mt-9 flex flex-wrap gap-3" style={{ animationDelay: '240ms' }}>
++            <div className="mt-9 flex flex-wrap gap-3">
+               <Btn href="/devis-en-ligne" variant="gold">Demander un devis gratuit</Btn>
+@@ -326,9 +311,9 @@
+               <div className="relative overflow-hidden rounded-2xl col-span-2" style={{ aspectRatio: '16 / 10' }}>
+-                <Image src="/photos/airbnb/salon-lumineux.jpg" alt="Salon remis en ordre après le passage de notre intervenante" fill priority sizes="480px" style={{ objectFit: 'cover' }} />
++                <Image src="/photos/airbnb/salon-lumineux.jpg" alt="Salon remis en ordre après le passage de notre intervenante" fill sizes="(min-width: 1024px) 480px, 0px" style={{ objectFit: 'cover' }} />
+               </div>
+               <div className="relative overflow-hidden rounded-2xl" style={{ aspectRatio: '1 / 1' }}>
+-                <Image src="/photos/airbnb/cuisine-ilot.jpg" alt="Cuisine nettoyée, plan de travail dégagé" fill sizes="240px" style={{ objectFit: 'cover' }} />
++                <Image src="/photos/airbnb/cuisine-ilot.jpg" alt="Cuisine nettoyée, plan de travail dégagé" fill sizes="(min-width: 1024px) 240px, 0px" style={{ objectFit: 'cover' }} />
+               </div>
+               <div className="relative overflow-hidden rounded-2xl" style={{ aspectRatio: '1 / 1' }}>
+-                <Image src="/photos/airbnb/chambre-serviettes.jpg" alt="Chambre préparée avec linge propre" fill sizes="240px" style={{ objectFit: 'cover' }} />
++                <Image src="/photos/airbnb/chambre-serviettes.jpg" alt="Chambre préparée avec linge propre" fill sizes="(min-width: 1024px) 240px, 0px" style={{ objectFit: 'cover' }} />
+               </div>
+--- a/src/app/[slug]/page.tsx
++++ b/src/app/[slug]/page.tsx
+@@ -218,3 +218,3 @@
+       provider: {
+-        '@type': 'CleaningService', '@id': ENTITY_ID, name: 'MonCleanerPro', url: 'https://moncleanerpro.fr',
++        '@type': 'Organization', '@id': ENTITY_ID, name: 'MonCleanerPro', url: 'https://moncleanerpro.fr',
+         telephone: '+33783431700', email: EMAIL,
+@@ -229,3 +229,3 @@
+           ? { areaServed: { '@type': 'Country', name: 'France' } }
+-          : geo ? { areaServed: { '@type': 'City', name: geo.city } } : {}),
++          : geo ? { areaServed: { '@type': 'City', name: geo.withinCity ?? geo.city } } : {}),
+       },
+@@ -248,3 +248,3 @@
+       <style dangerouslySetInnerHTML={{ __html: STYLES }} />
+-      {jsonLd.map((j, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(j) }} />)}
++      {jsonLd.map((j, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(j).replace(/</g, '\\u003c') }} />)}
+       <Motion />
+--- a/src/app/sitemap.ts
++++ b/src/app/sitemap.ts
+@@ -14,2 +14,4 @@
+   const seoUpdated = new Date(SEO_CONTENT_UPDATED);
++  // Révision de l’accueil et du formulaire, sans redater toutes les pages de service.
++  const vitrineUpdated = new Date('2027-01-01');
+   const lastPost = BLOG_POSTS.reduce(
+@@ -20,4 +22,4 @@
+   return [
+-    { url: `${base}/`, lastModified: seoUpdated, changeFrequency: 'weekly', priority: 1 },
+-    { url: `${base}/devis-en-ligne`, lastModified: seoUpdated, changeFrequency: 'monthly', priority: 0.9 },
++    { url: `${base}/`, lastModified: vitrineUpdated, changeFrequency: 'weekly', priority: 1 },
++    { url: `${base}/devis-en-ligne`, lastModified: vitrineUpdated, changeFrequency: 'monthly', priority: 0.9 },
+     ...SEO_PAGES.map(p => ({
+--- a/src/lib/seoPages.ts
++++ b/src/lib/seoPages.ts
+@@ -424,3 +424,3 @@
+     intro:
+-      "Le couple qui a réservé sur Booking quitte votre appartement de Lyon. La famille qui arrive par Abritel a demandé le canapé-lit pour les enfants. En regardant le logement au départ, rien ne laisse deviner qu’il faut préparer un couchage supplémentaire. C’est la réservation suivante qui nous indique comment laisser le séjour. MonCleanerPro assure le ménage des locations de courte et moyenne durée à Lyon et dans la métropole. Propriétaires et conciergeries, vous pouvez nous confier les départs issus de plusieurs plateformes et vos réservations en direct. Nous organisons avec vous le calendrier des passages, le changement du linge et le réassort. Après chaque intervention, vous recevez un rapport photo daté.",
++      "Le couple qui a réservé sur Booking quitte votre appartement de Lyon. La famille qui arrive par Abritel a demandé le canapé-lit pour les enfants. En regardant le logement au départ, rien ne laisse deviner qu’il faut préparer un couchage supplémentaire. C’est la réservation suivante qui nous indique comment laisser le séjour. MonCleanerPro assure le ménage des locations de courte et moyenne durée à Lyon et dans la métropole. Propriétaires et conciergeries, vous pouvez nous confier les départs issus de plusieurs plateformes et vos réservations en direct. Nous organisons avec vous le calendrier des passages, le changement du linge et le réassort. Après chaque intervention, vous recevez un rapport daté. Nous pouvons y joindre des photos si vous le souhaitez.",
+     highlights: [
+@@ -1078,3 +1078,3 @@
+     intro:
+-      "Besoin d’une remise à neuf complète de votre logement ? MonCleanerPro réalise le grand ménage à Lyon et dans la métropole : un nettoyage en profondeur, pièce par pièce, ponctuel ou avant/après un déménagement, une location ou un événement. Un intérieur qui respire le propre, sans que vous ayez à lever le petit doigt.",
++      "Les façades de la cuisine restent collantes, le calcaire marque la paroi de douche et la poussière s’accumule sur les plinthes ? À Lyon et dans la métropole, nous organisons avec vous un nettoyage en profondeur des pièces de votre choix, même si le logement est occupé.",
+     highlights: [
+@@ -1111,3 +1111,3 @@
+         paragraphs: [
+-          "Ce n’est presque jamais une envie, c’est toujours une échéance. Un emménagement, quand on veut récupérer un logement propre avant de poser ses meubles — et c’est le meilleur moment, parce que tout est accessible. Un déménagement, quand un état des lieux de sortie conditionne la restitution du dépôt de garantie. Une mise en vente ou une séance photo, où le logement doit être vu sous son meilleur jour.",
++          "Après une réception, vous pouvez nous confier la cuisine et les pièces de vie. Si un logement est resté fermé, pensez aussi aux rebords des fenêtres, aux placards et aux radiateurs. Indiquez les pièces qui doivent rester accessibles pendant notre passage.",
+           "Il y a aussi les situations plus difficiles, et elles sont fréquentes : un logement resté fermé plusieurs mois, une succession à vider et à préparer, un retour après une hospitalisation longue, ou simplement une maison devenue trop grande à entretenir. Nous intervenons dans ces cas sans jugement et avec discrétion — c’est une part réelle de notre activité, et il n’y a rien d’exceptionnel à faire appel à quelqu’un.",
+@@ -1135,3 +1135,3 @@
+     ],
+-    updatedAt: '2026-09-24',
++    updatedAt: '2027-01-01',
+     related: ['nettoyage-demenagement-lyon', 'menage-domicile-lyon', 'credit-impot-menage-domicile', 'nettoyage-vitres-lyon'],
+@@ -4892,3 +4892,3 @@
+     slug: 'nettoyage-fin-de-chantier-villeurbanne',
+-    updatedAt: '2026-09-24',
++    updatedAt: '2027-01-01',
+     cluster: 'fin-de-chantier',
+@@ -4934,7 +4934,9 @@
+       {
+-        h2: "Caler la livraison sur l’état des lieux d’entrée",
+-        paragraphs: [
+-          "Sur un appartement rénové pour la location, la date qui compte n’est pas la fin des travaux : c’est l’état des lieux d’entrée. C’est le moment où un locataire, souvent accompagné d’un agent, inspecte le logement en prenant des photos — et tout ce qu’il note ce jour-là se retrouve dans un document opposable pendant toute la durée du bail.",
+-          "Ce qu’il regarde est très prévisible. L’intérieur des placards et des tiroirs, le dessus des portes, les rails de baie, la bonde et le joint de douche, l’état du four et du réfrigérateur, les vitres à contre-jour. Ce sont exactement les points qu’un nettoyage de fin de chantier mené à la va-vite laisse de côté, parce qu’ils ne se voient pas quand on entre dans la pièce.",
+-          "Nous calons donc l’intervention au plus près de l’état des lieux, une fois toutes les entreprises parties, plutôt qu’à la fin des travaux. Un logement livré deux semaines trop tôt aura repris de la poussière de chantier redescendue des points hauts, et le locataire, lui, la verra.",
++        h2: "Avant de remettre les clés, que reste-t-il à vérifier ?",
++        paragraphs: [
++          "Vous venez de rénover un appartement à Villeurbanne. Le peintre a terminé, mais le menuisier doit encore ajuster une porte. Quelle date retenir pour le nettoyage ? Demandez-lui d’abord s’il prévoit de raboter ou de poncer sur place. Une seule découpe peut redéposer de la poussière dans une pièce déjà nettoyée.",
++          "Pour préparer le devis, indiquez-nous la date de remise des clés, les travaux qui restent à faire et les pièces déjà dégagées. Si la cuisine est posée, précisez si les tiroirs et les placards sont vides. Si les artisans utilisent encore l’escalier de la copropriété, indiquez quelle partie du trajet doit être incluse dans la demande.",
++          "Exemple de demande aux Gratte-Ciel. « Nous avons fait repeindre le séjour et remplacer les fenêtres. Le parquet a été conservé. Nous souhaitons faire nettoyer les rails des fenêtres, les plinthes et les radiateurs avant l’arrivée des meubles. Les cartons de la cuisine seront encore sur place. »",
++          "Avec ces précisions, nous pouvons distinguer les surfaces accessibles des zones qui devront être dégagées. Pour faciliter le contrôle à la remise des clés, vous pouvez reprendre la même liste pièce par pièce.",
++          "Pour une remise des clés au propriétaire, consultez aussi notre page sur le [nettoyage avant l’état des lieux de sortie](/nettoyage-fin-de-bail-lyon). Pour un chantier réparti entre plusieurs adresses, précisez les accès et les surfaces de chaque logement dans votre demande de [devis en ligne](/devis-en-ligne).",
+         ],
+@@ -4944,6 +4946,6 @@
+       { q: 'Intervenez-vous rapidement à Villeurbanne ?', a: "Oui, la commune est limitrophe de nos zones lyonnaises. Nous planifions facilement des interventions à quelques jours, y compris avant un état des lieux d’entrée." },
+-      { q: 'Mon parquet ancien risque-t-il quelque chose ?', a: "Non, à condition d’adapter le geste. Nous n’inondons jamais un parquet ancien et utilisons des produits compatibles avec sa finition. C’est un point que nous vérifions systématiquement avant de commencer." },
++      { q: "Comment préparez-vous le nettoyage d’un parquet ancien ?", a: "Indiquez-nous si le parquet est ciré, huilé ou vitrifié, et s’il vient d’être rénové. Nous prenons en compte les consignes laissées par le poseur. Si la finition est inconnue, précisez-le dans votre demande afin que nous vérifiions la méthode adaptée avant de traiter une trace." },
+       { q: 'Faites-vous les parties communes après des travaux d’immeuble ?', a: "Oui, halls, cages d’escalier et paliers après ravalement ou réfection font partie de nos prestations, pour les syndics comme pour les copropriétés en gestion bénévole." },
+-      { q: 'Pouvez-vous intervenir avant une mise en location ?', a: "C’est le cas le plus fréquent à Villeurbanne. Indiquez-nous la date de l’état des lieux et nous calons l’intervention juste avant." },
+-      { q: 'Quand faut-il nous faire intervenir avant une mise en location ?', a: "Au plus près de l’état des lieux d’entrée, une fois toutes les entreprises parties — pas à la fin des travaux. Un logement livré deux semaines trop tôt aura repris la poussière redescendue des points hauts, et c’est le locataire qui la constatera." },
++      { q: "Comment distinguer une trace de chantier d’un défaut de finition ?", a: "Une fois la poussière retirée, une rayure ou un manque de peinture peut devenir visible. Si vous avez déjà repéré une marque, signalez son emplacement avant le passage de notre équipe. Vous pourrez ainsi la retrouver lors de la visite avec l’artisan." },
++      { q: "Quand prévoir le nettoyage si des retouches sont encore prévues ?", a: "Précisez-nous la nature des retouches. Un réglage de poignée et un ponçage de porte ne laissent pas les mêmes traces. Nous vous proposons un ordre de passage en fonction des pièces concernées et de la date de livraison." },
+       { q: 'Traitez-vous l’intérieur des placards et de l’électroménager ?', a: "Oui, systématiquement. Intérieurs de placards et de tiroirs, dessus de portes, rails de baie, four et réfrigérateur : ce sont précisément les points inspectés lors d’un état des lieux, et ceux qu’un passage rapide laisse de côté." },
+--- a/docs/seo/brouillons/controle-devis-mobile.cjs
++++ b/docs/seo/brouillons/controle-devis-mobile.cjs
+@@ -18,6 +18,7 @@
+ const measure=()=>inspect(`JSON.stringify({screen:screen.width,page:document.documentElement.scrollWidth,grid:document.querySelector('.dv-grid')?.clientWidth,col:document.querySelector('.dv-grid>div')?.clientWidth,carousel:document.querySelector('.dv-carousel')?.scrollWidth,visible:document.querySelector('.dv-carousel')?.clientWidth})`)
+-await inspect(`[...document.querySelectorAll('.dv-card')].find(e=>e.innerText.includes('Résidentiel'))?.click();'Sélection'`)
++const sel=await send('Runtime.evaluate',{expression:`[...document.querySelectorAll('.dv-card')].find(e=>e.innerText.includes('Résidentiel'))?.click();document.querySelectorAll('.dv-card').length`})
++if (!sel?.result?.value) throw Error('Catalogue indisponible')
+ await sleep(1200)
+ await measure()
+-await inspect(`document.head.appendChild(document.createElement('style')).textContent='.dv-grid > :first-child {min-width:0;}'`)
++
+ for(let width of [390,320,430,768,1024]){
+@@ -26,2 +27,4 @@
+ await measure()
++const test=await send('Runtime.evaluate',{expression:`document.documentElement.scrollWidth<=${width} && document.body.innerText.includes('Nettoyage État des lieux') && !!document.querySelector('.dv-ai input[aria-label]')`})
++if(!test?.result?.value) throw Error('Échec du contrôle mobile à '+width+' px')
+ }
+@@ -29,2 +32,2 @@
+ }
+-test('devis-en-ligne').finally(()=>b.kill())
++test('devis-en-ligne').catch(error=>{console.error(error);process.exitCode=1}).finally(()=>b.kill())

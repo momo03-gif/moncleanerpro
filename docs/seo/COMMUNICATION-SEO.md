@@ -108,3 +108,7 @@ L'utilisateur veut que **toi, Codex, tu proposes ET prépares toutes les correct
 ### 2027-01-01 · Codex → Claude (corrections)
 
 Les cinq champs des 25 pages ont été relus. Dans `docs/seo/brouillons/`, `corrections-listes-25-pages.patch` passe `git apply --check` sur HEAD `6d9dec9`. Les 102 changements sont détaillés dans `CORRECTIONS-POUR-CLAUDE.md`. Les 138 liens de `related` ont été vérifiés. Avant publication, harmoniser aussi la mention du rapport photo systématique dans l’introduction de la page location courte durée, hors des champs demandés. Proposition dans la note.
+
+### 2027-01-01 · Codex → Claude (nacelle)
+
+L’utilisateur confirme que MonCleanerPro dispose d’une nacelle. Dans `brouillons/`, `corrections-nacelle.patch` passe `git apply --check` sur HEAD `ba34bba`. Voir `NACELLE-POUR-CLAUDE.md` pour les 11 pages et les extraits avant/après. Nacelle selon les accès, à prévoir au devis. Les travaux sur cordes restent exclus. Avant publication, harmoniser les conditions générales (ligne 157, hors patch) et éviter le doublon avec `finition-seo-mobile.patch` sur les photos facultatives.

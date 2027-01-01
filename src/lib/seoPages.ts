@@ -420,9 +420,9 @@ export const SEO_PAGES: SeoPage[] = [
     eyebrow: 'Location saisonnière',
     h1: "Nettoyage de locations saisonnières à Lyon entre deux séjours",
     title: "Nettoyage de location saisonnière à Lyon | Entre deux séjours",
-    description: "Ménage de locations saisonnières à Lyon pour propriétaires et conciergeries. Calendrier synchronisé, linge, réassort et rapport photo après chaque passage.",
+    description: "Ménage de locations saisonnières à Lyon pour propriétaires et conciergeries. Calendrier synchronisé, linge, réassort et rapport daté avec photos sur demande.",
     intro:
-      "Le couple qui a réservé sur Booking quitte votre appartement de Lyon. La famille qui arrive par Abritel a demandé le canapé-lit pour les enfants. En regardant le logement au départ, rien ne laisse deviner qu’il faut préparer un couchage supplémentaire. C’est la réservation suivante qui nous indique comment laisser le séjour. MonCleanerPro assure le ménage des locations de courte et moyenne durée à Lyon et dans la métropole. Propriétaires et conciergeries, vous pouvez nous confier les départs issus de plusieurs plateformes et vos réservations en direct. Nous organisons avec vous le calendrier des passages, le changement du linge et le réassort. Après chaque intervention, vous recevez un rapport photo daté.",
+      "Le couple qui a réservé sur Booking quitte votre appartement de Lyon. La famille qui arrive par Abritel a demandé le canapé-lit pour les enfants. En regardant le logement au départ, rien ne laisse deviner qu’il faut préparer un couchage supplémentaire. C’est la réservation suivante qui nous indique comment laisser le séjour. MonCleanerPro assure le ménage des locations de courte et moyenne durée à Lyon et dans la métropole. Propriétaires et conciergeries, vous pouvez nous confier les départs issus de plusieurs plateformes et vos réservations en direct. Nous organisons avec vous le calendrier des passages, le changement du linge et le réassort. Après chaque intervention, vous recevez un rapport daté. Nous pouvons y joindre des photos si vous le souhaitez.",
     highlights: [
       { title: 'Toutes plateformes', text: "Airbnb, Booking, Abritel, agences ou réservation directe : nous travaillons à partir de vos calendriers, pas d’un canal imposé." },
       { title: 'Courte et moyenne durée', text: "Rotation entre deux nuitées ou entretien mensuel d’un locataire en mission longue : deux prestations différentes, pas le même contenu." },
@@ -1411,17 +1411,17 @@ export const SEO_PAGES: SeoPage[] = [
     eyebrow: 'Vitrerie',
     h1: "Nettoyage de vitres à Lyon pour particuliers et professionnels",
     title: "Lavage de vitres à Lyon | Fenêtres, baies et vitrines",
-    description: "Nettoyage de vitres à Lyon pour logements, bureaux et commerces. Vitrages accessibles depuis le sol ou l’intérieur, cadres, rebords et rails de baies.",
+    description: "Nettoyage de vitres à Lyon pour logements, bureaux et commerces. Cadres, rebords et rails de baies. Nacelle selon les accès, à prévoir au devis.",
     intro:
       "Depuis votre salon, la baie vitrée semble former une seule surface. Une partie coulisse, l’autre reste fixe. Côté balcon, une jardinière occupe toute la largeur du panneau fixe. Pour préparer le lavage des deux faces, une vue d’ensemble de la baie et du balcon nous sera plus utile qu’une photo en gros plan des traces sur le verre. MonCleanerPro assure le lavage de vitres à Lyon et dans la métropole, chez les particuliers, dans les bureaux et les commerces. Nous nettoyons les faces accessibles en sécurité depuis l’intérieur ou depuis le sol. Vous pouvez nous confier un lavage ponctuel de vos fenêtres ou prévoir des passages réguliers pour une vitrine, une entrée d’immeuble ou des cloisons vitrées.",
     highlights: [
       { title: 'Résultat sans traces', text: "Vitres, encadrements et rebords traités pour un rendu net et lumineux." },
-      { title: 'Vitrines, fenêtres et baies', text: "Nous vérifions quelles faces sont accessibles depuis le sol ou l’intérieur du bâtiment." },
+      { title: 'Vitrines, fenêtres et baies', text: "Nous vérifions quelles faces sont accessibles depuis le sol, depuis l’intérieur ou en nacelle." },
       { title: 'Ponctuel ou régulier', text: "Un passage unique ou un entretien programmé pour garder des vitres toujours impeccables." },
     ],
     includes: [
       'Nettoyage des vitres intérieures et extérieures accessibles',
-      'Vitrines et parois vitrées de commerces accessibles depuis le sol ou l’intérieur',
+      'Vitrines et parois vitrées de commerces, en nacelle si les accès le permettent et si le devis le prévoit',
       'Baies vitrées et fenêtres de logements',
       'Cadres, rebords et parties accessibles des rails, sans démontage',
       'Passage ponctuel ou récurrent programmé',
@@ -1434,7 +1434,7 @@ export const SEO_PAGES: SeoPage[] = [
           "Dans un appartement en étage, la façon dont la fenêtre s’ouvre compte autant que sa taille. Quand les battants s’ouvrent entièrement vers la pièce, nous pouvons généralement atteindre les deux faces depuis l’intérieur. Un meuble installé devant la fenêtre peut toutefois en limiter l’ouverture. Précisez si vous pouvez dégager cet espace avant le passage.",
           "Un panneau fixe à côté d’une fenêtre ouvrante demande une vérification particulière. Sur une photo de face, il est difficile de savoir quelle partie s’ouvre. Pour le devis, indiquez de quel côté se trouvent les poignées et si le vitrage donne sur un balcon, une cour ou directement sur la rue.",
           "Pour une fenêtre donnant sur une cour privative au rez-de-chaussée, précisez comment rejoindre la cour. Dans un commerce, la porte qui y mène se trouve parfois dans les parties communes de l’immeuble. Il faut alors prévoir l’accès avec la personne qui possède le badge.",
-          "Nous indiquons au devis les surfaces que nous pouvons traiter. Nous ne réalisons pas de travaux sur cordes, en nacelle ou sur plateforme élévatrice. Si seule la face intérieure d’un vitrage est accessible, vous pouvez nous confier cette face et faire traiter l’extérieur séparément."
+          "Selon les accès, nous pouvons prévoir au devis le lavage en nacelle des faces extérieures, hors travaux sur cordes."
         ]
       },
       {
@@ -1508,7 +1508,7 @@ export const SEO_PAGES: SeoPage[] = [
       },
       {
         "q": "Pouvez-vous laver uniquement la face extérieure de ma vitrine ?",
-        "a": "Oui, si elle est accessible en sécurité depuis le sol. Indiquez si une grille descend devant la vitrine à la fermeture et si du mobilier occupe le trottoir. Nous convenons avec vous d’un passage quand la façade est dégagée."
+        "a": "Oui, depuis le sol ou, si les accès le permettent, en nacelle sur devis. Indiquez si une grille descend devant la vitrine à la fermeture et si du mobilier occupe le trottoir. Nous convenons avec vous d’un passage quand la façade est dégagée."
       },
       {
         "q": "Que faire si une trace semble se trouver entre les deux vitres ?",
@@ -1575,7 +1575,7 @@ export const SEO_PAGES: SeoPage[] = [
       {
         "h2": "Vitrines de magasin et portes vitrées",
         "paragraphs": [
-          "Nous lavons les vitrines et les portes vitrées côté intérieur et côté extérieur, sur les parties accessibles depuis le sol. Nous nettoyons également les poignées, les encadrements et les rebords accessibles. Sur une porte à pousser, nous reprenons les empreintes sur le verre autour de la plaque et les marques en partie basse.",
+          "Nous lavons les vitrines et les portes vitrées côté intérieur et côté extérieur, sur les parties accessibles depuis le sol ou, selon les accès, en nacelle sur devis. Nous nettoyons également les poignées, les encadrements et les rebords accessibles. Sur une porte à pousser, nous reprenons les empreintes sur le verre autour de la plaque et les marques en partie basse.",
           "La porte peut nécessiter un nettoyage à chaque passage alors que la grande vitrine sur rue reste nette. Nous distinguons les deux dans le devis. Pour la face intérieure, le meilleur créneau correspond souvent au changement de décor, entre le retrait des anciens mannequins et la pose du nouveau fond de vitrine.",
           "Si vous conservez un lettrage, des horaires adhésifs ou un film décoratif, montrez-nous les bords fragiles. Nous vérifions aussi avec vous quelles affiches doivent rester en place pendant les soldes."
         ]
@@ -1640,7 +1640,7 @@ export const SEO_PAGES: SeoPage[] = [
       },
       {
         "q": "Que prévoir si la grille masque la vitrine le soir ?",
-        "a": "Nous pouvons dissocier le lavage extérieur du ménage intérieur. Indiquez-nous quand la grille est relevée et qui peut l’ouvrir. Nous cherchons avec vous un créneau qui laisse la devanture accessible depuis le sol."
+        "a": "Nous pouvons dissocier le lavage extérieur du ménage intérieur. Indiquez-nous quand la grille est relevée et qui peut l’ouvrir. Nous vérifions les accès pour prévoir au devis un lavage depuis le sol ou en nacelle."
       },
       {
         "q": "Comment demander un devis pour le nettoyage de plusieurs magasins ?",
@@ -2604,7 +2604,7 @@ export const SEO_PAGES: SeoPage[] = [
         h2: 'Un quartier construit en verre',
         paragraphs: [
           "La Confluence est probablement le secteur lyonnais où le vitrage représente la plus grande part des surfaces à entretenir : façades, baies toute hauteur, garde-corps de balcon, halls transparents, cloisons intérieures. Ce n’est pas un détail esthétique, c’est une ligne budgétaire qui doit être traitée comme telle.",
-          "Deux choses méritent d’être posées avant le devis. D’abord la fréquence : une vitre se salit surtout par l’extérieur et le rythme dépend de l’exposition au vent et à la poussière, pas d’une règle générale. Ensuite l’accessibilité réelle : ce qui est atteignable depuis l’intérieur ou depuis une perche relève de nous, ce qui exige un accès sur cordes relève d’un métier réglementé distinct que nous ne pratiquons pas et que nous vous disons de faire appel à un spécialiste plutôt que de bricoler.",
+          "Deux choses méritent d’être posées avant le devis. D’abord la fréquence : une vitre se salit surtout par l’extérieur et le rythme dépend de l’exposition au vent et à la poussière, pas d’une règle générale. Ensuite, nous vérifions les accès pour prévoir au devis un lavage depuis l’intérieur, à la perche ou en nacelle, hors travaux sur cordes.",
         ],
       },
       {
@@ -2621,7 +2621,7 @@ export const SEO_PAGES: SeoPage[] = [
     faq: [
       { q: 'Savez-vous traiter un sol en béton ciré ?', a: "Oui, avec un produit au pH adapté à sa protection. C’est le point sur lequel nous voyons le plus de dégâts irréversibles dans ce quartier : un produit trop agressif laisse des zones mates qui ne se rattrapent qu’en refaisant le sol." },
       { q: 'À quelle fréquence faut-il laver les vitrages ?', a: "Cela dépend de l’exposition au vent et à la poussière, pas d’une règle générale. Nous calons la fréquence après observation, et nous la révisons si l’exposition réelle ne correspond pas à ce qui était prévu." },
-      { q: 'Intervenez-vous sur les façades en hauteur ?', a: "Uniquement ce qui est atteignable depuis l’intérieur ou à la perche. Les travaux sur cordes relèvent d’un métier réglementé distinct : nous vous orientons vers un spécialiste plutôt que de bricoler une solution." },
+      { q: 'Intervenez-vous sur les façades en hauteur ?', a: "Oui, selon les accès, nous pouvons prévoir au devis un lavage à la perche ou en nacelle, hors travaux sur cordes." },
       { q: 'Faites-vous le nettoyage avant remise des clés d’un programme neuf ?', a: "Oui, et c’est une prestation distincte de l’entretien, avec ses méthodes propres : voiles de ciment, résidus de colle et d’adhésif, dépoussiérage avant mise en service des ventilations." },
       { q: 'Intervenez-vous dans les copropriétés récentes du quartier ?', a: "Oui : halls, circulations, locaux vélos, parkings et abords. Les équipements y sont neufs et soignés, ce qui rend la régularité plus déterminante qu’ailleurs." },
       { q: 'Couvrez-vous aussi la Presqu’île et Perrache ?', a: "Oui, l’ensemble du 2e arrondissement, de Bellecour à la pointe de la Confluence." },
@@ -2698,13 +2698,13 @@ export const SEO_PAGES: SeoPage[] = [
       "La Croix-Rousse a été construite pour des métiers à tisser, pas pour des appartements — et c’est resté visible dans chaque logement. Des plafonds de quatre mètres, des fenêtres d’atelier qui montent jusqu’en haut, des mezzanines, des parquets d’origine, et tout cela au sommet d’une pente où un véhicule se gare rarement. Ce qui se règle ailleurs en un passage y demande une méthode, et surtout du matériel que la plupart des prestataires n’emportent pas.",
     highlights: [
       { title: 'Les hauteurs comme sujet principal', text: "Quatre mètres sous plafond, c’est une fenêtre inaccessible à bout de bras et un dessus de meuble que personne ne fait jamais." },
-      { title: 'Fenêtres d’atelier', text: "Grandes surfaces vitrées d’un seul tenant : traitées à la perche, depuis l’intérieur, sans échafaudage ni improvisation." },
+      { title: 'Fenêtres d’atelier', text: "Nous lavons les grandes vitres à la perche ou en nacelle selon les accès, comme indiqué au devis." },
       { title: 'Parquets anciens', text: "Souvent ni vitrifiés ni protégés. Très peu d’eau, produit adapté : un parquet gorgé d’eau gonfle et ne revient pas." },
       { title: 'Pente et stationnement', text: "Un point de logistique que nous chiffrons au lieu de le découvrir sur place et de le prendre sur le temps de ménage." },
     ],
     includes: [
       'Appartements de canuts, duplex et mezzanines',
-      'Vitres d’atelier et grandes hauteurs accessibles à la perche',
+      'Vitres d’atelier en hauteur, à la perche ou en nacelle selon les accès',
       'Parquets anciens, tomettes et sols d’origine',
       'Dessus de meubles, poutres et hauteurs habituellement oubliées',
       'Parties communes et escaliers de copropriété',
@@ -2739,7 +2739,7 @@ export const SEO_PAGES: SeoPage[] = [
     relatedPosts: ['checklist-menage-maison-hebdomadaire'],
     updatedAt: '2026-09-13',
     faq: [
-      { q: 'Pouvez-vous nettoyer des fenêtres de quatre mètres ?', a: "Ce qui est accessible en sécurité depuis l’intérieur, à la perche télescopique, oui. Ce qui exigerait un échafaudage ou un accès sur cordes relève d’un métier distinct, et nous vous le disons plutôt que d’improviser." },
+      { q: 'Pouvez-vous nettoyer des fenêtres de quatre mètres ?', a: "Oui, si les accès permettent un lavage à la perche ou en nacelle, à prévoir au devis, hors échafaudage et travaux sur cordes." },
       { q: 'Comment entretenez-vous un parquet ancien ?', a: "Très peu d’eau, produit neutre spécifique au bois, séchage immédiat. Une serpillière classique fait gonfler les lames par les joints, et un dégraissant retire la protection restante." },
       { q: 'Traitez-vous les dessus de meubles et les poutres ?', a: "Oui, à une fréquence propre, quelques fois par an. C’est de là que redescend la poussière que vous retrouvez le lendemain sur une surface que vous venez d’essuyer." },
       { q: 'Le stationnement difficile change-t-il le prix ?', a: "Il est compté dans le devis, explicitement. Un devis qui l’ignore ne fait pas disparaître ce temps : il le prend sur le ménage lui-même." },
@@ -3267,14 +3267,14 @@ export const SEO_PAGES: SeoPage[] = [
       "À la réception, le dernier camion vient de repartir. Le quai est libre, mais les palettes en attente de contrôle occupent encore toute la travée. De l’autre côté de l’entrepôt, les préparateurs ont terminé leurs prélèvements et les allées sont dégagées. Par où commencer le nettoyage ? Chez MonCleanerPro, nous préparons le passage avec votre responsable d’exploitation à partir des mouvements réels de marchandises. Nous assurons le nettoyage d’entrepôts à Lyon et dans le Rhône, en entretien régulier ou pour une remise en état ponctuelle. Nous intervenons aussi dans les locaux industriels et les ateliers attenants, sur les surfaces que vous nous ouvrez.",
     highlights: [
       { title: 'Entretien des sols', text: "Nous choisissons l’autolaveuse en fonction du revêtement et de la largeur disponible dans les allées." },
-      { title: 'Dépoussiérage en hauteur', text: "Nous repérons avec vous les racks et structures accessibles en fonction du stock et des accès disponibles." },
+      { title: 'Dépoussiérage en hauteur', text: "Nous dépoussiérons les racks et les structures à la perche ou en nacelle selon les accès." },
       { title: 'Co-activité organisée', text: "Intervention pendant l’exploitation avec balisage, circulation coordonnée et plan de prévention quand il est requis." },
       { title: 'Interventions en arrêt d’activité', text: "Inventaire, fermeture annuelle, changement de locataire : la remise en état complète se cale sur vos fenêtres d’arrêt." },
     ],
     includes: [
       'Sols de stockage et allées de circulation, traitement mécanisé',
       'Nettoyage des zones de sécurité et des marquages au sol, sans remise en peinture',
-      'Dépoussiérage des parties accessibles des racks et structures, depuis le sol ou à la perche',
+      'Dépoussiérage des parties accessibles des racks et structures, à la perche ou en nacelle selon les accès',
       'Quais de chargement, sas et abords immédiats',
       'Bureaux, vestiaires, réfectoire et sanitaires du site',
       'Remise en état complète avant restitution ou changement d’exploitant',
@@ -3309,7 +3309,7 @@ export const SEO_PAGES: SeoPage[] = [
         "h2": "Pourquoi la poussière revient-elle sur les cartons ?",
         "paragraphs": [
           "Quand un voile gris réapparaît sur les palettes malgré un sol bien entretenu, il faut regarder au-dessus du stock. La poussière se dépose sur les parties horizontales des racks, les poutres de la charpente, les gaines, les luminaires et les faces extérieures des grilles de ventilation. Les mouvements d’air et le passage des engins peuvent la remettre en circulation.",
-          "Nous programmons le dépoussiérage des hauteurs séparément du lavage des sols. Nous intervenons par aspiration sur les surfaces accessibles, depuis le sol ou à la perche télescopique. Les hauteurs qui demandent une nacelle relèvent d’une entreprise spécialisée. Le soufflage risquerait de faire retomber la poussière sur les cartons et les marchandises des travées voisines.",
+          "Nous programmons le dépoussiérage des hauteurs séparément du lavage des sols. Selon les accès, nous prévoyons au devis un dépoussiérage par aspiration à la perche ou en nacelle. Le soufflage risquerait de faire retomber la poussière sur les cartons et les marchandises des travées voisines.",
           "Pour les racks, indiquez quelles faces restent accessibles lorsque les emplacements sont chargés. Nous limitons l’intervention aux surfaces dégagées. Votre personnel organise les mouvements de palettes nécessaires. Si une travée se vide lors d’un inventaire, c’est l’occasion de reprendre les lisses jusque-là masquées par le stock, puis le sol au pied de la structure."
         ]
       },
@@ -4823,7 +4823,7 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Comment sont gérées les clés et badges ?', a: "Ils sont inventoriés et attribués nominativement. Vous savez à tout moment quel intervenant détient quel accès, et nous vous restituons tout en fin de contrat." },
       { q: 'Que se passe-t-il si l’alarme se déclenche ?', a: "La procédure de votre site prévoit qui appeler et dans quel ordre. Le déclenchement et sa cause sont notés dans le compte rendu de passage, que vous consultez le lendemain." },
       { q: 'Pouvez-vous préparer le showroom avant une visite client ?', a: "Oui, un passage de reprise peut être ajouté la veille d’un rendez-vous important, en complément de l’entretien courant." },
-      { q: 'Nettoyez-vous les vitres extérieures ?', a: "Les baies de rez-de-chaussée accessibles depuis le sol, oui. Les façades et vitrages en hauteur relèvent d’une prestation de vitrerie spécifique, chiffrée à part." },
+      { q: 'Nettoyez-vous les vitres extérieures ?', a: "Oui, depuis le sol ou, pour les vitrages en hauteur, en nacelle si les accès le permettent et si le devis le prévoit." },
     ],
   },
   {
@@ -5062,7 +5062,7 @@ export const SEO_PAGES: SeoPage[] = [
         h2: "Livrer un bâtiment logistique, une autre échelle",
         paragraphs: [
           "Le secteur compte beaucoup de bâtiments d’activité et d’entrepôts neufs, et leur livraison n’a pas grand-chose à voir avec celle d’un plateau de bureaux. La surface change la méthode : un dallage de plusieurs milliers de mètres carrés se traite en autolaveuse, pas à la frange, et le voile de ciment laissé par le coulage demande un produit adapté sous peine de rester visible une fois le sol sec.",
-          "Les points hauts sont le second sujet. Charpente, chemins de câbles, sprinklers et luminaires accumulent une poussière de chantier qui redescendra sur le stock dès que la ventilation tournera. Y accéder suppose une nacelle et une coordination avec les autres intervenants encore sur site, pas une échelle et de la bonne volonté.",
+          "Les points hauts sont le second sujet. Charpente, chemins de câbles, sprinklers et luminaires accumulent une poussière de chantier qui redescendra sur le stock dès que la ventilation tournera. Selon les accès, nous pouvons prévoir au devis une intervention en nacelle et la coordonner avec les autres intervenants.",
           "Enfin, ces bâtiments se livrent souvent en coactivité : le racking se monte pendant que nous nettoyons. Nous découpons alors l’intervention par zones libérées plutôt que de promettre un bâtiment complet à une date où il ne le sera pas.",
         ],
       },
@@ -5073,7 +5073,7 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Pouvez-vous traiter de grandes surfaces tertiaires ?', a: "Oui, nous dimensionnons l’équipe selon la surface et le délai. Les plateaux de bureaux et locaux d’activité de Saint-Priest font partie de nos interventions régulières." },
       { q: 'Travaillez-vous pour les promoteurs et entreprises générales ?', a: "Oui, en prestation ponctuelle comme en partenariat sur plusieurs opérations, avec un interlocuteur dédié et un planning coordonné." },
       { q: 'Traitez-vous les grandes surfaces de dallage ?', a: "Oui, en autolaveuse et avec un produit adapté au voile de ciment laissé par le coulage. Traité à la frange ou avec un détergent ordinaire, ce voile reste visible une fois le sol sec — et il se voit d’autant mieux que la surface est grande." },
-      { q: 'Nettoyez-vous les points hauts d’un entrepôt ?', a: "Oui : charpente, chemins de câbles, sprinklers et luminaires. C’est un poste à part entière, parce que cette poussière redescend sur le stock dès que la ventilation tourne. Il demande une nacelle et une coordination avec les intervenants encore présents." },
+      { q: 'Nettoyez-vous les points hauts d’un entrepôt ?', a: "Oui, pour la charpente, les chemins de câbles, les sprinklers et les luminaires, nous pouvons prévoir au devis une intervention à la perche ou en nacelle selon les accès." },
       { q: 'Pouvez-vous intervenir pendant le montage du racking ?', a: "Oui, en découpant le bâtiment par zones libérées. Nous préférons livrer zone par zone plutôt que d’annoncer un bâtiment complet à une date où il ne le sera pas." },
     ],
     related: ['nettoyage-fin-de-chantier-lyon', 'nettoyage-saint-priest', 'prix-nettoyage-fin-de-chantier-lyon'],
@@ -5606,7 +5606,7 @@ export const SEO_PAGES: SeoPage[] = [
     faq: [
       { q: 'Pouvez-vous traiter un plateau de plusieurs milliers de mètres carrés en un week-end ?', a: "Oui, à condition de dimensionner l’équipe en conséquence et de le savoir à l’avance. Le devis précise le nombre d’intervenants et la durée prévue : c’est ce qui vous permet de vérifier que le chantier a été calculé, et pas seulement chiffré." },
       { q: 'Intervenez-vous de nuit ou le week-end ?', a: "Oui, et c’est le cas le plus fréquent en tertiaire, notamment en site partiellement occupé. Nous calons les horaires sur le règlement de l’immeuble et le plan de prévention." },
-      { q: 'Le nettoyage des vitrages est-il compris ?', a: "Les vitrages intérieurs — cloisons, portes, garde-corps, façades intérieures — sont inclus et constituent une part importante du travail. Les façades extérieures nécessitant une nacelle ou des travaux en hauteur relèvent d’une entreprise spécialisée, et nous le précisons dans le devis." },
+      { q: 'Le nettoyage des vitrages est-il compris ?', a: "Les vitrages intérieurs — cloisons, portes, garde-corps, façades intérieures — sont inclus et constituent une part importante du travail. Pour les façades extérieures, nous pouvons prévoir au devis un lavage en nacelle selon les accès, hors travaux sur cordes." },
       { q: 'Déballez-vous le mobilier livré sur site ?', a: "Oui, retrait des films, cartons et protections, puis essuyage avant occupation. Nous recommandons de faire le passage de contrôle final après l’installation du mobilier, jamais avant : la mise en place salit toujours." },
       { q: 'Traitez-vous les sols techniques et la moquette en dalles ?', a: "Oui, avec le traitement propre à chaque support. La moquette en dalles ne se trempe pas, une résine ne supporte pas l’abrasif, et un plancher technique demande un dépoussiérage des trappes et des réservations où la poussière de découpe s’accumule." },
       { q: 'Pouvez-vous intervenir sur plusieurs sites d’un même parc ?', a: "Oui. C’est même une configuration où notre modèle prend tout son sens : la même équipe applique le même standard sur l’ensemble des implantations, ce qu’un prestataire différent par ville ne permet pas." },
@@ -5632,7 +5632,7 @@ export const SEO_PAGES: SeoPage[] = [
       { title: 'Avant la mise en exploitation', text: "Nous calons l’intervention sur votre date de démarrage : un entrepôt qui doit recevoir ses premiers flux ne se nettoie pas après." },
       { title: 'Poussière de béton et de découpe', text: "Dallage, bardage, charpente métallique : une poussière abrasive qui se dépose partout et qu’un balayage ne fait que déplacer." },
       { title: 'Site en activité', text: "Extension ou réaménagement d’un site en production : intervention hors horaires, dans le cadre du plan de prévention." },
-      { title: 'Limites annoncées', text: "Ce qui relève du travail en hauteur ou d’une filière spécialisée est identifié dans le devis, pas découvert sur place." },
+      { title: 'Travail en hauteur', text: "Selon les accès, nous pouvons prévoir au devis une intervention en nacelle sur les charpentes, sous-faces de toiture et bardages hauts." },
       { title: 'Partout en France', text: "Une équipe complète se déplace sur votre site, quelle que soit sa localisation." },
     ],
     includes: [
@@ -5672,7 +5672,7 @@ export const SEO_PAGES: SeoPage[] = [
       {
         h2: 'Ce que nous ne faisons pas — et pourquoi le dire',
         list: [
-          "Le travail en hauteur nécessitant nacelle ou cordistes : charpentes, sous-faces de toiture et bardages hauts relèvent d’entreprises spécialisées et habilitées",
+          "Les travaux sur cordes",
           "Le nettoyage de process et d’équipements de production, qui engage la responsabilité du constructeur de la machine",
           "La dépollution, le désamiantage et l’élimination de déchets dangereux, qui relèvent de filières agréées",
           "L’évacuation de gravats en volume, qui demande une benne et un prestataire dédié",
@@ -5695,7 +5695,7 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Quelle surface pouvez-vous traiter ?', a: "Les surfaces de plusieurs dizaines de milliers de mètres carrés font partie de nos interventions, à condition de disposer du délai correspondant ou d’un effectif dimensionné. Le devis précise le nombre d’intervenants et la durée : c’est ce qui distingue un chantier calculé d’un chantier simplement chiffré." },
       { q: 'Utilisez-vous du matériel mécanisé ?', a: "Oui, le lavage mécanisé est indispensable au-delà d’une certaine surface de dallage. Le matériel est acheminé avec l’équipe et intégré au devis : vous n’avez rien à mettre à disposition sur site." },
       { q: 'Pouvez-vous intervenir pendant que le site fonctionne ?', a: "Oui, hors horaires d’exploitation et dans le cadre du plan de prévention établi avec vous. Les règles de circulation, les zones à accès restreint et les consignes du site se cadrent en amont, jamais le jour de la mobilisation." },
-      { q: 'Nettoyez-vous la charpente et les sous-faces de toiture ?', a: "Non lorsque cela relève du travail en hauteur avec nacelle ou cordistes : c’est une activité spécialisée et habilitée, et nous ne la revendiquons pas. Nous traitons les structures et hauteurs accessibles en sécurité, et nous le précisons explicitement dans le devis." },
+      { q: 'Nettoyez-vous la charpente et les sous-faces de toiture ?', a: "Oui, selon les accès, nous pouvons prévoir au devis un dépoussiérage à la perche ou en nacelle, hors travaux sur cordes." },
       { q: 'Intervenez-vous avant ou après le montage des racks ?', a: "Avant, chaque fois que c’est possible : un bâtiment vide se traite intégralement en une opération. Si le montage a commencé, nous travaillons par zones libérées successivement — c’est plus coûteux, mais très préférable à une intervention après démarrage des flux." },
       { q: 'Prenez-vous en charge les déchets de chantier ?', a: "Nous retirons protections, films, cerclages, emballages et résidus de finition. L’évacuation de gravats en volume et les déchets relevant de filières spécialisées sont exclus et identifiés comme tels dans le devis." },
       { q: 'Fournissez-vous les documents de prévention ?', a: "Oui : attestations d’assurance, attestation de vigilance et éléments nécessaires à l’établissement du plan de prévention ou du PPSPS selon l’organisation du chantier, transmis avant la mobilisation." },
@@ -6086,7 +6086,7 @@ export const SEO_PAGES: SeoPage[] = [
       { q: 'Pouvez-vous livrer un hôtel avant l’ouverture de saison ?', a: "Oui, et c’est un cas fréquent. La date d’ouverture étant ferme, nous prévoyons dès le devis la possibilité de renforcer l’équipe : le nettoyage arrive en dernier et absorbe les retards du chantier, c’est la règle plutôt que l’exception." },
       { q: 'Comment gérez-vous l’accès dans le centre ancien ?', a: "Au cadrage. Rues étroites, absence d’ascenseur, stationnement contraint et créneaux de livraison sont identifiés avant la mobilisation, avec un point de déchargement validé et un interlocuteur sur place." },
       { q: 'Intervenez-vous à Aix-en-Provence et dans le département ?', a: "Oui, sur l’ensemble des Bouches-du-Rhône pour les opérations qui justifient le déplacement d’une équipe complète — notamment les opérations réparties sur plusieurs sites du département." },
-      { q: 'Traitez-vous les entrepôts et bâtiments logistiques ?', a: "Oui, avant mise en exploitation, avec lavage mécanisé des dallages et traitement de la poussière de dallage et de découpe. Les travaux en hauteur nécessitant nacelle ou cordistes sont exclus et signalés dans le devis." },
+      { q: 'Traitez-vous les entrepôts et bâtiments logistiques ?', a: "Oui, avant mise en exploitation, avec lavage mécanisé des dallages et traitement de la poussière de dallage et de découpe. Selon les accès, nous pouvons prévoir au devis une intervention en nacelle, hors travaux sur cordes." },
     ],
     related: ['nettoyage-fin-de-chantier-france', 'nettoyage-fin-de-chantier-hotellerie', 'nettoyage-fin-de-chantier-tertiaire', 'nettoyage-fin-de-chantier-bordeaux'],
     relatedPosts: ['etapes-nettoyage-fin-de-chantier', 'poussiere-de-chantier-eliminer'],
