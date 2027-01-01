@@ -154,7 +154,7 @@ export default function ConditionsGeneralesPage() {
       </p>
       <p>
         Certaines prestations ne relèvent pas du périmètre de MonCleanerPro et sont exclues de plein droit :
-        travaux en hauteur nécessitant nacelle ou intervention sur corde, dégraissage des conduits
+        travaux en hauteur nécessitant une intervention sur corde, dégraissage des conduits
         d’extraction, élimination des déchets d’activités de soins à risques infectieux, désamiantage,
         dépollution et évacuation de gravats en volume. Ces prestations relèvent d’entreprises spécialisées
         et, le cas échéant, certifiées.
