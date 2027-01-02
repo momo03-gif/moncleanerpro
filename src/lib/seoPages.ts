@@ -1233,7 +1233,8 @@ export const SEO_PAGES: SeoPage[] = [
         "h2": "Le contrôle et le suivi dans l’application",
         "paragraphs": [
           "Vous retrouvez dans notre application les tâches réalisées, les anomalies signalées et les photos prises à la fin de chaque passage dans les zones autorisées. Une photo de la salle remise en place peut être utile avant une formation. Nous évitons de photographier les écrans, les documents et les personnes.",
-          "Lors des contrôles sur place, nous reprenons avec vous les points convenus à la visite. Si vous retrouvez régulièrement des miettes sous la table après une réunion tardive, votre interlocuteur vérifie quand la salle a été nettoyée et ajuste la tournée avec l’équipe."
+          "Lors des contrôles sur place, nous reprenons avec vous les points convenus à la visite. Si vous retrouvez régulièrement des miettes sous la table après une réunion tardive, votre interlocuteur vérifie quand la salle a été nettoyée et ajuste la tournée avec l’équipe.",
+          "Nous détaillons les points à vérifier par zone dans notre [fiche de contrôle des bureaux à imprimer](/fiche-controle-nettoyage-bureaux)."
         ]
       },
       {
@@ -2343,7 +2344,8 @@ export const SEO_PAGES: SeoPage[] = [
         "paragraphs": [
           "Lors du contrôle, nous reprenons les points convenus avec vous. Dans un immeuble, par exemple, le sol du hall peut être propre alors que des traces subsistent sur la face intérieure de la porte. La fiche prévue pour cette entrée permet de vérifier si la reprise des traces figurait au passage concerné.",
           "Vous retrouvez dans l’application MonCleanerPro l’heure de passage, les prestations réalisées et les anomalies constatées. Nos intervenants doivent prendre des photos à la fin de chaque passage. Vous les consultez dans le compte rendu. Nous identifions avec vous les endroits où les prises de vue sont exclues.",
-          "Si une pièce est restée inaccessible, l’information utile pour votre responsable est de savoir quelle porte était fermée et quelle tâche reste à faire. Votre interlocuteur reprend le signalement avec vous pour régler la question de l’accès et organiser la suite."
+          "Si une pièce est restée inaccessible, l’information utile pour votre responsable est de savoir quelle porte était fermée et quelle tâche reste à faire. Votre interlocuteur reprend le signalement avec vous pour régler la question de l’accès et organiser la suite.",
+          "Nous détaillons les points à vérifier par zone dans notre [fiche de contrôle des bureaux à imprimer](/fiche-controle-nettoyage-bureaux)."
         ]
       },
       {

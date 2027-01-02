@@ -366,6 +366,37 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
         )}
       </section>
 
+      {p.slug === 'nettoyage-bureaux-lyon' && (
+        <section className="mx-auto max-w-5xl px-5 pb-12">
+          <div className="rounded-2xl border-t-4 p-5 sm:p-8" style={{ backgroundColor: CREAM, borderColor: GOLD, color: INK }}>
+            <h2 className="text-2xl font-bold">Exemple de rapport de passage</h2>
+            <p className="mt-2">Après chaque passage, nous partageons le rapport dans votre application.</p>
+            <p className="mt-5 text-sm">Site et date fictifs</p>
+            <p className="font-semibold">Bureaux – exemple · 14 octobre 2026</p>
+            <h3 className="mt-5 font-semibold">Zones traitées</h3>
+            <ul className="mt-2 grid gap-2 sm:grid-cols-2">
+              {['Accueil', 'Open space', 'Salles de réunion', 'Sanitaires', 'Cuisine et espace pause'].map(zone => (
+                <li key={zone} className="flex items-center gap-2">
+                  <svg aria-hidden="true" className="size-5 shrink-0" viewBox="0 0 20 20" fill="none" stroke="#806019" strokeWidth="2">
+                    <path d="m3 10 5 5 9-10" />
+                  </svg>
+                  {zone}
+                </li>
+              ))}
+            </ul>
+            <h3 className="mt-5 font-semibold">Photos « après » obligatoires à chaque passage</h3>
+            <p>Nous joignons les photos de chaque intervention, consultables dans votre espace.</p>
+            <h3 className="mt-5 font-semibold">Remarque de l’agent</h3>
+            <p>La réserve de savon des sanitaires est presque vide.</p>
+            <h3 className="mt-5 font-semibold">Votre retour et notre suivi</h3>
+            <p>Vous voyez cette remarque dans l’application et vous pouvez y répondre. Nous la reprenons avec vous et vous confirmons la suite donnée.</p>
+            <Link href={lienDevis(p.slug)} className="mcp-btn mcp-btn-gold mt-6 inline-flex max-w-full rounded-xl px-5 py-3 text-sm font-semibold" style={{ backgroundColor: GOLD, color: INK }}>
+              Demander un devis gratuit
+            </Link>
+          </div>
+        </section>
+      )}
+
       {/* Contenu long (pages pilier) — facultatif : les pages courtes n'en ont pas.
           C'est ce qui permet de traiter un mot-clé concurrentiel en profondeur
           plutôt qu'en 250 mots. */}

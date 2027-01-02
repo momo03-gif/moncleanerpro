@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${base}/`, lastModified: vitrineUpdated, changeFrequency: 'weekly', priority: 1 },
     { url: `${base}/devis-en-ligne`, lastModified: vitrineUpdated, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${base}/fiche-controle-nettoyage-bureaux` },
     ...SEO_PAGES.map(p => ({
       url: `${base}/${p.slug}`,
       lastModified: new Date(p.updatedAt ?? SEO_CONTENT_UPDATED),
